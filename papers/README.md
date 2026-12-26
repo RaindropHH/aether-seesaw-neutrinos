@@ -2,9 +2,9 @@
 
 | Folder | Title | Version |
 |---|---|---|
-| `theory_final/` | Neutrino oscillation with zero vacuum mass: the aether seesaw | version 3, 25 December 2026 |
+| `theory_final/` | Neutrino oscillation with zero vacuum mass: the aether seesaw | version 3.1, 26 December 2026 |
 | `gravity_leakage/` | Does Lorentz violation leak through gravity? A one-loop calculation for the aether seesaw | version 2, 25 December 2026 |
-| `benchmark_b_fit/` | Do cosmological data allow neutrinos with zero vacuum mass? | 25 December 2026 |
+| `benchmark_b_fit/` | Do cosmological data allow neutrinos with zero vacuum mass? | 25 December 2026, one condition added 26 December |
 
 Author: RaindropHH. Developed with AI (Claude), not peer reviewed. "Referee" means another run of the AI system.
 

@@ -76,6 +76,10 @@ What this says:
 
 It can be tested: it predicts a zero or negative effective mass-squared in beta decay, no neutrinoless double beta decay, and no positive neutrino mass signal in cosmology. A positive neutrino mass, confirmed in a way that does not depend on the cosmological model, would rule it out.
 
+## Formally checked parts
+
+The folder [`lean/`](lean) contains proofs of core mathematical steps of the theory paper, checked by the program Lean 4: the two no-go claims (one of them only from its spectral formula onward), the absence of an energy gap, the steps from the field equations to the $1/p$ Hamiltonian and its oscillation formula, the beta decay sum rule, and the algebra behind the bound on $c_2$. They show that these conclusions follow from the stated assumptions. They do not show that the assumptions are true, and they do not cover the Lagrangian, loops, general relativity or any comparison with data. Statements and proofs were written by the AI, and only the AI has checked that they say the same as the paper. The work led to several corrections of wording and conditions (version 3.1 of the paper). Details, and how to check it yourself: [`lean/README.md`](lean/README.md).
+
 ## Prior work
 
 The core Hamiltonian is not new.
@@ -95,6 +99,7 @@ The combination studied here is the massless, lepton-number-conserving Lagrangia
 | [`code/`](code) | Exact oscillation code, fits to oscillation data, loop estimates, beta decay, supernovae, stability bounds, figures of the theory paper |
 | [`gravity_leakage/`](gravity_leakage) | One-loop graviton calculation, done by two methods, with limits and figures |
 | [`cosmology/`](cosmology) | Equations, patch for the CLASS code, independent solver, fits, validation, AI referee checks, all fit results |
+| [`lean/`](lean) | Computer-checked proofs (Lean 4) of core mathematical steps of the theory paper |
 | [`data/`](data) | Only the list of sources. No data files of the experiments are included. |
 
 Each folder has its own README. `.out` files are the saved output of the script with the same name. The papers use some paths of the working folder; [`papers/README.md`](papers/README.md) translates them.
@@ -131,7 +136,7 @@ Some published measured values do appear here: as points in figures, typed into 
 
 ## Licences
 
-- Own code: [MIT](LICENSE).
+- Own code, including the Lean files: [MIT](LICENSE).
 - Papers, figures, documentation and result tables: [Creative Commons Attribution 4.0](LICENSE-docs) (CC BY 4.0). This does not cover measured values and curves published by others, which are quoted for comparison and belong to their sources.
 - `cosmology/class_patch/`: a change to CLASS by J. Lesgourgues, T. Tram and co-authors. It falls under the licence of CLASS, the [GNU LGPL, version 3 or later](cosmology/class_patch/COPYING.LESSER), and not under MIT.
 

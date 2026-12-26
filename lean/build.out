@@ -1,0 +1,19 @@
+✔ [18447/18461] Built AetherSeesaw.NoGo (9.7s)
+✔ [18449/18461] Built AetherSeesaw.NoGap (10s)
+✔ [18451/18461] Built AetherSeesaw.OneChannel (10s)
+✔ [18453/18461] Built AetherSeesaw.Flavour (11s)
+✔ [18455/18461] Built AetherSeesaw.Stability (17s)
+ℹ [18457/18461] Built AetherSeesaw.AxiomCheck (5.6s)
+info: AetherSeesaw/AxiomCheck.lean:63:0: Only propext, Classical.choice and Quot.sound are used.
+AetherSeesaw.NoGo: 63 constants, 56 of them theorems
+AetherSeesaw.NoGap: 113 constants, 101 of them theorems
+AetherSeesaw.OneChannel: 147 constants, 132 of them theorems
+AetherSeesaw.Flavour: 118 constants, 107 of them theorems
+AetherSeesaw.Stability: 135 constants, 112 of them theorems
+info: AetherSeesaw/AxiomCheck.lean:66:0: 17 main theorems found.
+info: AetherSeesaw/AxiomCheck.lean:76:0: 33 main theorems found.
+info: AetherSeesaw/AxiomCheck.lean:87:0: 47 main theorems found.
+info: AetherSeesaw/AxiomCheck.lean:100:0: 48 main theorems found.
+info: AetherSeesaw/AxiomCheck.lean:120:0: 40 main theorems found.
+✔ [18459/18461] Built AetherSeesaw (5.3s)
+Build completed successfully (18461 jobs).

@@ -1,0 +1,28 @@
+name: Lean proofs
+
+on:
+  push:
+    paths:
+      - "lean/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      # Installs Lean, downloads the compiled Mathlib, then runs `lake build` in lean/.
+      # The build fails if a proof is incomplete or uses a non-standard axiom
+      # (lean/AetherSeesaw/AxiomCheck.lean).
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: lean
+          auto-config: false
+          build: true
+          use-mathlib-cache: true

@@ -14,7 +14,7 @@
 \sloppy
 \title{\vspace{-3.5em}Neutrino oscillation with zero vacuum mass:\\ the aether seesaw}
 \author{RaindropHH}
-\date{Version 3, 25 December 2026}
+\date{Version 3.1, 26 December 2026}
 \begin{document}
 \maketitle
 \vspace{-1.5em}
@@ -37,6 +37,7 @@ The theory predicts $m_\beta^2\le0$, no neutrinoless double beta decay, and a re
 \end{abstract}
 
 \clearpage
+\enlargethispage{3\baselineskip}
 {\footnotesize\setlength{\parskip}{0pt}\tableofcontents}
 
 \section{What is and is not being claimed}\label{sec:claims}
@@ -47,6 +48,9 @@ The theory predicts $m_\beta^2\le0$, no neutrinoless double beta decay, and a re
 \item \textbf{No support is claimed from oscillation data.} The theory is built to match them. The mixing angles, $\delta_{CP}$ and the splittings are inputs, as they are in the massive theory.
 \end{enumerate}
 \noindent\textbf{On the motivation.} That kinematic searches have so far given only upper limits is a real fact, and it leaves room for this kind of theory. It is not evidence for zero mass by itself, because oscillation experiments have measured two \emph{non-zero} splittings. Simplicity of the $3\times3$ mixing matrix is not an argument against it either; the theory below still needs the same matrix, plus more.
+
+\medskip
+\noindent\textbf{Machine-checked parts.} The two claims of Section~\ref{sec:nogo} (Claim~\ref{cl:LI} from its spectral formula onward), the no-gap statement of Section~\ref{sec:zeromass}, Eqs.~\eqref{eq:H6}--\eqref{eq:Heff}, \eqref{eq:exact}, \eqref{eq:split} and \eqref{eq:portal}, the vacuum probability formula, the sum rule \eqref{eq:dos} with the algebra of \eqref{eq:mbeta}, and the algebra of Section~\ref{sec:tilt} are proved in the proof assistant Lean~4 (folder \texttt{lean/} of the public repository, \url{https://github.com/RaindropHH/aether-seesaw-neutrinos}); Appendix~\ref{sec:lean} states what this does and does not cover.
 
 \medskip
 \noindent\textbf{On the word ``aether''.} It is used here in its modern sense: the field $u^\mu$ of Einstein--aether theory and khronometric gravity, a unit timelike vector that marks a preferred frame at every point and has its own dynamics \cite{JM2001,BPS2011}. It is not the light medium of the nineteenth century. Light needs no carrier here, and Maxwell's equations are unchanged.
@@ -75,7 +79,7 @@ Let $h(E)$ be a Hermitian $N\times N$ matrix whose entries are polynomials in $E
 
 \noindent The statement is asymptotic. In a finite energy window an active-only model could still imitate $1/E$. That possibility was tested by explicit fits: Ref.~\cite{Barger2011} examined 19 direction-independent three-flavour structures and found none that fits solar and KamLAND data together with atmospheric and long-baseline data.
 
-\noindent Together the two claims leave a short list: a medium that is not empty, or extra states \emph{and} broken Lorentz invariance. The second is developed here. The first is discussed in Section~\ref{sec:rejected}.
+\noindent Claim~\ref{cl:trace} does not cover active-only models in which only \emph{some} eigenvalue differences fall as $1/E$. Such models exist: the matrix with rows $(0,0,1)$, $(0,0,1)$, $(1,1,E)$ has two eigenvalues that differ by at most $2/E$, and it oscillates. Only data can exclude them. The 19 structures of Ref.~\cite{Barger2011}, none of which fits all the data, are of this kind, with entries constant or linear in $E$ and independent of direction. Other models with only some $1/E$ splittings remain open. Apart from these, the claims and the fits leave a short list: a medium that is not empty, or extra states \emph{and} broken Lorentz invariance. The second is developed here. The first is discussed in Section~\ref{sec:rejected}.
 
 \section{The theory}\label{sec:theory}
 \subsection{Fields and Lagrangian}
@@ -132,11 +136,11 @@ So $c$ is aligned with $\mm$ to about one part in $10^6$. Its \emph{coefficient}
 
 \paragraph{What $u$ may generate.} Under $Z_2$: $u\to-u$, $S\to-S$. Every operator $\bar L\cdots L$ or $\bar S\cdots S$ must contain an even number of $u$'s. The terms $\bar L\us L$ and $\bar S\us S$ (energy-independent phases, which would ruin $L/E$) have one $u$ and are therefore never generated. The lowest allowed active-sector term is the dimension-4 speed term $\bar L\,\us\,i u\!\cdot\!\partial L$. It \emph{is} generated, and its logarithm is computed in Section~\ref{sec:loop}.
 
-\paragraph{No gap can open.} This is stronger than the absence of a mass term. Take any $N$ left-handed Weyl fields with the same conserved charge and a rotation-invariant quadratic Hamiltonian
+\paragraph{No gap can open.} This is stronger than the absence of a mass term. Take any $N$ left-handed Weyl fields with the same conserved charge and a rotation-invariant quadratic Hamiltonian with at most one spatial derivative
 \begin{equation}
 h_\mp(p)=A\pm pK ,\qquad K>0,
 \end{equation}
-for helicity $\mp\tfrac12$ respectively, where $A,K$ are $N\times N$ Hermitian matrices. At $p=0$ both helicities have the eigenvalues $a_k$ of $A$. As $p$ grows, every eigenvalue of $h_-$ rises monotonically to $+\infty$ and every eigenvalue of $h_+$ falls to $-\infty$. If $a_k<0$, a branch of $h_-$ crosses zero. If $a_k>0$, a branch of $h_+$ crosses zero. If $a_k=0$, the crossing is at $p=0$. Hence there are exactly $N$ gapless points or surfaces, for any $A$. $\square$
+for helicity $\mp\tfrac12$ respectively, where $A,K$ are $N\times N$ Hermitian matrices. At $p=0$ both helicities have the eigenvalues $a_k$ of $A$. As $p$ grows, every eigenvalue of $h_-$ rises monotonically to $+\infty$ and every eigenvalue of $h_+$ falls to $-\infty$. If $a_k<0$, a branch of $h_-$ crosses zero. If $a_k>0$, a branch of $h_+$ crosses zero. If $a_k=0$, the crossing is at $p=0$. Hence there are exactly $N$ zero-energy crossings for any $A$, counted with degeneracy and with $p=0$ counted once per zero eigenvalue of $A$. $\square$ Several crossings can coincide: for $N=2$, $A=-1$, $K=1$ there is a single, doubly degenerate surface at $p=1$. In this theory $K=\mathrm{diag}(1,1+\delta)$, which is positive for $\delta>-1$.
 
 \paragraph{Caveats, stated plainly.}
 (i) $U(1)_L$ is a global symmetry and cannot be promoted to a gauged $B-L$ with this field content. If quantum gravity breaks it, a Weinberg operator of size $v^2/M_{\rm Pl}\sim2.5\times10^{-6}\eV$ can appear. That is far too small to produce the splittings, but ``exactly zero'' would become ``negligible''. A Majorana mass $M_S\,S^TCS$ would also become possible, and must then be assumed small.
@@ -173,7 +177,7 @@ Summing the geometric series $G=G_0+G_0\Sigma G_0+\cdots$ with $G_0=(E-p-V)^{-1}
 \begin{equation}
 G(E,p)=\big[E-p-V-\Sigma(E,p)\big]^{-1}. \label{eq:G}
 \end{equation}
-This is identical to eliminating $S=[E-(1+\delta)p]^{-1}m'\nu$ from Eq.~\eqref{eq:H6}.
+For $E\ne(1+\delta)p$ this is identical to eliminating $S=[E-(1+\delta)p]^{-1}m'\nu$ from Eq.~\eqref{eq:H6}. At $E=(1+\delta)p$ with $V=0$ and $\delta p\ne0$ the only solutions are purely hidden states with $m'^\dagger S=0$. The series itself converges only where $G_0\Sigma$ is small; in general Eq.~\eqref{eq:G} is the solution of the Dyson equation $G=G_0+G_0\Sigma G$.
 
 \subsection{Effective Hamiltonian}
 On the neutrino branch $E=p+\varepsilon$ with $|\varepsilon|\ll\delta p$:
@@ -197,6 +201,8 @@ Without matter and with universal $\delta$, the matrix $\mm$ is diagonalised onc
 E_\mp(p)=\Big(1+\frac\delta2\Big)p\mp\sqrt{\frac{\delta^2p^2}{4}+m'^2},\qquad
 \tan2\theta=\frac{2m'}{\delta p}. \label{eq:exact}
 \end{equation}
+If $m_i'=0$, only the root $E=p$ carries a flavour component; the root $(1+\delta)p$ is then a free $S$, or absent.
+
 The scale that separates the regimes is
 \begin{equation}
 p_*\equiv\frac{m'}{\delta}=\sqrt{\frac{|\Msq|}{2\delta}} . \label{eq:pstar}
@@ -253,7 +259,7 @@ The order is inverted: the \emph{most weakly} coupled state plays the role of th
 m_i'^2=\frac\delta2\big(\mu_0^2+\Delta m^2_{{\rm max},i}\big),\qquad
 \Delta m^2_{{\rm max},i}=\begin{cases}(\Delta m^2_{31},\ \Delta m^2_{31}-\Delta m^2_{21},\ 0)&\text{normal}\\(\Delta m^2_{21},\ 0,\ |\Delta m^2_{31}|+\Delta m^2_{21})&\text{inverted.}\end{cases}\label{eq:portal}
 \end{equation}
-$\mu_0^2\ge0$ is a common offset, which oscillations cannot see. Two $S$ fields suffice if $\mu_0^2=0$. The amplitude follows from Eq.~\eqref{eq:Heff}:
+$\mu_0^2\ge0$ is a common offset, which oscillations cannot see. The couplings are real for $0\le\Delta m^2_{21}\le\Delta m^2_{31}$ (normal) or $\Delta m^2_{21}\ge0\ge\Delta m^2_{31}$ (inverted), which the data satisfy. Two $S$ fields suffice if $\mu_0^2=0$. The amplitude follows from Eq.~\eqref{eq:Heff}:
 \begin{align}
 P(\nu_a\to\nu_b)&=\Big|\sum_iU_{bi}\,e^{-iM_i^2L/2E}\,U^*_{ai}\Big|^2\\
 &=\delta_{ab}-4\sum_{i>j}\mathrm{Re}(X_{ij})\sin^2\frac{\Delta m^2_{ij}L}{4E}+2\sum_{i>j}\mathrm{Im}(X_{ij})\sin\frac{\Delta m^2_{ij}L}{2E},
@@ -457,7 +463,7 @@ Write $D=cp^2-E(1+c)p+E^2-m'^2$, with roots $p_1<p_2$,
 \begin{equation}
 s=p_1+p_2=\frac{E(1+c)}{c},\qquad q=p_1p_2=\frac{E^2-m'^2}{c},\qquad D'(p_{2,1})=\pm c(p_2-p_1).
 \end{equation}
-At a root $(E-p)(E-cp)=m'^2>0$, so $E-cp_1>0$ and $E-cp_2<0$. Then for $E>m'$
+Since $D(E/c)=-m'^2<0$ and $c>0$, $E/c$ lies strictly between the roots, so $E-cp_1>0$ and $E-cp_2<0$ (for $m'\ne0$). Then for $E>m'$
 \begin{align}
 \rho&=\frac{p_1^2(E-cp_1)-p_2^2(E-cp_2)}{c(p_2-p_1)}=\frac{E(p_1^2-p_2^2)+c(p_2^3-p_1^3)}{c(p_2-p_1)}\nonumber\\
 &=-\frac{Es}{c}+(s^2-q)=E^2\Big[\frac{(1+c)^2}{c^2}-\frac{1+c}{c^2}-\frac1c\Big]+\frac{m'^2}{c}=E^2+\frac{m'^2}{1+\delta}. \label{eq:dos}
@@ -558,10 +564,11 @@ It is \emph{negative} for $p>\tfrac23m'$: the neutrinos lower their energy by pu
 c_{14}\big[\ddot v+3H\dot v+(2H^2+\dot H)v\big]=\Big[3c_2\dot H+\frac{W}{M^2}\Big]v,\qquad
 W=-\sum_i\int\!\frac{2\,d^3p}{(2\pi)^3}f\,\Big\langle\frac{d^2E_i}{dv^2}\Big\rangle . \label{eq:tilteom}
 \end{equation}
-$\dot H<0$, so $c_2>0$ stabilises the frame and $W>0$ destabilises it. Here $M^2(1+\tfrac32c_2)\,|\dot H|=\tfrac12(\rho+P)$, with $\rho+P$ the total energy density plus pressure. Because $c_{14}$ is small, stability at every redshift requires
+$\dot H<0$, so $c_2>0$ stabilises the frame and $W>0$ destabilises it. Here $M^2(1+\tfrac32c_2)\,|\dot H|=\tfrac12(\rho+P)$, with $\rho+P$ the total energy density plus pressure. Because $c_{14}$ is small, stability at every redshift requires, up to a shift of order $c_{14}$,
 \begin{equation}
 \boxed{\;c_2>\max_z\frac{W}{3M^2|\dot H|}\;} \label{eq:c2}
 \end{equation}
+This bound is implicit, because $|\dot H|$ depends on $c_2$. With $x=\max_z2W/[3(\rho+P)]$ it is equivalent to $c_2>x/(1-\tfrac32x)$, provided $x<\tfrac23$; for $x\ge\tfrac23$ no $c_2$ is enough. The benchmarks have $x\simeq2.8\times10^{-4}$ (A) and $2.5\times10^{-3}$ (B).
 \begin{center}\small
 \begin{tabular}{lccccc}
 \toprule
@@ -579,7 +586,7 @@ The numbers use the best-fit densities of Ref.~\cite{Cosmo} (\texttt{code/rev3\_
 
 \paragraph{A general vector needs more.} A general unit vector can also move transversely to its wave vector, and $c_2$ does not stiffen that motion. If $c_1$ is negligible, the bound on $c_2$ rises to the last column. If $c_2$ sits at the khronon bound, stability needs $c_1\gtrsim2.9\times10^{-5}$ (A) or $3.5\times10^{-4}$ (B) \cite{Cosmo}. The choice $c_1=c_{14}\le2\times10^{-7}$, for which the transverse wave moves at the speed of light, is not enough: it lets a disturbance grow by $e^{13}$ (A) or $e^{46}$ (B). I found no published limit that forbids the larger $c_1$. With $c_1\to0$, B must take $c_2\ge3.49\times10^{-3}$ and then lies outside the 95\% range of its family in both main data combinations.
 
-\paragraph{Allowed regions.} The draft's aether scale of $10^5$--$10^8\GeV$ gives a growth rate of about $10^{9}$--$10^{12}$ times the Hubble rate. \textbf{That version of the theory is excluded.} Observation allows two regions \cite{Oost2018}: (i) $0<c_{14}\le2\times10^{-7}$ with $c_{14}\lesssim c_2\lesssim0.095$, and (ii) $2\times10^{-6}\lesssim c_{14}\lesssim2.5\times10^{-5}$ with $c_2\simeq c_{14}$. In region (ii) a tilt grows by about $10^{10}$ (A) or $10^{35}$ (B) in linear theory, so it is unusable. Region (i) with $c_2=3\times10^{-3}$ is stable for both benchmarks if $u^\mu$ is a khronon: the tilt only decays. (For a general vector B needs in addition $c_1\gtrsim4\times10^{-6}$ at this $c_2$.) The repaired theory therefore needs
+\paragraph{Allowed regions.} The draft's aether scale of $10^5$--$10^8\GeV$ gives a growth rate of about $10^{9}$--$10^{12}$ times the Hubble rate. \textbf{That version of the theory is excluded.} Observation allows two regions \cite{Oost2018}: (i) $0<c_{14}\le2\times10^{-7}$ with $c_{14}\lesssim c_2\lesssim0.095$, and (ii) $2\times10^{-6}\lesssim c_{14}\lesssim2.5\times10^{-5}$ with $c_2\simeq c_{14}$. In region (ii) a tilt grows by about $10^{10}$ (A) or $10^{35}$ (B) in linear theory, so it is unusable. Region (i) with $c_2=3\times10^{-3}$ is stable for both benchmarks if $u^\mu$ is a khronon: the amplitude of a tilt decays. (For a general vector B needs in addition $c_1\gtrsim4\times10^{-6}$ at this $c_2$.) The repaired theory therefore needs
 \begin{equation}
 c_{13}\simeq0,\qquad 0<c_{14}\le2\times10^{-7},\qquad c_2>2.80\times10^{-4}\ (\text{A})\ \text{or}\ 2.47\times10^{-3}\ (\text{B}),
 \end{equation}
@@ -854,6 +861,26 @@ Version 2 is also dated 25 December 2026. Two results caused the changes: the fu
 \item \textbf{Figures.} Figs.~\ref{fig:region}, \ref{fig:cosmo} (right) and \ref{fig:tilt} are redrawn. The old cosmology corner of Fig.~\ref{fig:region} used a published limit that does not apply.
 \item \textbf{Other.} Author name and status note; an explanation of the word ``aether''; Refs.~\cite{JM2001,BPS2011,Jacobson2013,Leite2016,Cosmo}.
 \end{itemize}
+
+\section{Changes from version 3}\label{sec:v31}
+Version 3.1 is dated 26 December 2026. While the core mathematics was being checked in Lean, several statements turned out to be imprecise or to lack a condition. No formula, number, figure or conclusion about data has changed.
+\begin{itemize}[leftmargin=*]
+\item \textbf{Section~\ref{sec:nogo}.} Version 3 drew the ``short list'' from the two claims alone. That was a gap: Claim~\ref{cl:trace} needs \emph{all} splittings to fall as $1/E$. A counterexample with only one such splitting is given. Models of this kind are excluded by data, in the fits of Ref.~\cite{Barger2011}, if their entries are at most linear in $E$ and independent of direction.
+\item \textbf{No gap} (Section~\ref{sec:zeromass}). ``Exactly $N$ gapless points or surfaces'' is true only if crossings are counted with degeneracy. The argument assumes at most one spatial derivative and, for this theory, $\delta>-1$. That no gap opens is unaffected.
+\item \textbf{Eq.~\eqref{eq:G}.} The conditions $E\ne(1+\delta)p$ and convergence of the series are stated.
+\item \textbf{Eqs.~\eqref{eq:exact} and \eqref{eq:portal}.} The case $m_i'=0$ and the condition for real couplings are stated.
+\item \textbf{Eq.~\eqref{eq:dos}.} The signs of $E-cp_{1,2}$ did not follow from the reason given. The reason is replaced; the signs are the same.
+\item \textbf{Eq.~\eqref{eq:c2}.} The bound is implicit in $c_2$. The explicit form, its condition $x<\tfrac23$ and the neglected shift of order $c_{14}$ are stated. The same condition has been added to Eq.~(16) of Ref.~\cite{Cosmo}. ``The tilt only decays'' now refers to the amplitude.
+\end{itemize}
+
+\section{Machine-checked parts}\label{sec:lean}
+The folder \texttt{lean/} of the public repository contains proofs in Lean~4 with its library Mathlib; \texttt{lean/README.md} lists every main theorem next to the equation it belongs to. A program checks each step of these proofs.
+
+\emph{Covered}, as mathematics that follows from stated inputs: the items named in Section~\ref{sec:claims}. The effective Hamiltonian \eqref{eq:Heff} is an approximation. Its agreement with the standard oscillation formula is proved for Eq.~\eqref{eq:Heff} itself. Against the exact three-flavour theory only energies and phase factors are bounded, and only without matter. Leakage into $S$ is treated exactly in one channel only.
+
+\emph{Not covered}: the Lagrangian and the step from it to Eqs.~\eqref{eq:eom1} and \eqref{eq:eom2}, the K\"all\'en--Lehmann form, all loop and gravity results, general relativity, the quadratic action behind Eq.~\eqref{eq:tilteom}, stability for a realistic expansion history, the numerical bounds, and every comparison with data. A proof shows that a conclusion follows from its assumptions. It does not show that nature obeys them.
+
+The statements and proofs were written by the AI system. That each Lean statement says the same as the text was checked only by the AI system.
 
 \section{Code}
 All files are in the folder of this paper. \texttt{code/core.py} (exact evolution), \texttt{data\_fits.py}, \texttt{scans.py}, \texttt{exponent\_*.py} (fits), \texttt{tests.py}, \texttt{katrin.py}, \texttt{solar\_evolution.py}. From the first revision: \texttt{rev\_tilt.py}, \texttt{rev\_cosmo.py}, \texttt{rev\_loops.py}, \texttt{rev\_fits.py}. Each writes an \texttt{.out} file with the numbers quoted here. Data sources are listed in \texttt{data/SOURCES.txt}. The fits in \texttt{scans.out} with a loop term used the old cut-off; \texttt{rev\_fits.out} replaces them. Section~2 of \texttt{rev\_loops.out} still prints the version~1 power-counting estimates, which Ref.~\cite{Leakage} supersedes. New in version 3: \texttt{rev3\_bounds.py} (bounds on $c_2$ at the best-fit densities; it replaces the $c_2$ values in \texttt{rev\_tilt.out}) and three redrawn figures in \texttt{figures.py}. The fit in \texttt{rev\_cosmo.out} is superseded by Ref.~\cite{Cosmo}. The cosmological fit is in the folder \texttt{cosmology\_fit/}; its numbers are in \texttt{final/final\_numbers.json}.

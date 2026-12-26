@@ -1,0 +1,17 @@
+name = "AetherSeesaw"
+version = "0.1.0"
+defaultTargets = ["AetherSeesaw"]
+# The files of this project do not use the module system; this silences a warning about it.
+allowNonModules = true
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "AetherSeesaw"

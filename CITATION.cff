@@ -5,7 +5,7 @@ type: software
 authors:
   - name: "RaindropHH"
 repository-code: "https://github.com/RaindropHH/aether-seesaw-neutrinos"
-date-released: 2026-12-25
+date-released: 2026-12-26
 license: MIT
 keywords:
   - neutrino oscillation
@@ -19,7 +19,7 @@ references:
     authors:
       - name: "RaindropHH"
     year: 2026
-    notes: "Version 3. papers/theory_final/theory_final.pdf, CC BY 4.0"
+    notes: "Version 3.1. papers/theory_final/theory_final.pdf, CC BY 4.0"
   - type: unpublished
     title: "Does Lorentz violation leak through gravity? A one-loop calculation for the aether seesaw"
     authors:
