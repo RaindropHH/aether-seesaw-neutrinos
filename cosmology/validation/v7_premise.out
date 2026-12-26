@@ -1,0 +1,11 @@
+B S produced per nu by collisions+mixing, 1 MeV..100 GeV: vacuum mixing 2.1e-08, with thermal potential and damping 5.8e-09;  projection onto E_+ at decoupling (2 MeV): 1.3e-13
+   portal y=1.3e-13; y^2 T/(8 pi H) at 100 GeV (Higgs phase, decays/inverse decays): 4.9e-12
+   adiabaticity along E_-: H(z=1100)/2m' = 7e-28; at decoupling H/(delta p) = 3e-20
+   gravitational Cherenkov (v-1<=delta/2) rate/H, order G p^3 delta^2/H at z=0: 7e-38 ; weak scattering of relics G_F^2 T^5/H0: 1e-32
+A S produced per nu by collisions+mixing, 1 MeV..100 GeV: vacuum mixing 5.2e-10, with thermal potential and damping 1.4e-10;  projection onto E_+ at decoupling (2 MeV): 3.2e-15
+   portal y=2.0e-14; y^2 T/(8 pi H) at 100 GeV (Higgs phase, decays/inverse decays): 1.2e-13
+   adiabaticity along E_-: H(z=1100)/2m' = 5e-27; at decoupling H/(delta p) = 3e-20
+   gravitational Cherenkov (v-1<=delta/2) rate/H, order G p^3 delta^2/H at z=0: 7e-38 ; weak scattering of relics G_F^2 T^5/H0: 1e-32
+T_nu0 = 1.682508e-04 eV
+number density if N_eff=3.044 is a pure temperature shift: n/n(T_inst) = 1.0110;  physical decoupling (standard CLASS convention T/T_g=.71611): 1.0099 -> error of the -m'n term -1.1e-03
+IF S had been in equilibrium above the weak scale (unknown UV physics; excluded by assumption only): n_S/n_nu=0.10, Delta N_eff=0.14 for 3 species, and +m' per S cancels 10% of the shift

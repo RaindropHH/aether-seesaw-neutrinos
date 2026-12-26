@@ -1,0 +1,45 @@
+-e git+https://github.com/ACTCollaboration/DR6-ACT-lite.git@627aeafb88ae5ad1aa66b406bea2d65cfa66a27d#egg=ACT_DR6_CMBonly
+-e git+https://github.com/ACTCollaboration/act_dr6_lenslike.git@5d54308ec60acbf545fd4e46a10091cc6f8a2237#egg=act_dr6_lenslike
+astropy==8.0.3
+astropy-iers-data==0.2026.12.21.0.35.56
+camb==2.0.5
+certifi==2026.11.20
+charset-normalizer==3.5.3
+cobaya==3.6.2
+contourpy==1.3.3
+cycler==0.12.1
+Cython==3.3.2
+dill==0.4.1
+fonttools==4.69.1
+getdist==1.7.7
+h5py==3.16.0
+idna==3.22
+iminuit==2.34.0
+iniconfig==2.3.1
+kiwisolver==1.5.1
+matplotlib==3.11.2
+mpmath==1.3.0
+numpy==2.4.6
+packaging==26.4
+pandas==3.1.2
+pillow==13.0.0
+-e git+https://github.com/carronj/planck_PR4_lensing.git@e08f1dc256f0c442662a708eb22e2cb488408fee#egg=planckpr4lensing
+pluggy==1.7.0
+portalocker==4.5.0
+Py-BOBYQA==1.5.0
+pyerfa==2.0.1.5
+Pygments==2.21.1
+pyparsing==3.3.4
+pytest==9.2.0
+python-dateutil==4.0.0
+PyYAML==6.0.5
+RapidFuzz==4.0.1
+requests==2.34.2
+sacc==2.4
+scipy==1.17.1
+sympy==1.14.0
+threadpoolctl==3.8.0
+tqdm==4.70.2
+typing_extensions==4.16.0
+tzdata==2026.6
+urllib3==2.8.1

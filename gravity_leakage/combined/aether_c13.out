@@ -1,0 +1,21 @@
+== A. proper-time (energy) regulator: independent check of calc_hidden
+scalar normalisation: -1/6
+beta_grad = -2/(3*t) + 1/(6*l) 
+beta_kin  = (12*l**4 + 12*l**3*t - 8*l**2*t**2 + 7*l*t**3 + 7*t**4)/(10*l**3*t**3*(l + t))
+beta_13 (mine) - beta_13 (calc_hidden) = 0
+== B. cut-off on wave number |k|<L, all frequencies
+kinetic: 12*l**2/(5*l**2*t + 5*l*t**2) + 7*l*t/(5*l**2*t + 5*l*t**2) + 3*t**2/(5*l**2*t + 5*l*t**2)   gradient: -l/3 + 4*t/3
+Delta c13 = L^2/(16pi^2M^2) x -l/3 + 4*t/3 - ( -8/(5*(l + t)) + 12/(5*t) + 3/(5*l) )
+scalar field in the same scheme: -2/5 (calc_hidden hand value: -16/40= -2/5 )
+Hamiltonian minus Schwinger form of the kinetic term: 0
+zero of the |k| result at t/l -> [1/4]
+A s_L=37.4
+   s_T=   1.0: energy cut-off -1.862 ; |k| cut-off -13.51 ; [calc_hidden upper estimate s_L^2 x beta = -2606]   Dc13 at 1e11 GeV: -2.0e-17 ; -1.5e-16
+   s_T=   3.0: energy cut-off -0.262 ; |k| cut-off -9.25 ; [calc_hidden upper estimate s_L^2 x beta = -367]   Dc13 at 1e11 GeV: -2.9e-18 ; -1.0e-16
+   s_T=   9.4: energy cut-off -0.068 ; |k| cut-off -0.24 ; [calc_hidden upper estimate s_L^2 x beta = -96]   Dc13 at 1e11 GeV: -7.5e-19 ; -2.6e-18
+   s_T=  37.4: energy cut-off -0.013 ; |k| cut-off +37.36 ; [calc_hidden upper estimate s_L^2 x beta = -19]   Dc13 at 1e11 GeV: -1.5e-19 ; +4.1e-16
+B s_L=109.5
+   s_T=   1.0: energy cut-off -1.865 ; |k| cut-off -37.57 ; [calc_hidden upper estimate s_L^2 x beta = -22381]   Dc13 at 1e11 GeV: -2.1e-17 ; -4.1e-16
+   s_T=   3.0: energy cut-off -0.265 ; |k| cut-off -33.31 ; [calc_hidden upper estimate s_L^2 x beta = -3181]   Dc13 at 1e11 GeV: -2.9e-18 ; -3.7e-16
+   s_T=  27.4: energy cut-off -0.023 ; |k| cut-off -0.08 ; [calc_hidden upper estimate s_L^2 x beta = -275]   Dc13 at 1e11 GeV: -2.5e-19 ; -9.0e-19
+   s_T= 109.5: energy cut-off -0.005 ; |k| cut-off +109.52 ; [calc_hidden upper estimate s_L^2 x beta = -55]   Dc13 at 1e11 GeV: -5.0e-20 ; +1.2e-15

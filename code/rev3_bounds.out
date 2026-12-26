@@ -1,0 +1,4 @@
+A                    khronon c2 > 2.800e-04 (worst z=53, unstable-side W>0 for z>5.6); vector c1->0 c2 > 3.580e-04 (worst z=0); sqrt(c2) M = 4.0e+16 GeV; m' = [3.54 3.49 0.  ] meV
+B                    khronon c2 > 2.470e-03 (worst z=269, unstable-side W>0 for z>40.5); vector c1->0 c2 > 3.485e-03 (worst z=0); sqrt(c2) M = 1.2e+17 GeV; m' = [22.64 22.63 22.36] meV
+delta=5e-6 mu0^2=0   khronon c2 > 7.891e-06 (worst z=17, unstable-side W>0 for z>0.0); vector c1->0 c2 > 8.013e-06 (worst z=0); sqrt(c2) M = 6.7e+15 GeV; m' = [0.08 0.08 0.  ] meV
+delta=0.05 mu0^2=0   khronon c2 > 4.735e-04 (worst z=61, unstable-side W>0 for z>13.4); vector c1->0 c2 > 7.997e-04 (worst z=0); sqrt(c2) M = 5.2e+16 GeV; m' = [7.92 7.8  0.  ] meV

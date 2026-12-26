@@ -1,0 +1,29 @@
+== 1. closed form against a brute-force generalised eigenproblem of the tilted 4x4 Weyl system (m'=1)
+   delta=0.01: p/m' = 3,10,30,100,300   closed form [-0.7567 -0.8241 -0.648  -0.2178 -0.011 ]   brute force [-0.7566 -0.824  -0.6479 -0.2177 -0.011 ]
+   delta->0 check, p/m'=1,10,30:  [-0.3333 -0.9333 -0.9778]  expected -(1-2m'/3p) = [-0.3333 -0.9333 -0.9778]
+== 2. required c2 (stability at every z, c14 -> 0): 3 c2 |Hd| > W/M^2
+   A            delta=0.01 mu0^2=0: c2 > 2.76e-04 (worst at z=55); tachyonic for z=5.5-30000; Sum m'=0.0070 eV; sqrt(c2) M = 4.0e+16 GeV
+   B            delta=0.01 mu0^2=0.1: c2 > 2.41e-03 (worst at z=261); tachyonic for z=40.2-30000; Sum m'=0.0676 eV; sqrt(c2) M = 1.2e+17 GeV
+   small delta  delta=5e-06 mu0^2=0: c2 > 7.78e-06 (worst at z=17); tachyonic for z=0.0-30000; Sum m'=0.0002 eV; sqrt(c2) M = 6.8e+15 GeV
+                delta=5e-06 mu0^2=0.1: c2 > 7.32e-05 (worst at z=48); tachyonic for z=0.0-30000; Sum m'=0.0015 eV; sqrt(c2) M = 2.1e+16 GeV
+                delta=0.001 mu0^2=0.1: c2 > 9.16e-04 (worst at z=169); tachyonic for z=12.3-30000; Sum m'=0.0214 eV; sqrt(c2) M = 7.4e+16 GeV
+                delta=0.001 mu0^2=1: c2 > 2.60e-03 (worst at z=357); tachyonic for z=40.2-30000; Sum m'=0.0671 eV; sqrt(c2) M = 1.2e+17 GeV
+                delta=0.05 mu0^2=0: c2 > 4.66e-04 (worst at z=58); tachyonic for z=13.1-30000; Sum m'=0.0157 eV; sqrt(c2) M = 5.3e+16 GeV
+== 3. growth of a small tilt
+   A: F=1e+05 GeV (c14=c2=F^2/M^2=1.7e-27): largest growth rate/H = 8.6e+11
+   A: F=1e+08 GeV (c14=c2=F^2/M^2=1.7e-21): largest growth rate/H = 8.6e+08
+   A: F=1e+11 GeV (c14=c2=F^2/M^2=1.7e-15): largest growth rate/H = 8.6e+05
+   A: c14=2.5e-05 c2=2.5e-05: max growth rate/H=6, total growth factor e^23.1 = 10^10.0
+   A: c14=2e-07 c2=0.0003: max growth rate/H=-0.51, total growth factor e^0.0 = 10^0.0
+   A: c14=2e-07 c2=0.003: max growth rate/H=-0.51, total growth factor e^0.0 = 10^0.0
+   A: c14=2e-08 c2=0.003: max growth rate/H=-0.51, total growth factor e^0.0 = 10^0.0
+   B: F=1e+05 GeV (c14=c2=F^2/M^2=1.7e-27): largest growth rate/H = 2.6e+12
+   B: F=1e+08 GeV (c14=c2=F^2/M^2=1.7e-21): largest growth rate/H = 2.6e+09
+   B: F=1e+11 GeV (c14=c2=F^2/M^2=1.7e-15): largest growth rate/H = 2.6e+06
+   B: c14=2.5e-05 c2=2.5e-05: max growth rate/H=20, total growth factor e^79.6 = 10^34.6
+   B: c14=2e-07 c2=0.0003: max growth rate/H=2.2e+02, total growth factor e^777.6 = 10^337.7
+   B: c14=2e-07 c2=0.003: max growth rate/H=-0.51, total growth factor e^0.0 = 10^0.0
+   B: c14=2e-08 c2=0.003: max growth rate/H=-0.51, total growth factor e^0.0 = 10^0.0
+== 4. required c2 as a function of the offset, delta=0.01 and 1e-3 (limit from cosmology c2 < 0.095, 1802.04303 Eq. 3.17)
+   delta=0.01: mu0^2=[0.   0.01 0.03 0.1  0.3  1.  ] -> c2 > 2.8e-04 8.8e-04 1.4e-03 2.4e-03 3.9e-03 6.5e-03 ; sum m' = 0.007 0.023 0.038 0.068 0.117 0.212 eV
+   delta=0.001: mu0^2=[0.   0.01 0.03 0.1  0.3  1.  ] -> c2 > 1.0e-04 3.3e-04 5.3e-04 9.2e-04 1.5e-03 2.6e-03 ; sum m' = 0.002 0.007 0.012 0.021 0.037 0.067 eV

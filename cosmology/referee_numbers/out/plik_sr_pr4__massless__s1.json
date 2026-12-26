@@ -1,0 +1,53 @@
+{
+ "data": "plik_sr_pr4",
+ "model": "massless",
+ "seed": 1,
+ "chi2_stock": 1016.345810027155,
+ "chi2_smooth": 1016.3867008293275,
+ "phase1": 1016.3481013014825,
+ "restart_gain": 0.0022912743274901004,
+ "nuis_polish_gain": 7.615097160851292e-06,
+ "ncls": 68,
+ "bad": 0,
+ "params": {
+  "thx": 1.0419624934909029,
+  "omega_b": 0.02248970806336816,
+  "omega_cdm": 0.11812953680925688,
+  "logA": 3.0510394303756,
+  "n_s": 0.9696230574049632,
+  "tau_reio": 0.0598474084329346
+ },
+ "nuis": {
+  "A_planck": 1.0007032723590168
+ },
+ "chi2": {
+  "planck_2018_lowl.TT": 22.76413169006304,
+  "planck_2018_lowl.EE_sroll2": 390.3541839218564,
+  "planck_2018_highl_plik.TTTEEE_lite_native": 584.0353365382099,
+  "planckpr4lensing.PlanckPR4Lensing": 8.353609100464894,
+  "bao.desi_dr2.desi_bao_all": 10.759414054807701,
+  "prior": 0.07913472175312726
+ },
+ "derived": {
+  "H0": 68.6720072573099,
+  "sigma8": 0.8216828760376079,
+  "Omega_m": 0.29818464638696834,
+  "z_reio": 8.167007446289062,
+  "chi2__BAO": 10.759414054807701,
+  "chi2__CMB": 1005.5072612505942
+ },
+ "start": {
+  "thx": 1.0419488840817135,
+  "omega_b": 0.02242313236254135,
+  "omega_cdm": 0.1180824252234153,
+  "logA": 3.018875623677709,
+  "n_s": 0.9713820078381109,
+  "tau_reio": 0.04564563122643321
+ },
+ "msg": [
+  "Success: rho has reached rhoend",
+  "Success: rho has reached rhoend"
+ ],
+ "seconds": 373.49581694602966,
+ "class_file": "class_aether/build/lib.linux-x86_64-cpython-311/classy/__init__.py"
+}

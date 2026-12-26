@@ -1,0 +1,51 @@
+# run from the folder cosmology/ :  cobaya-run setup/example_evaluate.yaml
+packages_path: packages
+theory:
+  classy:
+    path: class_ref
+    extra_args:
+      non_linear: hmcode
+      hmcode_version: '2015'
+      P_k_max_1/Mpc: 1.0
+      l_max_scalars: 4000
+      N_ur: 2.0308
+      N_ncdm: 1
+      m_ncdm: 0.06
+      l_logstep: 1.025
+      l_linstep: 20
+      l_max_g: 40
+      l_max_ur: 35
+      l_max_pol_g: 60
+      ur_fluid_approximation: 2
+      ur_fluid_trigger_tau_over_tau_k: 130.0
+      radiation_streaming_approximation: 2
+      radiation_streaming_trigger_tau_over_tau_k: 240.0
+    stop_at_error: true
+likelihood:
+  planck_2018_lowl.TT: null
+  planck_2018_lowl.EE: null
+  planck_NPIPE_highl_CamSpec.TTTEEE: null
+  act_dr6_lenslike.ACTDR6LensLike:
+    variant: actplanck_baseline
+    lens_only: false
+  bao.desi_dr2.desi_bao_all: null
+params:
+  omega_b: 0.022318370031269918
+  omega_cdm: 0.11771420726231832
+  ln10^{10}A_s: 3.050768546697906
+  n_s: 0.9682413020363773
+  tau_reio: 0.059011484978120476
+  A_planck: 1.0027762311381823
+  calTE: 0.9970125236561567
+  calEE: 0.9978047943111554
+  amp_143: 17.221767431750077
+  amp_217: 11.063240237013968
+  amp_143x217: 7.95745166797859
+  n_143: 1.055137360847813
+  n_217: 1.6115976607027158
+  n_143x217: 1.8244350743759332
+  100*theta_s: 1.0419018609108066
+  H0:
+    derived: true
+  sigma8:
+    derived: true

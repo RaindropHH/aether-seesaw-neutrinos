@@ -1,0 +1,21 @@
+calibration factors: r_d 1.0010, z* 0.99810
+== 1. fits to the real data (13 BAO numbers + 3 CMB numbers, 3 free parameters + sum)
+   Elbers effective sum: -0.141 +- 0.084 eV, chi2=10.58   (published full-likelihood value -0.101 +0.047 -0.056)
+   ordinary mass, NO minimum 0.0587 eV        chi2=14.93  chi2-chi2(best eff)=+4.35
+   ordinary mass, IO minimum 0.100 eV         chi2=17.10  chi2-chi2(best eff)=+6.52
+   three massless neutrinos                   chi2=12.79  chi2-chi2(best eff)=+2.21
+   theory A              [prior read as clustering density] chi2=12.57  chi2-chi2(best eff)=+1.99  minus ordinary NO -2.36   (late-time shift -0.0070 eV)
+   theory A              [prior read as total early matter  ] chi2=12.64  chi2-chi2(best eff)=+2.06  minus ordinary NO -2.29   (late-time shift -0.0070 eV)
+   theory B              [prior read as clustering density] chi2=11.41  chi2-chi2(best eff)=+0.84  minus ordinary NO -3.51   (late-time shift -0.0676 eV)
+   theory B              [prior read as total early matter  ] chi2=12.28  chi2-chi2(best eff)=+1.70  minus ordinary NO -2.65   (late-time shift -0.0676 eV)
+   theory 5e-6, mu0=0    [prior read as clustering density] chi2=12.79  chi2-chi2(best eff)=+2.21  minus ordinary NO -2.14   (late-time shift -0.0002 eV)
+   theory 5e-6, mu0=0    [prior read as total early matter  ] chi2=12.79  chi2-chi2(best eff)=+2.21  minus ordinary NO -2.14   (late-time shift -0.0002 eV)
+   theory 1e-3, mu0^2=1  [prior read as clustering density] chi2=11.60  chi2-chi2(best eff)=+1.03  minus ordinary NO -3.32   (late-time shift -0.0671 eV)
+   theory 1e-3, mu0^2=1  [prior read as total early matter  ] chi2=12.67  chi2-chi2(best eff)=+2.09  minus ordinary NO -2.26   (late-time shift -0.0671 eV)
+== 2. effective sum that a standard analysis would report if the theory were true (noiseless data, real covariances)
+   closure: Elbers model with -0.068 eV is returned as -0.0664 eV
+   closure: Elbers model with +0.060 eV is returned as +0.0563 eV
+   theory A             : late-time shift -0.0070 eV, shift at z=1100 -0.0036 eV -> reported -0.0079 (clustering) or -0.0055 (total) eV, error 0.110;  shift/one massless species at z=1100: -0.006
+   theory B             : late-time shift -0.0676 eV, shift at z=1100 -0.0597 eV -> reported -0.0578 (clustering) or -0.0165 (total) eV, error 0.103;  shift/one massless species at z=1100: -0.102
+   theory 5e-6, mu0=0   : late-time shift -0.0002 eV, shift at z=1100 -0.0002 eV -> reported -0.0001 (clustering) or -0.0000 (total) eV, error 0.110;  shift/one massless species at z=1100: -0.000
+   theory 1e-3, mu0^2=1 : late-time shift -0.0671 eV, shift at z=1100 -0.0663 eV -> reported -0.0474 (clustering) or -0.0042 (total) eV, error 0.100;  shift/one massless species at z=1100: -0.113

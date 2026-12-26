@@ -1,0 +1,52 @@
+pair,quantity,lower,upper,sided,CL,method,assumptions,arxiv,provenance,notes
+photon-electron,c_e-c_gamma,,3e-20,one,98%,"no vacuum Cherenkov from shower e+-, Xmax and sigma(Xmax)",isotropic nonbirefringent; mixed composition; nearest-LI shower models,2303.05849,text,6e-20 if any isotope mix allowed
+photon-electron,c_gamma-c_e,,6e-21,one,98%,no photon decay in air showers,as above,2106.01012,text,paper combines to -6e-21<kappa<6e-20
+photon-electron,c_e-c_gamma,,5e-21,one,none,5.1 PeV electrons in Crab flare,electron energy inferred from synchrotron with B<2 mG,1306.6095,text,
+photon-electron,c_e-c_gamma,,4.9e-20,one,none,"LHAASO Crab, ~2.3 PeV electrons",electron energy inferred from inverse Compton,2204.02956,text,
+photon-electron,c_gamma-c_e,,2.5e-19,one,none,"LHAASO 1.42 PeV photon, no decay",direct photon; converted from c00=1.9e-19 by 4/3,2208.11420,text,value in paper is c00
+photon-electron,c_gamma-c_e,,3e-19,one,98%,Auger Xmax photon decay,superseded,1710.02507,text,
+photon-electron,|c_gamma-c_e|,,1.9e-16,two,2 sigma,LIGO sidereal |c(I)22|<1.8e-22,preferred frame = CMB frame,1608.02592,derived,coefficient read in text; conversion derived
+photon-electron,c_e-c_gamma,-4.3e-15,1.6e-14,two,95%,Yb+ sidereal,preferred frame = CMB frame; matter speeds otherwise common,2206.00570,derived,coefficients read in text; chi2/dof 1.2/3
+photon-electron,kappa_tr,-1.3e-10,5e-11,two,1 sigma,direct isotropic laboratory,,1303.6709,text,paper: (-0.4+-0.9)e-10
+photon-proton/nucleus,c_p-c_gamma,,6e-20,one,98%,"no vacuum Cherenkov, 212 EeV event",iron mass 52 GeV assumed (conservative),0809.3217,text,quantity kappa-(4/3)c00^p
+photon-proton/nucleus,c_p-c_gamma,,1e-23,one,none,3e11 GeV cosmic ray,primary is a single proton,hep-ph/9812418,text,composition-dependent
+photon-hadron,c_gamma-c_had,-1.5e-23,4.5e-23,two,95%,"Ne-Rb-K sidereal, Flambaum-Romalis reading",preferred frame = CMB frame; no LV in strong binding; equal hadron speeds,1610.08188,derived,coefficients read in text; conversion derived; chi2/dof 2.2/3
+neutron-reference,c_n-c_ref,-3.2e-23,1e-23,two,95%,21Ne-Rb-K sidereal,preferred frame = CMB frame; neutron only,1106.0738,derived,coefficients read in text; chi2/dof 2.3/3
+proton-reference,c_p-c_ref,-7.6e-18,1.1e-17,two,95%,Cs fountain sidereal,preferred frame = CMB frame; proton only,1612.07390,derived,coefficients via data table
+pion-proton,c_pi-c_p,,6e-23,one,1 sigma,"GZK recovery, Auger+HiRes",proton composition,0811.2230,text,best fit 4.5(+1.5/-4.5)e-23
+hadron,"delta_had,0 (E^2-p^2-m^2)/E^2",,1e-19,one,5 sigma,Auger spectrum and composition,all composition scenarios,2112.06773,text,speed excess = delta/2
+photon,"delta_gamma,0",-1e-21,,one,not stated here,UHE photon non-observation,only with subdominant proton component to 1e20 eV,2112.06773,text,no limit otherwise
+photon-u quark,c_u coefficient minus (3/4)kappa,-3e-23,,one,none noted,UHECR Cherenkov,"proton primary, no parton distributions",1702.03171,data-table,quark faster than photon
+photon-d quark,c_d coefficient minus (3/4)kappa,-1e-22,,one,none noted,UHECR Cherenkov,"proton primary, no parton distributions",1702.03171,data-table,
+all gauge bosons-all fermions,c1-c1/2,-1.6e-23,1.4e-23,two,none,"partonic, UHECR stability",3e11 GeV single proton; speeds defined at 1e11 GeV,hep-ph/0404196,text,MOST RELEVANT to flavour-blind gravity leakage
+all gauge bosons-all fermions,c1-c1/2,-5.1e-20,4.4e-20,two,none,"same, scaled to iron (A=56)",leading A^2 scaling of threshold,hep-ph/0404196,derived,composition-independent version
+all gauge bosons-all fermions,c1-c1/2,-4.6e-20,9.2e-21,two,~98%,photon-electron shower limits divided by 0.65 gauge-content difference,parton contents of hep-ph/0404196 used at shower energies,2303.05849;2106.01012,derived,composition-independent; approximate
+quark-gluon,c_q-c_g,-1.8e-21,1.2e-21,two,none,partonic UHECR,proton primary; electromagnetic acceleration also needed,hep-ph/0404196,text,
+quark/gluon-photon,(c_q+c_g)/2-c_gamma,-2e-21,5e-24,two,none,partonic UHECR,proton primary; lower limit needs electromagnetic acceleration,hep-ph/0404196,text,
+quark/gluon-electron,(c_q+c_g)/2-c_e,-1e-20,5e-24,two,none,partonic UHECR,as above; applied to neutrinos too,hep-ph/0404196,text,
+muon-photon,c_mu-c_gamma,,5.6e-15,one,none noted,1 PeV IceCube muon,converted from c00=-4.2e-15 by 4/3,2208.11420,text,
+muon-photon,c_gamma-c_mu,,1.1e-14,one,none noted,1.42 PeV photon no decay,converted from c00=8.3e-15 by 4/3,2208.11420,text,
+tau-photon,|c_tau-c_gamma|,,1.2e-9,two,95% (GRB input),"photon dispersion from tau loop, GRB 090510",c_e=c_gamma,1705.07796,text,
+tau-photon,c_gamma-c_tau,,3.1e-12,one,none,1.42 PeV photon no decay to tau pairs,central photon energy; tree-level threshold,2310.10100,derived,4.7e-12 at 1.16 PeV
+top-photon,|c_top-c_gamma|,,1.6e-7,two,input CL not checked,"photon dispersion from top loop, PKS 2155-304",perturbative regime,1705.07796,text,
+top-photon,c_gamma-c_top,,3e-8,one,none,1.42 PeV photon no decay to top pairs,parton-level threshold,2310.10100,derived,order of magnitude
+W-photon,c_gamma-c_W,,6.4e-9,one,none,1.42 PeV photon no decay to W pairs,tree-level threshold,2310.10100,derived,order of magnitude
+"Higgs (long. W,Z)-matter",c_matter-c_H,,5e-19,one,none,1e20 eV protons do not emit Higgs,proton primary,1404.3185,text,from delta<1e-18
+"Higgs (long. W,Z)-matter",c_H-c_matter,,1e-14,one,none,shower morphology,order-of-magnitude argument,1404.3185,text,from delta>-2e-14
+gluon-quark,|kappa_tr^QCD|,,2e-13,two,none noted,indirect loop,,hep-ph/0609150,data-table,
+neutrino-electron,c_nu-c_e,,5.2e-21,one,none,"IceCube PeV cutoff (pair emission, splitting)",extragalactic source spectrum,1404.7025,text,c_nu-1<1.0e-20 when electron limit added
+neutrino-electron,c_nu-c_e,,2.1e-22,one,68% energy range,"KM3-230213A, 220 PeV; L=1 Mpc",single event; electron not superluminal,2502.12070,text,paper delta=c^2-1=4.2(+9.2/-3.7)e-22; halved here
+neutrino-electron,c_nu-c_e,,9e-22,one,68% energy range,"same event, galactic path (conservative)",single event,2502.12070,text,paper delta=1.8(+3.9/-1.7)e-21; halved here
+neutrino-hadron,(c_q+c_g)/2-c_nu,-1e-20,5e-24,two,none,partonic UHECR,3e11 GeV single proton; lower limit needs electromagnetic acceleration,hep-ph/0404196,text,paper states the electron limits also apply to neutrinos; upper side = neutrino slower than hadrons
+all gauge bosons-all fermions,c1-c1/2,-4.8e-23,1.5e-22,two,95%,Ne-Rb-K sidereal: photon-hadron result divided by 0.31,preferred frame = CMB frame; hadrons ~0.50 gauge and photon ~0.805 gauge content; LV in strong binding neglected,1610.08188,derived,INDICATIVE only; does not depend on cosmic-ray composition
+neutrino flavour mu-tau,"|Re c_mutau|,|Im c_mutau|",,2.7e-28,two,90%,IceCube atmospheric,diagonal elements zero; standard masses,1709.03434,text,3.9e-28 at 99%
+neutrino flavour tau-tau,Re c_tautau,,2e-31,one,Bayes factor>10,IceCube astrophysical flavour,one operator at a time; not a frequentist CL,2111.04654,text,
+graviton-photon,c_GW-c_gamma,-3e-15,7e-16,two,not a CL,GW170817/GRB170817A,D=26 Mpc; emission delay 0 to 10 s,1710.05834,text,
+graviton-matter,c_matter-c_GW,,2e-15,one,none,"gravitational Cherenkov, galactic",UHE cosmic-ray energy loss,hep-ph/0106220,text,2e-19 if extragalactic
+aether c13,c13,-6e-15,1.4e-15,two,not a CL,c_T^2=1/(1-c13),from 1710.05834,1710.05834,derived,lower limit -4e-15 (-4e-19 extragalactic) with gravitational Cherenkov
+aether c14,c14,0,2e-7,two,mixed,"PPN alpha2, region c14<~c2<~0.095",weak-field PPN,1802.04303,text,eq 3.23
+aether c14,c14,,6e-6,one,95%,triple pulsar and binaries,strong-field sensitivities included,2104.04596,text,from alpha1>-2.4e-5
+aether c14,c14,,3.2e-9,one,95%,solitary pulsars |alpha2hat|<1.6e-9,strong-field sensitivities neglected: NOT rigorous,1307.2552,derived,
+aether c2,c2,,0.095,one,BBN range,G_N/G_cosmo,,1802.04303,text,
+aether c2,c2 (=lambda-1),,6.3e-4,one,95%,CMB+lensing+DES,"Horava, no massive neutrinos, log-flat prior",2005.14705,text,7.9e-4 with JLA; benchmark B is above
+aether c2,c2 (=lambda-1),,1.6e-3,one,95%,"same, neutrino mass free","Horava, log-flat prior",2005.14705,text,benchmark B (2.4e-3) is above

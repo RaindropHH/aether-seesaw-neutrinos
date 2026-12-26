@@ -1,0 +1,5285 @@
+{
+ "_readme": {
+  "what": "Single source of numbers for the paper. chi2 = -2 ln L + calibration priors, smooth low-l EE, real CLASS run (class_aether, tag aether-validated) at the final point, HMcode 2015 unless stated. Paths are relative to cosmology/",
+  "data names": "<high-l>-<low-l EE>-<lensing>[+desi][+SN]: cam=CamSpec NPIPE, plik=Plik-lite PR3, pact=Planck cut+ACT DR6 lite; ee18=2018 SimAll, sr2=SRoll2; nolens/pr3/pr4/act (ACT DR6+Planck PR4). All use 2018 low-l TT. CMB+DESI = cam-ee18-act+desi ; CMB alone = cam-ee18-act ; P-ACT-L+DESI = pact-sr2-act+desi",
+  "models": "m06: one .06 eV neutrino. massless: GR. c2: massless + free c2. m06+c2: .06 eV + free c2. B: delta=.01, mu0^2=.1 eV^2, c2=(1+1e-4) c2_crit. A: mu0^2=0; A bound: c2=(1+1e-4) c2_crit; A free: c2 free above the bound.",
+  "units": "c2 dimensionless; masses eV",
+  "S8": "S8 uses the density that sources lensing: (omega_b+omega_cdm)/h^2 for massless and relic models; including the .06 eV neutrino where present"
+ },
+ "main_table": {
+  "source": "files listed per entry",
+  "data": {
+   "CMB+DESI": {
+    "chi2": {
+     "m06": {
+      "chi2": 11001.162,
+      "c2": 0.0,
+      "file": "fit_profiles/results/CMB+desi__hm15__m06__.json"
+     },
+     "massless": {
+      "chi2": 10995.56,
+      "c2": 0.0,
+      "file": "fit_profiles/results/CMB+desi__hm15__massless__.json"
+     },
+     "m06+c2": {
+      "chi2": 10990.895,
+      "c2": 0.004534899398649731,
+      "file": "final/results/cam-ee18-act+desi__m06+c2_start2.json"
+     },
+     "c2": {
+      "chi2": 10990.326,
+      "c2": 0.0032047450086940266,
+      "file": "fit_profiles/results/CMB+desi__hm15__c2__start2.json"
+     },
+     "B": {
+      "chi2": 10991.756,
+      "c2": 0.0024700642642883066,
+      "file": "fit_profiles/results/CMB+desi__hm15__B__x=0.0001.json"
+     },
+     "A bound": {
+      "chi2": 10994.039,
+      "c2": 0.00028004974111586766,
+      "file": "fit_profiles/results/CMB+desi__hm15__A__x=0.0001.json"
+     },
+     "A free": {
+      "chi2": 10990.257,
+      "c2": 0.003,
+      "file": "fit_profiles/results/CMB+desi__hm15__A__0.003.json"
+     },
+     "massless+A_L": {
+      "chi2": 10991.837,
+      "c2": 0.0,
+      "file": "fit_profiles/results/CMB+desi__hm15__massless+A_L__free.json"
+     },
+     "m06+A_L": {
+      "chi2": 10993.224,
+      "c2": 0.0,
+      "file": "fit_profiles/results/CMB+desi__hm15__m06+A_L__free.json"
+     }
+    },
+    "differences": {
+     "m06-massless": 5.6,
+     "c2-massless": -5.23,
+     "B-massless": -3.8,
+     "B-c2": 1.43,
+     "B-m06": -9.41,
+     "B-(m06+c2)": 0.86,
+     "(m06+c2)-c2": 0.57,
+     "(m06+c2)-m06": -10.27,
+     "A_free-c2": -0.07,
+     "A_bound-massless": -1.52,
+     "A_free-massless": -5.3,
+     "massless+A_L-massless": -3.72,
+     "m06+A_L-m06": -7.94,
+     "sigma_c2_massless": 2.29,
+     "sigma_c2_m06": 3.2
+    }
+   },
+   "CMB alone": {
+    "chi2": {
+     "m06": {
+      "chi2": 10983.115,
+      "c2": 0.0,
+      "file": "fit_profiles/results/CMB__hm15__m06__.json"
+     },
+     "massless": {
+      "chi2": 10982.22,
+      "c2": 0.0,
+      "file": "fit_profiles/results/CMB__hm15__massless__.json"
+     },
+     "m06+c2": {
+      "chi2": 10980.247,
+      "c2": 0.003333018218790925,
+      "file": "final/results/cam-ee18-act__m06+c2.json"
+     },
+     "c2": {
+      "chi2": 10980.009,
+      "c2": 0.003,
+      "file": "fit_profiles/results/CMB__hm15__c2__0.003.json"
+     },
+     "B": {
+      "chi2": 10980.428,
+      "c2": 0.0024825092095058033,
+      "file": "fit_profiles/results/CMB__hm15__B__x=0.0001.json"
+     },
+     "A bound": {
+      "chi2": 10981.566,
+      "c2": 0.00027785875505969724,
+      "file": "final/results/cam-ee18-act__A_bound.json"
+     },
+     "A free": {
+      "chi2": 10979.986,
+      "c2": 0.0029444910226515968,
+      "file": "final/results/cam-ee18-act__A_free.json"
+     },
+     "massless+A_L": {
+      "chi2": 10980.818,
+      "c2": 0.0,
+      "file": "referee_physics/results/CMB_massless+A_L.json"
+     }
+    },
+    "differences": {
+     "m06-massless": 0.9,
+     "c2-massless": -2.21,
+     "B-massless": -1.79,
+     "B-c2": 0.42,
+     "B-m06": -2.69,
+     "B-(m06+c2)": 0.18,
+     "(m06+c2)-c2": 0.24,
+     "(m06+c2)-m06": -2.87,
+     "A_free-c2": -0.02,
+     "A_bound-massless": -0.65,
+     "A_free-massless": -2.23,
+     "massless+A_L-massless": -1.4,
+     "sigma_c2_massless": 1.49,
+     "sigma_c2_m06": 1.69
+    }
+   },
+   "P-ACT-L+DESI": {
+    "chi2": {
+     "m06": {
+      "chi2": 826.29,
+      "c2": 0.0,
+      "file": "fit_profiles/results/P-ACT-L+desi__hm15__m06__.json"
+     },
+     "massless": {
+      "chi2": 822.129,
+      "c2": 0.0,
+      "file": "fit_profiles/results/P-ACT-L+desi__hm15__massless__.json"
+     },
+     "m06+c2": {
+      "chi2": 820.151,
+      "c2": 0.0035964801917424244,
+      "file": "final/results/pact-sr2-act+desi__m06+c2_start2.json"
+     },
+     "c2": {
+      "chi2": 819.705,
+      "c2": 0.002253009639448173,
+      "file": "final/results/pact-sr2-act+desi__c2.json"
+     },
+     "B": {
+      "chi2": 823.272,
+      "c2": 0.00246987155696186,
+      "file": "fit_profiles/results/P-ACT-L+desi__hm15__B__x=0.0001.json"
+     },
+     "A bound": {
+      "chi2": 821.122,
+      "c2": 0.0002800340627050027,
+      "file": "fit_profiles/results/P-ACT-L+desi__hm15__A__x=0.0001.json"
+     },
+     "A free": {
+      "chi2": 819.661,
+      "c2": 0.002091760731793482,
+      "file": "final/results/pact-sr2-act+desi__A_free.json"
+     },
+     "massless+A_L": {
+      "chi2": 819.564,
+      "c2": 0.0,
+      "file": "fit_profiles/results/P-ACT-L+desi__hm15__massless+A_L__free.json"
+     },
+     "m06+A_L": {
+      "chi2": 820.074,
+      "c2": 0.0,
+      "file": "final/results/pact-sr2-act+desi__m06+A_L.json"
+     }
+    },
+    "differences": {
+     "m06-massless": 4.16,
+     "c2-massless": -2.42,
+     "B-massless": 1.14,
+     "B-c2": 3.57,
+     "B-m06": -3.02,
+     "B-(m06+c2)": 3.12,
+     "(m06+c2)-c2": 0.45,
+     "(m06+c2)-m06": -6.14,
+     "A_free-c2": -0.04,
+     "A_bound-massless": -1.01,
+     "A_free-massless": -2.47,
+     "massless+A_L-massless": -2.57,
+     "m06+A_L-m06": -6.22,
+     "sigma_c2_massless": 1.56,
+     "sigma_c2_m06": 2.48
+    }
+   },
+   "CMB+DESI+DES-Dovekie": {
+    "chi2": {
+     "m06": {
+      "chi2": 12635.699,
+      "c2": 0.0,
+      "file": "fit_profiles/results/CMB+desi+desdovekie__hm15__m06__.json"
+     },
+     "massless": {
+      "chi2": 12630.849,
+      "c2": 0.0,
+      "file": "fit_profiles/results/CMB+desi+desdovekie__hm15__massless__.json"
+     },
+     "m06+c2": {
+      "chi2": 12626.611,
+      "c2": 0.004276475598909337,
+      "file": "final/results/cam-ee18-act+desi+dovekie__m06+c2.json"
+     },
+     "c2": {
+      "chi2": 12626.43,
+      "c2": 0.0028758834641945214,
+      "file": "fit_profiles/results/CMB+desi+desdovekie__hm15__c2__free.json"
+     },
+     "B": {
+      "chi2": 12628.839,
+      "c2": 0.002465233048421538,
+      "file": "fit_profiles/results/CMB+desi+desdovekie__hm15__B__x=0.0001.json"
+     },
+     "A bound": {
+      "chi2": 12629.442,
+      "c2": 0.00027955529874136185,
+      "file": "final/results/cam-ee18-act+desi+dovekie__A_bound.json"
+     },
+     "A free": {
+      "chi2": 12626.415,
+      "c2": 0.0027452622163388024,
+      "file": "final/results/cam-ee18-act+desi+dovekie__A_free.json"
+     }
+    },
+    "differences": {
+     "m06-massless": 4.85,
+     "c2-massless": -4.42,
+     "B-massless": -2.01,
+     "B-c2": 2.41,
+     "B-m06": -6.86,
+     "B-(m06+c2)": 2.23,
+     "(m06+c2)-c2": 0.18,
+     "(m06+c2)-m06": -9.09,
+     "A_free-c2": -0.01,
+     "A_bound-massless": -1.41,
+     "A_free-massless": -4.43,
+     "sigma_c2_massless": 2.1,
+     "sigma_c2_m06": 3.01
+    }
+   },
+   "CMB+DESI+Pantheon+": {
+    "chi2": {
+     "m06": {
+      "chi2": 12406.515,
+      "c2": 0.0,
+      "file": "fit_profiles/results/CMB+desi+pantheonplus__hm15__m06__.json"
+     },
+     "massless": {
+      "chi2": 12401.486,
+      "c2": 0.0,
+      "file": "fit_profiles/results/CMB+desi+pantheonplus__hm15__massless__.json"
+     },
+     "m06+c2": {
+      "chi2": 12397.135,
+      "c2": 0.00434101949479711,
+      "file": "final/results/cam-ee18-act+desi+pantheon__m06+c2.json"
+     },
+     "c2": {
+      "chi2": 12396.848,
+      "c2": 0.003129764151682612,
+      "file": "fit_profiles/results/CMB+desi+pantheonplus__hm15__c2__free.json"
+     },
+     "B": {
+      "chi2": 12399.009,
+      "c2": 0.002466543129158649,
+      "file": "fit_profiles/results/CMB+desi+pantheonplus__hm15__B__x=0.0001.json"
+     },
+     "A bound": {
+      "chi2": 12400.061,
+      "c2": 0.0002796812625062133,
+      "file": "final/results/cam-ee18-act+desi+pantheon__A_bound.json"
+     },
+     "A free": {
+      "chi2": 12396.812,
+      "c2": 0.002837394747096094,
+      "file": "final/results/cam-ee18-act+desi+pantheon__A_free.json"
+     }
+    },
+    "differences": {
+     "m06-massless": 5.03,
+     "c2-massless": -4.64,
+     "B-massless": -2.48,
+     "B-c2": 2.16,
+     "B-m06": -7.51,
+     "B-(m06+c2)": 1.87,
+     "(m06+c2)-c2": 0.29,
+     "(m06+c2)-m06": -9.38,
+     "A_free-c2": -0.04,
+     "A_bound-massless": -1.43,
+     "A_free-massless": -4.67,
+     "sigma_c2_massless": 2.15,
+     "sigma_c2_m06": 3.06
+    }
+   }
+  }
+ },
+ "likelihood_variants": {
+  "source": "files listed per entry",
+  "data": {
+   "cam-ee18-nolens+desi": {
+    "chi2": {
+     "m06": {
+      "chi2": 10978.462,
+      "c2": 0.0,
+      "file": "fit_profiles/results/CMB+desi-actlens__hm15__m06__.json"
+     },
+     "massless": {
+      "chi2": 10974.59,
+      "c2": 0.0,
+      "file": "fit_profiles/results/CMB+desi-actlens__hm15__massless__.json"
+     },
+     "m06+c2": {
+      "chi2": 10971.188,
+      "c2": 0.004256463112839616,
+      "file": "final/results/cam-ee18-nolens+desi__m06+c2.json"
+     },
+     "c2": {
+      "chi2": 10970.513,
+      "c2": 0.003234323689220367,
+      "file": "fit_profiles/results/CMB+desi-actlens__hm15__c2__free.json"
+     },
+     "B": {
+      "chi2": 10971.112,
+      "c2": 0.002467716444337457,
+      "file": "fit_profiles/results/CMB+desi-actlens__hm15__B__x=0.0001.json"
+     }
+    },
+    "differences": {
+     "m06-massless": 3.87,
+     "c2-massless": -4.08,
+     "B-massless": -3.48,
+     "B-c2": 0.6,
+     "B-m06": -7.35,
+     "B-(m06+c2)": -0.08,
+     "(m06+c2)-c2": 0.67,
+     "(m06+c2)-m06": -7.27,
+     "sigma_c2_massless": 2.02,
+     "sigma_c2_m06": 2.7
+    }
+   },
+   "cam-ee18-pr3+desi": {
+    "chi2": {
+     "m06": {
+      "chi2": 10988.713,
+      "c2": 0.0,
+      "file": "final/results/cam-ee18-pr3+desi__m06.json"
+     },
+     "massless": {
+      "chi2": 10983.81,
+      "c2": 0.0,
+      "file": "final/results/cam-ee18-pr3+desi__massless.json"
+     },
+     "m06+c2": {
+      "chi2": 10979.807,
+      "c2": 0.004231765765253575,
+      "file": "final/results/cam-ee18-pr3+desi__m06+c2.json"
+     },
+     "c2": {
+      "chi2": 10979.421,
+      "c2": 0.0028964648642030937,
+      "file": "final/results/cam-ee18-pr3+desi__c2.json"
+     },
+     "B": {
+      "chi2": 10981.496,
+      "c2": 0.0024710116364071314,
+      "file": "final/results/cam-ee18-pr3+desi__B.json"
+     }
+    },
+    "differences": {
+     "m06-massless": 4.9,
+     "c2-massless": -4.39,
+     "B-massless": -2.31,
+     "B-c2": 2.07,
+     "B-m06": -7.22,
+     "B-(m06+c2)": 1.69,
+     "(m06+c2)-c2": 0.39,
+     "(m06+c2)-m06": -8.91,
+     "sigma_c2_massless": 2.1,
+     "sigma_c2_m06": 2.98
+    }
+   },
+   "cam-ee18-pr4+desi": {
+    "chi2": {
+     "m06": {
+      "chi2": 10988.39,
+      "c2": 0.0,
+      "file": "fit_profiles/results/CMB+desi_pr4lens__hm15__m06__.json"
+     },
+     "massless": {
+      "chi2": 10983.293,
+      "c2": 0.0,
+      "file": "fit_profiles/results/CMB+desi_pr4lens__hm15__massless__.json"
+     },
+     "m06+c2": {
+      "chi2": 10979.502,
+      "c2": 0.004165911977159032,
+      "file": "final/results/cam-ee18-pr4+desi__m06+c2.json"
+     },
+     "c2": {
+      "chi2": 10979.095,
+      "c2": 0.0027182783840988076,
+      "file": "fit_profiles/results/CMB+desi_pr4lens__hm15__c2__free.json"
+     },
+     "B": {
+      "chi2": 10981.884,
+      "c2": 0.0024720859277327202,
+      "file": "fit_profiles/results/CMB+desi_pr4lens__hm15__B__x=0.0001.json"
+     }
+    },
+    "differences": {
+     "m06-massless": 5.1,
+     "c2-massless": -4.2,
+     "B-massless": -1.41,
+     "B-c2": 2.79,
+     "B-m06": -6.51,
+     "B-(m06+c2)": 2.38,
+     "(m06+c2)-c2": 0.41,
+     "(m06+c2)-m06": -8.89,
+     "sigma_c2_massless": 2.05,
+     "sigma_c2_m06": 2.98
+    }
+   },
+   "cam-sr2-nolens+desi": {
+    "chi2": {
+     "m06": {
+      "chi2": 10972.076,
+      "c2": 0.0,
+      "file": "final/results/cam-sr2-nolens+desi__m06.json"
+     },
+     "massless": {
+      "chi2": 10968.387,
+      "c2": 0.0,
+      "file": "final/results/cam-sr2-nolens+desi__massless.json"
+     },
+     "m06+c2": {
+      "chi2": 10965.233,
+      "c2": 0.00409935007571194,
+      "file": "final/results/cam-sr2-nolens+desi__m06+c2.json"
+     },
+     "c2": {
+      "chi2": 10964.71,
+      "c2": 0.003003910981567272,
+      "file": "final/results/cam-sr2-nolens+desi__c2.json"
+     },
+     "B": {
+      "chi2": 10965.579,
+      "c2": 0.0024684248587532416,
+      "file": "final/results/cam-sr2-nolens+desi__B.json"
+     }
+    },
+    "differences": {
+     "m06-massless": 3.69,
+     "c2-massless": -3.68,
+     "B-massless": -2.81,
+     "B-c2": 0.87,
+     "B-m06": -6.5,
+     "B-(m06+c2)": 0.35,
+     "(m06+c2)-c2": 0.52,
+     "(m06+c2)-m06": -6.84,
+     "sigma_c2_massless": 1.92,
+     "sigma_c2_m06": 2.62
+    }
+   },
+   "cam-sr2-pr3+desi": {
+    "chi2": {
+     "m06": {
+      "chi2": 10981.799,
+      "c2": 0.0,
+      "file": "final/results/cam-sr2-pr3+desi__m06.json"
+     },
+     "massless": {
+      "chi2": 10977.296,
+      "c2": 0.0,
+      "file": "final/results/cam-sr2-pr3+desi__massless.json"
+     },
+     "m06+c2": {
+      "chi2": 10973.897,
+      "c2": 0.0038897573390872468,
+      "file": "final/results/cam-sr2-pr3+desi__m06+c2.json"
+     },
+     "c2": {
+      "chi2": 10973.779,
+      "c2": 0.0027255323956862413,
+      "file": "final/results/cam-sr2-pr3+desi__c2.json"
+     },
+     "B": {
+      "chi2": 10977.159,
+      "c2": 0.002473084713584127,
+      "file": "final/results/cam-sr2-pr3+desi__B.json"
+     }
+    },
+    "differences": {
+     "m06-massless": 4.5,
+     "c2-massless": -3.52,
+     "B-massless": -0.14,
+     "B-c2": 3.38,
+     "B-m06": -4.64,
+     "B-(m06+c2)": 3.26,
+     "(m06+c2)-c2": 0.12,
+     "(m06+c2)-m06": -7.9,
+     "sigma_c2_massless": 1.88,
+     "sigma_c2_m06": 2.81
+    }
+   },
+   "cam-sr2-pr4+desi": {
+    "chi2": {
+     "m06": {
+      "chi2": 10981.479,
+      "c2": 0.0,
+      "file": "referee_physics/results/CMBsr+pr4+desi_m06.json"
+     },
+     "massless": {
+      "chi2": 10976.827,
+      "c2": 0.0,
+      "file": "referee_physics/results/CMBsr+pr4+desi_massless.json"
+     },
+     "m06+c2": {
+      "chi2": 10973.702,
+      "c2": 0.003620617124220305,
+      "file": "final/results/cam-sr2-pr4+desi__m06+c2_start2.json"
+     },
+     "c2": {
+      "chi2": 10973.59,
+      "c2": 0.002493297377158994,
+      "file": "final/results/cam-sr2-pr4+desi__c2_start2.json"
+     },
+     "B": {
+      "chi2": 10978.098,
+      "c2": 0.0024745588462024384,
+      "file": "final/results/cam-sr2-pr4+desi__B_start2.json"
+     },
+     "A bound": {
+      "chi2": 10975.734,
+      "c2": 0.0002803484234616995,
+      "file": "final/results/cam-sr2-pr4+desi__A_bound.json"
+     },
+     "A free": {
+      "chi2": 10973.638,
+      "c2": 0.002256983105365133,
+      "file": "final/results/cam-sr2-pr4+desi__A_free.json"
+     }
+    },
+    "differences": {
+     "m06-massless": 4.65,
+     "c2-massless": -3.24,
+     "B-massless": 1.27,
+     "B-c2": 4.51,
+     "B-m06": -3.38,
+     "B-(m06+c2)": 4.4,
+     "(m06+c2)-c2": 0.11,
+     "(m06+c2)-m06": -7.78,
+     "A_free-c2": 0.05,
+     "A_bound-massless": -1.09,
+     "A_free-massless": -3.19,
+     "sigma_c2_massless": 1.8,
+     "sigma_c2_m06": 2.79
+    }
+   },
+   "cam-sr2-act+desi": {
+    "chi2": {
+     "m06": {
+      "chi2": 10994.06,
+      "c2": 0.0,
+      "file": "fit_profiles/results/CMB+desi_sroll2__hm15__m06__.json"
+     },
+     "massless": {
+      "chi2": 10988.876,
+      "c2": 0.0,
+      "file": "fit_profiles/results/CMB+desi_sroll2__hm15__massless__.json"
+     },
+     "m06+c2": {
+      "chi2": 10984.829,
+      "c2": 0.004175690924045102,
+      "file": "final/results/cam-sr2-act+desi__m06+c2.json"
+     },
+     "c2": {
+      "chi2": 10984.525,
+      "c2": 0.0028357063271310045,
+      "file": "fit_profiles/results/CMB+desi_sroll2__hm15__c2__free.json"
+     },
+     "B": {
+      "chi2": 10987.124,
+      "c2": 0.002472070045481917,
+      "file": "fit_profiles/results/CMB+desi_sroll2__hm15__B__x=0.0001.json"
+     }
+    },
+    "differences": {
+     "m06-massless": 5.18,
+     "c2-massless": -4.35,
+     "B-massless": -1.75,
+     "B-c2": 2.6,
+     "B-m06": -6.94,
+     "B-(m06+c2)": 2.3,
+     "(m06+c2)-c2": 0.3,
+     "(m06+c2)-m06": -9.23,
+     "sigma_c2_massless": 2.09,
+     "sigma_c2_m06": 3.04
+    }
+   },
+   "plik-ee18-nolens+desi": {
+    "chi2": {
+     "m06": {
+      "chi2": 1018.486,
+      "c2": 0.0,
+      "file": "final/results/plik-ee18-nolens+desi__m06.json"
+     },
+     "massless": {
+      "chi2": 1014.594,
+      "c2": 0.0,
+      "file": "final/results/plik-ee18-nolens+desi__massless.json"
+     },
+     "m06+c2": {
+      "chi2": 1009.754,
+      "c2": 0.00548106765333254,
+      "file": "final/results/plik-ee18-nolens+desi__m06+c2.json"
+     },
+     "c2": {
+      "chi2": 1008.96,
+      "c2": 0.004372847429564625,
+      "file": "final/results/plik-ee18-nolens+desi__c2.json"
+     },
+     "B": {
+      "chi2": 1007.799,
+      "c2": 0.002458844880138598,
+      "file": "final/results/plik-ee18-nolens+desi__B.json"
+     },
+     "massless+A_L": {
+      "chi2": 1005.902,
+      "c2": 0.0,
+      "file": "final/results/plik-ee18-nolens+desi__massless+A_L.json"
+     }
+    },
+    "differences": {
+     "m06-massless": 3.89,
+     "c2-massless": -5.63,
+     "B-massless": -6.8,
+     "B-c2": -1.16,
+     "B-m06": -10.69,
+     "B-(m06+c2)": -1.96,
+     "(m06+c2)-c2": 0.79,
+     "(m06+c2)-m06": -8.73,
+     "massless+A_L-massless": -8.69,
+     "sigma_c2_massless": 2.37,
+     "sigma_c2_m06": 2.95
+    }
+   },
+   "plik-ee18-pr3+desi": {
+    "chi2": {
+     "m06": {
+      "chi2": 1027.868,
+      "c2": 0.0,
+      "file": "final/results/plik-ee18-pr3+desi__m06.json"
+     },
+     "massless": {
+      "chi2": 1023.4,
+      "c2": 0.0,
+      "file": "final/results/plik-ee18-pr3+desi__massless.json"
+     },
+     "m06+c2": {
+      "chi2": 1019.103,
+      "c2": 0.004585999941678516,
+      "file": "final/results/plik-ee18-pr3+desi__m06+c2.json"
+     },
+     "c2": {
+      "chi2": 1018.939,
+      "c2": 0.0032572594640062047,
+      "file": "final/results/plik-ee18-pr3+desi__c2.json"
+     },
+     "B": {
+      "chi2": 1019.944,
+      "c2": 0.00246430738703988,
+      "file": "final/results/plik-ee18-pr3+desi__B.json"
+     }
+    },
+    "differences": {
+     "m06-massless": 4.47,
+     "c2-massless": -4.46,
+     "B-massless": -3.46,
+     "B-c2": 1.0,
+     "B-m06": -7.92,
+     "B-(m06+c2)": 0.84,
+     "(m06+c2)-c2": 0.16,
+     "(m06+c2)-m06": -8.76,
+     "sigma_c2_massless": 2.11,
+     "sigma_c2_m06": 2.96
+    }
+   },
+   "plik-ee18-pr4+desi": {
+    "chi2": {
+     "m06": {
+      "chi2": 1027.48,
+      "c2": 0.0,
+      "file": "final/results/plik-ee18-pr4+desi__m06.json"
+     },
+     "massless": {
+      "chi2": 1022.957,
+      "c2": 0.0,
+      "file": "final/results/plik-ee18-pr4+desi__massless.json"
+     },
+     "m06+c2": {
+      "chi2": 1019.13,
+      "c2": 0.004309532565852543,
+      "file": "final/results/plik-ee18-pr4+desi__m06+c2.json"
+     },
+     "c2": {
+      "chi2": 1019.001,
+      "c2": 0.002911155271547112,
+      "file": "final/results/plik-ee18-pr4+desi__c2.json"
+     },
+     "B": {
+      "chi2": 1020.968,
+      "c2": 0.0024656710626438155,
+      "file": "final/results/plik-ee18-pr4+desi__B.json"
+     }
+    },
+    "differences": {
+     "m06-massless": 4.52,
+     "c2-massless": -3.96,
+     "B-massless": -1.99,
+     "B-c2": 1.97,
+     "B-m06": -6.51,
+     "B-(m06+c2)": 1.84,
+     "(m06+c2)-c2": 0.13,
+     "(m06+c2)-m06": -8.35,
+     "sigma_c2_massless": 1.99,
+     "sigma_c2_m06": 2.89
+    }
+   },
+   "plik-ee18-act+desi": {
+    "chi2": {
+     "m06": {
+      "chi2": 1039.568,
+      "c2": 0.0,
+      "file": "fit_profiles/results/CMB+desi_pliklite__hm15__m06__.json"
+     },
+     "massless": {
+      "chi2": 1034.597,
+      "c2": 0.0,
+      "file": "fit_profiles/results/CMB+desi_pliklite__hm15__massless__.json"
+     },
+     "m06+c2": {
+      "chi2": 1029.694,
+      "c2": 0.004905263429692252,
+      "file": "final/results/plik-ee18-act+desi__m06+c2.json"
+     },
+     "c2": {
+      "chi2": 1029.472,
+      "c2": 0.003466389124385034,
+      "file": "fit_profiles/results/CMB+desi_pliklite__hm15__c2__free.json"
+     },
+     "B": {
+      "chi2": 1030.181,
+      "c2": 0.002463777510796832,
+      "file": "fit_profiles/results/CMB+desi_pliklite__hm15__B__x=0.0001.json"
+     }
+    },
+    "differences": {
+     "m06-massless": 4.97,
+     "c2-massless": -5.12,
+     "B-massless": -4.42,
+     "B-c2": 0.71,
+     "B-m06": -9.39,
+     "B-(m06+c2)": 0.49,
+     "(m06+c2)-c2": 0.22,
+     "(m06+c2)-m06": -9.87,
+     "sigma_c2_massless": 2.26,
+     "sigma_c2_m06": 3.14
+    }
+   },
+   "plik-sr2-nolens+desi": {
+    "chi2": {
+     "m06": {
+      "chi2": 1011.782,
+      "c2": 0.0,
+      "file": "final/results/plik-sr2-nolens+desi__m06.json"
+     },
+     "massless": {
+      "chi2": 1008.021,
+      "c2": 0.0,
+      "file": "final/results/plik-sr2-nolens+desi__massless.json"
+     },
+     "m06+c2": {
+      "chi2": 1003.385,
+      "c2": 0.005363961473997016,
+      "file": "final/results/plik-sr2-nolens+desi__m06+c2.json"
+     },
+     "c2": {
+      "chi2": 1002.687,
+      "c2": 0.004222829310872328,
+      "file": "final/results/plik-sr2-nolens+desi__c2.json"
+     },
+     "B": {
+      "chi2": 1001.581,
+      "c2": 0.002459142306044298,
+      "file": "final/results/plik-sr2-nolens+desi__B.json"
+     }
+    },
+    "differences": {
+     "m06-massless": 3.76,
+     "c2-massless": -5.33,
+     "B-massless": -6.44,
+     "B-c2": -1.11,
+     "B-m06": -10.2,
+     "B-(m06+c2)": -1.8,
+     "(m06+c2)-c2": 0.7,
+     "(m06+c2)-m06": -8.4,
+     "sigma_c2_massless": 2.31,
+     "sigma_c2_m06": 2.9
+    }
+   },
+   "plik-sr2-pr3+desi": {
+    "chi2": {
+     "m06": {
+      "chi2": 1020.851,
+      "c2": 0.0,
+      "file": "final/results/plik-sr2-pr3+desi__m06.json"
+     },
+     "massless": {
+      "chi2": 1016.729,
+      "c2": 0.0,
+      "file": "final/results/plik-sr2-pr3+desi__massless.json"
+     },
+     "m06+c2": {
+      "chi2": 1013.047,
+      "c2": 0.004202500392238984,
+      "file": "final/results/plik-sr2-pr3+desi__m06+c2.json"
+     },
+     "c2": {
+      "chi2": 1013.087,
+      "c2": 0.002802103932985537,
+      "file": "final/results/plik-sr2-pr3+desi__c2.json"
+     },
+     "B": {
+      "chi2": 1015.128,
+      "c2": 0.002466045413736766,
+      "file": "final/results/plik-sr2-pr3+desi__B.json"
+     }
+    },
+    "differences": {
+     "m06-massless": 4.12,
+     "c2-massless": -3.64,
+     "B-massless": -1.6,
+     "B-c2": 2.04,
+     "B-m06": -5.72,
+     "B-(m06+c2)": 2.08,
+     "(m06+c2)-c2": -0.04,
+     "(m06+c2)-m06": -7.8,
+     "sigma_c2_massless": 1.91,
+     "sigma_c2_m06": 2.79
+    }
+   },
+   "plik-sr2-pr4+desi": {
+    "chi2": {
+     "m06": {
+      "chi2": 1020.479,
+      "c2": 0.0,
+      "file": "final/results/plik-sr2-pr4+desi__m06.json"
+     },
+     "massless": {
+      "chi2": 1016.374,
+      "c2": 0.0,
+      "file": "final/results/plik-sr2-pr4+desi__massless.json"
+     },
+     "m06+c2": {
+      "chi2": 1013.216,
+      "c2": 0.003959782746499563,
+      "file": "final/results/plik-sr2-pr4+desi__m06+c2.json"
+     },
+     "c2": {
+      "chi2": 1013.313,
+      "c2": 0.002524259731131187,
+      "file": "final/results/plik-sr2-pr4+desi__c2.json"
+     },
+     "B": {
+      "chi2": 1016.792,
+      "c2": 0.0024680882513217614,
+      "file": "final/results/plik-sr2-pr4+desi__B.json"
+     }
+    },
+    "differences": {
+     "m06-massless": 4.11,
+     "c2-massless": -3.06,
+     "B-massless": 0.42,
+     "B-c2": 3.48,
+     "B-m06": -3.69,
+     "B-(m06+c2)": 3.58,
+     "(m06+c2)-c2": -0.1,
+     "(m06+c2)-m06": -7.26,
+     "sigma_c2_massless": 1.75,
+     "sigma_c2_m06": 2.69
+    }
+   },
+   "plik-sr2-act+desi": {
+    "chi2": {
+     "m06": {
+      "chi2": 1032.45,
+      "c2": 0.0,
+      "file": "final/results/plik-sr2-act+desi__m06.json"
+     },
+     "massless": {
+      "chi2": 1027.815,
+      "c2": 0.0,
+      "file": "final/results/plik-sr2-act+desi__massless.json"
+     },
+     "m06+c2": {
+      "chi2": 1023.563,
+      "c2": 0.004466454001836383,
+      "file": "final/results/plik-sr2-act+desi__m06+c2.json"
+     },
+     "c2": {
+      "chi2": 1023.548,
+      "c2": 0.0030514014683948915,
+      "file": "final/results/plik-sr2-act+desi__c2.json"
+     },
+     "B": {
+      "chi2": 1025.238,
+      "c2": 0.0024656048561521884,
+      "file": "final/results/plik-sr2-act+desi__B.json"
+     }
+    },
+    "differences": {
+     "m06-massless": 4.63,
+     "c2-massless": -4.27,
+     "B-massless": -2.58,
+     "B-c2": 1.69,
+     "B-m06": -7.21,
+     "B-(m06+c2)": 1.68,
+     "(m06+c2)-c2": 0.01,
+     "(m06+c2)-m06": -8.89,
+     "sigma_c2_massless": 2.07,
+     "sigma_c2_m06": 2.98
+    }
+   },
+   "pact-ee18-nolens+desi": {
+    "chi2": {
+     "m06": {
+      "chi2": 813.077,
+      "c2": 0.0,
+      "file": "final/results/pact-ee18-nolens+desi__m06.json"
+     },
+     "massless": {
+      "chi2": 809.024,
+      "c2": 0.0,
+      "file": "final/results/pact-ee18-nolens+desi__massless.json"
+     },
+     "m06+c2": {
+      "chi2": 806.761,
+      "c2": 0.004132704722240469,
+      "file": "final/results/pact-ee18-nolens+desi__m06+c2.json"
+     },
+     "c2": {
+      "chi2": 805.763,
+      "c2": 0.0028442843528978076,
+      "file": "final/results/pact-ee18-nolens+desi__c2.json"
+     },
+     "B": {
+      "chi2": 806.148,
+      "c2": 0.0024641302362734016,
+      "file": "final/results/pact-ee18-nolens+desi__B.json"
+     }
+    },
+    "differences": {
+     "m06-massless": 4.05,
+     "c2-massless": -3.26,
+     "B-massless": -2.88,
+     "B-c2": 0.38,
+     "B-m06": -6.93,
+     "B-(m06+c2)": -0.61,
+     "(m06+c2)-c2": 1.0,
+     "(m06+c2)-m06": -6.32,
+     "sigma_c2_massless": 1.81,
+     "sigma_c2_m06": 2.51
+    }
+   },
+   "pact-ee18-pr4+desi": {
+    "chi2": {
+     "m06": {
+      "chi2": 821.728,
+      "c2": 0.0,
+      "file": "final/results/pact-ee18-pr4+desi__m06.json"
+     },
+     "massless": {
+      "chi2": 817.376,
+      "c2": 0.0,
+      "file": "final/results/pact-ee18-pr4+desi__massless.json"
+     },
+     "m06+c2": {
+      "chi2": 815.457,
+      "c2": 0.0035441976415940294,
+      "file": "final/results/pact-ee18-pr4+desi__m06+c2.json"
+     },
+     "c2": {
+      "chi2": 814.884,
+      "c2": 0.002257742559901937,
+      "file": "final/results/pact-ee18-pr4+desi__c2.json"
+     },
+     "B": {
+      "chi2": 818.558,
+      "c2": 0.002469789523397504,
+      "file": "final/results/pact-ee18-pr4+desi__B.json"
+     }
+    },
+    "differences": {
+     "m06-massless": 4.35,
+     "c2-massless": -2.49,
+     "B-massless": 1.18,
+     "B-c2": 3.67,
+     "B-m06": -3.17,
+     "B-(m06+c2)": 3.1,
+     "(m06+c2)-c2": 0.57,
+     "(m06+c2)-m06": -6.27,
+     "sigma_c2_massless": 1.58,
+     "sigma_c2_m06": 2.5
+    }
+   },
+   "pact-ee18-act+desi": {
+    "chi2": {
+     "m06": {
+      "chi2": 833.331,
+      "c2": 0.0,
+      "file": "final/results/pact-ee18-act+desi__m06.json"
+     },
+     "massless": {
+      "chi2": 828.807,
+      "c2": 0.0,
+      "file": "fit_profiles/results/P-ACT-L+desi_lowEE2018__hm15__massless__.json"
+     },
+     "m06+c2": {
+      "chi2": 826.366,
+      "c2": 0.0038961444268877403,
+      "file": "final/results/pact-ee18-act+desi__m06+c2.json"
+     },
+     "c2": {
+      "chi2": 825.727,
+      "c2": 0.0025951801302987565,
+      "file": "final/results/pact-ee18-act+desi__c2.json"
+     },
+     "B": {
+      "chi2": 827.899,
+      "c2": 0.0024678469568343423,
+      "file": "fit_profiles/results/P-ACT-L+desi_lowEE2018__hm15__B__x=0.0001.json"
+     }
+    },
+    "differences": {
+     "m06-massless": 4.52,
+     "c2-massless": -3.08,
+     "B-massless": -0.91,
+     "B-c2": 2.17,
+     "B-m06": -5.43,
+     "B-(m06+c2)": 1.53,
+     "(m06+c2)-c2": 0.64,
+     "(m06+c2)-m06": -6.97,
+     "sigma_c2_massless": 1.75,
+     "sigma_c2_m06": 2.64
+    }
+   },
+   "pact-sr2-nolens+desi": {
+    "chi2": {
+     "m06": {
+      "chi2": 806.251,
+      "c2": 0.0,
+      "file": "final/results/pact-sr2-nolens+desi__m06.json"
+     },
+     "massless": {
+      "chi2": 802.429,
+      "c2": 0.0,
+      "file": "fit_profiles/results/P-ACT+desi__hm15__massless__.json"
+     },
+     "m06+c2": {
+      "chi2": 800.48,
+      "c2": 0.003874976236854867,
+      "file": "final/results/pact-sr2-nolens+desi__m06+c2.json"
+     },
+     "c2": {
+      "chi2": 799.618,
+      "c2": 0.002743562047780147,
+      "file": "final/results/pact-sr2-nolens+desi__c2.json"
+     },
+     "B": {
+      "chi2": 800.586,
+      "c2": 0.0024651080835493815,
+      "file": "fit_profiles/results/P-ACT+desi__hm15__B__x=0.0001.json"
+     }
+    },
+    "differences": {
+     "m06-massless": 3.82,
+     "c2-massless": -2.81,
+     "B-massless": -1.84,
+     "B-c2": 0.97,
+     "B-m06": -5.66,
+     "B-(m06+c2)": 0.11,
+     "(m06+c2)-c2": 0.86,
+     "(m06+c2)-m06": -5.77,
+     "sigma_c2_massless": 1.68,
+     "sigma_c2_m06": 2.4
+    }
+   },
+   "pact-sr2-pr4+desi": {
+    "chi2": {
+     "m06": {
+      "chi2": 814.729,
+      "c2": 0.0,
+      "file": "final/results/pact-sr2-pr4+desi__m06.json"
+     },
+     "massless": {
+      "chi2": 810.826,
+      "c2": 0.0,
+      "file": "final/results/pact-sr2-pr4+desi__massless.json"
+     },
+     "m06+c2": {
+      "chi2": 809.397,
+      "c2": 0.0032232201010788386,
+      "file": "final/results/pact-sr2-pr4+desi__m06+c2.json"
+     },
+     "c2": {
+      "chi2": 809.048,
+      "c2": 0.001839222360308347,
+      "file": "final/results/pact-sr2-pr4+desi__c2.json"
+     },
+     "B": {
+      "chi2": 814.831,
+      "c2": 0.00247268471509406,
+      "file": "final/results/pact-sr2-pr4+desi__B.json"
+     }
+    },
+    "differences": {
+     "m06-massless": 3.9,
+     "c2-massless": -1.78,
+     "B-massless": 4.0,
+     "B-c2": 5.78,
+     "B-m06": 0.1,
+     "B-(m06+c2)": 5.43,
+     "(m06+c2)-c2": 0.35,
+     "(m06+c2)-m06": -5.33,
+     "sigma_c2_massless": 1.33,
+     "sigma_c2_m06": 2.31
+    }
+   },
+   "pact-sr2-act": {
+    "chi2": {
+     "m06": {
+      "chi2": 811.274,
+      "c2": 0.0,
+      "file": "final/results/pact-sr2-act__m06.json"
+     },
+     "massless": {
+      "chi2": 810.509,
+      "c2": 0.0,
+      "file": "final/results/pact-sr2-act__massless.json"
+     },
+     "m06+c2": {
+      "chi2": 809.568,
+      "c2": 0.0027707897459051255,
+      "file": "final/results/pact-sr2-act__m06+c2.json"
+     },
+     "c2": {
+      "chi2": 809.374,
+      "c2": 0.0023170602501788114,
+      "file": "final/results/pact-sr2-act__c2.json"
+     },
+     "B": {
+      "chi2": 810.391,
+      "c2": 0.0024905003977249486,
+      "file": "final/results/pact-sr2-act__B.json"
+     }
+    },
+    "differences": {
+     "m06-massless": 0.76,
+     "c2-massless": -1.13,
+     "B-massless": -0.12,
+     "B-c2": 1.02,
+     "B-m06": -0.88,
+     "B-(m06+c2)": 0.82,
+     "(m06+c2)-c2": 0.19,
+     "(m06+c2)-m06": -1.71,
+     "sigma_c2_massless": 1.06,
+     "sigma_c2_m06": 1.31
+    }
+   }
+  },
+  "ranges": {
+   "CMB+DESI, 16 likelihood choices": {
+    "m06-massless": [
+     3.69,
+     5.6
+    ],
+    "c2-massless": [
+     -5.63,
+     -3.06
+    ],
+    "B-massless": [
+     -6.8,
+     1.27
+    ],
+    "B-c2": [
+     -1.16,
+     4.51
+    ],
+    "B-m06": [
+     -10.69,
+     -3.38
+    ],
+    "B-(m06+c2)": [
+     -1.96,
+     4.4
+    ],
+    "(m06+c2)-c2": [
+     -0.1,
+     0.79
+    ],
+    "sigma_c2_massless": [
+     1.75,
+     2.37
+    ],
+    "sigma_c2_m06": [
+     2.62,
+     3.2
+    ],
+    "n": 16,
+    "data": [
+     "cam-ee18-nolens+desi",
+     "cam-ee18-pr3+desi",
+     "cam-ee18-pr4+desi",
+     "cam-ee18-act+desi",
+     "cam-sr2-nolens+desi",
+     "cam-sr2-pr3+desi",
+     "cam-sr2-pr4+desi",
+     "cam-sr2-act+desi",
+     "plik-ee18-nolens+desi",
+     "plik-ee18-pr3+desi",
+     "plik-ee18-pr4+desi",
+     "plik-ee18-act+desi",
+     "plik-sr2-nolens+desi",
+     "plik-sr2-pr3+desi",
+     "plik-sr2-pr4+desi",
+     "plik-sr2-act+desi"
+    ],
+    "B-massless>0 in": [
+     "cam-sr2-pr4+desi",
+     "plik-sr2-pr4+desi"
+    ]
+   },
+   "Planck+ACT CMB+DESI, choices run": {
+    "m06-massless": [
+     3.82,
+     4.52
+    ],
+    "c2-massless": [
+     -3.26,
+     -1.78
+    ],
+    "B-massless": [
+     -2.88,
+     4.0
+    ],
+    "B-c2": [
+     0.38,
+     5.78
+    ],
+    "B-m06": [
+     -6.93,
+     0.1
+    ],
+    "B-(m06+c2)": [
+     -0.61,
+     5.43
+    ],
+    "(m06+c2)-c2": [
+     0.35,
+     1.0
+    ],
+    "sigma_c2_massless": [
+     1.33,
+     1.81
+    ],
+    "sigma_c2_m06": [
+     2.31,
+     2.64
+    ],
+    "n": 6,
+    "data": [
+     "pact-ee18-nolens+desi",
+     "pact-ee18-pr4+desi",
+     "pact-ee18-act+desi",
+     "pact-sr2-nolens+desi",
+     "pact-sr2-pr4+desi",
+     "pact-sr2-act+desi"
+    ],
+    "B-massless>0 in": [
+     "pact-ee18-pr4+desi",
+     "pact-sr2-pr4+desi",
+     "pact-sr2-act+desi"
+    ]
+   }
+  }
+ },
+ "c2_profiles": {
+  "cam-ee18-act+desi": {
+   "c2_min": 0.0031525,
+   "chi2_min": 10990.341095858616,
+   "at_c2=0_minus_min": 5.218510326274554,
+   "at_published_6.3e-4": 3.338142565193266,
+   "at_published_1.6e-3": 1.2707580990318093,
+   "n": 19,
+   "dchi2=1": [
+    0.0017894999999999999,
+    0.0045414999999999995
+   ],
+   "dchi2=2.71": [
+    0.0008755,
+    0.0054275
+   ],
+   "dchi2=4": [
+    0.0003815,
+    0.0059115
+   ],
+   "file": "fit_profiles/results/CMB+desi__hm15__c2__*.json"
+  },
+  "cam-ee18-act": {
+   "c2_min": 0.0031279999999999997,
+   "chi2_min": 10980.003705755094,
+   "at_c2=0_minus_min": 2.216347663576016,
+   "at_published_6.3e-4": 1.4105596942554257,
+   "at_published_1.6e-3": 0.5357729083734739,
+   "n": 9,
+   "dchi2=1": [
+    0.0010264999999999999,
+    0.00528
+   ],
+   "dchi2=2.71": [
+    null,
+    0.006626
+   ],
+   "dchi2=4": [
+    null,
+    0.007359999999999999
+   ],
+   "file": "fit_profiles/results/CMB__hm15__c2__*.json"
+  },
+  "pact-sr2-act+desi": {
+   "c2_min": 0.0022023,
+   "chi2_min": 819.703911039717,
+   "at_c2=0_minus_min": 2.4246391767704836,
+   "at_published_6.3e-4": 1.2377475901483876,
+   "at_published_1.6e-3": 0.18014397392823867,
+   "n": 8,
+   "dchi2=1": [
+    0.0007911,
+    0.0036249
+   ],
+   "dchi2=2.71": [
+    null,
+    0.0045369
+   ],
+   "dchi2=4": [
+    null,
+    0.005034299999999999
+   ],
+   "file": "fit_profiles/results/P-ACT-L+desi__hm15__c2__*.json"
+  },
+  "cam-ee18-act+desi+dovekie": {
+   "c2_min": 0.0028609749999999995,
+   "chi2_min": 12626.429853052616,
+   "at_c2=0_minus_min": 4.419232079279027,
+   "at_published_6.3e-4": 2.701086333827334,
+   "at_published_1.6e-3": 0.8696649934408924,
+   "n": 6,
+   "dchi2=1": [
+    0.0015083249999999998,
+    0.00423215
+   ],
+   "dchi2=2.71": [
+    0.0006265999999999999,
+    0.005128175
+   ],
+   "dchi2=4": [
+    0.000140725,
+    0.0056101499999999995
+   ],
+   "file": "fit_profiles/results/CMB+desi+desdovekie__hm15__c2__*.json"
+  },
+  "cam-ee18-act+desi+pantheon": {
+   "c2_min": 0.0029477499999999994,
+   "chi2_min": 12396.829756909112,
+   "at_c2=0_minus_min": 4.656503720441833,
+   "at_published_6.3e-4": 2.892539082757139,
+   "at_published_1.6e-3": 0.9852095161495527,
+   "n": 6,
+   "dchi2=1": [
+    0.0015898999999999998,
+    0.004287399999999999
+   ],
+   "dchi2=2.71": [
+    0.0007052499999999999,
+    0.005155475
+   ],
+   "dchi2=4": [
+    0.00021807499999999997,
+    0.0056403749999999996
+   ],
+   "file": "fit_profiles/results/CMB+desi+pantheonplus__hm15__c2__*.json"
+  },
+  "cam-ee18-act+desi .06 eV": {
+   "c2_min": 0.00443835,
+   "chi2_min": 10990.897979593266,
+   "at_c2=0_minus_min": 10.264314310412374,
+   "at_published_6.3e-4": 7.575022553035524,
+   "at_published_1.6e-3": 4.214228000035291,
+   "n": 8,
+   "dchi2=1": [
+    0.0030653,
+    0.00581735
+   ],
+   "dchi2=2.71": [
+    0.00216475,
+    0.0067066999999999995
+   ],
+   "dchi2=4": [
+    0.0016733499999999999,
+    null
+   ],
+   "file": "fit_profiles/results/CMB+desi__hm15__m06+c2__*.json"
+  }
+ },
+ "mprime_and_mu0sq_profiles": {
+  "note": "mbar = mean m' of the three species. Each upper limit is given with two interpolations [PCHIP, cubic]. Minimum taken within the family (for delta != .01: the delta=.01 family minimum, since all families meet at m'->0). These are limits on m'; the mu0^2 values hold only at the stated delta.",
+  "CMB+DESI": {
+   "min": 10990.185606145336,
+   "points": [
+    {
+     "mbar_eV": 0.002344,
+     "mu0sq": 1.1323985635265344e-10,
+     "chi2-min": 0.07,
+     "chi2": 10990.257,
+     "c2": 0.003,
+     "file": "fit_profiles/results/CMB+desi__hm15__A__0.003.json"
+    },
+    {
+     "mbar_eV": 0.004778,
+     "mu0sq": 0.002999788581787029,
+     "chi2-min": 0.03,
+     "chi2": 10990.217,
+     "c2": 0.0026043957133674448,
+     "file": "fit_profiles/results/CMB+desi__hm15__mu0sq=0.003__xfree.json"
+    },
+    {
+     "mbar_eV": 0.007622,
+     "mu0sq": 0.0100012586491475,
+     "chi2-min": 0.0,
+     "chi2": 10990.186,
+     "c2": 0.0025955753019518486,
+     "file": "fit_profiles/results/CMB+desi__hm15__mu0sq=0.01__xfree.json"
+    },
+    {
+     "mbar_eV": 0.012577,
+     "mu0sq": 0.029999026313047517,
+     "chi2-min": 0.12,
+     "chi2": 10990.309,
+     "c2": 0.00226755769430523,
+     "file": "fit_profiles/results/CMB+desi__hm15__mu0sq=0.03__xfree.json"
+    },
+    {
+     "mbar_eV": 0.016069,
+     "mu0sq": 0.05000114360004006,
+     "chi2-min": 0.31,
+     "chi2": 10990.498,
+     "c2": 0.001988440980468274,
+     "file": "fit_profiles/results/CMB+desi__hm15__mu0sq=0.05__x=0.1.json"
+    },
+    {
+     "mbar_eV": 0.018927,
+     "mu0sq": 0.07000299498818327,
+     "chi2-min": 0.65,
+     "chi2": 10990.836,
+     "c2": 0.0021036020014351797,
+     "file": "final/results/cam-ee18-act+desi__mu0.07_bound.json"
+    },
+    {
+     "mbar_eV": 0.019,
+     "mu0sq": 0.07055669240115195,
+     "chi2-min": 0.66,
+     "chi2": 10990.847,
+     "c2": 0.002111090107501256,
+     "file": "final/results/cam-ee18-act+desi__delta0.01_mbar19.0.json"
+    },
+    {
+     "mbar_eV": 0.022544,
+     "mu0sq": 0.10000170307239639,
+     "chi2-min": 1.57,
+     "chi2": 10991.756,
+     "c2": 0.0024700642642883066,
+     "file": "fit_profiles/results/CMB+desi__hm15__B__x=0.0001.json"
+    },
+    {
+     "mbar_eV": 0.026,
+     "mu0sq": 0.13355448047635973,
+     "chi2-min": 2.97,
+     "chi2": 10993.152,
+     "c2": 0.0028124312841723573,
+     "file": "final/results/cam-ee18-act+desi__delta0.01_mbar26.0.json"
+    },
+    {
+     "mbar_eV": 0.029,
+     "mu0sq": 0.1665539847587431,
+     "chi2-min": 4.58,
+     "chi2": 10994.767,
+     "c2": 0.0031029744684169425,
+     "file": "final/results/cam-ee18-act+desi__delta0.01_mbar29.0.json"
+    },
+    {
+     "mbar_eV": 0.031753,
+     "mu0sq": 0.20000424999711727,
+     "chi2-min": 6.34,
+     "chi2": 10996.529,
+     "c2": 0.003365262661290717,
+     "file": "fit_profiles/results/CMB+desi__hm15__mu0sq=0.2__x=0.0001.json"
+    },
+    {
+     "mbar_eV": 0.044813,
+     "mu0sq": 0.3999938005261313,
+     "chi2-min": 18.34,
+     "chi2": 11008.522,
+     "c2": 0.0045512386031521515,
+     "file": "fit_profiles/results/CMB+desi__hm15__mu0sq=0.4__x=0.0001__small_tau_step.json"
+    }
+   ],
+   "upper mbar dchi2=1": [
+    0.020561077549999997,
+    0.02064176865
+   ],
+   "upper mu0sq dchi2=1": [
+    0.0829,
+    0.0836
+   ],
+   "upper mbar dchi2=2.71": [
+    0.02544076565,
+    0.025447136
+   ],
+   "upper mu0sq dchi2=2.71": [
+    0.1278,
+    0.1279
+   ],
+   "upper mbar dchi2=4": [
+    0.0279910291,
+    0.027993152549999997
+   ],
+   "upper mu0sq dchi2=4": [
+    0.1551,
+    0.1551
+   ]
+  },
+  "P-ACT-L+DESI": {
+   "min": 819.6396682285912,
+   "points": [
+    {
+     "mbar_eV": 0.002344,
+     "mu0sq": 1.1323985635265344e-10,
+     "chi2-min": 0.02,
+     "chi2": 819.661,
+     "c2": 0.002091760731793482,
+     "file": "final/results/pact-sr2-act+desi__A_free.json"
+    },
+    {
+     "mbar_eV": 0.007622,
+     "mu0sq": 0.0100012586491475,
+     "chi2-min": 0.0,
+     "chi2": 819.64,
+     "c2": 0.0015051801010468103,
+     "file": "referee_physics/results/P-ACT-L+desi_mu.01_xfree.json"
+    },
+    {
+     "mbar_eV": 0.012577,
+     "mu0sq": 0.029999026313047517,
+     "chi2-min": 0.21,
+     "chi2": 819.85,
+     "c2": 0.0014363672960988766,
+     "file": "final/results/pact-sr2-act+desi__mu0.03_bound.json"
+    },
+    {
+     "mbar_eV": 0.016069,
+     "mu0sq": 0.05000114360004006,
+     "chi2-min": 0.9,
+     "chi2": 820.542,
+     "c2": 0.0018071692986788303,
+     "file": "referee_physics/results/P-ACT-L+desi_mu.05_x=1e-4.json"
+    },
+    {
+     "mbar_eV": 0.018927,
+     "mu0sq": 0.07000299498818327,
+     "chi2-min": 1.88,
+     "chi2": 821.524,
+     "c2": 0.002103415128173105,
+     "file": "referee_physics/results/P-ACT-L+desi_mu.07_x=1e-4.json"
+    },
+    {
+     "mbar_eV": 0.022544,
+     "mu0sq": 0.10000170307239639,
+     "chi2-min": 3.63,
+     "chi2": 823.272,
+     "c2": 0.00246987155696186,
+     "file": "fit_profiles/results/P-ACT-L+desi__hm15__B__x=0.0001.json"
+    },
+    {
+     "mbar_eV": 0.027536,
+     "mu0sq": 0.1500004655832012,
+     "chi2-min": 6.97,
+     "chi2": 826.614,
+     "c2": 0.002961407447619914,
+     "file": "final/results/pact-sr2-act+desi__mu0.15_bound.json"
+    },
+    {
+     "mbar_eV": 0.031753,
+     "mu0sq": 0.20000424999711727,
+     "chi2-min": 10.62,
+     "chi2": 830.259,
+     "c2": 0.003364803145416282,
+     "file": "final/results/pact-sr2-act+desi__mu0.2_bound.json"
+    }
+   ],
+   "upper mbar dchi2=1": [
+    0.0164338519,
+    0.016411795150000002
+   ],
+   "upper mu0sq dchi2=1": [
+    0.0524,
+    0.0522
+   ],
+   "upper mbar dchi2=2.71": [
+    0.020783443000000002,
+    0.020781972550000003
+   ],
+   "upper mu0sq dchi2=2.71": [
+    0.0847,
+    0.0847
+   ],
+   "upper mbar dchi2=4": [
+    0.023186158300000002,
+    0.023184687850000003
+   ],
+   "upper mu0sq dchi2=4": [
+    0.1059,
+    0.1059
+   ]
+  },
+  "CMB+DESI, SRoll2 EE + PR4 lensing": {
+   "min": 10973.638499296674,
+   "points": [
+    {
+     "mbar_eV": 0.002344,
+     "mu0sq": 1.1323985635265344e-10,
+     "chi2-min": 0.0,
+     "chi2": 10973.638,
+     "c2": 0.002256983105365133,
+     "file": "final/results/cam-sr2-pr4+desi__A_free.json"
+    },
+    {
+     "mbar_eV": 0.007622,
+     "mu0sq": 0.0100012586491475,
+     "chi2-min": 0.21,
+     "chi2": 10973.846,
+     "c2": 0.0017798774610474782,
+     "file": "final/results/cam-sr2-pr4+desi__mu0.01_free.json"
+    },
+    {
+     "mbar_eV": 0.012577,
+     "mu0sq": 0.029999026313047517,
+     "chi2-min": 0.6,
+     "chi2": 10974.243,
+     "c2": 0.0014384807176390348,
+     "file": "final/results/cam-sr2-pr4+desi__mu0.03_bound.json"
+    },
+    {
+     "mbar_eV": 0.016069,
+     "mu0sq": 0.05000114360004006,
+     "chi2-min": 1.38,
+     "chi2": 10975.021,
+     "c2": 0.0018101669870147308,
+     "file": "final/results/cam-sr2-pr4+desi__mu0.05_bound.json"
+    },
+    {
+     "mbar_eV": 0.018927,
+     "mu0sq": 0.07000299498818327,
+     "chi2-min": 2.48,
+     "chi2": 10976.122,
+     "c2": 0.0021072036219363377,
+     "file": "final/results/cam-sr2-pr4+desi__mu0.07_bound.json"
+    },
+    {
+     "mbar_eV": 0.022544,
+     "mu0sq": 0.10000170307239639,
+     "chi2-min": 4.46,
+     "chi2": 10978.098,
+     "c2": 0.0024745588462024384,
+     "file": "final/results/cam-sr2-pr4+desi__B_start2.json"
+    }
+   ],
+   "upper mbar dchi2=1": [
+    0.01464984,
+    0.01466095
+   ],
+   "upper mu0sq dchi2=1": [
+    0.0413,
+    0.0413
+   ],
+   "upper mbar dchi2=2.71": [
+    0.01941805,
+    0.01940896
+   ],
+   "upper mu0sq dchi2=2.71": [
+    0.0738,
+    0.0737
+   ],
+   "upper mbar dchi2=4": [
+    0.02180266,
+    0.02179458
+   ],
+   "upper mu0sq dchi2=4": [
+    0.0934,
+    0.0934
+   ]
+  },
+  "CMB+DESI delta=.001": {
+   "min": 10990.185606145336,
+   "points": [
+    {
+     "mbar_eV": 0.0,
+     "mu0sq": null,
+     "chi2-min": 0.14,
+     "chi2": 10990.326,
+     "c2": 0.0032047450086940266,
+     "file": "fit_profiles/results/CMB+desi__hm15__c2__start2.json"
+    },
+    {
+     "mbar_eV": 0.015,
+     "mu0sq": 0.44835271564996065,
+     "chi2-min": 0.39,
+     "chi2": 10990.576,
+     "c2": 0.001855769748081666,
+     "file": "final/results/cam-ee18-act+desi__delta0.001_mbar15.0.json"
+    },
+    {
+     "mbar_eV": 0.019,
+     "mu0sq": 0.7203524308107965,
+     "chi2-min": 0.92,
+     "chi2": 10991.11,
+     "c2": 0.002297579890629307,
+     "file": "final/results/cam-ee18-act+desi__delta0.001_mbar19.0.json"
+    },
+    {
+     "mbar_eV": 0.022544,
+     "mu0sq": 1.0148161663643822,
+     "chi2-min": 1.98,
+     "chi2": 10992.165,
+     "c2": 0.0026770440687788623,
+     "file": "final/results/cam-ee18-act+desi__delta0.001_mbar22.5.json"
+    },
+    {
+     "mbar_eV": 0.026,
+     "mu0sq": 1.3503522113573962,
+     "chi2-min": 3.55,
+     "chi2": 10993.741,
+     "c2": 0.003036586225569085,
+     "file": "final/results/cam-ee18-act+desi__delta0.001_mbar26.0.json"
+    },
+    {
+     "mbar_eV": 0.029,
+     "mu0sq": 1.6803521620302784,
+     "chi2-min": 5.33,
+     "chi2": 10995.514,
+     "c2": 0.0033413418695368833,
+     "file": "final/results/cam-ee18-act+desi__delta0.001_mbar29.0.json"
+    }
+   ],
+   "upper mbar dchi2=1": [
+    0.01937635,
+    0.019341550000000002
+   ],
+   "upper mu0sq dchi2=1": [
+    0.7492,
+    0.7465
+   ],
+   "upper mbar dchi2=2.71": [
+    0.02429475,
+    0.0242904
+   ],
+   "upper mu0sq dchi2=2.71": [
+    1.1788,
+    1.1784
+   ],
+   "upper mbar dchi2=4": [
+    0.02682645,
+    0.02681485
+   ],
+   "upper mu0sq dchi2=4": [
+    1.4377,
+    1.4364
+   ]
+  },
+  "CMB+DESI delta=.03": {
+   "min": 10990.185606145336,
+   "points": [
+    {
+     "mbar_eV": 0.0,
+     "mu0sq": null,
+     "chi2-min": 0.14,
+     "chi2": 10990.326,
+     "c2": 0.0032047450086940266,
+     "file": "fit_profiles/results/CMB+desi__hm15__c2__start2.json"
+    },
+    {
+     "mbar_eV": 0.015,
+     "mu0sq": 0.013375251458705464,
+     "chi2-min": 0.15,
+     "chi2": 10990.335,
+     "c2": 0.0014761032579904867,
+     "file": "final/results/cam-ee18-act+desi__delta0.03_mbar15.0.json"
+    },
+    {
+     "mbar_eV": 0.019,
+     "mu0sq": 0.022432989270116954,
+     "chi2-min": 0.36,
+     "chi2": 10990.541,
+     "c2": 0.001847189516510805,
+     "file": "final/results/cam-ee18-act+desi__delta0.03_mbar19.0.json"
+    },
+    {
+     "mbar_eV": 0.022544,
+     "mu0sq": 0.03224423943071545,
+     "chi2-min": 1.01,
+     "chi2": 10991.194,
+     "c2": 0.0021690910466425047,
+     "file": "final/results/cam-ee18-act+desi__delta0.03_mbar22.5.json"
+    },
+    {
+     "mbar_eV": 0.026,
+     "mu0sq": 0.04342623462845537,
+     "chi2-min": 2.09,
+     "chi2": 10992.276,
+     "c2": 0.0024775915876502847,
+     "file": "final/results/cam-ee18-act+desi__delta0.03_mbar26.0.json"
+    },
+    {
+     "mbar_eV": 0.029,
+     "mu0sq": 0.05442473091673997,
+     "chi2-min": 3.43,
+     "chi2": 10993.613,
+     "c2": 0.002740388813145326,
+     "file": "final/results/cam-ee18-act+desi__delta0.03_mbar29.0.json"
+    }
+   ],
+   "upper mbar dchi2=1": [
+    0.0225098,
+    0.0225127
+   ],
+   "upper mu0sq dchi2=1": [
+    0.0321,
+    0.0322
+   ],
+   "upper mbar dchi2=2.71": [
+    0.027507950000000003,
+    0.027502150000000003
+   ],
+   "upper mu0sq dchi2=2.71": [
+    0.0488,
+    0.0488
+   ],
+   "upper mbar dchi2=4": [
+    null,
+    null
+   ],
+   "upper mu0sq dchi2=4": [
+    null,
+    null
+   ]
+  },
+  "CMB+DESI delta=.059": {
+   "min": 10990.185606145336,
+   "points": [
+    {
+     "mbar_eV": 0.0,
+     "mu0sq": null,
+     "chi2-min": 0.14,
+     "chi2": 10990.326,
+     "c2": 0.0032047450086940266,
+     "file": "fit_profiles/results/CMB+desi__hm15__c2__start2.json"
+    },
+    {
+     "mbar_eV": 0.015,
+     "mu0sq": 0.0060261969129906555,
+     "chi2-min": 0.22,
+     "chi2": 10990.407,
+     "c2": 0.0012777838866337259,
+     "file": "final/results/cam-ee18-act+desi__delta0.059_mbar15.0.json"
+    },
+    {
+     "mbar_eV": 0.019,
+     "mu0sq": 0.010617983674705551,
+     "chi2-min": 0.11,
+     "chi2": 10990.298,
+     "c2": 0.0016030552025269027,
+     "file": "final/results/cam-ee18-act+desi__delta0.059_mbar19.0.json"
+    },
+    {
+     "mbar_eV": 0.022544,
+     "mu0sq": 0.015600365665337356,
+     "chi2-min": 0.57,
+     "chi2": 10990.754,
+     "c2": 0.0018863990983710914,
+     "file": "final/results/cam-ee18-act+desi__delta0.059_mbar22.5.json"
+    },
+    {
+     "mbar_eV": 0.026,
+     "mu0sq": 0.021282311812022385,
+     "chi2-min": 1.38,
+     "chi2": 10991.569,
+     "c2": 0.0021586121339683714,
+     "file": "final/results/cam-ee18-act+desi__delta0.059_mbar26.0.json"
+    },
+    {
+     "mbar_eV": 0.029,
+     "mu0sq": 0.026872526392109592,
+     "chi2-min": 2.49,
+     "chi2": 10992.679,
+     "c2": 0.0023915260735794196,
+     "file": "final/results/cam-ee18-act+desi__delta0.059_mbar29.0.json"
+    }
+   ],
+   "upper mbar dchi2=1": [
+    0.024587650000000003,
+    0.024577500000000002
+   ],
+   "upper mu0sq dchi2=1": [
+    0.0189,
+    0.0188
+   ],
+   "upper mbar dchi2=2.71": [
+    null,
+    null
+   ],
+   "upper mu0sq dchi2=2.71": [
+    null,
+    null
+   ],
+   "upper mbar dchi2=4": [
+    null,
+    null
+   ],
+   "upper mu0sq dchi2=4": [
+    null,
+    null
+   ]
+  },
+  "CMB+DESI, vector bound (c1->0)": {
+   "min": 10990.185606145336,
+   "points": [
+    {
+     "mbar_eV": 0.002344,
+     "mu0sq": 1.1323985635265344e-10,
+     "chi2-min": 0.07,
+     "chi2": 10990.257,
+     "c2": 0.003,
+     "file": "fit_profiles/results/CMB+desi__hm15__A__0.003.json"
+    },
+    {
+     "mbar_eV": 0.004778,
+     "mu0sq": 0.002999788581787029,
+     "chi2-min": 0.03,
+     "chi2": 10990.217,
+     "c2": 0.0026043957133674448,
+     "file": "fit_profiles/results/CMB+desi__hm15__mu0sq=0.003__xfree.json"
+    },
+    {
+     "mbar_eV": 0.007622,
+     "mu0sq": 0.0100012586491475,
+     "chi2-min": 0.0,
+     "chi2": 10990.186,
+     "c2": 0.0025955753019518486,
+     "file": "fit_profiles/results/CMB+desi__hm15__mu0sq=0.01__xfree.json"
+    },
+    {
+     "mbar_eV": 0.012577,
+     "mu0sq": 0.029999026313047517,
+     "chi2-min": 0.12,
+     "chi2": 10990.309,
+     "c2": 0.00226755769430523,
+     "file": "fit_profiles/results/CMB+desi__hm15__mu0sq=0.03__xfree.json"
+    },
+    {
+     "mbar_eV": 0.016069,
+     "mu0sq": 0.05000114360004006,
+     "chi2-min": 0.5,
+     "chi2": 10990.683,
+     "c2": 0.0024772759002048006,
+     "file": "referee_physics/results/CMB+desi_mu.05_vec.json"
+    },
+    {
+     "mbar_eV": 0.018927,
+     "mu0sq": 0.07000299498818327,
+     "chi2-min": 1.4,
+     "chi2": 10991.583,
+     "c2": 0.002919476995953853,
+     "file": "final/results/cam-ee18-act+desi__mu0.07_vec.json"
+    },
+    {
+     "mbar_eV": 0.022544,
+     "mu0sq": 0.10000170307239639,
+     "chi2-min": 3.33,
+     "chi2": 10993.515,
+     "c2": 0.003489484832825009,
+     "file": "referee_physics/results/CMB+desi_B_vec.json"
+    },
+    {
+     "mbar_eV": 0.027536,
+     "mu0sq": 0.1500004655832012,
+     "chi2-min": 7.47,
+     "chi2": 10997.652,
+     "c2": 0.004273547094733908,
+     "file": "referee_physics/results/CMB+desi_mu.15_vec.json"
+    }
+   ],
+   "upper mbar dchi2=1": [
+    0.0178862044,
+    0.0178824256
+   ],
+   "upper mu0sq dchi2=1": [
+    0.0623,
+    0.0623
+   ],
+   "upper mbar dchi2=2.71": [
+    0.021544082800000003,
+    0.021547861600000003
+   ],
+   "upper mu0sq dchi2=2.71": [
+    0.0912,
+    0.0912
+   ],
+   "upper mbar dchi2=4": [
+    0.0235279528,
+    0.023517876000000004
+   ],
+   "upper mu0sq dchi2=4": [
+    0.1091,
+    0.109
+   ]
+  },
+  "P-ACT-L+DESI, vector bound (c1->0)": {
+   "min": 819.6396682285912,
+   "points": [
+    {
+     "mbar_eV": 0.002344,
+     "mu0sq": 1.1323985635265344e-10,
+     "chi2-min": 0.02,
+     "chi2": 819.661,
+     "c2": 0.002091760731793482,
+     "file": "final/results/pact-sr2-act+desi__A_free.json"
+    },
+    {
+     "mbar_eV": 0.007622,
+     "mu0sq": 0.0100012586491475,
+     "chi2-min": 0.0,
+     "chi2": 819.64,
+     "c2": 0.0015051801010468103,
+     "file": "referee_physics/results/P-ACT-L+desi_mu.01_xfree.json"
+    },
+    {
+     "mbar_eV": 0.016069,
+     "mu0sq": 0.05000114360004006,
+     "chi2-min": 1.84,
+     "chi2": 821.48,
+     "c2": 0.002477063590781338,
+     "file": "final/results/pact-sr2-act+desi__mu0.05_vec.json"
+    },
+    {
+     "mbar_eV": 0.018927,
+     "mu0sq": 0.07000299498818327,
+     "chi2-min": 3.54,
+     "chi2": 823.178,
+     "c2": 0.0029191551117940437,
+     "file": "final/results/pact-sr2-act+desi__mu0.07_vec.json"
+    },
+    {
+     "mbar_eV": 0.022544,
+     "mu0sq": 0.10000170307239639,
+     "chi2-min": 6.54,
+     "chi2": 826.177,
+     "c2": 0.003488828657062944,
+     "file": "referee_physics/results/P-ACT-L+desi_B_vec.json"
+    }
+   ],
+   "upper mbar dchi2=1": [
+    0.013488340000000001,
+    0.0139792
+   ],
+   "upper mu0sq dchi2=1": [
+    0.0347,
+    0.0374
+   ],
+   "upper mbar dchi2=2.71": [
+    0.01772024,
+    0.01766368
+   ],
+   "upper mu0sq dchi2=2.71": [
+    0.0612,
+    0.0608
+   ],
+   "upper mbar dchi2=4": [
+    0.01957359,
+    0.01956349
+   ],
+   "upper mu0sq dchi2=4": [
+    0.075,
+    0.0749
+   ]
+  }
+ },
+ "tension_CMB_DESI": {
+  "m06": {
+   "chi2(CMB+DESI)-chi2(CMB)-chi2(DESI)": 7.78
+  },
+  "massless": {
+   "chi2(CMB+DESI)-chi2(CMB)-chi2(DESI)": 3.07
+  },
+  "m06+c2": {
+   "chi2(CMB+DESI)-chi2(CMB)-chi2(DESI)": 0.38
+  },
+  "c2": {
+   "chi2(CMB+DESI)-chi2(CMB)-chi2(DESI)": 0.05
+  },
+  "B": {
+   "chi2(CMB+DESI)-chi2(CMB)-chi2(DESI)": 1.06
+  },
+  "A bound": {
+   "chi2(CMB+DESI)-chi2(CMB)-chi2(DESI)": 2.2
+  },
+  "A free": {
+   "chi2(CMB+DESI)-chi2(CMB)-chi2(DESI)": -0.0
+  },
+  "massless+A_L": {
+   "chi2(CMB+DESI)-chi2(CMB)-chi2(DESI)": 0.75
+  },
+  "DESI_alone_chi2min": 10.271,
+  "file": "final/desionly.py + fits of cam-ee18-act+desi and cam-ee18-act"
+ },
+ "tension_PACTL_DESI": {
+  "m06": 4.74,
+  "massless": 1.35,
+  "m06+c2": 0.31,
+  "c2": 0.06,
+  "B": 2.61
+ },
+ "chi2_split_CMB+DESI": {
+  "source": "fit_profiles/results.json",
+  "data": {
+   "LCDM .06 eV": {
+    "lowTT": 22.7156513730273,
+    "lowEE": 397.0727399852676,
+    "camspec": 10546.008104632054,
+    "actlens": 21.03134732664291,
+    "desi": 12.95886253731473,
+    "calib prior": 1.3755880493720183
+   },
+   "GR massless": {
+    "lowTT": 22.967267148670317,
+    "lowEE": 396.34516835369504,
+    "camspec": 10543.948573396468,
+    "actlens": 20.269427214726555,
+    "desi": 11.302202207634476,
+    "calib prior": 0.7269678636952113
+   },
+   "massless+c2 best": {
+    "lowTT": 23.032360357146388,
+    "lowEE": 395.66382757211977,
+    "camspec": 10541.353138874956,
+    "actlens": 19.81130212984968,
+    "desi": 10.28603399463498,
+    "calib prior": 0.1791849379729511
+   },
+   "B x=1e-4": {
+    "lowTT": 22.996558661777613,
+    "lowEE": 396.0055921051717,
+    "camspec": 10541.55400923418,
+    "actlens": 20.152464011935553,
+    "desi": 10.609801817012487,
+    "calib prior": 0.43740099644136016
+   },
+   "B x=1": {
+    "lowTT": 23.053349250559336,
+    "lowEE": 397.353245368211,
+    "camspec": 10543.547314271329,
+    "actlens": 20.995731576232163,
+    "desi": 12.041184099454764,
+    "calib prior": 1.047578743717028
+   },
+   "A x=1e-4": {
+    "lowTT": 22.969964354818217,
+    "lowEE": 396.08081160998336,
+    "camspec": 10543.281017061965,
+    "actlens": 20.13566901436736,
+    "desi": 11.027527173087414,
+    "calib prior": 0.5441583959889761
+   },
+   "A best c2": {
+    "lowTT": 23.02428824556341,
+    "lowEE": 395.66390965518985,
+    "camspec": 10541.285273699435,
+    "actlens": 19.8093648805758,
+    "desi": 10.288338638705708,
+    "calib prior": 0.18540533041673618
+   },
+   ".06 eV + c2": {
+    "lowTT": 22.79845472995953,
+    "lowEE": 395.65427014150373,
+    "camspec": 10542.25973737726,
+    "actlens": 19.67060470643597,
+    "desi": 10.326198890773616,
+    "calib prior": 0.19498934268045268
+   },
+   "massless + A_L": {
+    "lowTT": 22.51604245766532,
+    "lowEE": 395.7429034375127,
+    "camspec": 10542.97293069642,
+    "actlens": 19.75045563436147,
+    "desi": 10.488941498162278,
+    "calib prior": 0.36570409116052666
+   },
+   "massless + A_L (smoothing only)": {
+    "lowTT": 22.806580156397615,
+    "lowEE": 396.08132013789873,
+    "camspec": 10542.41908262978,
+    "actlens": 20.845328246025275,
+    "desi": 11.079011043301987,
+    "calib prior": 1.1491124338919902
+   },
+   ".06 eV + A_L": {
+    "lowTT": 22.096408597041204,
+    "lowEE": 395.72593524842887,
+    "camspec": 10544.543994239617,
+    "actlens": 19.612887002012645,
+    "desi": 10.858798330733197,
+    "calib prior": 0.3856418142150093
+   },
+   "c2 + A_L": {
+    "lowTT": 22.827811010791095,
+    "lowEE": 395.70362789800674,
+    "camspec": 10541.111714773906,
+    "actlens": 19.796238570652037,
+    "desi": 10.292812769723481,
+    "calib prior": 0.25125221600766234
+   },
+   "B x=1e-4 + A_L": {
+    "lowTT": 23.140209024461114,
+    "lowEE": 395.7646026890234,
+    "camspec": 10541.741666526497,
+    "actlens": 19.948839564420425,
+    "desi": 10.43317329963592,
+    "calib prior": 0.21473221166660714
+   }
+  }
+ },
+ "chi2_split_P-ACT-L+DESI": {
+  "source": "fit_profiles/results.json",
+  "data": {
+   "LCDM .06 eV": {
+    "lowTT": 21.873012370795436,
+    "lowEEsroll2": 391.25630432178997,
+    "planckcut": 221.0272781287412,
+    "actlite": 159.80906267408824,
+    "actlens": 19.77945726980952,
+    "desi": 11.875030578009442,
+    "calib prior": 0.6699201183951587
+   },
+   "GR massless": {
+    "lowTT": 22.10039422600704,
+    "lowEEsroll2": 390.50833707412147,
+    "planckcut": 220.70877823139688,
+    "actlite": 158.18089302716027,
+    "actlens": 19.6976657807159,
+    "desi": 10.787249939711963,
+    "calib prior": 0.14523193737396634
+   },
+   "massless+c2 best": {
+    "lowTT": 22.134162331700395,
+    "lowEEsroll2": 390.056635595117,
+    "planckcut": 220.5394064259034,
+    "actlite": 156.77311450948628,
+    "actlens": 19.860849360037005,
+    "desi": 10.3351760036733,
+    "calib prior": 0.04751977422970437
+   },
+   "B x=1e-4": {
+    "lowTT": 22.127073366423986,
+    "lowEEsroll2": 390.29631686536646,
+    "planckcut": 221.1500210913595,
+    "actlite": 156.49170476364054,
+    "actlens": 20.949739258969476,
+    "desi": 11.166893435063558,
+    "calib prior": 1.0898491336340392
+   },
+   "B x=1": {
+    "lowTT": 22.211963089548362,
+    "lowEEsroll2": 391.0467135449042,
+    "planckcut": 223.3381240752902,
+    "actlite": 157.26223184982268,
+    "actlens": 22.438352768783187,
+    "desi": 13.114869378015793,
+    "calib prior": 2.857680196986999
+   },
+   "A x=1e-4": {
+    "lowTT": 22.10477752311607,
+    "lowEEsroll2": 390.351874517897,
+    "planckcut": 220.57420828917557,
+    "actlite": 157.74766512392625,
+    "actlens": 19.693002513935195,
+    "desi": 10.594869256028268,
+    "calib prior": 0.05584549009476611
+   },
+   "massless + A_L": {
+    "lowTT": 21.847896778278766,
+    "lowEEsroll2": 390.1594270183229,
+    "planckcut": 220.53629836210482,
+    "actlite": 156.5257707974864,
+    "actlens": 19.91366407142355,
+    "desi": 10.395768199772709,
+    "calib prior": 0.18479375155281325
+   }
+  }
+ },
+ "nonlinear_variants": {
+  "source": "fit_profiles/results.json",
+  "chi2": {
+   "CMB+desi|halofit|m06|": 11000.759575563172,
+   "CMB+desi|halofit|massless|": 10995.33679149662,
+   "CMB+desi|halofit|c2|free": 10990.292812168987,
+   "CMB+desi|halofit|B|x=0.0001": 10991.822690128845,
+   "CMB+desi|halofit|B|x=1": 10998.269530194555,
+   "CMB+desi|hm20|m06|": 11000.86323379971,
+   "CMB+desi|hm20|massless|": 10995.317828187588,
+   "CMB+desi|hm20|c2|free": 10990.256532670846,
+   "CMB+desi|hm20|B|x=0.0001": 10991.738961830322,
+   "CMB+desi|hm20|B|x=1": 10998.097140059323,
+   "P-ACT-L+desi|halofit|massless|": 822.0732810925278,
+   "P-ACT-L+desi|halofit|B|x=0.0001": 823.4309511862868,
+   "P-ACT-L+desi|halofit|c2|0.0025": 819.7786708371234,
+   "P-ACT-L+desi|hm20|massless|": 821.8686920874077,
+   "P-ACT-L+desi|hm20|B|x=0.0001": 823.2688138562089,
+   "P-ACT-L+desi|hm20|c2|0.0025": 819.6065670508674
+  }
+ },
+ "posteriors": {
+  "source": "fit_posteriors/results.json ; S8: final/s8check.json",
+  "data": {
+   "CMB+desi|massless": {
+    "c2 flat prior": {
+     "mean": 0.003125,
+     "sd": 0.001321,
+     "med": 0.003118,
+     "lo68": 0.001763,
+     "hi68": 0.004446,
+     "lo95": 0.0006544,
+     "hi95": 0.005794,
+     "up95one": 0.005341
+    },
+    "params (flat c2)": {
+     "H0": {
+      "mean": 68.544,
+      "sd": 0.2825,
+      "lo68": 68.262,
+      "hi68": 68.828,
+      "lo95": 67.999,
+      "hi95": 69.096
+     },
+     "Om": {
+      "mean": 0.29665,
+      "sd": 0.0037548,
+      "lo68": 0.29292,
+      "hi68": 0.30043,
+      "lo95": 0.28935,
+      "hi95": 0.304,
+      "note": "CLASS Omega_m (critical density with G_cosmo, relics included)"
+     },
+     "sigma8": {
+      "mean": 0.83144,
+      "sd": 0.0071175,
+      "lo68": 0.82431,
+      "hi68": 0.83855,
+      "lo95": 0.81781,
+      "hi95": 0.84547
+     },
+     "tau": {
+      "mean": 0.051136,
+      "sd": 0.0072997,
+      "lo68": 0.043995,
+      "hi68": 0.058339,
+      "lo95": 0.036585,
+      "hi95": 0.065384
+     },
+     "ns": {
+      "mean": 0.96645,
+      "sd": 0.0033755,
+      "lo68": 0.96309,
+      "hi68": 0.96978,
+      "lo95": 0.95981,
+      "hi95": 0.97311
+     }
+    },
+    "c2 95% upper, log prior from 1e-13 / 1e-4": [
+     0.004175,
+     0.004766
+    ],
+    "sigma for c2>0 (marginal likelihood)": 2.25,
+    "S8 (corrected definition) mean, sd": [
+     0.8287,
+     0.008243
+    ]
+   },
+   "CMB+desi|m06": {
+    "c2 flat prior": {
+     "mean": 0.00437,
+     "sd": 0.001363,
+     "med": 0.004375,
+     "lo68": 0.002999,
+     "hi68": 0.005721,
+     "lo95": 0.001686,
+     "hi95": 0.00704,
+     "up95one": 0.006614
+    },
+    "params (flat c2)": {
+     "H0": {
+      "mean": 68.285,
+      "sd": 0.28281,
+      "lo68": 68.001,
+      "hi68": 68.57,
+      "lo95": 67.738,
+      "hi95": 68.842
+     },
+     "Om": {
+      "mean": 0.29833,
+      "sd": 0.0037981,
+      "lo68": 0.29451,
+      "hi68": 0.30212,
+      "lo95": 0.291,
+      "hi95": 0.30575,
+      "note": "CLASS Omega_m (critical density with G_cosmo, relics included)"
+     },
+     "sigma8": {
+      "mean": 0.82425,
+      "sd": 0.0071343,
+      "lo68": 0.817,
+      "hi68": 0.8314,
+      "lo95": 0.81028,
+      "hi95": 0.83794
+     },
+     "tau": {
+      "mean": 0.052407,
+      "sd": 0.007385,
+      "lo68": 0.045344,
+      "hi68": 0.059578,
+      "lo95": 0.03773,
+      "hi95": 0.066976
+     },
+     "ns": {
+      "mean": 0.96741,
+      "sd": 0.0033929,
+      "lo68": 0.96398,
+      "hi68": 0.9708,
+      "lo95": 0.96063,
+      "hi95": 0.9739
+     }
+    },
+    "c2 95% upper, log prior from 1e-13 / 1e-4": [
+     0.006117,
+     0.00622
+    ],
+    "sigma for c2>0 (marginal likelihood)": 3.16,
+    "S8 (corrected definition) mean, sd": [
+     0.8246,
+     0.008355
+    ]
+   },
+   "CMB+desi|mnu": {
+    "c2 flat prior": {
+     "mean": 0.004455,
+     "sd": 0.00175,
+     "med": 0.004379,
+     "lo68": 0.002713,
+     "hi68": 0.006197,
+     "lo95": 0.00121,
+     "hi95": 0.008147,
+     "up95one": 0.00747
+    },
+    "params (flat c2)": {
+     "H0": {
+      "mean": 68.271,
+      "sd": 0.35555,
+      "lo68": 67.922,
+      "hi68": 68.619,
+      "lo95": 67.525,
+      "hi95": 68.929
+     },
+     "Om": {
+      "mean": 0.29856,
+      "sd": 0.0039549,
+      "lo68": 0.29459,
+      "hi68": 0.30248,
+      "lo95": 0.29093,
+      "hi95": 0.30645,
+      "note": "CLASS Omega_m (critical density with G_cosmo, relics included)"
+     },
+     "sigma8": {
+      "mean": 0.82353,
+      "sd": 0.0094223,
+      "lo68": 0.81443,
+      "hi68": 0.83269,
+      "lo95": 0.80337,
+      "hi95": 0.84073
+     },
+     "tau": {
+      "mean": 0.052476,
+      "sd": 0.0075342,
+      "lo68": 0.045224,
+      "hi68": 0.059761,
+      "lo95": 0.037851,
+      "hi95": 0.067618
+     },
+     "ns": {
+      "mean": 0.96766,
+      "sd": 0.0034835,
+      "lo68": 0.96416,
+      "hi68": 0.97114,
+      "lo95": 0.96097,
+      "hi95": 0.97452
+     }
+    },
+    "c2 95% upper, log prior from 1e-13 / 1e-4": [
+     0.006208,
+     0.006645
+    ],
+    "sigma for c2>0 (marginal likelihood)": 2.64,
+    "sum m_nu 95% upper: c2=0 / c2 free": [
+     0.06332,
+     0.1698
+    ]
+   },
+   "CMB+desi|B": {
+    "c2 flat prior": {
+     "mean": 0.003263,
+     "sd": 0.0006637,
+     "med": 0.003092,
+     "lo68": 0.002639,
+     "hi68": 0.003906,
+     "lo95": 0.002492,
+     "hi95": 0.004942,
+     "up95one": 0.004582
+    },
+    "params (flat c2)": {
+     "H0": {
+      "mean": 68.834,
+      "sd": 0.28122,
+      "lo68": 68.555,
+      "hi68": 69.113,
+      "lo95": 68.283,
+      "hi95": 69.384
+     },
+     "Om": {
+      "mean": 0.2931,
+      "sd": 0.0035181,
+      "lo68": 0.2896,
+      "hi68": 0.2966,
+      "lo95": 0.28628,
+      "hi95": 0.30005,
+      "note": "CLASS Omega_m (critical density with G_cosmo, relics included)"
+     },
+     "sigma8": {
+      "mean": 0.84298,
+      "sd": 0.0060425,
+      "lo68": 0.83719,
+      "hi68": 0.84884,
+      "lo95": 0.83058,
+      "hi95": 0.85471
+     },
+     "tau": {
+      "mean": 0.04402,
+      "sd": 0.0078339,
+      "lo68": 0.036669,
+      "hi68": 0.051509,
+      "lo95": 0.026654,
+      "hi95": 0.057933
+     },
+     "ns": {
+      "mean": 0.96478,
+      "sd": 0.0034517,
+      "lo68": 0.96137,
+      "hi68": 0.96818,
+      "lo95": 0.95778,
+      "hi95": 0.97142
+     }
+    },
+    "c2 95% upper, log prior from crit": 0.004344,
+    "S8 (corrected definition) mean, sd": [
+     0.8374,
+     0.007702
+    ]
+   },
+   "P-ACT-L+desi|massless": {
+    "c2 flat prior": {
+     "mean": 0.002345,
+     "sd": 0.001251,
+     "med": 0.002278,
+     "lo68": 0.001037,
+     "hi68": 0.003619,
+     "lo95": 0.0002296,
+     "hi95": 0.004981,
+     "up95one": 0.004531
+    },
+    "params (flat c2)": {
+     "H0": {
+      "mean": 68.773,
+      "sd": 0.27364,
+      "lo68": 68.5,
+      "hi68": 69.045,
+      "lo95": 68.24,
+      "hi95": 69.307
+     },
+     "Om": {
+      "mean": 0.29533,
+      "sd": 0.0037312,
+      "lo68": 0.2916,
+      "hi68": 0.29903,
+      "lo95": 0.28809,
+      "hi95": 0.3027,
+      "note": "CLASS Omega_m (critical density with G_cosmo, relics included)"
+     },
+     "sigma8": {
+      "mean": 0.83283,
+      "sd": 0.0066077,
+      "lo68": 0.82613,
+      "hi68": 0.83937,
+      "lo95": 0.82057,
+      "hi95": 0.84622
+     },
+     "tau": {
+      "mean": 0.058193,
+      "sd": 0.0056976,
+      "lo68": 0.052578,
+      "hi68": 0.063813,
+      "lo95": 0.047587,
+      "hi95": 0.070068
+     },
+     "ns": {
+      "mean": 0.97288,
+      "sd": 0.0030634,
+      "lo68": 0.96983,
+      "hi68": 0.97592,
+      "lo95": 0.96689,
+      "hi95": 0.97891
+     }
+    },
+    "c2 95% upper, log prior from 1e-13 / 1e-4": [
+     0.002438,
+     0.003672
+    ],
+    "sigma for c2>0 (marginal likelihood)": 1.51,
+    "S8 (corrected definition) mean, sd": [
+     0.8277,
+     0.008122
+    ]
+   },
+   "P-ACT-L+desi|m06": {
+    "c2 flat prior": {
+     "mean": 0.003504,
+     "sd": 0.001393,
+     "med": 0.003478,
+     "lo68": 0.002098,
+     "hi68": 0.0049,
+     "lo95": 0.0008383,
+     "hi95": 0.006308,
+     "up95one": 0.005838
+    },
+    "params (flat c2)": {
+     "H0": {
+      "mean": 68.511,
+      "sd": 0.27244,
+      "lo68": 68.24,
+      "hi68": 68.782,
+      "lo95": 67.973,
+      "hi95": 69.05
+     },
+     "Om": {
+      "mean": 0.29698,
+      "sd": 0.0037831,
+      "lo68": 0.29323,
+      "hi68": 0.30072,
+      "lo95": 0.28958,
+      "hi95": 0.30446,
+      "note": "CLASS Omega_m (critical density with G_cosmo, relics included)"
+     },
+     "sigma8": {
+      "mean": 0.82499,
+      "sd": 0.0069523,
+      "lo68": 0.81798,
+      "hi68": 0.83193,
+      "lo95": 0.81168,
+      "hi95": 0.83869
+     },
+     "tau": {
+      "mean": 0.059401,
+      "sd": 0.0058672,
+      "lo68": 0.053613,
+      "hi68": 0.065227,
+      "lo95": 0.048518,
+      "hi95": 0.071555
+     },
+     "ns": {
+      "mean": 0.97384,
+      "sd": 0.0030682,
+      "lo68": 0.9708,
+      "hi68": 0.97692,
+      "lo95": 0.96789,
+      "hi95": 0.97981
+     }
+    },
+    "c2 95% upper, log prior from 1e-13 / 1e-4": [
+     0.004777,
+     0.005239
+    ],
+    "sigma for c2>0 (marginal likelihood)": 2.45,
+    "S8 (corrected definition) mean, sd": [
+     0.823,
+     0.008294
+    ]
+   },
+   "P-ACT-L+desi|mnu": {
+    "c2 flat prior": {
+     "mean": 0.003678,
+     "sd": 0.001838,
+     "med": 0.003521,
+     "lo68": 0.001826,
+     "hi68": 0.005508,
+     "lo95": 0.0005552,
+     "hi95": 0.007722,
+     "up95one": 0.00697
+    },
+    "params (flat c2)": {
+     "H0": {
+      "mean": 68.471,
+      "sd": 0.37054,
+      "lo68": 68.107,
+      "hi68": 68.832,
+      "lo95": 67.672,
+      "hi95": 69.143
+     },
+     "Om": {
+      "mean": 0.29741,
+      "sd": 0.0040765,
+      "lo68": 0.29339,
+      "hi68": 0.30142,
+      "lo95": 0.28955,
+      "hi95": 0.30559,
+      "note": "CLASS Omega_m (critical density with G_cosmo, relics included)"
+     },
+     "sigma8": {
+      "mean": 0.82394,
+      "sd": 0.0095677,
+      "lo68": 0.81452,
+      "hi68": 0.83331,
+      "lo95": 0.80364,
+      "hi95": 0.84119
+     },
+     "tau": {
+      "mean": 0.059396,
+      "sd": 0.0060027,
+      "lo68": 0.05344,
+      "hi68": 0.065367,
+      "lo95": 0.048345,
+      "hi95": 0.071708
+     },
+     "ns": {
+      "mean": 0.97391,
+      "sd": 0.00318,
+      "lo68": 0.97077,
+      "hi68": 0.97708,
+      "lo95": 0.96773,
+      "hi95": 0.98021
+     }
+    },
+    "c2 95% upper, log prior from 1e-13 / 1e-4": [
+     0.004488,
+     0.005672
+    ],
+    "sigma for c2>0 (marginal likelihood)": 1.96,
+    "sum m_nu 95% upper: c2=0 / c2 free": [
+     0.07369,
+     0.1765
+    ]
+   },
+   "P-ACT-L+desi|B": {
+    "c2 flat prior": {
+     "mean": 0.003035,
+     "sd": 0.0004928,
+     "med": 0.002904,
+     "lo68": 0.002583,
+     "hi68": 0.003499,
+     "lo95": 0.002487,
+     "hi95": 0.004304,
+     "up95one": 0.004025
+    },
+    "params (flat c2)": {
+     "H0": {
+      "mean": 69.112,
+      "sd": 0.26802,
+      "lo68": 68.846,
+      "hi68": 69.378,
+      "lo95": 68.589,
+      "hi95": 69.642
+     },
+     "Om": {
+      "mean": 0.2909,
+      "sd": 0.0034187,
+      "lo68": 0.28753,
+      "hi68": 0.29429,
+      "lo95": 0.28427,
+      "hi95": 0.29766,
+      "note": "CLASS Omega_m (critical density with G_cosmo, relics included)"
+     },
+     "sigma8": {
+      "mean": 0.84839,
+      "sd": 0.0046073,
+      "lo68": 0.84383,
+      "hi68": 0.85295,
+      "lo95": 0.83965,
+      "hi95": 0.85762
+     },
+     "tau": {
+      "mean": 0.053591,
+      "sd": 0.0050854,
+      "lo68": 0.048561,
+      "hi68": 0.058665,
+      "lo95": 0.04386,
+      "hi95": 0.063792
+     },
+     "ns": {
+      "mean": 0.97146,
+      "sd": 0.0029901,
+      "lo68": 0.96848,
+      "hi68": 0.97446,
+      "lo95": 0.96564,
+      "hi95": 0.97733
+     }
+    },
+    "c2 95% upper, log prior from crit": 0.003867,
+    "S8 (corrected definition) mean, sd": [
+     0.8395,
+     0.007164
+    ]
+   },
+   "CMB|massless": {
+    "c2 flat prior": {
+     "mean": 0.003436,
+     "sd": 0.001841,
+     "med": 0.003319,
+     "lo68": 0.001498,
+     "hi68": 0.00533,
+     "lo95": 0.0003428,
+     "hi95": 0.00727,
+     "up95one": 0.00667
+    },
+    "params (flat c2)": {
+     "H0": {
+      "mean": 68.628,
+      "sd": 0.63657,
+      "lo68": 67.988,
+      "hi68": 69.271,
+      "lo95": 67.42,
+      "hi95": 69.892
+     },
+     "Om": {
+      "mean": 0.29552,
+      "sd": 0.0089632,
+      "lo68": 0.28641,
+      "hi68": 0.30465,
+      "lo95": 0.27811,
+      "hi95": 0.31269,
+      "note": "CLASS Omega_m (critical density with G_cosmo, relics included)"
+     },
+     "sigma8": {
+      "mean": 0.83252,
+      "sd": 0.0080397,
+      "lo68": 0.82445,
+      "hi68": 0.84066,
+      "lo95": 0.8175,
+      "hi95": 0.84868
+     },
+     "tau": {
+      "mean": 0.051094,
+      "sd": 0.0074904,
+      "lo68": 0.043803,
+      "hi68": 0.058415,
+      "lo95": 0.03626,
+      "hi95": 0.065782
+     },
+     "ns": {
+      "mean": 0.96681,
+      "sd": 0.0043124,
+      "lo68": 0.96251,
+      "hi68": 0.97111,
+      "lo95": 0.95833,
+      "hi95": 0.9753
+     }
+    },
+    "c2 95% upper, log prior from 1e-13 / 1e-4": [
+     0.003605,
+     0.00538
+    ],
+    "sigma for c2>0 (marginal likelihood)": 1.52,
+    "S8 (corrected definition) mean, sd": [
+     0.8283,
+     0.01052
+    ]
+   },
+   "CMB|m06": {
+    "c2 flat prior": {
+     "mean": 0.003792,
+     "sd": 0.001897,
+     "med": 0.003733,
+     "lo68": 0.001778,
+     "hi68": 0.005724,
+     "lo95": 0.0004452,
+     "hi95": 0.007683,
+     "up95one": 0.007069
+    },
+    "params (flat c2)": {
+     "H0": {
+      "mean": 68.029,
+      "sd": 0.64502,
+      "lo68": 67.385,
+      "hi68": 68.677,
+      "lo95": 66.788,
+      "hi95": 69.308
+     },
+     "Om": {
+      "mean": 0.30222,
+      "sd": 0.0093889,
+      "lo68": 0.2928,
+      "hi68": 0.31163,
+      "lo95": 0.28401,
+      "hi95": 0.32051,
+      "note": "CLASS Omega_m (critical density with G_cosmo, relics included)"
+     },
+     "sigma8": {
+      "mean": 0.82263,
+      "sd": 0.0080787,
+      "lo68": 0.81446,
+      "hi68": 0.8307,
+      "lo95": 0.8073,
+      "hi95": 0.83875
+     },
+     "tau": {
+      "mean": 0.051988,
+      "sd": 0.0073762,
+      "lo68": 0.044903,
+      "hi68": 0.059127,
+      "lo95": 0.037517,
+      "hi95": 0.066586
+     },
+     "ns": {
+      "mean": 0.96635,
+      "sd": 0.0043032,
+      "lo68": 0.96206,
+      "hi68": 0.97063,
+      "lo95": 0.95788,
+      "hi95": 0.97466
+     }
+    },
+    "c2 95% upper, log prior from 1e-13 / 1e-4": [
+     0.004298,
+     0.005851
+    ],
+    "sigma for c2>0 (marginal likelihood)": 1.71,
+    "S8 (corrected definition) mean, sd": [
+     0.8278,
+     0.01056
+    ]
+   },
+   "CMB|mnu": {
+    "c2 flat prior": {
+     "mean": 0.004077,
+     "sd": 0.002031,
+     "med": 0.003985,
+     "lo68": 0.001953,
+     "hi68": 0.006157,
+     "lo95": 0.0005127,
+     "hi95": 0.00826,
+     "up95one": 0.007588
+    },
+    "params (flat c2)": {
+     "H0": {
+      "mean": 67.509,
+      "sd": 1.108,
+      "lo68": 66.396,
+      "hi68": 68.588,
+      "lo95": 65.036,
+      "hi95": 69.415
+     },
+     "Om": {
+      "mean": 0.30854,
+      "sd": 0.014378,
+      "lo68": 0.29459,
+      "hi68": 0.32263,
+      "lo95": 0.28371,
+      "hi95": 0.34037,
+      "note": "CLASS Omega_m (critical density with G_cosmo, relics included)"
+     },
+     "sigma8": {
+      "mean": 0.81392,
+      "sd": 0.016951,
+      "lo68": 0.79677,
+      "hi68": 0.83014,
+      "lo95": 0.77538,
+      "hi95": 0.84116
+     },
+     "tau": {
+      "mean": 0.052578,
+      "sd": 0.0074722,
+      "lo68": 0.045279,
+      "hi68": 0.059881,
+      "lo95": 0.038206,
+      "hi95": 0.067485
+     },
+     "ns": {
+      "mean": 0.96583,
+      "sd": 0.0044332,
+      "lo68": 0.96145,
+      "hi68": 0.9703,
+      "lo95": 0.95709,
+      "hi95": 0.97452
+     }
+    },
+    "c2 95% upper, log prior from 1e-13 / 1e-4": [
+     0.004674,
+     0.006245
+    ],
+    "sigma for c2>0 (marginal likelihood)": 1.76,
+    "sum m_nu 95% upper: c2=0 / c2 free": [
+     0.2064,
+     0.2819
+    ]
+   },
+   "CMB|B": {
+    "c2 flat prior": {
+     "mean": 0.004078,
+     "sd": 0.001218,
+     "med": 0.003815,
+     "lo68": 0.00288,
+     "hi68": 0.005297,
+     "lo95": 0.002548,
+     "hi95": 0.006982,
+     "up95one": 0.006424
+    },
+    "params (flat c2)": {
+     "H0": {
+      "mean": 69.599,
+      "sd": 0.5648,
+      "lo68": 69.041,
+      "hi68": 70.164,
+      "lo95": 68.54,
+      "hi95": 70.758
+     },
+     "Om": {
+      "mean": 0.28315,
+      "sd": 0.0072164,
+      "lo68": 0.27594,
+      "hi68": 0.29028,
+      "lo95": 0.26838,
+      "hi95": 0.29677,
+      "note": "CLASS Omega_m (critical density with G_cosmo, relics included)"
+     },
+     "sigma8": {
+      "mean": 0.84527,
+      "sd": 0.0068591,
+      "lo68": 0.83856,
+      "hi68": 0.85196,
+      "lo95": 0.83233,
+      "hi95": 0.85925
+     },
+     "tau": {
+      "mean": 0.047894,
+      "sd": 0.007741,
+      "lo68": 0.040526,
+      "hi68": 0.055335,
+      "lo95": 0.031657,
+      "hi95": 0.062242
+     },
+     "ns": {
+      "mean": 0.96878,
+      "sd": 0.0041782,
+      "lo68": 0.96464,
+      "hi68": 0.97295,
+      "lo95": 0.96075,
+      "hi95": 0.97703
+     }
+    },
+    "c2 95% upper, log prior from crit": 0.005923,
+    "S8 (corrected definition) mean, sd": [
+     0.8258,
+     0.01042
+    ]
+   }
+  }
+ },
+ "lnB_vs_GR_massless": {
+  "source": "fit_posteriors/results.json",
+  "note": "B at fixed delta, mu0^2; no prior volume for them",
+  "data": {
+   "CMB+desi": {
+    "m06 (c2=0)": -2.66,
+    "mnu (c2=0)": -2.71,
+    "massless+c2 flat[0,0.005]": 2.07,
+    "m06+c2 flat[0,0.005]": 1.5,
+    "mnu+c2 flat[0,0.005]": 0.3,
+    "B flat[crit,0.005]": 0.86,
+    "B flat[0,0.005], c2<crit excluded": 0.18,
+    "massless+c2 flat[0,0.013]": 1.2,
+    "m06+c2 flat[0,0.013]": 0.94,
+    "mnu+c2 flat[0,0.013]": -0.21,
+    "B flat[crit,0.013]": -0.54,
+    "B flat[0,0.013], c2<crit excluded": -0.75,
+    "massless+c2 flat[0,0.04]": 0.08,
+    "m06+c2 flat[0,0.04]": -0.18,
+    "mnu+c2 flat[0,0.04]": -1.34,
+    "B flat[crit,0.04]": -1.81,
+    "B flat[0,0.04], c2<crit excluded": -1.88,
+    "massless+c2 flat[0,0.0833]": -0.66,
+    "m06+c2 flat[0,0.0833]": -0.92,
+    "mnu+c2 flat[0,0.0833]": -2.07,
+    "B flat[crit,0.0833]": -2.58,
+    "B flat[0,0.0833], c2<crit excluded": -2.61,
+    "massless+c2 log[1e-13,0.013]": 0.44,
+    "m06+c2 log[1e-13,0.013]": -0.91,
+    "mnu+c2 log[1e-13,0.013]": -1.74,
+    "B log[1e-13,0.013], c2<crit excluded": -2.57,
+    "B log[crit,0.013]": 0.15,
+    "massless+c2 log[1e-13,0.1]": 0.37,
+    "m06+c2 log[1e-13,0.1]": -0.99,
+    "mnu+c2 log[1e-13,0.1]": -1.81,
+    "B log[1e-13,0.1], c2<crit excluded": -2.65,
+    "B log[crit,0.1]": -0.64,
+    "massless+c2 log[1e-06,0.013]": 0.92,
+    "m06+c2 log[1e-06,0.013]": -0.03,
+    "mnu+c2 log[1e-06,0.013]": -1.01,
+    "B log[1e-06,0.013], c2<crit excluded": -1.58,
+    "massless+c2 log[1e-06,0.1]": 0.72,
+    "m06+c2 log[1e-06,0.1]": -0.23,
+    "mnu+c2 log[1e-06,0.1]": -1.21,
+    "B log[1e-06,0.1], c2<crit excluded": -1.77,
+    "massless+c2 log[0.0001,0.013]": 1.37,
+    "m06+c2 log[0.0001,0.013]": 0.6,
+    "mnu+c2 log[0.0001,0.013]": -0.44,
+    "B log[0.0001,0.013], c2<crit excluded": -0.91,
+    "massless+c2 log[0.0001,0.1]": 1.02,
+    "m06+c2 log[0.0001,0.1]": 0.25,
+    "mnu+c2 log[0.0001,0.1]": -0.79,
+    "B log[0.0001,0.1], c2<crit excluded": -1.26,
+    "B with c2 pinned to crit (no free parameter)": 1.8
+   },
+   "P-ACT-L+desi": {
+    "m06 (c2=0)": -2.02,
+    "mnu (c2=0)": -2.39,
+    "massless+c2 flat[0,0.005]": 0.7,
+    "m06+c2 flat[0,0.005]": 0.43,
+    "mnu+c2 flat[0,0.005]": -0.76,
+    "B flat[crit,0.005]": -2.07,
+    "B flat[0,0.005], c2<crit excluded": -2.75,
+    "massless+c2 flat[0,0.013]": -0.23,
+    "m06+c2 flat[0,0.013]": -0.36,
+    "mnu+c2 flat[0,0.013]": -1.46,
+    "B flat[crit,0.013]": -3.49,
+    "B flat[0,0.013], c2<crit excluded": -3.7,
+    "massless+c2 flat[0,0.04]": -1.35,
+    "m06+c2 flat[0,0.04]": -1.49,
+    "mnu+c2 flat[0,0.04]": -2.58,
+    "B flat[crit,0.04]": -4.76,
+    "B flat[0,0.04], c2<crit excluded": -4.82,
+    "massless+c2 flat[0,0.0833]": -2.09,
+    "m06+c2 flat[0,0.0833]": -2.22,
+    "mnu+c2 flat[0,0.0833]": -3.32,
+    "B flat[crit,0.0833]": -5.53,
+    "B flat[0,0.0833], c2<crit excluded": -5.55,
+    "massless+c2 log[1e-13,0.013]": 0.09,
+    "m06+c2 log[1e-13,0.013]": -1.42,
+    "mnu+c2 log[1e-13,0.013]": -2.08,
+    "B log[1e-13,0.013], c2<crit excluded": -5.46,
+    "B log[crit,0.013]": -2.74,
+    "massless+c2 log[1e-13,0.1]": 0.01,
+    "m06+c2 log[1e-13,0.1]": -1.5,
+    "mnu+c2 log[1e-13,0.1]": -2.15,
+    "B log[1e-13,0.1], c2<crit excluded": -5.54,
+    "B log[crit,0.1]": -3.53,
+    "massless+c2 log[1e-06,0.013]": 0.23,
+    "m06+c2 log[1e-06,0.013]": -0.86,
+    "mnu+c2 log[1e-06,0.013]": -1.7,
+    "B log[1e-06,0.013], c2<crit excluded": -4.47,
+    "massless+c2 log[1e-06,0.1]": 0.03,
+    "m06+c2 log[1e-06,0.1]": -1.05,
+    "mnu+c2 log[1e-06,0.1]": -1.89,
+    "B log[1e-06,0.1], c2<crit excluded": -4.67,
+    "massless+c2 log[0.0001,0.013]": 0.41,
+    "m06+c2 log[0.0001,0.013]": -0.36,
+    "mnu+c2 log[0.0001,0.013]": -1.31,
+    "B log[0.0001,0.013], c2<crit excluded": -3.81,
+    "massless+c2 log[0.0001,0.1]": 0.06,
+    "m06+c2 log[0.0001,0.1]": -0.71,
+    "mnu+c2 log[0.0001,0.1]": -1.66,
+    "B log[0.0001,0.1], c2<crit excluded": -4.16,
+    "B with c2 pinned to crit (no free parameter)": -0.73
+   },
+   "CMB": {
+    "m06 (c2=0)": -0.45,
+    "mnu (c2=0)": -1.44,
+    "massless+c2 flat[0,0.005]": 0.9,
+    "m06+c2 flat[0,0.005]": 0.7,
+    "mnu+c2 flat[0,0.005]": -0.19,
+    "B flat[crit,0.005]": 0.71,
+    "B flat[0,0.005], c2<crit excluded": 0.04,
+    "massless+c2 flat[0,0.013]": 0.18,
+    "m06+c2 flat[0,0.013]": 0.05,
+    "mnu+c2 flat[0,0.013]": -0.77,
+    "B flat[crit,0.013]": -0.47,
+    "B flat[0,0.013], c2<crit excluded": -0.68,
+    "massless+c2 flat[0,0.04]": -0.95,
+    "m06+c2 flat[0,0.04]": -1.08,
+    "mnu+c2 flat[0,0.04]": -1.9,
+    "B flat[crit,0.04]": -1.74,
+    "B flat[0,0.04], c2<crit excluded": -1.8,
+    "massless+c2 flat[0,0.0833]": -1.68,
+    "m06+c2 flat[0,0.0833]": -1.81,
+    "mnu+c2 flat[0,0.0833]": -2.63,
+    "B flat[crit,0.0833]": -2.51,
+    "B flat[0,0.0833], c2<crit excluded": -2.54,
+    "massless+c2 log[1e-13,0.013]": 0.11,
+    "m06+c2 log[1e-13,0.013]": -0.29,
+    "mnu+c2 log[1e-13,0.013]": -1.24,
+    "B log[1e-13,0.013], c2<crit excluded": -2.69,
+    "B log[crit,0.013]": 0.04,
+    "massless+c2 log[1e-13,0.1]": 0.03,
+    "m06+c2 log[1e-13,0.1]": -0.37,
+    "mnu+c2 log[1e-13,0.1]": -1.32,
+    "B log[1e-13,0.1], c2<crit excluded": -2.76,
+    "B log[crit,0.1]": -0.75,
+    "massless+c2 log[1e-06,0.013]": 0.27,
+    "m06+c2 log[1e-06,0.013]": -0.07,
+    "mnu+c2 log[1e-06,0.013]": -0.98,
+    "B log[1e-06,0.013], c2<crit excluded": -1.69,
+    "massless+c2 log[1e-06,0.1]": 0.07,
+    "m06+c2 log[1e-06,0.1]": -0.27,
+    "mnu+c2 log[1e-06,0.1]": -1.18,
+    "B log[1e-06,0.1], c2<crit excluded": -1.89,
+    "massless+c2 log[0.0001,0.013]": 0.47,
+    "m06+c2 log[0.0001,0.013]": 0.18,
+    "mnu+c2 log[0.0001,0.013]": -0.68,
+    "B log[0.0001,0.013], c2<crit excluded": -1.03,
+    "massless+c2 log[0.0001,0.1]": 0.12,
+    "m06+c2 log[0.0001,0.1]": -0.17,
+    "mnu+c2 log[0.0001,0.1]": -1.03,
+    "B log[0.0001,0.1], c2<crit excluded": -1.38,
+    "B with c2 pinned to crit (no free parameter)": 0.99
+   },
+   "P18": {
+    "m06 (c2=0)": -0.53,
+    "mnu (c2=0)": -1.4,
+    "massless+c2 flat[0,0.005]": 1.26,
+    "m06+c2 flat[0,0.005]": 0.82,
+    "mnu+c2 flat[0,0.005]": 0.0,
+    "B flat[crit,0.005]": 2.45,
+    "B flat[0,0.005], c2<crit excluded": 1.79,
+    "massless+c2 flat[0,0.013]": 0.92,
+    "m06+c2 flat[0,0.013]": 0.56,
+    "mnu+c2 flat[0,0.013]": -0.21,
+    "B flat[crit,0.013]": 1.71,
+    "B flat[0,0.013], c2<crit excluded": 1.51,
+    "massless+c2 flat[0,0.04]": -0.2,
+    "m06+c2 flat[0,0.04]": -0.57,
+    "mnu+c2 flat[0,0.04]": -1.34,
+    "B flat[crit,0.04]": 0.45,
+    "B flat[0,0.04], c2<crit excluded": 0.38,
+    "massless+c2 flat[0,0.0833]": -0.94,
+    "m06+c2 flat[0,0.0833]": -1.3,
+    "mnu+c2 flat[0,0.0833]": -2.07,
+    "B flat[crit,0.0833]": -0.32,
+    "B flat[0,0.0833], c2<crit excluded": -0.35,
+    "massless+c2 log[1e-13,0.013]": 0.21,
+    "m06+c2 log[1e-13,0.013]": -0.27,
+    "mnu+c2 log[1e-13,0.013]": -1.13,
+    "B log[1e-13,0.013], c2<crit excluded": -0.7,
+    "B log[crit,0.013]": 2.02,
+    "massless+c2 log[1e-13,0.1]": 0.13,
+    "m06+c2 log[1e-13,0.1]": -0.35,
+    "mnu+c2 log[1e-13,0.1]": -1.2,
+    "B log[1e-13,0.1], c2<crit excluded": -0.78,
+    "B log[crit,0.1]": 1.23,
+    "massless+c2 log[1e-06,0.013]": 0.48,
+    "m06+c2 log[1e-06,0.013]": 0.05,
+    "mnu+c2 log[1e-06,0.013]": -0.78,
+    "B log[1e-06,0.013], c2<crit excluded": 0.29,
+    "massless+c2 log[1e-06,0.1]": 0.29,
+    "m06+c2 log[1e-06,0.1]": -0.14,
+    "mnu+c2 log[1e-06,0.1]": -0.98,
+    "B log[1e-06,0.1], c2<crit excluded": 0.1,
+    "massless+c2 log[0.0001,0.013]": 0.79,
+    "m06+c2 log[0.0001,0.013]": 0.4,
+    "mnu+c2 log[0.0001,0.013]": -0.42,
+    "B log[0.0001,0.013], c2<crit excluded": 0.96,
+    "massless+c2 log[0.0001,0.1]": 0.44,
+    "m06+c2 log[0.0001,0.1]": 0.05,
+    "mnu+c2 log[0.0001,0.1]": -0.77,
+    "B log[0.0001,0.1], c2<crit excluded": 0.61
+   },
+   "P18+pr3lens+jla+desy1": {
+    "m06 (c2=0)": -0.95,
+    "mnu (c2=0)": -1.97,
+    "massless+c2 flat[0,0.005]": 1.76,
+    "m06+c2 flat[0,0.005]": 1.27,
+    "mnu+c2 flat[0,0.005]": 0.21,
+    "B flat[crit,0.005]": 2.61,
+    "B flat[0,0.005], c2<crit excluded": 1.93,
+    "massless+c2 flat[0,0.013]": 1.39,
+    "m06+c2 flat[0,0.013]": 1.15,
+    "mnu+c2 flat[0,0.013]": 0.19,
+    "B flat[crit,0.013]": 1.61,
+    "B flat[0,0.013], c2<crit excluded": 1.4,
+    "massless+c2 flat[0,0.04]": 0.27,
+    "m06+c2 flat[0,0.04]": 0.02,
+    "mnu+c2 flat[0,0.04]": -0.93,
+    "B flat[crit,0.04]": 0.34,
+    "B flat[0,0.04], c2<crit excluded": 0.27,
+    "massless+c2 flat[0,0.0833]": -0.46,
+    "m06+c2 flat[0,0.0833]": -0.71,
+    "mnu+c2 flat[0,0.0833]": -1.66,
+    "B flat[crit,0.0833]": -0.43,
+    "B flat[0,0.0833], c2<crit excluded": -0.46,
+    "massless+c2 log[1e-13,0.013]": 0.36,
+    "m06+c2 log[1e-13,0.013]": -0.34,
+    "mnu+c2 log[1e-13,0.013]": -1.32,
+    "B log[1e-13,0.013], c2<crit excluded": -0.71,
+    "B log[crit,0.013]": 2.02,
+    "massless+c2 log[1e-13,0.1]": 0.29,
+    "m06+c2 log[1e-13,0.1]": -0.42,
+    "mnu+c2 log[1e-13,0.1]": -1.4,
+    "B log[1e-13,0.1], c2<crit excluded": -0.79,
+    "B log[crit,0.1]": 1.22,
+    "massless+c2 log[1e-06,0.013]": 0.78,
+    "m06+c2 log[1e-06,0.013]": 0.24,
+    "mnu+c2 log[1e-06,0.013]": -0.73,
+    "B log[1e-06,0.013], c2<crit excluded": 0.28,
+    "massless+c2 log[1e-06,0.1]": 0.58,
+    "m06+c2 log[1e-06,0.1]": 0.04,
+    "mnu+c2 log[1e-06,0.1]": -0.92,
+    "B log[1e-06,0.1], c2<crit excluded": 0.09,
+    "massless+c2 log[0.0001,0.013]": 1.19,
+    "m06+c2 log[0.0001,0.013]": 0.74,
+    "mnu+c2 log[0.0001,0.013]": -0.21,
+    "B log[0.0001,0.013], c2<crit excluded": 0.95,
+    "massless+c2 log[0.0001,0.1]": 0.84,
+    "m06+c2 log[0.0001,0.1]": 0.39,
+    "mnu+c2 log[0.0001,0.1]": -0.56,
+    "B log[0.0001,0.1], c2<crit excluded": 0.6
+   }
+  }
+ },
+ "lnB_B_against_controls": {
+  "source": "fit_posteriors/results.json (differences)",
+  "data": {
+   "CMB+desi": {
+    "vs massless+c2, flat": -1.95,
+    "vs massless+c2, log[1e-4,.013]": -2.28,
+    "vs .06 eV+c2, flat": -1.69,
+    "vs .06 eV+c2, log[1e-4,.013]": -1.51,
+    "vs .06 eV LCDM: log[1e-4,.013]": 1.74,
+    "vs .06 eV LCDM: flat[crit,.013]": 2.11,
+    "vs .06 eV LCDM: c2 pinned at crit (most favourable choice)": 4.46,
+    "massless vs .06 eV": 2.66
+   },
+   "P-ACT-L+desi": {
+    "vs massless+c2, flat": -3.47,
+    "vs massless+c2, log[1e-4,.013]": -4.21,
+    "vs .06 eV+c2, flat": -3.33,
+    "vs .06 eV+c2, log[1e-4,.013]": -3.45,
+    "vs .06 eV LCDM: log[1e-4,.013]": -1.79,
+    "vs .06 eV LCDM: flat[crit,.013]": -1.47,
+    "vs .06 eV LCDM: c2 pinned at crit (most favourable choice)": 1.28,
+    "massless vs .06 eV": 2.02
+   },
+   "CMB": {
+    "vs massless+c2, flat": -0.85,
+    "vs massless+c2, log[1e-4,.013]": -1.49,
+    "vs .06 eV+c2, flat": -0.72,
+    "vs .06 eV+c2, log[1e-4,.013]": -1.21,
+    "vs .06 eV LCDM: log[1e-4,.013]": -0.58,
+    "vs .06 eV LCDM: flat[crit,.013]": -0.02,
+    "vs .06 eV LCDM: c2 pinned at crit (most favourable choice)": 1.44,
+    "massless vs .06 eV": 0.45
+   },
+   "P18": {
+    "vs massless+c2, flat": 0.59,
+    "vs massless+c2, log[1e-4,.013]": 0.17,
+    "vs .06 eV+c2, flat": 0.95,
+    "vs .06 eV+c2, log[1e-4,.013]": 0.56,
+    "vs .06 eV LCDM: log[1e-4,.013]": 1.48,
+    "vs .06 eV LCDM: flat[crit,.013]": 2.24,
+    "massless vs .06 eV": 0.53
+   },
+   "P18+pr3lens": {
+    "vs massless+c2, flat": -0.42,
+    "vs massless+c2, log[1e-4,.013]": -0.97,
+    "vs .06 eV+c2, flat": -0.34,
+    "vs .06 eV+c2, log[1e-4,.013]": -0.79,
+    "vs .06 eV LCDM: log[1e-4,.013]": -0.04,
+    "vs .06 eV LCDM: flat[crit,.013]": 0.57,
+    "massless vs .06 eV": 0.4
+   },
+   "P18+pr3lens+pantheon": {
+    "vs massless+c2, flat": -0.68,
+    "vs massless+c2, log[1e-4,.013]": -1.24,
+    "vs .06 eV+c2, flat": -0.63,
+    "vs .06 eV+c2, log[1e-4,.013]": -0.95,
+    "vs .06 eV LCDM: log[1e-4,.013]": -0.08,
+    "vs .06 eV LCDM: flat[crit,.013]": 0.48,
+    "massless vs .06 eV": 0.6
+   },
+   "P18+pr3lens+jla": {
+    "vs massless+c2, flat": -0.48,
+    "vs massless+c2, log[1e-4,.013]": -0.99,
+    "vs .06 eV+c2, flat": -0.39,
+    "vs .06 eV+c2, log[1e-4,.013]": -0.7,
+    "vs .06 eV LCDM: log[1e-4,.013]": 0.08,
+    "vs .06 eV LCDM: flat[crit,.013]": 0.67,
+    "massless vs .06 eV": 0.52
+   },
+   "P18+pr3lens+pantheon+desy1": {
+    "vs massless+c2, flat": -0.22,
+    "vs massless+c2, log[1e-4,.013]": -0.55,
+    "vs .06 eV+c2, flat": -0.06,
+    "vs .06 eV+c2, log[1e-4,.013]": -0.14,
+    "vs .06 eV LCDM: log[1e-4,.013]": 1.53,
+    "vs .06 eV LCDM: flat[crit,.013]": 2.14,
+    "massless vs .06 eV": 0.96
+   },
+   "P18+pr3lens+jla+desy1": {
+    "vs massless+c2, flat": 0.0,
+    "vs massless+c2, log[1e-4,.013]": -0.24,
+    "vs .06 eV+c2, flat": 0.25,
+    "vs .06 eV+c2, log[1e-4,.013]": 0.21,
+    "vs .06 eV LCDM: log[1e-4,.013]": 1.9,
+    "vs .06 eV LCDM: flat[crit,.013]": 2.56,
+    "massless vs .06 eV": 0.95
+   },
+   "P18+pr3lens+oldbao": {
+    "vs massless+c2, flat": -2.06,
+    "vs massless+c2, log[1e-4,.013]": -2.79,
+    "vs .06 eV+c2, flat": -2.32,
+    "vs .06 eV+c2, log[1e-4,.013]": -2.63,
+    "vs .06 eV LCDM: log[1e-4,.013]": -1.67,
+    "vs .06 eV LCDM: flat[crit,.013]": -1.26,
+    "massless vs .06 eV": 0.81
+   },
+   "P18+pr3lens+desi": {
+    "vs massless+c2, flat": -1.69,
+    "vs massless+c2, log[1e-4,.013]": -2.03,
+    "vs .06 eV+c2, flat": -1.63,
+    "vs .06 eV+c2, log[1e-4,.013]": -1.48,
+    "vs .06 eV LCDM: log[1e-4,.013]": 1.26,
+    "vs .06 eV LCDM: flat[crit,.013]": 1.65,
+    "massless vs .06 eV": 2.18
+   },
+   "P18+actlens": {
+    "vs massless+c2, flat": -0.31,
+    "vs massless+c2, log[1e-4,.013]": -0.82,
+    "vs .06 eV+c2, flat": -0.2,
+    "vs .06 eV+c2, log[1e-4,.013]": -0.59,
+    "vs .06 eV LCDM: log[1e-4,.013]": 0.26,
+    "vs .06 eV LCDM: flat[crit,.013]": 0.88,
+    "massless vs .06 eV": 0.46
+   },
+   "P18+actlens+desi": {
+    "vs massless+c2, flat": -1.51,
+    "vs massless+c2, log[1e-4,.013]": -1.78,
+    "vs .06 eV+c2, flat": -1.41,
+    "vs .06 eV+c2, log[1e-4,.013]": -1.18,
+    "vs .06 eV LCDM: log[1e-4,.013]": 1.99,
+    "vs .06 eV LCDM: flat[crit,.013]": 2.39,
+    "massless vs .06 eV": 2.42
+   },
+   "camspec": {
+    "vs massless+c2, flat": -0.52,
+    "vs massless+c2, log[1e-4,.013]": -1.26,
+    "vs .06 eV+c2, flat": -0.35,
+    "vs .06 eV+c2, log[1e-4,.013]": -1.05,
+    "vs .06 eV LCDM: log[1e-4,.013]": -0.55,
+    "vs .06 eV LCDM: flat[crit,.013]": 0.04,
+    "massless vs .06 eV": 0.29
+   }
+  }
+ },
+ "weak_lensing_S8": {
+  "source": "final/s8check.json (final/s8check.py); published S8 values as in fit_external/results.md",
+  "published S8 (mean,+,-)": {
+   "KiDS-Legacy 2503.19441": [
+    0.815,
+    0.016,
+    0.021
+   ],
+   "DES Y6 shear NLA 2602.10065": [
+    0.798,
+    0.014,
+    0.015
+   ],
+   "DES Y6 shear TATT 2602.10065": [
+    0.783,
+    0.019,
+    0.015
+   ],
+   "DES Y6 3x2pt 2601.14559": [
+    0.789,
+    0.012,
+    0.012
+   ],
+   "HSC Y3+DESI n(z) 2511.18134v5": [
+    0.804,
+    0.019,
+    0.018
+   ]
+  },
+  "note": "1D Gaussian S8 only, GR-based analyses, surveys overlap: alternatives, never add",
+  "data": {
+   "CMB+desi": {
+    "m06__c2=0": {
+     "S8": [
+      0.8121,
+      0.007413
+     ],
+     "tension_sigma": {
+      "KiDS-Legacy": -0.16,
+      "DES Y6 shear NLA": 0.89,
+      "DES Y6 shear TATT": 1.43,
+      "DES Y6 3x2pt": 1.64,
+      "HSC Y3+DESI": 0.4
+     },
+     "lnB_vs_GR_massless": {
+      "none": -2.66,
+      "KiDS-Legacy": -2.61,
+      "DES Y6 shear NLA": -2.11,
+      "DES Y6 shear TATT": -2.05,
+      "DES Y6 3x2pt": -1.62,
+      "HSC Y3+DESI": -2.44
+     }
+    },
+    "massless__c2=0": {
+     "S8": [
+      0.8198,
+      0.007416
+     ],
+     "tension_sigma": {
+      "KiDS-Legacy": 0.27,
+      "DES Y6 shear NLA": 1.38,
+      "DES Y6 shear TATT": 1.8,
+      "DES Y6 3x2pt": 2.18,
+      "HSC Y3+DESI": 0.77
+     }
+    },
+    "m06__c2free": {
+     "S8": [
+      0.8246,
+      0.008355
+     ],
+     "tension_sigma": {
+      "KiDS-Legacy": 0.53,
+      "DES Y6 shear NLA": 1.63,
+      "DES Y6 shear TATT": 2.0,
+      "DES Y6 3x2pt": 2.44,
+      "HSC Y3+DESI": 0.99
+     },
+     "lnB_vs_GR_massless": {
+      "none": 0.94,
+      "KiDS-Legacy": 0.81,
+      "DES Y6 shear NLA": 0.53,
+      "DES Y6 shear TATT": 0.54,
+      "DES Y6 3x2pt": 0.32,
+      "HSC Y3+DESI": 0.73
+     }
+    },
+    "massless__c2free": {
+     "S8": [
+      0.8287,
+      0.008243
+     ],
+     "tension_sigma": {
+      "KiDS-Legacy": 0.76,
+      "DES Y6 shear NLA": 1.89,
+      "DES Y6 shear TATT": 2.21,
+      "DES Y6 3x2pt": 2.73,
+      "HSC Y3+DESI": 1.19
+     },
+     "lnB_vs_GR_massless": {
+      "none": 1.2,
+      "KiDS-Legacy": 0.92,
+      "DES Y6 shear NLA": 0.34,
+      "DES Y6 shear TATT": 0.38,
+      "DES Y6 3x2pt": -0.15,
+      "HSC Y3+DESI": 0.78
+     }
+    },
+    "B__c2crit": {
+     "S8": [
+      0.8354,
+      0.007349
+     ],
+     "tension_sigma": {
+      "KiDS-Legacy": 1.16,
+      "DES Y6 shear NLA": 2.36,
+      "DES Y6 shear TATT": 2.57,
+      "DES Y6 3x2pt": 3.3,
+      "HSC Y3+DESI": 1.54
+     },
+     "lnB_vs_GR_massless": {
+      "none": 1.8,
+      "KiDS-Legacy": 1.17,
+      "DES Y6 shear NLA": -0.04,
+      "DES Y6 shear TATT": 0.13,
+      "DES Y6 3x2pt": -1.25,
+      "HSC Y3+DESI": 0.92
+     }
+    },
+    "B__c2free": {
+     "S8": [
+      0.8374,
+      0.007702
+     ],
+     "tension_sigma": {
+      "KiDS-Legacy": 1.26,
+      "DES Y6 shear NLA": 2.47,
+      "DES Y6 shear TATT": 2.65,
+      "DES Y6 3x2pt": 3.4,
+      "HSC Y3+DESI": 1.63
+     },
+     "lnB_vs_GR_massless": {
+      "none": -0.75,
+      "KiDS-Legacy": -1.53,
+      "DES Y6 shear NLA": -2.85,
+      "DES Y6 shear TATT": -2.65,
+      "DES Y6 3x2pt": -4.1,
+      "HSC Y3+DESI": -1.79
+     }
+    },
+    "-2 dlnZ, B(c2 at crit) minus": {
+     "m06__c2=0": {
+      "KiDS-Legacy": 1.37,
+      "DES Y6 shear NLA": 4.79,
+      "DES Y6 shear TATT": 4.57,
+      "DES Y6 3x2pt": 8.19,
+      "HSC Y3+DESI": 2.21
+     },
+     "massless__c2=0": {
+      "KiDS-Legacy": 1.27,
+      "DES Y6 shear NLA": 3.7,
+      "DES Y6 shear TATT": 3.35,
+      "DES Y6 3x2pt": 6.1,
+      "HSC Y3+DESI": 1.77
+     },
+     "massless__c2free": {
+      "KiDS-Legacy": 0.71,
+      "DES Y6 shear NLA": 1.97,
+      "DES Y6 shear TATT": 1.71,
+      "DES Y6 3x2pt": 3.41,
+      "HSC Y3+DESI": 0.91
+     },
+     "m06__c2free": {
+      "KiDS-Legacy": 1.01,
+      "DES Y6 shear NLA": 2.87,
+      "DES Y6 shear TATT": 2.56,
+      "DES Y6 3x2pt": 4.86,
+      "HSC Y3+DESI": 1.35
+     }
+    }
+   },
+   "P-ACT-L+desi": {
+    "m06__c2=0": {
+     "S8": [
+      0.8122,
+      0.007248
+     ],
+     "tension_sigma": {
+      "KiDS-Legacy": -0.16,
+      "DES Y6 shear NLA": 0.9,
+      "DES Y6 shear TATT": 1.43,
+      "DES Y6 3x2pt": 1.65,
+      "HSC Y3+DESI": 0.4
+     },
+     "lnB_vs_GR_massless": {
+      "none": -2.02,
+      "KiDS-Legacy": -1.96,
+      "DES Y6 shear NLA": -1.41,
+      "DES Y6 shear TATT": -1.35,
+      "DES Y6 3x2pt": -0.86,
+      "HSC Y3+DESI": -1.77
+     }
+    },
+    "massless__c2=0": {
+     "S8": [
+      0.8204,
+      0.007215
+     ],
+     "tension_sigma": {
+      "KiDS-Legacy": 0.31,
+      "DES Y6 shear NLA": 1.42,
+      "DES Y6 shear TATT": 1.84,
+      "DES Y6 3x2pt": 2.24,
+      "HSC Y3+DESI": 0.81
+     }
+    },
+    "m06__c2free": {
+     "S8": [
+      0.823,
+      0.008294
+     ],
+     "tension_sigma": {
+      "KiDS-Legacy": 0.44,
+      "DES Y6 shear NLA": 1.53,
+      "DES Y6 shear TATT": 1.93,
+      "DES Y6 3x2pt": 2.33,
+      "HSC Y3+DESI": 0.91
+     },
+     "lnB_vs_GR_massless": {
+      "none": -0.36,
+      "KiDS-Legacy": -0.44,
+      "DES Y6 shear NLA": -0.56,
+      "DES Y6 shear TATT": -0.55,
+      "DES Y6 3x2pt": -0.6,
+      "HSC Y3+DESI": -0.48
+     }
+    },
+    "massless__c2free": {
+     "S8": [
+      0.8277,
+      0.008122
+     ],
+     "tension_sigma": {
+      "KiDS-Legacy": 0.71,
+      "DES Y6 shear NLA": 1.84,
+      "DES Y6 shear TATT": 2.17,
+      "DES Y6 3x2pt": 2.67,
+      "HSC Y3+DESI": 1.15
+     },
+     "lnB_vs_GR_massless": {
+      "none": -0.23,
+      "KiDS-Legacy": -0.46,
+      "DES Y6 shear NLA": -0.94,
+      "DES Y6 shear TATT": -0.9,
+      "DES Y6 3x2pt": -1.35,
+      "HSC Y3+DESI": -0.58
+     }
+    },
+    "B__c2crit": {
+     "S8": [
+      0.8378,
+      0.007138
+     ],
+     "tension_sigma": {
+      "KiDS-Legacy": 1.3,
+      "DES Y6 shear NLA": 2.53,
+      "DES Y6 shear TATT": 2.7,
+      "DES Y6 3x2pt": 3.5,
+      "HSC Y3+DESI": 1.67
+     },
+     "lnB_vs_GR_massless": {
+      "none": -0.73,
+      "KiDS-Legacy": -1.54,
+      "DES Y6 shear NLA": -2.94,
+      "DES Y6 shear TATT": -2.69,
+      "DES Y6 3x2pt": -4.34,
+      "HSC Y3+DESI": -1.8
+     }
+    },
+    "B__c2free": {
+     "S8": [
+      0.8395,
+      0.007164
+     ],
+     "tension_sigma": {
+      "KiDS-Legacy": 1.4,
+      "DES Y6 shear NLA": 2.64,
+      "DES Y6 shear TATT": 2.78,
+      "DES Y6 3x2pt": 3.61,
+      "HSC Y3+DESI": 1.75
+     },
+     "lnB_vs_GR_massless": {
+      "none": -3.7,
+      "KiDS-Legacy": -4.63,
+      "DES Y6 shear NLA": -6.17,
+      "DES Y6 shear TATT": -5.88,
+      "DES Y6 3x2pt": -7.75,
+      "HSC Y3+DESI": -4.9
+     }
+    },
+    "-2 dlnZ, B(c2 at crit) minus": {
+     "m06__c2=0": {
+      "KiDS-Legacy": 1.73,
+      "DES Y6 shear NLA": 5.62,
+      "DES Y6 shear TATT": 5.24,
+      "DES Y6 3x2pt": 9.53,
+      "HSC Y3+DESI": 2.61
+     },
+     "massless__c2=0": {
+      "KiDS-Legacy": 1.61,
+      "DES Y6 shear NLA": 4.4,
+      "DES Y6 shear TATT": 3.91,
+      "DES Y6 3x2pt": 7.22,
+      "HSC Y3+DESI": 2.12
+     },
+     "massless__c2free": {
+      "KiDS-Legacy": 1.15,
+      "DES Y6 shear NLA": 2.99,
+      "DES Y6 shear TATT": 2.57,
+      "DES Y6 3x2pt": 4.99,
+      "HSC Y3+DESI": 1.42
+     },
+     "m06__c2free": {
+      "KiDS-Legacy": 1.45,
+      "DES Y6 shear NLA": 4.01,
+      "DES Y6 shear TATT": 3.54,
+      "DES Y6 3x2pt": 6.74,
+      "HSC Y3+DESI": 1.9
+     }
+    }
+   },
+   "CMB": {
+    "m06__c2=0": {
+     "S8": [
+      0.8326,
+      0.0106
+     ],
+     "tension_sigma": {
+      "KiDS-Legacy": 0.92,
+      "DES Y6 shear NLA": 1.97,
+      "DES Y6 shear TATT": 2.28,
+      "DES Y6 3x2pt": 2.72,
+      "HSC Y3+DESI": 1.31
+     },
+     "lnB_vs_GR_massless": {
+      "none": -0.45,
+      "KiDS-Legacy": -0.46,
+      "DES Y6 shear NLA": -0.46,
+      "DES Y6 shear TATT": -0.46,
+      "DES Y6 3x2pt": -0.47,
+      "HSC Y3+DESI": -0.46
+     }
+    },
+    "massless__c2=0": {
+     "S8": [
+      0.8324,
+      0.01049
+     ],
+     "tension_sigma": {
+      "KiDS-Legacy": 0.91,
+      "DES Y6 shear NLA": 1.96,
+      "DES Y6 shear TATT": 2.27,
+      "DES Y6 3x2pt": 2.72,
+      "HSC Y3+DESI": 1.31
+     }
+    },
+    "m06__c2free": {
+     "S8": [
+      0.8278,
+      0.01056
+     ],
+     "tension_sigma": {
+      "KiDS-Legacy": 0.67,
+      "DES Y6 shear NLA": 1.7,
+      "DES Y6 shear TATT": 2.06,
+      "DES Y6 3x2pt": 2.43,
+      "HSC Y3+DESI": 1.1
+     },
+     "lnB_vs_GR_massless": {
+      "none": 0.05,
+      "KiDS-Legacy": 0.24,
+      "DES Y6 shear NLA": 0.53,
+      "DES Y6 shear TATT": 0.5,
+      "DES Y6 3x2pt": 0.79,
+      "HSC Y3+DESI": 0.3
+     }
+    },
+    "massless__c2free": {
+     "S8": [
+      0.8283,
+      0.01052
+     ],
+     "tension_sigma": {
+      "KiDS-Legacy": 0.69,
+      "DES Y6 shear NLA": 1.73,
+      "DES Y6 shear TATT": 2.08,
+      "DES Y6 3x2pt": 2.46,
+      "HSC Y3+DESI": 1.12
+     },
+     "lnB_vs_GR_massless": {
+      "none": 0.18,
+      "KiDS-Legacy": 0.35,
+      "DES Y6 shear NLA": 0.61,
+      "DES Y6 shear TATT": 0.59,
+      "DES Y6 3x2pt": 0.86,
+      "HSC Y3+DESI": 0.41
+     }
+    },
+    "B__c2crit": {
+     "S8": [
+      0.8279,
+      0.01035
+     ],
+     "tension_sigma": {
+      "KiDS-Legacy": 0.68,
+      "DES Y6 shear NLA": 1.72,
+      "DES Y6 shear TATT": 2.07,
+      "DES Y6 3x2pt": 2.45,
+      "HSC Y3+DESI": 1.1
+     },
+     "lnB_vs_GR_massless": {
+      "none": 0.99,
+      "KiDS-Legacy": 1.18,
+      "DES Y6 shear NLA": 1.45,
+      "DES Y6 shear TATT": 1.43,
+      "DES Y6 3x2pt": 1.68,
+      "HSC Y3+DESI": 1.24
+     }
+    },
+    "B__c2free": {
+     "S8": [
+      0.8258,
+      0.01042
+     ],
+     "tension_sigma": {
+      "KiDS-Legacy": 0.56,
+      "DES Y6 shear NLA": 1.59,
+      "DES Y6 shear TATT": 1.97,
+      "DES Y6 3x2pt": 2.31,
+      "HSC Y3+DESI": 1.0
+     },
+     "lnB_vs_GR_massless": {
+      "none": -0.68,
+      "KiDS-Legacy": -0.42,
+      "DES Y6 shear NLA": -0.01,
+      "DES Y6 shear TATT": -0.03,
+      "DES Y6 3x2pt": 0.36,
+      "HSC Y3+DESI": -0.33
+     }
+    },
+    "-2 dlnZ, B(c2 at crit) minus": {
+     "m06__c2=0": {
+      "KiDS-Legacy": -0.4,
+      "DES Y6 shear NLA": -0.95,
+      "DES Y6 shear TATT": -0.9,
+      "DES Y6 3x2pt": -1.42,
+      "HSC Y3+DESI": -0.52
+     },
+     "massless__c2=0": {
+      "KiDS-Legacy": -0.38,
+      "DES Y6 shear NLA": -0.93,
+      "DES Y6 shear TATT": -0.88,
+      "DES Y6 3x2pt": -1.38,
+      "HSC Y3+DESI": -0.5
+     },
+     "massless__c2free": {
+      "KiDS-Legacy": -0.03,
+      "DES Y6 shear NLA": -0.05,
+      "DES Y6 shear TATT": -0.04,
+      "DES Y6 3x2pt": -0.02,
+      "HSC Y3+DESI": -0.04
+     },
+     "m06__c2free": {
+      "KiDS-Legacy": -0.0,
+      "DES Y6 shear NLA": 0.04,
+      "DES Y6 shear TATT": 0.04,
+      "DES Y6 3x2pt": 0.11,
+      "HSC Y3+DESI": 0.01
+     }
+    }
+   }
+  }
+ },
+ "stability": {
+  "source": "final/vecown.py (own recomputation), referee_physics/logs/vecbound.out, fit_external/results.json",
+  "khronon bound c2>": {
+   "B": 0.00247,
+   "A": 0.0002803
+  },
+  "Einstein-aether vector bound for c1->0, c2>": {
+   "B": 0.003485,
+   "A": 0.0003584
+  },
+  "smallest c1 at the khronon bound for growth<e": {
+   "B": 0.00035,
+   "A": 2.9e-05
+  },
+  "e-folds with c1=c14=2e-7 at the khronon bound": {
+   "B": 46,
+   "A": 13
+  },
+  "c2_crit vs delta at mu0sq=.1 and at fixed m'": "referee_physics/logs/vecbound.out"
+ },
+ "bbn": {
+  "source": "fit_external/results.json (bbn)",
+  "data": [
+   {
+    "c2": 0.0,
+    "rates": "primat",
+    "Yp": 0.24685,
+    "1e5 D/H": 2.468
+   },
+   {
+    "c2": 0.00247,
+    "rates": "primat",
+    "Yp": 0.24651,
+    "1e5 D/H": 2.457
+   },
+   {
+    "c2": 0.00309,
+    "rates": "primat",
+    "Yp": 0.24644,
+    "1e5 D/H": 2.455
+   },
+   {
+    "c2": 0.005,
+    "rates": "primat",
+    "Yp": 0.24619,
+    "1e5 D/H": 2.451
+   },
+   {
+    "c2": 0.0,
+    "rates": "nacre",
+    "Yp": 0.24676,
+    "1e5 D/H": 2.523
+   },
+   {
+    "c2": 0.00247,
+    "rates": "nacre",
+    "Yp": 0.24643,
+    "1e5 D/H": 2.515
+   },
+   {
+    "c2": 0.00309,
+    "rates": "nacre",
+    "Yp": 0.24635,
+    "1e5 D/H": 2.51
+   },
+   {
+    "c2": 0.005,
+    "rates": "nacre",
+    "Yp": 0.2461,
+    "1e5 D/H": 2.502
+   }
+  ],
+  "measured (quoted in 2601.22239)": {
+   "Yp": [
+    0.2458,
+    0.0013
+   ],
+   "1e5 D/H": [
+    2.513,
+    0.028
+   ]
+  },
+  "conclusion": "neither constraint nor preference"
+ },
+ "local_tests": {
+  "source": "fit_external/results.md (d), fit_external/d1_ppn.py, referee_physics/alpha2.py",
+  "at": "c13=0, c14=2e-7, c2=2.47e-3",
+  "alpha1": -8e-07,
+  "alpha2": -1e-07,
+  "limits": {
+   "alpha1": 0.0001,
+   "alpha2 solar spin": 2.4e-07,
+   "alpha2 used by Oost et al.": 1e-07,
+   "alpha2-hat solitary pulsars": 1.6e-09
+  },
+  "c14 needed if weak-field pulsar formula held": 3.2e-09,
+  "spin-0 speed^2": 12000.0,
+  "G_cosmo/G_N-1": -0.0037
+ },
+ "published_limit_2005.14705": {
+  "source": "fit_posteriors/results.json, fit_posteriors/results.md (b), fit_posteriors/papers/2005.14705",
+  "published 95% (log prior [-13,.1])": {
+   "massless, with Pantheon": 0.00063,
+   "massless, with JLA": 0.00079,
+   "free m_nu": 0.0016
+  },
+  "ours": {
+   "P18": {
+    "massless": {
+     "flat mean,sd,95%": [
+      0.004867,
+      0.002348,
+      0.008932
+     ],
+     "their log prior 95%": 0.005763
+    },
+    "mnu": {
+     "flat mean,sd,95%": [
+      0.005221,
+      0.002359,
+      0.009166
+     ],
+     "their log prior 95%": 0.006373
+    },
+    "massless late switch-on a=.01": {
+     "flat mean,sd,95%": [
+      0.001876,
+      0.00113,
+      0.003913
+     ],
+     "their log prior 95%": 0.001414
+    },
+    "mnu late switch-on a=.01": {
+     "flat mean,sd,95%": [
+      0.001847,
+      0.001104,
+      0.003839
+     ],
+     "their log prior 95%": 0.001472
+    }
+   },
+   "P18+pr3lens": {
+    "massless": {
+     "flat mean,sd,95%": [
+      0.003972,
+      0.002084,
+      0.007673
+     ],
+     "their log prior 95%": 0.004262
+    },
+    "mnu": {
+     "flat mean,sd,95%": [
+      0.004912,
+      0.002299,
+      0.008795
+     ],
+     "their log prior 95%": 0.005992
+    },
+    "massless late switch-on a=.01": {
+     "flat mean,sd,95%": [
+      0.001637,
+      0.00104,
+      0.003527
+     ],
+     "their log prior 95%": 0.001126
+    },
+    "mnu late switch-on a=.01": {
+     "flat mean,sd,95%": [
+      0.001807,
+      0.001068,
+      0.003698
+     ],
+     "their log prior 95%": 0.001476
+    }
+   },
+   "P18+pr3lens+pantheon+desy1": {
+    "massless": {
+     "flat mean,sd,95%": [
+      0.004479,
+      0.002025,
+      0.007939
+     ],
+     "their log prior 95%": 0.005598
+    },
+    "mnu": {
+     "flat mean,sd,95%": [
+      0.005578,
+      0.002265,
+      0.009389
+     ],
+     "their log prior 95%": 0.007559
+    },
+    "massless late switch-on a=.01": {
+     "flat mean,sd,95%": [
+      0.001154,
+      0.0008402,
+      0.002763
+     ],
+     "their log prior 95%": 0.0005478
+    },
+    "mnu late switch-on a=.01": {
+     "flat mean,sd,95%": [
+      0.001151,
+      0.0008275,
+      0.002726
+     ],
+     "their log prior 95%": 0.0005492
+    }
+   },
+   "P18+pr3lens+jla+desy1": {
+    "massless": {
+     "flat mean,sd,95%": [
+      0.004788,
+      0.002086,
+      0.00839
+     ],
+     "their log prior 95%": 0.006125
+    },
+    "mnu": {
+     "flat mean,sd,95%": [
+      0.005677,
+      0.002266,
+      0.009451
+     ],
+     "their log prior 95%": 0.007641
+    },
+    "massless late switch-on a=.01": {
+     "flat mean,sd,95%": [
+      0.001156,
+      0.0008429,
+      0.002785
+     ],
+     "their log prior 95%": 0.000544
+    },
+    "mnu late switch-on a=.01": {
+     "flat mean,sd,95%": [
+      0.001155,
+      0.0008318,
+      0.002737
+     ],
+     "their log prior 95%": 0.0005576
+    }
+   },
+   "P18+pr3lens+desi": {
+    "massless": {
+     "flat mean,sd,95%": [
+      0.003309,
+      0.001468,
+      0.005811
+     ],
+     "their log prior 95%": 0.004202
+    },
+    "mnu": {
+     "flat mean,sd,95%": [
+      0.005021,
+      0.002085,
+      0.008672
+     ],
+     "their log prior 95%": 0.007048
+    },
+    "massless late switch-on a=.01": {
+     "flat mean,sd,95%": [
+      0.001442,
+      0.0009856,
+      0.003299
+     ],
+     "their log prior 95%": 0.0008428
+    },
+    "mnu late switch-on a=.01": {
+     "flat mean,sd,95%": [
+      0.001347,
+      0.0009225,
+      0.003074
+     ],
+     "their log prior 95%": 0.0007405
+    }
+   },
+   "P18+pr3lens+oldbao": {
+    "massless": {
+     "flat mean,sd,95%": [
+      0.002764,
+      0.001563,
+      0.005533
+     ],
+     "their log prior 95%": 0.002668
+    },
+    "mnu": {
+     "flat mean,sd,95%": [
+      0.004662,
+      0.002219,
+      0.008527
+     ],
+     "their log prior 95%": 0.005872
+    },
+    "massless late switch-on a=.01": {
+     "flat mean,sd,95%": [
+      0.001602,
+      0.001032,
+      0.003479
+     ],
+     "their log prior 95%": 0.001057
+    },
+    "mnu late switch-on a=.01": {
+     "flat mean,sd,95%": [
+      0.001538,
+      0.0009953,
+      0.003354
+     ],
+     "their log prior 95%": 0.001047
+    }
+   },
+   "CMB+desi": {
+    "massless": {
+     "flat mean,sd,95%": [
+      0.003125,
+      0.001321,
+      0.005341
+     ],
+     "their log prior 95%": 0.004175
+    },
+    "mnu": {
+     "flat mean,sd,95%": [
+      0.004455,
+      0.00175,
+      0.00747
+     ],
+     "their log prior 95%": 0.006208
+    },
+    "massless late switch-on a=.01": {
+     "flat mean,sd,95%": [
+      0.0009254,
+      0.000717,
+      0.00233
+     ],
+     "their log prior 95%": 0.0003704
+    },
+    "mnu late switch-on a=.01": {
+     "flat mean,sd,95%": [
+      0.0008917,
+      0.0007033,
+      0.002261
+     ],
+     "their log prior 95%": 0.0003481
+    }
+   }
+  },
+  "status": "not reproduced with standard early switch-on; origin not established; neither excludes B nor may be called wrong"
+ },
+ "literature_2609.40176 (.06 eV, PPF fluid)": {
+  "source": "fit_posteriors/papers/2609.40176/src/prl_glitch_gravity_v2.tex, table tab:sm_summary; lambda-1 = -(2/3) Omega_g",
+  "data": {
+   "CMB-PR4+DESI DR2 (closest to ours)": {
+    "Omega_g": [
+     -0.0062,
+     0.0031
+    ],
+    "c2": [
+     0.0041,
+     0.0021
+    ],
+    "sigma": 2.0
+   },
+   "CMB-Hillik+DESI DR2": {
+    "Omega_g": [
+     -0.0081,
+     0.0025
+    ],
+    "c2": [
+     0.0054,
+     0.0017
+    ],
+    "sigma": 3.3
+   },
+   "CMB-Hillik+DESI DR2, c_s^2=1000": {
+    "Omega_g": [
+     -0.0059,
+     0.002
+    ],
+    "c2": [
+     0.0039,
+     0.0013
+    ],
+    "sigma": 2.9
+   },
+   "CMB-Hillik+L-SPA+DESI DR2+Dovekie": {
+    "Omega_g": [
+     -0.0073,
+     0.0022
+    ],
+    "c2": [
+     0.0049,
+     0.0015
+    ],
+    "sigma": 3.3
+   }
+  },
+  "their lnZ against LCDM: CMB+BAO / + lensing + SN": [
+   3.2,
+   1.1
+  ]
+ },
+ "extra_fits": {
+  "note": "mu0.1 vec = B with c2 at the Einstein-aether vector bound 3.49e-3; B S thermalised: approximate model (Delta N=.14, m' 10% smaller)",
+  "data": {
+   "pact-sr2-act+desi|delta0.001 mbar19.0": {
+    "chi2": 821.93,
+    "minus massless": -0.2,
+    "minus B": -1.34,
+    "file": "final/results/pact-sr2-act+desi__delta0.001_mbar19.0.json"
+   },
+   "pact-sr2-act+desi|delta0.059 mbar19.0": {
+    "chi2": 820.52,
+    "minus massless": -1.61,
+    "minus B": -2.75,
+    "file": "final/results/pact-sr2-act+desi__delta0.059_mbar19.0.json"
+   },
+   "plik-ee18-nolens+desi|massless+A_L": {
+    "chi2": 1005.9,
+    "minus massless": -8.69,
+    "minus B": -1.9,
+    "file": "final/results/plik-ee18-nolens+desi__massless+A_L.json"
+   },
+   "plik-ee18-nolens+desi|mu0.05 bound": {
+    "chi2": 1008.59,
+    "minus massless": -6.01,
+    "minus B": 0.79,
+    "file": "final/results/plik-ee18-nolens+desi__mu0.05_bound.json"
+   },
+   "plik-ee18-nolens+desi|mu0.2 bound": {
+    "chi2": 1008.18,
+    "minus massless": -6.41,
+    "minus B": 0.38,
+    "file": "final/results/plik-ee18-nolens+desi__mu0.2_bound.json"
+   },
+   "cam-sr2-pr4+desi|mu0.1 vec": {
+    "chi2": 10981.2,
+    "minus massless": 4.38,
+    "minus B": 3.1,
+    "file": "final/results/cam-sr2-pr4+desi__mu0.1_vec.json"
+   },
+   "cam-ee18-act+desi|B S thermalised": {
+    "chi2": 10992.05,
+    "minus massless": -3.51,
+    "minus B": 0.29,
+    "file": "referee_physics/results/CMB+desi_B_S_thermalised.json"
+   },
+   "pact-sr2-act+desi|B S thermalised": {
+    "chi2": 828.62,
+    "minus massless": 6.49,
+    "minus B": 5.35,
+    "file": "referee_physics/results/P-ACT-L+desi_B_S_thermalised.json"
+   },
+   "cam-ee18-act+desi|massless+Nur": {
+    "chi2": 10995.11,
+    "minus massless": -0.45,
+    "minus B": 3.35,
+    "file": "referee_physics/results/CMB+desi_massless+Nur.json"
+   },
+   "cam-ee18-act+desi|massless+Omega_k": {
+    "chi2": 10993.78,
+    "minus massless": -1.78,
+    "minus B": 2.02,
+    "file": "referee_physics/results/CMB+desi_massless+Omega_k.json"
+   },
+   "cam-ee18-act+desi|m06+Omega_k": {
+    "chi2": 10996.48,
+    "minus massless": 0.92,
+    "minus B": 4.72,
+    "file": "referee_physics/results/CMB+desi_m06+Omega_k.json"
+   },
+   "cam-ee18-act+desi|mu0.1 vec": {
+    "chi2": 10993.52,
+    "minus massless": -2.04,
+    "minus B": 1.76,
+    "file": "referee_physics/results/CMB+desi_B_vec.json"
+   },
+   "pact-sr2-act+desi|mu0.1 vec": {
+    "chi2": 826.18,
+    "minus massless": 4.05,
+    "minus B": 2.91,
+    "file": "referee_physics/results/P-ACT-L+desi_B_vec.json"
+   }
+  }
+ },
+ "parameter_counting": {
+  "note": "chi2 minus GR massless + 2 per extra parameter (AIC). B has 0 fitted extra parameters, but c2, mu0^2 and delta were set by hand: 1 counted = c2 only, 3 counted = all",
+  "data": {
+   "CMB+DESI": {
+    "massless+c2 (1)": -3.23,
+    ".06 eV (0)": 5.6,
+    ".06 eV+c2 (1)": -2.66,
+    "B, 0 counted": -3.8,
+    "B, 1 counted": -1.8,
+    "B, 3 counted": 2.2
+   },
+   "CMB alone": {
+    "massless+c2 (1)": -0.21,
+    ".06 eV (0)": 0.9,
+    ".06 eV+c2 (1)": 0.03,
+    "B, 0 counted": -1.79,
+    "B, 1 counted": 0.21,
+    "B, 3 counted": 4.21
+   },
+   "P-ACT-L+DESI": {
+    "massless+c2 (1)": -0.42,
+    ".06 eV (0)": 4.16,
+    ".06 eV+c2 (1)": 0.02,
+    "B, 0 counted": 1.14,
+    "B, 1 counted": 3.14,
+    "B, 3 counted": 7.14
+   },
+   "CMB+DESI+DES-Dovekie": {
+    "massless+c2 (1)": -2.42,
+    ".06 eV (0)": 4.85,
+    ".06 eV+c2 (1)": -2.24,
+    "B, 0 counted": -2.01,
+    "B, 1 counted": -0.01,
+    "B, 3 counted": 3.99
+   },
+   "CMB+DESI+Pantheon+": {
+    "massless+c2 (1)": -2.64,
+    ".06 eV (0)": 5.03,
+    ".06 eV+c2 (1)": -2.35,
+    "B, 0 counted": -2.48,
+    "B, 1 counted": -0.48,
+    "B, 3 counted": 3.52
+   }
+  }
+ },
+ "stock_likelihood_cross_check": {
+  "source": "referee_numbers/summary.json (Py-BOBYQA, stock cobaya likelihoods, no surrogate)",
+  "data": {
+   "main": {
+    "B": {
+     "smooth": 10991.785431131411,
+     "stock": 10991.765632556224,
+     "params": {
+      "thx": 1.0422211319274806,
+      "omega_b": 0.022263883400176324,
+      "omega_cdm": 0.1181576858988904,
+      "logA": 3.0199547698971965,
+      "n_s": 0.9647349432915423,
+      "tau_reio": 0.046388437549337365
+     },
+     "nuis": {
+      "A_planck": 0.9988987225935892,
+      "calTE": 0.9959344428693218,
+      "calEE": 0.9979255514843607,
+      "amp_143": 17.566643361399983,
+      "amp_217": 11.380452005205303,
+      "amp_143x217": 8.318496134035826,
+      "n_143": 1.0700492127158538,
+      "n_217": 1.560792464389088,
+      "n_143x217": 1.7694756300481813
+     },
+     "chi2": {
+      "planck_2018_lowl.TT": 22.97340427053905,
+      "planck_2018_lowl.EE": 395.91311440028437,
+      "planck_NPIPE_highl_CamSpec.TTTEEE": 10541.677294344398,
+      "act_dr6_lenslike.ACTDR6LensLike": 20.327544222531195,
+      "bao.desi_dr2.desi_bao_all": 10.5762555284938,
+      "prior": 0.4023708224077948
+     }
+    },
+    "c2": {
+     "smooth": 10990.27915677736,
+     "stock": 10990.259519555615,
+     "params": {
+      "thx": 1.0424094306252643,
+      "omega_b": 0.02222333667053538,
+      "omega_cdm": 0.11777205933305758,
+      "logA": 3.0302831828349346,
+      "n_s": 0.9660788329500741,
+      "tau_reio": 0.0508877122805441,
+      "ae_c2": 0.003173542548454929
+     },
+     "nuis": {
+      "A_planck": 1.0002886651832923,
+      "calTE": 0.9964765544810466,
+      "calEE": 0.9982796330280391,
+      "amp_143": 17.464947266677406,
+      "amp_217": 11.274304105430591,
+      "amp_143x217": 8.198595941559407,
+      "n_143": 1.0798794157628464,
+      "n_217": 1.5891998865152632,
+      "n_143x217": 1.808704817407532
+     },
+     "chi2": {
+      "planck_2018_lowl.TT": 23.019606577502373,
+      "planck_2018_lowl.EE": 395.6534433076177,
+      "planck_NPIPE_highl_CamSpec.TTTEEE": 10541.411007881952,
+      "act_dr6_lenslike.ACTDR6LensLike": 19.799628029072174,
+      "bao.desi_dr2.desi_bao_all": 10.287194570647664,
+      "prior": 0.16707572251969727
+     }
+    },
+    "m06": {
+     "smooth": 11001.12893492307,
+     "stock": 11001.109521021874,
+     "params": {
+      "thx": 1.0418946190620337,
+      "omega_b": 0.022330137268439323,
+      "omega_cdm": 0.11764866282196801,
+      "logA": 3.053133671166295,
+      "n_s": 0.9684642383282784,
+      "tau_reio": 0.06030125932579082
+     },
+     "nuis": {
+      "A_planck": 1.0026450311667376,
+      "calTE": 0.9970543813932949,
+      "calEE": 0.9978814356611362,
+      "amp_143": 16.984633427056398,
+      "amp_217": 10.790598519788785,
+      "amp_143x217": 7.688638001016254,
+      "n_143": 1.090609072161624,
+      "n_217": 1.6761828663433516,
+      "n_143x217": 1.9366897173518018
+     },
+     "chi2": {
+      "planck_2018_lowl.TT": 22.73227930850004,
+      "planck_2018_lowl.EE": 397.46830567683327,
+      "planck_NPIPE_highl_CamSpec.TTTEEE": 10546.148851592807,
+      "act_dr6_lenslike.ACTDR6LensLike": 20.863780542051167,
+      "bao.desi_dr2.desi_bao_all": 12.705542062468453,
+      "prior": 1.2510402180228855
+     }
+    },
+    "massless": {
+     "smooth": 10995.5181525985,
+     "stock": 10995.509356993394,
+     "params": {
+      "thx": 1.0418629169279103,
+      "omega_b": 0.022291352093851424,
+      "omega_cdm": 0.11823069173350131,
+      "logA": 3.045097483327105,
+      "n_s": 0.9668770142452673,
+      "tau_reio": 0.05657553383755214
+     },
+     "nuis": {
+      "A_planck": 1.001701416307714,
+      "calTE": 0.9968262162048566,
+      "calEE": 0.9977048536587676,
+      "amp_143": 17.190076966811397,
+      "amp_217": 10.996779204620053,
+      "amp_143x217": 7.906110657155859,
+      "n_143": 1.087822535506523,
+      "n_217": 1.6434258956660248,
+      "n_143x217": 1.88907029653955
+     },
+     "chi2": {
+      "planck_2018_lowl.TT": 23.035238285652497,
+      "planck_2018_lowl.EE": 396.44124078717044,
+      "planck_NPIPE_highl_CamSpec.TTTEEE": 10543.937066625182,
+      "act_dr6_lenslike.ACTDR6LensLike": 20.226583854398516,
+      "bao.desi_dr2.desi_bao_all": 11.334344082473072,
+      "prior": 0.6165767954047155
+     }
+    }
+   },
+   "main_pr3": {
+    "B": {
+     "smooth": 10981.545094579082,
+     "stock": 10981.521086988143,
+     "params": {
+      "thx": 1.0421900534269257,
+      "omega_b": 0.02228156162552066,
+      "omega_cdm": 0.11797747509964703,
+      "logA": 3.0185625487093963,
+      "n_s": 0.9649877221973552,
+      "tau_reio": 0.04522824187211012
+     },
+     "nuis": {
+      "A_planck": 0.9995789420887778,
+      "calTE": 0.9959913878670833,
+      "calEE": 0.9978635469979762,
+      "amp_143": 17.5647415255668,
+      "amp_217": 11.377692683463492,
+      "amp_143x217": 8.308892717163602,
+      "n_143": 1.072902119699194,
+      "n_217": 1.5544265820052237,
+      "n_143x217": 1.7611979906899666
+     },
+     "chi2": {
+      "planck_2018_lowl.TT": 22.88122348804859,
+      "planck_2018_lowl.EE": 396.09802429880904,
+      "planck_NPIPE_highl_CamSpec.TTTEEE": 10541.732965833984,
+      "planck_2018_lensing.native": 9.870102782562903,
+      "bao.desi_dr2.desi_bao_all": 10.841731773135187,
+      "prior": 0.23470038895667755
+     }
+    },
+    "c2": {
+     "smooth": 10979.395008097454,
+     "stock": 10979.380535436298,
+     "params": {
+      "thx": 1.0423608830165716,
+      "omega_b": 0.022231523678804436,
+      "omega_cdm": 0.11773130154069932,
+      "logA": 3.0282783962720234,
+      "n_s": 0.966099014902561,
+      "tau_reio": 0.0499154627006191,
+      "ae_c2": 0.0028689910890656862
+     },
+     "nuis": {
+      "A_planck": 1.0003916700406894,
+      "calTE": 0.9966178538066572,
+      "calEE": 0.9982503362239207,
+      "amp_143": 17.658672053465153,
+      "amp_217": 11.456967265856003,
+      "amp_143x217": 8.38426624988451,
+      "n_143": 1.071822585715243,
+      "n_217": 1.5558800181177437,
+      "n_143x217": 1.7667220939051045
+     },
+     "chi2": {
+      "planck_2018_lowl.TT": 22.97058061966635,
+      "planck_2018_lowl.EE": 395.6534892151607,
+      "planck_NPIPE_highl_CamSpec.TTTEEE": 10541.527037701027,
+      "planck_2018_lensing.native": 8.845929555309688,
+      "bao.desi_dr2.desi_bao_all": 10.289291122978053,
+      "prior": 0.16954722934845357
+     }
+    },
+    "massless": {
+     "smooth": 10983.769386919632,
+     "stock": 10983.76968709724,
+     "params": {
+      "thx": 1.0418441709193555,
+      "omega_b": 0.022287300812308862,
+      "omega_cdm": 0.11814118631831953,
+      "logA": 3.0387088720150937,
+      "n_s": 0.9667747589291018,
+      "tau_reio": 0.05450881245143826
+     },
+     "nuis": {
+      "A_planck": 1.0008416368338657,
+      "calTE": 0.9969714511550779,
+      "calEE": 0.9976718318395027,
+      "amp_143": 17.57543032089677,
+      "amp_217": 11.36363776136714,
+      "amp_143x217": 8.29257594240217,
+      "n_143": 1.0610287395325764,
+      "n_217": 1.5717386637952668,
+      "n_143x217": 1.7727294372237776
+     },
+     "chi2": {
+      "planck_2018_lowl.TT": 22.957987224818737,
+      "planck_2018_lowl.EE": 396.0396036647555,
+      "planck_NPIPE_highl_CamSpec.TTTEEE": 10544.301394382683,
+      "planck_2018_lensing.native": 9.088073772105062,
+      "bao.desi_dr2.desi_bao_all": 11.160967224458906,
+      "prior": 0.25926116051544923
+     }
+    }
+   },
+   "main_pr4": {
+    "B": {
+     "smooth": 10981.889546043132,
+     "stock": 10981.86020598835,
+     "params": {
+      "thx": 1.0421940531848901,
+      "omega_b": 0.022274733778028077,
+      "omega_cdm": 0.11795058656855177,
+      "logA": 3.0159096026511776,
+      "n_s": 0.9647187404494976,
+      "tau_reio": 0.04418590223641584
+     },
+     "nuis": {
+      "A_planck": 0.9994362464236208,
+      "calTE": 0.9960469492887617,
+      "calEE": 0.9979137745696564,
+      "amp_143": 17.88489363904451,
+      "amp_217": 11.677777120648361,
+      "amp_143x217": 8.6195078921482,
+      "n_143": 1.055703023128546,
+      "n_217": 1.5063020220318633,
+      "n_143x217": 1.6892726216298926
+     },
+     "chi2": {
+      "planck_2018_lowl.TT": 22.885679389336588,
+      "planck_2018_lowl.EE": 396.29310580936215,
+      "planck_NPIPE_highl_CamSpec.TTTEEE": 10541.721808829614,
+      "planckpr4lensing.PlanckPR4Lensing": 9.959780624506951,
+      "bao.desi_dr2.desi_bao_all": 10.89110218997715,
+      "prior": 0.25064035989919015
+     }
+    },
+    "c2": {
+     "smooth": 10979.066818911146,
+     "stock": 10979.070267305131,
+     "params": {
+      "thx": 1.0423389275022357,
+      "omega_b": 0.022220886649868495,
+      "omega_cdm": 0.1177404370045725,
+      "logA": 3.0278764386976142,
+      "n_s": 0.9662243614111716,
+      "tau_reio": 0.04999422049500227,
+      "ae_c2": 0.0027377869066786964
+     },
+     "nuis": {
+      "A_planck": 1.000210799465125,
+      "calTE": 0.9966967664756351,
+      "calEE": 0.9982318397984651,
+      "amp_143": 17.655345857355876,
+      "amp_217": 11.460276455254702,
+      "amp_143x217": 8.38864005927657,
+      "n_143": 1.0687323077813806,
+      "n_217": 1.554689264391674,
+      "n_143x217": 1.7566453494730652
+     },
+     "chi2": {
+      "planck_2018_lowl.TT": 22.928476001005947,
+      "planck_2018_lowl.EE": 395.67321030027585,
+      "planck_NPIPE_highl_CamSpec.TTTEEE": 10541.642526052694,
+      "planckpr4lensing.PlanckPR4Lensing": 8.486787493980328,
+      "bao.desi_dr2.desi_bao_all": 10.287655961893845,
+      "prior": 0.14748724846732172
+     }
+    },
+    "massless": {
+     "smooth": 10983.24916469436,
+     "stock": 10983.23233329437,
+     "params": {
+      "thx": 1.041847602721012,
+      "omega_b": 0.022282757522007313,
+      "omega_cdm": 0.11813632965005431,
+      "logA": 3.0389928623310345,
+      "n_s": 0.9670266761026184,
+      "tau_reio": 0.05487863908176517
+     },
+     "nuis": {
+      "A_planck": 1.00057734540457,
+      "calTE": 0.9970579617203279,
+      "calEE": 0.9978008795599795,
+      "amp_143": 17.322989190525306,
+      "amp_217": 11.13533016585531,
+      "amp_143x217": 8.056722795890588,
+      "n_143": 1.081062621676769,
+      "n_217": 1.61571848283444,
+      "n_143x217": 1.8456879854731014
+     },
+     "chi2": {
+      "planck_2018_lowl.TT": 22.922637927327116,
+      "planck_2018_lowl.EE": 396.082389473598,
+      "planck_NPIPE_highl_CamSpec.TTTEEE": 10544.429567647714,
+      "planckpr4lensing.PlanckPR4Lensing": 8.549697778624148,
+      "bao.desi_dr2.desi_bao_all": 11.14817968258784,
+      "prior": 0.1882496340762328
+     }
+    }
+   },
+   "main_sr_pr4": {
+    "B": {
+     "smooth": 10978.134205509017,
+     "stock": 10978.110874949209,
+     "params": {
+      "thx": 1.0422180494101088,
+      "omega_b": 0.02228844458959109,
+      "omega_cdm": 0.11780170306168332,
+      "logA": 3.029562539407474,
+      "n_s": 0.9657564568741591,
+      "tau_reio": 0.05173306495867018
+     },
+     "nuis": {
+      "A_planck": 0.9990240933182636,
+      "calTE": 0.9955873155495949,
+      "calEE": 0.9975535720233772,
+      "amp_143": 17.66299876382192,
+      "amp_217": 11.472341312624705,
+      "amp_143x217": 8.412841640090344,
+      "n_143": 1.0539556021015064,
+      "n_217": 1.5253739549230718,
+      "n_143x217": 1.7140297865679195
+     },
+     "chi2": {
+      "planck_2018_lowl.TT": 22.915537266566446,
+      "planck_2018_lowl.EE_sroll2": 390.5497064736166,
+      "planck_NPIPE_highl_CamSpec.TTTEEE": 10541.671351398818,
+      "planckpr4lensing.PlanckPR4Lensing": 11.401629401720072,
+      "bao.desi_dr2.desi_bao_all": 11.282077514182621,
+      "prior": 0.40695095526974007
+     }
+    },
+    "c2": {
+     "smooth": 10973.623084011671,
+     "stock": 10973.600808385647,
+     "params": {
+      "thx": 1.0422530739196545,
+      "omega_b": 0.0222590185548924,
+      "omega_cdm": 0.11765949569213334,
+      "logA": 3.036283224278015,
+      "n_s": 0.9667113378599296,
+      "tau_reio": 0.05496589450055693,
+      "ae_c2": 0.0023163992594304244
+     },
+     "nuis": {
+      "A_planck": 0.9995961698035706,
+      "calTE": 0.9964322460588774,
+      "calEE": 0.9977997433634362,
+      "amp_143": 17.597971387996356,
+      "amp_217": 11.412285538568124,
+      "amp_143x217": 8.344652580057579,
+      "n_143": 1.063102548384953,
+      "n_217": 1.5460411851393803,
+      "n_143x217": 1.743271060945375
+     },
+     "chi2": {
+      "planck_2018_lowl.TT": 22.997205380279865,
+      "planck_2018_lowl.EE_sroll2": 389.99816382499137,
+      "planck_NPIPE_highl_CamSpec.TTTEEE": 10541.679016600128,
+      "planckpr4lensing.PlanckPR4Lensing": 8.5152107367585,
+      "bao.desi_dr2.desi_bao_all": 10.294340893309245,
+      "prior": 0.2017925869191054
+     }
+    },
+    "m06": {
+     "smooth": 10981.46530251794,
+     "stock": 10981.432176676908,
+     "params": {
+      "thx": 1.0418824112833467,
+      "omega_b": 0.022327519254322897,
+      "omega_cdm": 0.11759665907625533,
+      "logA": 3.051818468885688,
+      "n_s": 0.9682022525748928,
+      "tau_reio": 0.06153126583554787
+     },
+     "nuis": {
+      "A_planck": 1.0008960914274938,
+      "calTE": 0.9970863858033863,
+      "calEE": 0.9978985278888637,
+      "amp_143": 17.16593361982876,
+      "amp_217": 10.98049706689717,
+      "amp_143x217": 7.8963328449121875,
+      "n_143": 1.083311909305644,
+      "n_217": 1.6346026029926775,
+      "n_143x217": 1.8762130191537154
+     },
+     "chi2": {
+      "planck_2018_lowl.TT": 22.81546777482862,
+      "planck_2018_lowl.EE_sroll2": 390.8205857965054,
+      "planck_NPIPE_highl_CamSpec.TTTEEE": 10546.185859667328,
+      "planckpr4lensing.PlanckPR4Lensing": 8.883038470206968,
+      "bao.desi_dr2.desi_bao_all": 12.549485749372126,
+      "prior": 0.2575301026343901
+     }
+    },
+    "massless": {
+     "smooth": 10976.808547723756,
+     "stock": 10976.83406306313,
+     "params": {
+      "thx": 1.041812881418019,
+      "omega_b": 0.02228743873244198,
+      "omega_cdm": 0.11801061548069945,
+      "logA": 3.045193627223378,
+      "n_s": 0.9669807759378702,
+      "tau_reio": 0.05830282018588434
+     },
+     "nuis": {
+      "A_planck": 1.000451466332524,
+      "calTE": 0.9968773927097403,
+      "calEE": 0.9977913112571486,
+      "amp_143": 17.43150837380949,
+      "amp_217": 11.243477285914816,
+      "amp_143x217": 8.164764081127426,
+      "n_143": 1.0771813422739318,
+      "n_217": 1.5886831476337906,
+      "n_143x217": 1.8077243788361053
+     },
+     "chi2": {
+      "planck_2018_lowl.TT": 23.043084140588178,
+      "planck_2018_lowl.EE_sroll2": 390.2147878214998,
+      "planck_NPIPE_highl_CamSpec.TTTEEE": 10544.156916577895,
+      "planckpr4lensing.PlanckPR4Lensing": 8.394475140955638,
+      "bao.desi_dr2.desi_bao_all": 10.935513801525166,
+      "prior": 0.17890131842422996
+     }
+    }
+   },
+   "pact": {
+    "B": {
+     "smooth": 823.2819348628024,
+     "stock": 823.2456320390364,
+     "params": {
+      "thx": 1.0420199006358783,
+      "omega_b": 0.02254054058706134,
+      "omega_cdm": 0.11782434876886544,
+      "logA": 3.032524172555986,
+      "n_s": 0.9715202732568099,
+      "tau_reio": 0.053875631236995986
+     },
+     "nuis": {
+      "A_act": 0.9969055856597175,
+      "P_act": 1.002188632965432
+     },
+     "chi2": {
+      "planck_2018_lowl.TT": 22.124431612267358,
+      "planck_2018_lowl.EE_sroll2": 390.2187514509598,
+      "act_dr6_cmbonly.PlanckActCut": 221.0444786095153,
+      "act_dr6_cmbonly.ACTDR6CMBonly": 156.62397733501749,
+      "act_dr6_lenslike.ACTDR6LensLike": 20.95589603733666,
+      "bao.desi_dr2.desi_bao_all": 11.214191517799673,
+      "prior": 1.0639333454828581
+     }
+    },
+    "c2": {
+     "smooth": 819.7343121379874,
+     "stock": 819.6825873662724,
+     "params": {
+      "thx": 1.0420505282820025,
+      "omega_b": 0.02251529328569776,
+      "omega_cdm": 0.11770386196335374,
+      "logA": 3.04609325928967,
+      "n_s": 0.9729785555790921,
+      "tau_reio": 0.058604342179926154,
+      "ae_c2": 0.0021752565750027537
+     },
+     "nuis": {
+      "A_act": 0.9994453309219422,
+      "P_act": 1.0022178805935993
+     },
+     "chi2": {
+      "planck_2018_lowl.TT": 22.140753848611553,
+      "planck_2018_lowl.EE_sroll2": 390.1065880478294,
+      "act_dr6_cmbonly.PlanckActCut": 220.54762476037777,
+      "act_dr6_cmbonly.ACTDR6CMBonly": 156.66236019324595,
+      "act_dr6_lenslike.ACTDR6LensLike": 19.856819256528393,
+      "bao.desi_dr2.desi_bao_all": 10.334280118244854,
+      "prior": 0.03418419846149765
+     }
+    },
+    "massless": {
+     "smooth": 822.1328899339591,
+     "stock": 822.1022414447723,
+     "params": {
+      "thx": 1.0417301279378441,
+      "omega_b": 0.022546152616692128,
+      "omega_cdm": 0.11797460711308906,
+      "logA": 3.0534240068673455,
+      "n_s": 0.9735743486897404,
+      "tau_reio": 0.06046631853755354
+     },
+     "nuis": {
+      "A_act": 1.0010902403325301,
+      "P_act": 1.0022976818897027
+     },
+     "chi2": {
+      "planck_2018_lowl.TT": 22.08719562024811,
+      "planck_2018_lowl.EE_sroll2": 390.47879368678883,
+      "act_dr6_cmbonly.PlanckActCut": 220.7526036263644,
+      "act_dr6_cmbonly.ACTDR6CMBonly": 158.15922857632026,
+      "act_dr6_lenslike.ACTDR6LensLike": 19.701971316341982,
+      "bao.desi_dr2.desi_bao_all": 10.790407109962313,
+      "prior": 0.13206933140837984
+     }
+    }
+   },
+   "plik_pr3": {
+    "B": {
+     "smooth": 1019.9595178866198,
+     "stock": 1019.9335736276117,
+     "params": {
+      "thx": 1.0422967099611564,
+      "omega_b": 0.022473670703050192,
+      "omega_cdm": 0.11821647730204873,
+      "logA": 3.026034730102004,
+      "n_s": 0.9666950591014534,
+      "tau_reio": 0.047540704623662625
+     },
+     "nuis": {
+      "A_planck": 0.999739732390211
+     },
+     "chi2": {
+      "planck_2018_lowl.TT": 22.812029561746385,
+      "planck_2018_lowl.EE": 395.79038320317596,
+      "planck_2018_highl_plik.TTTEEE_lite_native": 579.5505474595494,
+      "planck_2018_lensing.native": 11.006938262371396,
+      "bao.desi_dr2.desi_bao_all": 10.762844989974282,
+      "prior": 0.01083827659284744
+     }
+    },
+    "c2": {
+     "smooth": 1018.942620472647,
+     "stock": 1018.9094545397347,
+     "params": {
+      "thx": 1.0425235054385922,
+      "omega_b": 0.022439240651033594,
+      "omega_cdm": 0.11791700182898059,
+      "logA": 3.0338753755203336,
+      "n_s": 0.9682780197002187,
+      "tau_reio": 0.05177408255160059,
+      "ae_c2": 0.0031643065811661052
+     },
+     "nuis": {
+      "A_planck": 1.00007658087951
+     },
+     "chi2": {
+      "planck_2018_lowl.TT": 22.800307543425333,
+      "planck_2018_lowl.EE": 395.6537070993753,
+      "planck_2018_highl_plik.TTTEEE_lite_native": 580.8200395515189,
+      "planck_2018_lensing.native": 9.32690249453414,
+      "bao.desi_dr2.desi_bao_all": 10.307567343966065,
+      "prior": 0.0009383409770443439
+     }
+    },
+    "massless": {
+     "smooth": 1023.4044573780492,
+     "stock": 1023.3987221636332,
+     "params": {
+      "thx": 1.0419769138455384,
+      "omega_b": 0.02248828050715183,
+      "omega_cdm": 0.11821729232873496,
+      "logA": 3.0444428157681394,
+      "n_s": 0.9690989471554975,
+      "tau_reio": 0.05628059173726998
+     },
+     "nuis": {
+      "A_planck": 1.0007708538297828
+     },
+     "chi2": {
+      "planck_2018_lowl.TT": 22.763403604672362,
+      "planck_2018_lowl.EE": 396.29381348101623,
+      "planck_2018_highl_plik.TTTEEE_lite_native": 584.5526562488157,
+      "planck_2018_lensing.native": 8.800150469827221,
+      "bao.desi_dr2.desi_bao_all": 10.893631587429374,
+      "prior": 0.095074500302533
+     }
+    }
+   },
+   "plik_pr4": {
+    "B": {
+     "smooth": 1020.9636304557326,
+     "stock": 1020.9316479246729,
+     "params": {
+      "thx": 1.0423203236708938,
+      "omega_b": 0.02247405104773991,
+      "omega_cdm": 0.11817847355653252,
+      "logA": 3.0213584617467797,
+      "n_s": 0.9671511025961042,
+      "tau_reio": 0.0455604525975897
+     },
+     "nuis": {
+      "A_planck": 0.9995425925101201
+     },
+     "chi2": {
+      "planck_2018_lowl.TT": 22.640423064497554,
+      "planck_2018_lowl.EE": 396.0668956752336,
+      "planck_2018_highl_plik.TTTEEE_lite_native": 580.0440866650432,
+      "planckpr4lensing.PlanckPR4Lensing": 11.284656330165687,
+      "bao.desi_dr2.desi_bao_all": 10.862119374292377,
+      "prior": 0.03347545788771396
+     }
+    },
+    "c2": {
+     "smooth": 1019.0113552753535,
+     "stock": 1018.9848858625681,
+     "params": {
+      "thx": 1.0424882536897082,
+      "omega_b": 0.022440248706963428,
+      "omega_cdm": 0.1178686596833175,
+      "logA": 3.0311506280316434,
+      "n_s": 0.9683243714182044,
+      "tau_reio": 0.05073826046994144,
+      "ae_c2": 0.002950228101109515
+     },
+     "nuis": {
+      "A_planck": 0.9998936545841401
+     },
+     "chi2": {
+      "planck_2018_lowl.TT": 22.742622608109286,
+      "planck_2018_lowl.EE": 395.63141299086567,
+      "planck_2018_highl_plik.TTTEEE_lite_native": 581.3224635679901,
+      "planckpr4lensing.PlanckPR4Lensing": 8.970824435343395,
+      "bao.desi_dr2.desi_bao_all": 10.315761074639594,
+      "prior": 0.001809495595904854
+     }
+    },
+    "massless": {
+     "smooth": 1022.9771413888055,
+     "stock": 1022.9501029713766,
+     "params": {
+      "thx": 1.0419610798020151,
+      "omega_b": 0.02247981892086936,
+      "omega_cdm": 0.11820481801768032,
+      "logA": 3.044359001805237,
+      "n_s": 0.9696384413878928,
+      "tau_reio": 0.05635766070566415
+     },
+     "nuis": {
+      "A_planck": 1.0007713285526372
+     },
+     "chi2": {
+      "planck_2018_lowl.TT": 22.64132918173516,
+      "planck_2018_lowl.EE": 396.281342021235,
+      "planck_2018_highl_plik.TTTEEE_lite_native": 584.6692392354566,
+      "planckpr4lensing.PlanckPR4Lensing": 8.360626202912133,
+      "bao.desi_dr2.desi_bao_all": 10.902377071194415,
+      "prior": 0.09519163777813719
+     }
+    }
+   },
+   "plik_sr_pr4": {
+    "B": {
+     "smooth": 1016.7973817135278,
+     "stock": 1016.7745480595956,
+     "params": {
+      "thx": 1.0423055671713555,
+      "omega_b": 0.022483564714655277,
+      "omega_cdm": 0.11800005141178523,
+      "logA": 3.0338601913019168,
+      "n_s": 0.9675884942836572,
+      "tau_reio": 0.052523305194926796
+     },
+     "nuis": {
+      "A_planck": 0.9991345401157661
+     },
+     "chi2": {
+      "planck_2018_lowl.TT": 22.775116085286527,
+      "planck_2018_lowl.EE_sroll2": 390.3935269329823,
+      "planck_2018_highl_plik.TTTEEE_lite_native": 579.3281810729279,
+      "planckpr4lensing.PlanckPR4Lensing": 12.925101488539202,
+      "bao.desi_dr2.desi_bao_all": 11.23278721511686,
+      "prior": 0.11984332979491076
+     }
+    },
+    "c2": {
+     "smooth": 1013.3145279308003,
+     "stock": 1013.2789470134505,
+     "params": {
+      "thx": 1.042401452280649,
+      "omega_b": 0.022454244572801912,
+      "omega_cdm": 0.11784044142258286,
+      "logA": 3.042147238725347,
+      "n_s": 0.9688586558777927,
+      "tau_reio": 0.05623420314244992,
+      "ae_c2": 0.0024479931684549677
+     },
+     "nuis": {
+      "A_planck": 1.0000149097986901
+     },
+     "chi2": {
+      "planck_2018_lowl.TT": 22.811588046911936,
+      "planck_2018_lowl.EE_sroll2": 389.94680349378143,
+      "planck_2018_highl_plik.TTTEEE_lite_native": 580.9651722331307,
+      "planckpr4lensing.PlanckPR4Lensing": 9.24273290097468,
+      "bao.desi_dr2.desi_bao_all": 10.312622987186584,
+      "prior": 3.5568335516791497e-05
+     }
+    },
+    "massless": {
+     "smooth": 1016.3866932142304,
+     "stock": 1016.3458024120579,
+     "params": {
+      "thx": 1.0419624934909029,
+      "omega_b": 0.02248970806336816,
+      "omega_cdm": 0.11812953680925688,
+      "logA": 3.0510394303756,
+      "n_s": 0.9696230574049632,
+      "tau_reio": 0.0598474084329346
+     },
+     "nuis": {
+      "A_planck": 1.0007032723590168
+     },
+     "chi2": {
+      "planck_2018_lowl.TT": 22.76413169006304,
+      "planck_2018_lowl.EE_sroll2": 390.3541839218564,
+      "planck_2018_highl_plik.TTTEEE_lite_native": 584.0353365382099,
+      "planckpr4lensing.PlanckPR4Lensing": 8.353609100464894,
+      "bao.desi_dr2.desi_bao_all": 10.759414054807701,
+      "prior": 0.07913472175312726
+     }
+    }
+   }
+  }
+ },
+ "verdict": [
+  "B: B is not preferred, and it is not excluded by CMB+DESI. If u is a khronon (or c1 >~ 3.5e-4), it fits baseline CMB+DESI 9.4 better in chi2 than LCDM with .06 eV, but 5.6 of that is plain masslessness, and the same gravity with ordinary neutrinos does better: by 1.4 (massless) and .9 (.06 eV). It lies 1.6 above its own family's minimum in CMB+DESI, 3.6 in P-ACT-L+DESI and 4.5 with SRoll2 EE + PR4 lensing; the last two are beyond the one-sided 95% level.",
+  "B: Its Delta chi2 against massless GR has no robust sign: -6.8 to +1.3 over 16 CMB+DESI likelihood choices, -2.9 to +4.0 over 6 P-ACT choices. B beats massless + free c2 only with Plik-lite PR3 and no lensing likelihood (by 1.1-1.2), where an unphysical A_L gains more than B. Within CMB+DESI, weak lensing adds a penalty.",
+  "B: If u is a general aether vector with small c1, c2 must exceed 3.49e-3 and B is outside the 95% range in CMB+DESI (+3.3) and P-ACT-L+DESI (+6.5).",
+  "A: A cannot be told apart from massless neutrinos + c2: with c2 free the two agree within .1 in chi2 in every data set fitted. At its own stability bound (2.8e-4) it is .7 to 1.5 better than massless GR. A is allowed, and the data say nothing specific in its favour.",
+  "c2: A mild preference, not a detection: one-sided 1.8-2.4 sigma (massless, CMB+DESI), 1.3-1.8 sigma (P-ACT+DESI), 1.5 sigma for CMB alone, 1.1 sigma for P-ACT-L without DESI. Bayes factors against massless GR go from +2.1 to -.7 (CMB+DESI) and from +.7 to -2.1 (P-ACT-L+DESI) with the prior. c2 absorbs the known lensing excess, low tau and CMB-DESI mismatch, much as A_L does.",
+  "Neutrino mass: with c2 free the data do not prefer massless neutrinos over .06 eV: the difference is -.1 to +.8 in CMB+DESI and .4 to 1.0 in P-ACT+DESI."
+ ]
+}

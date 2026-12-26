@@ -1,0 +1,9 @@
+1 Hamiltonian constraint - 00 : 0
+2 momentum constraint - 0i    : 0
+3 trace equation              : 0
+4 d(00)/dtau + khronon        : 0
+5a d eps/dlna = eps - q v     : 0
+5b (q^3 eps)'/q^2 = 3 eps+q v  (gives -(rho+P)h'/2): 0
+5c code form of w             : 0
+6a E1 = w p mu, w=1-vE/p      : 0
+6b W0 + <d2E/dV2>             : 0

@@ -1,0 +1,2 @@
+3 channels, ln=40, lg=30 max |dC/C|: tt: l<30 5e-06, l>=30 4e-05; ee: l<30 1e-04, l>=30 1e-04; pp_limber: l<30 1e-06, l>=30 4e-04;
+c14=2e-7, mean mass max |dC/C|: tt: l<30 4e-07, l>=30 2e-06; ee: l<30 5e-07, l>=30 4e-06; pp_limber: l<30 2e-04, l>=30 2e-03;

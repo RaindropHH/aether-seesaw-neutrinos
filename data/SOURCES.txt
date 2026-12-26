@@ -1,0 +1,9 @@
+All files were downloaded on 2026-12-24 from the addresses below. None was edited.
+kamland/spectrum.dat, dchi2.dat : https://www.awa.tohoku.ac.jp/KamLAND/4th_result_data_release/4th_result_data_release.html (PRD 83, 052002, arXiv:1009.4771)
+dayabay/*                       : ancillary files of arXiv:2211.14988 (3158 days). Baselines and powers in the code: Table I of arXiv:1610.04802
+juno/                           : ancillary supplementary_material.tar.gz of arXiv:2609.37895v2 (207 days)
+deepcore/x                      : https://icecube.wisc.edu/science/data/highstats_nuosc_3y (DOI 10.21234/ac23-ra43, arXiv:1901.05366)
+deepcore/spl-ally-20-01-*.d.gz  : Honda flux, http://www-rccn.icrr.u-tokyo.ac.jp/mhonda/public/nflx2014/index.html
+solar/*                         : BS2005 (AGS,OP) solar model of Bahcall, Serenelli and Basu, via web.archive.org copy of www.sns.ias.edu/~jnb/SNdata
+nova/*, t2k/README              : ancillary files of arXiv:2108.08219 and arXiv:2303.03222 (not used in any fit: no unoscillated spectrum in tabular form)
+DESI DR2 BAO table and compressed CMB prior (typed into code/rev_cosmo.py): Table IV and Eqs. (A1)-(A2) of arXiv:2503.14738

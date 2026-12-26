@@ -1,0 +1,56 @@
+{
+ "data": "pact",
+ "model": "massless",
+ "seed": 1,
+ "chi2_stock": 822.1022692674343,
+ "chi2_smooth": 822.132917756621,
+ "phase1": 822.1383413602776,
+ "restart_gain": 0.03607209284336932,
+ "nuis_polish_gain": 2.7822661991194764e-05,
+ "ncls": 65,
+ "bad": 0,
+ "params": {
+  "thx": 1.0417301279378441,
+  "omega_b": 0.022546152616692128,
+  "omega_cdm": 0.11797460711308906,
+  "logA": 3.0534240068673455,
+  "n_s": 0.9735743486897404,
+  "tau_reio": 0.06046631853755354
+ },
+ "nuis": {
+  "A_act": 1.0010902403325301,
+  "P_act": 1.0022976818897027
+ },
+ "chi2": {
+  "planck_2018_lowl.TT": 22.08719562024811,
+  "planck_2018_lowl.EE_sroll2": 390.47879368678883,
+  "act_dr6_cmbonly.PlanckActCut": 220.7526036263644,
+  "act_dr6_cmbonly.ACTDR6CMBonly": 158.15922857632026,
+  "act_dr6_lenslike.ACTDR6LensLike": 19.701971316341982,
+  "bao.desi_dr2.desi_bao_all": 10.790407109962313,
+  "prior": 0.13206933140837984
+ },
+ "derived": {
+  "H0": 68.70071238900569,
+  "sigma8": 0.8229228529319847,
+  "Omega_m": 0.2977268538765379,
+  "z_reio": 8.211227416992188,
+  "A_planck": 1.0010902403325301,
+  "chi2__BAO": 10.790407109962313,
+  "chi2__CMB": 633.3185929334013
+ },
+ "start": {
+  "thx": 1.0419415137087455,
+  "omega_b": 0.022408281748081463,
+  "omega_cdm": 0.11816887157435617,
+  "logA": 3.0221214858214305,
+  "n_s": 0.9699585876771066,
+  "tau_reio": 0.0480479326901769
+ },
+ "msg": [
+  "Success: rho has reached rhoend",
+  "Success: rho has reached rhoend"
+ ],
+ "seconds": 764.2717339992523,
+ "class_file": "class_aether/build/lib.linux-x86_64-cpython-311/classy/__init__.py"
+}

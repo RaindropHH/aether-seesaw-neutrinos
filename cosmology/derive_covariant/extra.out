@@ -1,0 +1,15 @@
+(c) k->0, Psi=0: khronon eq/a^2 - paper eq = 0
+k=1e-06 c2=3.0000e-03 model=full                     : R(z=1e3,100,10,0)-1 = +1.78e-04 +1.34e-06 +3.05e-08 +1.51e-05
+k=1e-06 c2=2.4403e-03 model=full                     : R(z=1e3,100,10,0)-1 = +1.80e-04 +1.37e-06 +3.07e-08 +1.50e-05
+k=1e-06 c2=3.0000e-03 model=aether not sourced       : R(z=1e3,100,10,0)-1 = +1.78e-04 +1.31e-06 +4.17e-08 +1.66e-05
+k=1e-06 c2=3.0000e-03 model=naive ncdm (no u force)  : R(z=1e3,100,10,0)-1 = +1.78e-04 +1.34e-06 +3.51e-08 +1.51e-05
+k=1e-05 c2=3.0000e-03 model=full                     : R(z=1e3,100,10,0)-1 = -4.46e-06 -1.50e-06 -2.20e-06 +1.75e-05
+k=1e-05 c2=2.4403e-03 model=full                     : R(z=1e3,100,10,0)-1 = -4.23e-06 -1.48e-06 -2.30e-06 +1.65e-05
+k=1e-05 c2=3.0000e-03 model=aether not sourced       : R(z=1e3,100,10,0)-1 = -4.90e-06 -1.42e-06 -1.02e-06 +1.75e-04
+k=1e-05 c2=3.0000e-03 model=naive ncdm (no u force)  : R(z=1e3,100,10,0)-1 = -4.46e-06 -1.46e-06 -1.74e-06 +2.44e-05
+k=1e-03: 3 channels vs mean, max|d(phi+psi)| 4.8e-06, max d theta_u rel 1.6e-05
+k=1e-02: 3 channels vs mean, max|d(phi+psi)| 6.8e-06, max d theta_u rel 4.8e-08
+k=5e-02: 3 channels vs mean, max|d(phi+psi)| 1.3e-06, max d theta_u rel 1.2e-07
+k=1e-03: k S1 - W theta_u, gauge S vs N: max rel diff 1.4e-02; theta_u^N mapped vs evolved 1.8e-04
+k=3e-03: k S1 - W theta_u, gauge S vs N: max rel diff 1.9e-03; theta_u^N mapped vs evolved 7.7e-05
+k=1e-02: k S1 - W theta_u, gauge S vs N: max rel diff 1.9e-04; theta_u^N mapped vs evolved 1.9e-05

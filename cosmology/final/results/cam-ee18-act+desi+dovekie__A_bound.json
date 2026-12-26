@@ -1,0 +1,84 @@
+{
+ "params": {
+  "100*theta_s": 1.0418743589411028,
+  "omega_b": 0.02225416399426682,
+  "omega_cdm": 0.11852255186963881,
+  "ln10^{10}A_s": 3.0396084510423886,
+  "n_s": 0.9657172929707758,
+  "tau_reio": 0.054044991775454035
+ },
+ "nuis": {
+  "A_planck": 1.00133852109475,
+  "calTE": 0.9965876872154109,
+  "calEE": 0.9974523855420158,
+  "amp_143": 17.78812395282392,
+  "amp_217": 11.636087688168155,
+  "amp_143x217": 8.546609999806432,
+  "n_143": 1.024653904245579,
+  "n_217": 1.5019649553107821,
+  "n_143x217": 1.6638362211485993
+ },
+ "chi2": {
+  "lowTT": 23.13918207446841,
+  "lowEE": 396.01820172980433,
+  "camspec": 10542.694669625764,
+  "actlens": 20.126617513516617,
+  "desi": 11.841032488659406,
+  "desdovekie": 1635.1813347884026
+ },
+ "chi2_like_total": 12629.001038220616,
+ "chi2_prior": 0.4680043750385562,
+ "chi2_total": 12629.469042595654,
+ "chi2_total_smooth_lowE": 12629.441926135132,
+ "derived": {
+  "H0": 68.33025616434456,
+  "Omega_m": 0.30122392281815313,
+  "rdrag": 147.67395763428786,
+  "sigma8": 0.8213731186262463,
+  "100theta_s": 1.0418739218831792,
+  "zreio": 7.6454925537109375,
+  "YHe": 0.24519035608848397
+ },
+ "history": [
+  [
+   12640.401809358622,
+   12629.445925195008
+  ],
+  [
+   12629.61384722445,
+   12629.442377164623
+  ]
+ ],
+ "fixed": {
+  "output": "tCl,pCl,lCl,mPk",
+  "lensing": "yes",
+  "non_linear": "hmcode",
+  "hmcode_version": "2015",
+  "P_k_max_1/Mpc": 1.0,
+  "l_max_scalars": 4000,
+  "l_logstep": 1.025,
+  "l_linstep": 20,
+  "l_max_g": 40,
+  "l_max_ur": 35,
+  "l_max_pol_g": 60,
+  "ur_fluid_approximation": 2,
+  "ur_fluid_trigger_tau_over_tau_k": 130.0,
+  "radiation_streaming_approximation": 2,
+  "radiation_streaming_trigger_tau_over_tau_k": 240.0,
+  "ae_mu0sq": 0.0,
+  "N_ncdm": 3,
+  "ae_x": 0.0001
+ },
+ "class_dir": "class_aether",
+ "seconds": 101.221914768219,
+ "name": "cam-ee18-act+desi+dovekie|A bound",
+ "c2": 0.00027955529874136185,
+ "keys": [
+  "lowTT",
+  "lowEE",
+  "camspec",
+  "actlens",
+  "desi",
+  "desdovekie"
+ ]
+}

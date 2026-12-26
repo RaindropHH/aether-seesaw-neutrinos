@@ -1,0 +1,84 @@
+{
+ "params": {
+  "100*theta_s": 1.042341018195885,
+  "omega_b": 0.022205493447066217,
+  "omega_cdm": 0.11813779200449724,
+  "ln10^{10}A_s": 3.027325261382357,
+  "n_s": 0.9650079488974694,
+  "tau_reio": 0.049327956736752984,
+  "ae_x": 9.120067840479747
+ },
+ "nuis": {
+  "A_planck": 1.0001405834106505,
+  "calTE": 0.9963233492747866,
+  "calEE": 0.99790242659319,
+  "amp_143": 18.014631563870324,
+  "amp_217": 11.862912197030278,
+  "amp_143x217": 8.78423454225247,
+  "n_143": 1.015080767197496,
+  "n_217": 1.4610098600052994,
+  "n_143x217": 1.607262492917164
+ },
+ "chi2": {
+  "lowTT": 23.153123304323344,
+  "lowEE": 395.70948344603613,
+  "camspec": 10541.129779889701,
+  "actlens": 19.84280933221008,
+  "desi": 10.410657623772204,
+  "pantheonplus": 1406.4164331675454
+ },
+ "chi2_like_total": 12396.662286763589,
+ "chi2_prior": 0.18233793877770854,
+ "chi2_total": 12396.844624702366,
+ "chi2_total_smooth_lowE": 12396.811937002838,
+ "derived": {
+  "H0": 68.43933258640456,
+  "Omega_m": 0.29819593339186473,
+  "rdrag": 148.11966459657162,
+  "sigma8": 0.8308701140461159,
+  "100theta_s": 1.0423405778740042,
+  "zreio": 7.1513519287109375,
+  "YHe": 0.2448577290859366
+ },
+ "history": [
+  [
+   12399.189720267854,
+   12396.795318182596
+  ],
+  [
+   12396.82004851437,
+   12396.811902736787
+  ]
+ ],
+ "fixed": {
+  "output": "tCl,pCl,lCl,mPk",
+  "lensing": "yes",
+  "non_linear": "hmcode",
+  "hmcode_version": "2015",
+  "P_k_max_1/Mpc": 1.0,
+  "l_max_scalars": 4000,
+  "l_logstep": 1.025,
+  "l_linstep": 20,
+  "l_max_g": 40,
+  "l_max_ur": 35,
+  "l_max_pol_g": 60,
+  "ur_fluid_approximation": 2,
+  "ur_fluid_trigger_tau_over_tau_k": 130.0,
+  "radiation_streaming_approximation": 2,
+  "radiation_streaming_trigger_tau_over_tau_k": 240.0,
+  "ae_mu0sq": 0.0,
+  "N_ncdm": 3
+ },
+ "class_dir": "class_aether",
+ "seconds": 149.60273671150208,
+ "name": "cam-ee18-act+desi+pantheon|A free",
+ "c2": 0.002837394747096094,
+ "keys": [
+  "lowTT",
+  "lowEE",
+  "camspec",
+  "actlens",
+  "desi",
+  "pantheonplus"
+ ]
+}

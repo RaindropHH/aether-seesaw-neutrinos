@@ -1,0 +1,7 @@
+P1 sqrt(ghat) R(ghat)/6 | q^2: 0
+P2t sqrt(ghat) R(ghat)/6 | q^2: -1/(6*s**3)
+P2z sqrt(ghat) R(ghat)/6 | q^2: -1/(6*s)
+P3 sqrt(ghat) R(ghat)/6 | q^2: 1/(2*s**3)
+P4 sqrt(ghat) R(ghat)/6 | q^2: 1/(6*s)
+P5a sqrt(ghat) R(ghat)/6 | q^2: -(s - 1)**2*(s + 1)**2/(24*s**3)
+c13,c2,c1 = (s - 1)*(s + 1)/s**2 -(s - 1)*(s + 1)/s**2 -(s - 1)**2*(s + 1)**2/(2*s**2) ; minus Foster(37): [0, 0, 0] ; P4-bR 0

@@ -1,0 +1,30 @@
+== khronon, and general vector with c1->oo: LL amplitude at cos=0, .3, .7
+  c2=2.803e-4 ['4.0', '3.999486', '3.997204'] ['4.0', '3.999486', '3.997204']
+  c2=2.47e-3 ['4.0', '3.999942', '3.999683'] ['4.0', '3.999942', '3.999683']
+== finite c1 (B, c1=3.5e-4): (amplitude-4)(c1/c2) sin^2 against -2(1+cos^2)
+  cos=0.0  -2.0003  -2.0000
+  cos=0.5  -2.5001  -2.5000
+  cos=0.9  -3.6196  -3.6200
+  cos=0.99  -3.9596  -3.9602
+  cos=0.999  -3.9954  -3.9960
+== wave number at |a0|=1/2 in units M c14^.75 c2^-.25, c14=2e-7
+A c1/c2=0.103 cut 10.0 deg: LL 0.840 TT even 1.462 odd 5.73 coupled 1.431 | smallest 0.840 = 1.47e+14 GeV
+A c1/c2=0.103 cut  6.0 deg: LL 0.744 TT even 1.437 odd 4.82 coupled 1.404 | smallest 0.744 = 1.31e+14 GeV
+A c1/c2=0.103 cut  3.0 deg: LL 0.654 TT even 1.409 odd 4.07 coupled 1.374 | smallest 0.654 = 1.15e+14 GeV
+A c1/c2=0.103 cut  1.0 deg: LL 0.561 TT even 1.371 odd 3.37 coupled 1.332 | smallest 0.561 = 9.84e+13 GeV
+A c1/c2=0.103 cut  0.1 deg: LL 0.450 TT even 1.302 odd 2.61 coupled 1.245 | smallest 0.450 = 7.89e+13 GeV
+A c1/c2=1 cut 10.0 deg: LL 3.622 TT even 3.230 odd 3.23 coupled 2.787 | smallest 2.787 = 4.89e+14 GeV
+A c1/c2=1 cut  6.0 deg: LL 2.939 TT even 2.716 odd 2.72 coupled 2.434 | smallest 2.434 = 4.27e+14 GeV
+A c1/c2=1 cut  3.0 deg: LL 2.422 TT even 2.292 odd 2.29 coupled 2.114 | smallest 2.114 = 3.71e+14 GeV
+A c1/c2=1 cut  1.0 deg: LL 1.970 TT even 1.898 odd 1.90 coupled 1.793 | smallest 1.793 = 3.15e+14 GeV
+A c1/c2=1 cut  0.1 deg: LL 1.507 TT even 1.474 odd 1.47 coupled 1.423 | smallest 1.423 = 2.50e+14 GeV
+B c1/c2=0.142 cut 10.0 deg: LL 0.993 TT even 1.594 odd 5.27 coupled 1.541 | smallest 0.993 = 1.01e+14 GeV
+B c1/c2=0.142 cut  6.0 deg: LL 0.878 TT even 1.558 odd 4.43 coupled 1.503 | smallest 0.878 = 8.94e+13 GeV
+B c1/c2=0.142 cut  3.0 deg: LL 0.770 TT even 1.518 odd 3.74 coupled 1.461 | smallest 0.770 = 7.84e+13 GeV
+B c1/c2=0.142 cut  1.0 deg: LL 0.659 TT even 1.463 odd 3.09 coupled 1.399 | smallest 0.659 = 6.71e+13 GeV
+B c1/c2=0.142 cut  0.1 deg: LL 0.527 TT even 1.366 odd 2.40 coupled 1.277 | smallest 0.527 = 5.37e+13 GeV
+B c1/c2=1 cut 10.0 deg: LL 3.620 TT even 3.229 odd 3.23 coupled 2.786 | smallest 2.786 = 2.84e+14 GeV
+B c1/c2=1 cut  6.0 deg: LL 2.937 TT even 2.715 odd 2.71 coupled 2.433 | smallest 2.433 = 2.48e+14 GeV
+B c1/c2=1 cut  3.0 deg: LL 2.421 TT even 2.291 odd 2.29 coupled 2.113 | smallest 2.113 = 2.15e+14 GeV
+B c1/c2=1 cut  1.0 deg: LL 1.969 TT even 1.897 odd 1.90 coupled 1.793 | smallest 1.793 = 1.83e+14 GeV
+B c1/c2=1 cut  0.1 deg: LL 1.506 TT even 1.473 odd 1.47 coupled 1.422 | smallest 1.422 = 1.45e+14 GeV

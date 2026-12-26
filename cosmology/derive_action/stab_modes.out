@@ -1,0 +1,57 @@
+(1) full-system eigenvalues, c14=2e-7, z=264, B: fast pair lambda^2 c14 vs -D_eff [Mpc^-2]
+   c2=0.001 k=0.0001: lambda=-3.880e-01+0.000e+00j  c14*lambda^2=+3.0110e-08  -D_eff=+2.9782e-08   |lambda|/calH=183
+   c2=0.001 k=0.001: lambda=-3.816e-01+0.000e+00j  c14*lambda^2=+2.9116e-08  -D_eff=+2.8794e-08   |lambda|/calH=180
+   c2=0.001 k=0.005: lambda=-1.576e-01+0.000e+00j  c14*lambda^2=+4.9681e-09  -D_eff=+4.8298e-09   |lambda|/calH=74
+   c2=0.0022 k=0.0001: lambda=-1.616e-01+0.000e+00j  c14*lambda^2=+5.2220e-09  -D_eff=+5.0857e-09   |lambda|/calH=76
+   c2=0.0022 k=0.001: lambda=-1.229e-01+0.000e+00j  c14*lambda^2=+3.0187e-09  -D_eff=+2.9149e-09   |lambda|/calH=58
+   c2=0.0022 k=0.005: lambda=-2.114e-03+4.986e-01j  c14*lambda^2=-4.9711e-08  -D_eff=-4.9711e-08   |lambda|/calH=236
+   c2=0.003 k=0.0001: lambda=-2.113e-03+2.380e-01j  c14*lambda^2=-1.1328e-08  -D_eff=-1.1330e-08   |lambda|/calH=113
+   c2=0.003 k=0.001: lambda=-2.113e-03+2.673e-01j  c14*lambda^2=-1.4285e-08  -D_eff=-1.4286e-08   |lambda|/calH=126
+   c2=0.003 k=0.005: lambda=-2.113e-03+6.556e-01j  c14*lambda^2=-8.5963e-08  -D_eff=-8.5964e-08   |lambda|/calH=310
+critical c2 (k=0, mean mass) = 0.002448850251406227
+(3) below critical: total WKB e-folds over 30<z<900 at c14=2e-7; numerical ln growth of theta_u in full system vs WKB (rate-friction) on a sub-interval
+  k=0.0002 c2/crit=0.5: total e-folds 376; numeric 9.06 vs WKB 9.05
+  k=0.0002 c2/crit=0.7: total e-folds 248; numeric 9.05 vs WKB 9.03
+  k=0.0002 c2/crit=0.9: total e-folds 83; numeric 8.92 vs WKB 8.88
+  k=0.0002 c2/crit=0.97: total e-folds 24; numeric 6.01 vs WKB 5.76
+  k=0.001 c2/crit=0.5: total e-folds 351; numeric 9.01 vs WKB 8.99
+  k=0.001 c2/crit=0.7: total e-folds 218; numeric 9.00 vs WKB 8.98
+  k=0.001 c2/crit=0.9: total e-folds 49; numeric 8.74 vs WKB 8.65
+  k=0.001 c2/crit=0.97: total e-folds 0
+  k=0.005 c2/crit=0.5: total e-folds 81; numeric 8.85 vs WKB 8.80
+  k=0.005 c2/crit=0.7: total e-folds 0
+  k=0.005 c2/crit=0.9: total e-folds 0
+  k=0.005 c2/crit=0.97: total e-folds 0
+(2) theta_u: peak of |theta_u/(h'/2)| for a in [1e-3,1e-1]; rel. change of psi+phi and delta_c vs the c2=4*crit run and vs GR massless
+  k=0.0002 c2/crit=1.0002  c14=0: theta_u/(h'/2): z=264 +0.457, max|.|=0.457;  Weyl/GR z=1100 1.0001 z=264 1.0000 z=30 1.0001 z=0 0.9992; delta_c/GR z=0 1.0034
+  k=0.0002 c2/crit=1.01    c14=0: theta_u/(h'/2): z=264 +0.081, max|.|=0.0842;  Weyl/GR z=1100 1.0001 z=264 1.0000 z=30 1.0001 z=0 0.9992; delta_c/GR z=0 1.0034
+  k=0.0002 c2/crit=1.05    c14=0: theta_u/(h'/2): z=264 +0.017, max|.|=0.0233;  Weyl/GR z=1100 1.0001 z=264 1.0001 z=30 1.0001 z=0 0.9992; delta_c/GR z=0 1.0034
+  k=0.0002 c2/crit=1.25    c14=0: theta_u/(h'/2): z=264 +0.002, max|.|=0.0117;  Weyl/GR z=1100 1.0001 z=264 1.0001 z=30 1.0001 z=0 0.9993; delta_c/GR z=0 1.0033
+  k=0.0002 c2/crit=2       c14=0: theta_u/(h'/2): z=264 -0.001, max|.|=0.00346;  Weyl/GR z=1100 1.0001 z=264 1.0001 z=30 1.0001 z=0 0.9996; delta_c/GR z=0 1.0029
+  k=0.0002 c2/crit=4       c14=0: theta_u/(h'/2): z=264 -0.002, max|.|=0.0107;  Weyl/GR z=1100 1.0000 z=264 1.0001 z=30 1.0002 z=0 1.0003; delta_c/GR z=0 1.0022
+  k=0.001  c2/crit=1.0002  c14=0: theta_u/(h'/2): z=264 +0.488, max|.|=0.524;  Weyl/GR z=1100 1.0001 z=264 1.0000 z=30 1.0011 z=0 1.0205; delta_c/GR z=0 1.0119
+  k=0.001  c2/crit=1.01    c14=0: theta_u/(h'/2): z=264 +0.394, max|.|=0.445;  Weyl/GR z=1100 1.0001 z=264 1.0000 z=30 1.0011 z=0 1.0206; delta_c/GR z=0 1.0120
+  k=0.001  c2/crit=1.05    c14=0: theta_u/(h'/2): z=264 +0.210, max|.|=0.298;  Weyl/GR z=1100 1.0001 z=264 1.0001 z=30 1.0012 z=0 1.0210; delta_c/GR z=0 1.0123
+  k=0.001  c2/crit=1.25    c14=0: theta_u/(h'/2): z=264 +0.037, max|.|=0.149;  Weyl/GR z=1100 1.0001 z=264 1.0001 z=30 1.0014 z=0 1.0230; delta_c/GR z=0 1.0137
+  k=0.001  c2/crit=2       c14=0: theta_u/(h'/2): z=264 -0.023, max|.|=0.167;  Weyl/GR z=1100 1.0001 z=264 1.0002 z=30 1.0021 z=0 1.0288; delta_c/GR z=0 1.0184
+  k=0.001  c2/crit=4       c14=0: theta_u/(h'/2): z=264 -0.039, max|.|=0.344;  Weyl/GR z=1100 1.0001 z=264 1.0004 z=30 1.0039 z=0 1.0407; delta_c/GR z=0 1.0296
+  k=0.002  c2/crit=1.0002  c14=0: theta_u/(h'/2): z=264 +0.410, max|.|=0.61;  Weyl/GR z=1100 1.0001 z=264 1.0003 z=30 1.0046 z=0 1.0236; delta_c/GR z=0 1.0204
+  k=0.002  c2/crit=1.01    c14=0: theta_u/(h'/2): z=264 +0.376, max|.|=0.614;  Weyl/GR z=1100 1.0001 z=264 1.0003 z=30 1.0047 z=0 1.0237; delta_c/GR z=0 1.0205
+  k=0.002  c2/crit=1.05    c14=0: theta_u/(h'/2): z=264 +0.273, max|.|=0.627;  Weyl/GR z=1100 1.0001 z=264 1.0003 z=30 1.0048 z=0 1.0240; delta_c/GR z=0 1.0208
+  k=0.002  c2/crit=1.25    c14=0: theta_u/(h'/2): z=264 +0.060, max|.|=0.676;  Weyl/GR z=1100 1.0001 z=264 1.0004 z=30 1.0052 z=0 1.0257; delta_c/GR z=0 1.0225
+  k=0.002  c2/crit=2       c14=0: theta_u/(h'/2): z=264 -0.084, max|.|=0.755;  Weyl/GR z=1100 1.0002 z=264 1.0007 z=30 1.0071 z=0 1.0319; delta_c/GR z=0 1.0287
+  k=0.002  c2/crit=4       c14=0: theta_u/(h'/2): z=264 -0.135, max|.|=0.807;  Weyl/GR z=1100 1.0003 z=264 1.0014 z=30 1.0119 z=0 1.0484; delta_c/GR z=0 1.0451
+  k=0.005  c2/crit=1.0002  c14=0: theta_u/(h'/2): z=264 -0.060, max|.|=0.966;  Weyl/GR z=1100 1.0003 z=264 1.0019 z=30 1.0113 z=0 1.0272; delta_c/GR z=0 1.0267
+  k=0.005  c2/crit=1.01    c14=0: theta_u/(h'/2): z=264 -0.069, max|.|=0.967;  Weyl/GR z=1100 1.0003 z=264 1.0019 z=30 1.0113 z=0 1.0273; delta_c/GR z=0 1.0268
+  k=0.005  c2/crit=1.05    c14=0: theta_u/(h'/2): z=264 -0.102, max|.|=0.967;  Weyl/GR z=1100 1.0003 z=264 1.0020 z=30 1.0115 z=0 1.0278; delta_c/GR z=0 1.0273
+  k=0.005  c2/crit=1.25    c14=0: theta_u/(h'/2): z=264 -0.218, max|.|=0.968;  Weyl/GR z=1100 1.0004 z=264 1.0022 z=30 1.0126 z=0 1.0302; delta_c/GR z=0 1.0296
+  k=0.005  c2/crit=2       c14=0: theta_u/(h'/2): z=264 -0.381, max|.|=0.969;  Weyl/GR z=1100 1.0006 z=264 1.0033 z=30 1.0167 z=0 1.0390; delta_c/GR z=0 1.0385
+  k=0.005  c2/crit=4       c14=0: theta_u/(h'/2): z=264 -0.479, max|.|=0.971;  Weyl/GR z=1100 1.0013 z=264 1.0063 z=30 1.0277 z=0 1.0631; delta_c/GR z=0 1.0625
+  k=0.02   c2/crit=1.0002  c14=0: theta_u/(h'/2): z=264 -0.950, max|.|=0.998;  Weyl/GR z=1100 1.0016 z=264 1.0081 z=30 1.0190 z=0 1.0342; delta_c/GR z=0 1.0342
+  k=0.02   c2/crit=1.01    c14=0: theta_u/(h'/2): z=264 -0.950, max|.|=0.998;  Weyl/GR z=1100 1.0016 z=264 1.0081 z=30 1.0191 z=0 1.0344; delta_c/GR z=0 1.0343
+  k=0.02   c2/crit=1.05    c14=0: theta_u/(h'/2): z=264 -0.950, max|.|=0.998;  Weyl/GR z=1100 1.0017 z=264 1.0083 z=30 1.0194 z=0 1.0350; delta_c/GR z=0 1.0350
+  k=0.02   c2/crit=1.25    c14=0: theta_u/(h'/2): z=264 -0.951, max|.|=0.998;  Weyl/GR z=1100 1.0020 z=264 1.0093 z=30 1.0214 z=0 1.0383; delta_c/GR z=0 1.0382
+  k=0.02   c2/crit=2       c14=0: theta_u/(h'/2): z=264 -0.951, max|.|=0.998;  Weyl/GR z=1100 1.0035 z=264 1.0131 z=30 1.0287 z=0 1.0506; delta_c/GR z=0 1.0506
+  k=0.02   c2/crit=4       c14=0: theta_u/(h'/2): z=264 -0.952, max|.|=0.998;  Weyl/GR z=1100 1.0073 z=264 1.0232 z=30 1.0485 z=0 1.0841; delta_c/GR z=0 1.0840
+  k=0.0002 c2/crit=1.01    c14=2e-07: theta_u/(h'/2): z=264 +0.085, max|.|=0.0894;  Weyl/GR z=1100 1.0001 z=264 1.0000 z=30 1.0001 z=0 0.9992; delta_c/GR z=0 1.0034
+  k=0.001  c2/crit=1.01    c14=2e-07: theta_u/(h'/2): z=264 +0.394, max|.|=0.445;  Weyl/GR z=1100 1.0001 z=264 1.0000 z=30 1.0011 z=0 1.0206; delta_c/GR z=0 1.0120

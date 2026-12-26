@@ -1,0 +1,17 @@
+u^2+1 = 0
+background
+  Friedmann: 3(1+3c2/2)H^2 = rho: residual = 0
+  Raychaudhuri: P=-(1+3c2/2)(2Hdot+3H^2): residual = 0
+synchronous
+  00: residual = 0
+  xx: residual = 0
+  yy: residual = 0
+  0x: residual = 0
+  khronon: residual = 0
+newtonian
+  00: residual = 0
+  xx: residual = 0
+  yy: residual = 0
+  0x: residual = 0
+  khronon: residual = 0
+ALL ZERO

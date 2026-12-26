@@ -1,0 +1,1405 @@
+diff --git a/external/HMcode/hmcode.c b/external/HMcode/hmcode.c
+index 7a7e93ec..befac365 100644
+--- a/external/HMcode/hmcode.c
++++ b/external/HMcode/hmcode.c
+@@ -243,6 +243,11 @@ int hmcode_compute(
+   if (index_pk==pfo->index_pk_cluster){
+     Omega0_m = Omega0_m - pba->Omega0_ncdm_tot;
+   }
++  /* aether relics do not cluster and are not matter: the clustering matter is cdm+baryons, for P_m (= P_cb) too */
++  if (pba->has_ae_relic == _TRUE_) {
++    Omega0_m = pba->Omega0_nfsm;
++    fnu = 0.;
++  }
+ 
+   anorm    = 1./(2*pow(_PI_,2));
+ 
+@@ -2232,7 +2237,7 @@ int hmcode_eisenstein_hu(
+   double ns,Om,OL,g,coeff,norm;
+ 
+   h = pba->h;
+-  wm = (1.-pba->Omega0_lambda-pba->Omega0_fld)*h*h;
++  wm = (pba->ae_g-pba->Omega0_lambda-pba->Omega0_fld)*h*h;
+   wb = pba->Omega0_b*h*h;
+   rb = wb/wm;
+ 
+@@ -2249,7 +2254,7 @@ int hmcode_eisenstein_hu(
+   // - factor g(Omega_M) defined and approximated like in Kofman et al. 1993 (valid in a flat Universe)
+   // - factor norm refering to eq. (6.34, first line) in Neutrino Cosmology book (CUP 2013)
+   //   (the original HMcode was using norm=1, which makes zero difference for the calculation of P_NL)
+-  Om = (1.-pba->Omega0_lambda-pba->Omega0_fld);
++  Om = (pba->ae_g-pba->Omega0_lambda-pba->Omega0_fld);
+   OL = pba->Omega0_lambda+pba->Omega0_fld;
+   g = pow(Om,0.2) / (1.+0.003*pow(OL/Om,4./3.));
+   coeff = g/Om/pba->H0/pba->H0;
+@@ -2357,9 +2362,10 @@ int hmcode_noradiation_growth_init(
+   phg->a_table[phg->a_size-1]=a_final;
+   phg->smallest_allowed_variation = ppr->smallest_allowed_variation;
+ 
+-  phg->Omega_cdm = pba->Omega0_m-pba->Omega0_b;//pba->Omega0_cdm;
+-  phg->Omega_b = pba->Omega0_b;
+-  phg->Omega_v = pba->Omega0_lambda;
++  /* fractions normalised to g H0^2 (g=1 in GR) */
++  phg->Omega_cdm = pba->Omega0_m-pba->Omega0_b/pba->ae_g;//pba->Omega0_cdm;
++  phg->Omega_b = pba->Omega0_b/pba->ae_g;
++  phg->Omega_v = pba->Omega0_lambda/pba->ae_g;
+   Omega_nu_rad = pba->Omega0_g*pba->Neff*7./8.*pow(4./11.,4./3.);
+ 
+   phg->Omega_nu = Omega_nu_rad;
+@@ -2368,13 +2374,14 @@ int hmcode_noradiation_growth_init(
+   //phg->a_nu = pba->T_cmb*pow(4./11.,1./3.) /(mnu/pba->Neff)*(1.38064852e-23/1.60218e-19);
+   //phg->Omega_nu = Omega_nu_rad*(pow(1.+pow(0.3173*1./phg->a_nu,1.83),1./1.83));
+ 
+-  phg->Omega_w = pba->Omega0_fld;
++  phg->Omega_w = pba->Omega0_fld/pba->ae_g;
+   phg->w0 = pba->w0_fld;
+   phg->wa = pba->wa_fld;
+   phg->Omega_m = 1.-phg->Omega_v-phg->Omega_w;
+   phg->Tcmb = pba->T_cmb;
+   phg->om_m = pba->Omega0_m*pba->h*pba->h;
+   phg->fnu = pba->Omega0_ncdm_tot/pba->Omega0_m;
++  if (pba->has_ae_relic == _TRUE_) phg->fnu = 0.;
+ 
+   class_call_except(hmcode_noradiation_growth_compute(pfo, phw),
+                     phw->phg->error_message,
+diff --git a/external/Halofit/halofit.c b/external/Halofit/halofit.c
+index 86f8eba9..a5ecb1d3 100644
+--- a/external/Halofit/halofit.c
++++ b/external/Halofit/halofit.c
+@@ -88,6 +88,7 @@ int halofit(
+ 
+   if ((pfo->has_pk_m == _TRUE_) && (index_pk == pfo->index_pk_m)) {
+     fnu = pba->Omega0_ncdm_tot/pba->Omega0_m;
++    if (pba->has_ae_relic == _TRUE_) fnu = 0.;
+   }
+   else if ((pfo->has_pk_cb == _TRUE_) && (index_pk == pfo->index_pk_cb)) {
+     fnu = 0.;
+diff --git a/include/background.h b/include/background.h
+index ab1b19cc..7da60c60 100644
+--- a/include/background.h
++++ b/include/background.h
+@@ -102,6 +102,17 @@ struct background
+   int * ncdm_input_q_size; /**< Vector of numbers of q bins */
+   double * ncdm_qmax;      /**< Vector of maximum value of q */
+ 
++  /* aether seesaw relics and khronometric gravity (see cosmology_fit/equations.md) */
++  double ae_c2;       /**< khronon coupling c2 = lambda-1 (c13=0, limit c14->0). 0 = GR */
++  double ae_g;        /**< 1+3 c2/2: 3 M^2 g H^2 = rho_tot, i.e. G_cosmo = G/g */
++  short has_ae_relic; /**< if true, all ncdm species have the aether-seesaw dispersion E=p+delta p/2-sqrt((delta p/2)^2+m'^2); M_ncdm then stores m'/T */
++  double ae_delta;    /**< fractional speed excess delta of the heavy-speed state */
++  double ae_mu0sq;    /**< optional input in eV^2: m'_i^2 = delta/2 (mu0^2 + dm31 - {0,dm21,dm31}) */
++  double * ae_mprime; /**< mixing masses m'_i in eV, one per ncdm species */
++  double ae_c2_crit;  /**< smallest stable c2 for these densities (0 without relics) */
++  double ae_z_crit;   /**< redshift where the bound is set */
++  short ae_check_stability; /**< if true (default), c2 <= ae_c2_crit is an error */
++
+   double Omega0_k;         /**< \f$ \Omega_{0_k} \f$: curvature contribution */
+ 
+   double Omega0_lambda;    /**< \f$ \Omega_{0_\Lambda} \f$: cosmological constant */
+@@ -190,6 +201,8 @@ struct background
+   int index_bg_p_ncdm1;       /**< pressure of first ncdm species (others contiguous) */
+   int index_bg_pseudo_p_ncdm1;/**< another statistical momentum useful in ncdma approximation */
+ 
++  int index_bg_ae_W;          /**< aether seesaw: relic 'mass' term W of the aether, in density units (sum over species) */
++
+   int index_bg_rho_tot;       /**< Total density */
+   int index_bg_p_tot;         /**< Total pressure */
+   int index_bg_p_tot_prime;   /**< Conf. time derivative of total pressure */
+@@ -502,6 +515,26 @@ extern "C" {
+                               double * pseudo_p
+                               );
+ 
++  int background_ncdm_dispersion(
++                                 struct background *pba,
++                                 int n_ncdm,
++                                 double q,
++                                 double a,
++                                 double * epsilon,
++                                 double * v,
++                                 double * w
++                                 );
++
++  int background_ae_momenta(
++                            struct background *pba,
++                            int n_ncdm,
++                            double a,
++                            double * rho,
++                            double * p,
++                            double * pseudo_p,
++                            double * W
++                            );
++
+   int background_ncdm_M_from_Omega(
+                                    struct precision *ppr,
+                                    struct background *pba,
+diff --git a/include/perturbations.h b/include/perturbations.h
+index ae86f9fe..68ca0e52 100644
+--- a/include/perturbations.h
++++ b/include/perturbations.h
+@@ -634,6 +634,7 @@ struct perturbations_workspace
+   int index_mt_h_prime;       /**< h' (wrt conf. time) in synchronous gauge */
+   int index_mt_h_prime_prime; /**< h'' (wrt conf. time) in synchronous gauge */
+   int index_mt_eta_prime;     /**< eta' (wrt conf. time) in synchronous gauge */
++  int index_mt_theta_ae;      /**< khronon/aether velocity divergence theta_u in the current gauge (khronometric gravity, c14->0) */
+   int index_mt_alpha;         /**< \f$ \alpha = (h' + 6 \eta') / (2 k^2) \f$ in synchronous gauge */
+   int index_mt_alpha_prime;   /**< \f$ \alpha'\f$ wrt conf. time) in synchronous gauge */
+   int index_mt_gw_prime_prime;/**< second derivative wrt conformal time of gravitational wave field, often called h */
+@@ -690,6 +691,10 @@ struct perturbations_workspace
+   double delta_m;	/**< relative density perturbation of all non-relativistic species */
+   double theta_m;	/**< velocity divergence theta of all non-relativistic species */
+ 
++  short ae_streaming;    /**< aether relics replaced by their free-streaming solution? (synchronous gauge, after the rsa switch) */
++  double ae_S;           /**< 3 a^2 (energy flux - momentum density) of the relics: source of the khronon equation */
++  double ae_Wa;          /**< 3 a^2 W: coefficient of theta_u in the khronon source (minus the free-streaming response when ae_streaming is on) */
++  double ae_B;           /**< free-streaming response of the relics: khronon source contains -ae_B h'/2 */
+   double delta_cb;       /**< relative density perturbation of only cdm and baryon */
+   double theta_cb;       /**< velocity divergence theta of only cdm and baryon */
+ 
+@@ -1076,6 +1081,24 @@ extern "C" {
+                              struct perturbations_workspace * ppw
+                              );
+ 
++  int perturbations_ae_add_species(
++                                   struct background * pba,
++                                   int n_ncdm,
++                                   struct perturbations_workspace * ppw,
++                                   double delta_rho,
++                                   double rho_plus_p_theta,
++                                   double rho_plus_p_shear,
++                                   double delta_p
++                                   );
++
++  int perturbations_ae_streaming(
++                                 struct background * pba,
++                                 struct perturbations * ppt,
++                                 double k,
++                                 double * y,
++                                 struct perturbations_workspace * ppw
++                                 );
++
+   int perturbations_total_stress_energy(
+                                         struct precision * ppr,
+                                         struct background * pba,
+diff --git a/include/precisions.h b/include/precisions.h
+index dd5e6cc1..878423e4 100644
+--- a/include/precisions.h
++++ b/include/precisions.h
+@@ -413,6 +413,11 @@ class_precision_parameter(ncdm_fluid_approximation,int,ncdmfa_CLASS) /**< method
+  * relics) fluid approximation
+  */
+ class_precision_parameter(ncdm_fluid_trigger_tau_over_tau_k,double,31.0)
++/**
++ * aether relics: 1 = drop their hierarchy and use the free-streaming solution when the radiation streaming approximation is on
++ * (synchronous gauge only); 0 = keep integrating them
++ */
++class_precision_parameter(ae_streaming_approximation,int,1)
+ /**
+  * whether CMB source functions can be approximated as zero when
+  * visibility function g(tau) is tiny
+diff --git a/python/classy.pyx b/python/classy.pyx
+index a89f3ea5..7a7b6577 100644
+--- a/python/classy.pyx
++++ b/python/classy.pyx
+@@ -3661,6 +3661,10 @@ cdef class Class:
+                 value = self.ba.conformal_age
+             elif name == 'm_ncdm_in_eV':
+                 value = self.ba.m_ncdm_in_eV[0]
++            elif name == 'ae_c2_crit':
++                value = self.ba.ae_c2_crit
++            elif name == 'ae_z_crit':
++                value = self.ba.ae_z_crit
+             elif name == 'm_ncdm_tot':
+                 value = self.ba.Omega0_ncdm_tot*self.ba.h*self.ba.h*93.14
+             elif name == 'Neff':
+diff --git a/python/classy/cclassy_auto.pxd b/python/classy/cclassy_auto.pxd
+index b476324e..6e10d6fa 100644
+--- a/python/classy/cclassy_auto.pxd
++++ b/python/classy/cclassy_auto.pxd
+@@ -356,6 +356,15 @@ cdef extern from 'class.h':
+         double * deg_ncdm, deg_ncdm_default
+         int * ncdm_input_q_size
+         double * ncdm_qmax
++        double ae_c2
++        double ae_g
++        short has_ae_relic
++        double ae_delta
++        double ae_mu0sq
++        double * ae_mprime
++        double ae_c2_crit
++        double ae_z_crit
++        short ae_check_stability
+         double Omega0_k
+         double Omega0_lambda
+         double Omega0_fld
+@@ -417,6 +426,7 @@ cdef extern from 'class.h':
+         int index_bg_rho_ncdm1
+         int index_bg_p_ncdm1
+         int index_bg_pseudo_p_ncdm1
++        int index_bg_ae_W
+         int index_bg_rho_tot
+         int index_bg_p_tot
+         int index_bg_p_tot_prime
+@@ -1419,6 +1429,7 @@ cdef extern from 'class.h':
+         double ur_fluid_trigger_tau_over_tau_k
+         int ncdm_fluid_approximation
+         double ncdm_fluid_trigger_tau_over_tau_k
++        int ae_streaming_approximation
+         double neglect_CMB_sources_below_visibility
+         int evolver
+         double k_per_decade_primordial
+diff --git a/python/classy/classy.py b/python/classy/classy.py
+index e9548bed..98f7597d 100644
+--- a/python/classy/classy.py
++++ b/python/classy/classy.py
+@@ -2928,6 +2928,10 @@ class Class(Class_auto):
+                 value = self.ba.conformal_age
+             elif name == 'm_ncdm_in_eV':
+                 value = self.ba.m_ncdm_in_eV[0]
++            elif name == 'ae_c2_crit':
++                value = self.ba.ae_c2_crit
++            elif name == 'ae_z_crit':
++                value = self.ba.ae_z_crit
+             elif name == 'm_ncdm_tot':
+                 value = self.ba.Omega0_ncdm_tot*self.ba.h*self.ba.h*93.14
+             elif name == 'Neff':
+diff --git a/python/classy/classy_auto.pyx b/python/classy/classy_auto.pyx
+index dc1602e6..bd04cdbd 100644
+--- a/python/classy/classy_auto.pyx
++++ b/python/classy/classy_auto.pyx
+@@ -687,6 +687,30 @@ cdef class Ba:
+     def Omega0_ncdm_tot(self):
+         return self._internal_struct.Omega0_ncdm_tot
+     @property
++    def ae_c2(self):
++        return self._internal_struct.ae_c2
++    @property
++    def ae_g(self):
++        return self._internal_struct.ae_g
++    @property
++    def has_ae_relic(self):
++        return self._internal_struct.has_ae_relic
++    @property
++    def ae_delta(self):
++        return self._internal_struct.ae_delta
++    @property
++    def ae_mu0sq(self):
++        return self._internal_struct.ae_mu0sq
++    @property
++    def ae_c2_crit(self):
++        return self._internal_struct.ae_c2_crit
++    @property
++    def ae_z_crit(self):
++        return self._internal_struct.ae_z_crit
++    @property
++    def ae_check_stability(self):
++        return self._internal_struct.ae_check_stability
++    @property
+     def Omega0_k(self):
+         return self._internal_struct.Omega0_k
+     @property
+@@ -867,6 +891,9 @@ cdef class Ba:
+     def index_bg_pseudo_p_ncdm1(self):
+         return self._internal_struct.index_bg_pseudo_p_ncdm1
+     @property
++    def index_bg_ae_W(self):
++        return self._internal_struct.index_bg_ae_W
++    @property
+     def index_bg_rho_tot(self):
+         return self._internal_struct.index_bg_rho_tot
+     @property
+@@ -4830,6 +4857,9 @@ cdef class Pr:
+     def ncdm_fluid_trigger_tau_over_tau_k(self):
+         return self._internal_struct.ncdm_fluid_trigger_tau_over_tau_k
+     @property
++    def ae_streaming_approximation(self):
++        return self._internal_struct.ae_streaming_approximation
++    @property
+     def neglect_CMB_sources_below_visibility(self):
+         return self._internal_struct.neglect_CMB_sources_below_visibility
+     @property
+diff --git a/source/background.c b/source/background.c
+index d4e99d14..635682d8 100644
+--- a/source/background.c
++++ b/source/background.c
+@@ -411,6 +411,7 @@ int background_functions(
+   double rho_m;
+   /* background ncdm quantities */
+   double rho_ncdm,p_ncdm,pseudo_p_ncdm;
++  double W_ae;
+   /* index for n_ncdm species */
+   int n_ncdm;
+   /* fluid's time-dependent equation of state parameter */
+@@ -511,9 +512,19 @@ int background_functions(
+   /* ncdm */
+   if (pba->has_ncdm == _TRUE_) {
+ 
++    if (pba->has_ae_relic == _TRUE_) pvecback[pba->index_bg_ae_W] = 0.;
++
+     /* Loop over species: */
+     for (n_ncdm=0; n_ncdm<pba->N_ncdm; n_ncdm++) {
+ 
++      if (pba->has_ae_relic == _TRUE_) {
++        /* aether seesaw relics: rho may be negative */
++        class_call(background_ae_momenta(pba,n_ncdm,a,&rho_ncdm,&p_ncdm,&pseudo_p_ncdm,&W_ae),
++                   pba->error_message,
++                   pba->error_message);
++        pvecback[pba->index_bg_ae_W] += W_ae;
++      }
++      else
+       /* function returning background ncdm[n_ncdm] quantities (only
+          those for which non-NULL pointers are passed) */
+       class_call(background_ncdm_momenta(
+@@ -600,10 +611,11 @@ int background_functions(
+       only place where the Friedmann equation is assumed. Remember
+       that densities are all expressed in units of \f$ [3c^2/8\pi G] \f$, ie
+       \f$ \rho_{class} = [8 \pi G \rho_{physical} / 3 c^2]\f$ */
+-  pvecback[pba->index_bg_H] = sqrt(rho_tot-pba->K/a/a);
++  /* khronometric gravity: 3 M^2 g H^2 = rho_tot with g=1+3 c2/2 (flat space only, checked in input.c). g=1 in GR. */
++  pvecback[pba->index_bg_H] = sqrt((rho_tot-pba->K/a/a)/pba->ae_g);
+ 
+   /** - compute derivative of H with respect to conformal time */
+-  pvecback[pba->index_bg_H_prime] = - (3./2.) * (rho_tot + p_tot) * a + pba->K/a;
++  pvecback[pba->index_bg_H_prime] = (- (3./2.) * (rho_tot + p_tot) * a + pba->K/a)/pba->ae_g;
+ 
+   /* Total energy density*/
+   pvecback[pba->index_bg_rho_tot] = rho_tot;
+@@ -620,7 +632,7 @@ int background_functions(
+     pvecback[pba->index_bg_p_tot_prime] += pvecback[pba->index_bg_p_prime_scf];
+   }
+ 
+-  /** - compute critical density */
++  /** - compute critical density (with khronometric gravity this is g H^2, so that the density fractions still sum to one) */
+   rho_crit = rho_tot-pba->K/a/a;
+   class_test(rho_crit <= 0.,
+              pba->error_message,
+@@ -854,6 +866,7 @@ int background_output_titles(
+       class_sprintf(tmp,"(.)p_ncdm[%d]",n);
+       class_store_columntitle(titles,tmp,_TRUE_);
+     }
++    class_store_columntitle(titles,"(.)W_ae",pba->has_ae_relic);
+   }
+   class_store_columntitle(titles,"(.)rho_lambda",pba->has_lambda);
+   class_store_columntitle(titles,"(.)rho_fld",pba->has_fld);
+@@ -928,6 +941,7 @@ int background_output_data(
+         class_store_double(dataptr,pvecback[pba->index_bg_rho_ncdm1+n],_TRUE_,storeidx);
+         class_store_double(dataptr,pvecback[pba->index_bg_p_ncdm1+n],_TRUE_,storeidx);
+       }
++      class_store_double(dataptr,pvecback[pba->index_bg_ae_W],pba->has_ae_relic,storeidx);
+     }
+     class_store_double(dataptr,pvecback[pba->index_bg_rho_lambda],pba->has_lambda,storeidx);
+     class_store_double(dataptr,pvecback[pba->index_bg_rho_fld],pba->has_fld,storeidx);
+@@ -1120,6 +1134,7 @@ int background_free_input(
+     free(pba->q_size_ncdm);
+     free(pba->q_size_ncdm_bg);
+     free(pba->M_ncdm);
++    if (pba->has_ae_relic == _TRUE_) free(pba->ae_mprime);
+     free(pba->T_ncdm);
+     free(pba->ksi_ncdm);
+     free(pba->deg_ncdm);
+@@ -1246,6 +1261,7 @@ int background_indices(
+   class_define_index(pba->index_bg_rho_ncdm1,pba->has_ncdm,index_bg,pba->N_ncdm);
+   class_define_index(pba->index_bg_p_ncdm1,pba->has_ncdm,index_bg,pba->N_ncdm);
+   class_define_index(pba->index_bg_pseudo_p_ncdm1,pba->has_ncdm,index_bg,pba->N_ncdm);
++  class_define_index(pba->index_bg_ae_W,pba->has_ae_relic,index_bg,1);
+ 
+   /* - index for dcdm */
+   class_define_index(pba->index_bg_rho_dcdm,pba->has_dcdm,index_bg,1);
+@@ -1756,6 +1772,9 @@ int background_ncdm_init(
+         pba->dlnf0_dlnq_ncdm[k][index_q] = -q; /* valid for whatever f0 with exponential tail in exp(-q) */
+       else
+         pba->dlnf0_dlnq_ncdm[k][index_q] = q/f0*df0dq;
++      /* aether relics: exact derivative of the Fermi-Dirac function (ksi=0, no psd file: checked in input.c) */
++      if (pba->has_ae_relic == _TRUE_)
++        pba->dlnf0_dlnq_ncdm[k][index_q] = -q/(1.+exp(-q));
+     }
+ 
+     pba->factor_ncdm[k]=pba->deg_ncdm[k]*4*_PI_*pow(pba->T_cmb*pba->T_ncdm[k]*_k_B_,4)*8*_PI_*_G_
+@@ -1851,6 +1870,89 @@ int background_ncdm_momenta(
+   return _SUCCESS_;
+ }
+ 
++/**
++ * Dispersion relation of one ncdm particle with comoving momentum q (in units of T_ncdm).
++ * Ordinary species: epsilon=sqrt(q^2+a^2M^2), v=q/epsilon, w=0.
++ * Aether seesaw relics: with p=q/a, R=sqrt((delta p/2)^2+m'^2), s=m'^2/(R+delta p/2),
++ *   E=p-s, v=dE/dp=1+delta s/(2R), w=1-vE/p=s^2(1+delta/2)/(R p)  (no cancellation).
++ *
++ * @param epsilon Output: comoving energy a E (can be negative for the relics)
++ * @param v       Output: group velocity dE/dp
++ * @param w       Output: 1-vE/p, the coupling of the relics to the aether velocity
++ */
++
++int background_ncdm_dispersion(
++                               struct background *pba,
++                               int n_ncdm,
++                               double q,
++                               double a,
++                               double * epsilon,
++                               double * v,
++                               double * w
++                               ) {
++  double M,dp2,R,s;
++
++  M = pba->M_ncdm[n_ncdm];
++
++  if (pba->has_ae_relic == _FALSE_) {
++    *epsilon = sqrt(q*q+a*a*M*M);
++    *v = q/(*epsilon);
++    *w = 0.;
++  }
++  else {
++    /* everything multiplied by a */
++    dp2 = 0.5*pba->ae_delta*q;
++    R = sqrt(dp2*dp2+a*a*M*M);
++    s = a*a*M*M/(R+dp2);
++    *epsilon = q-s;
++    *v = 1.+0.5*pba->ae_delta*s/R;
++    *w = s*s*(1.+0.5*pba->ae_delta)/(R*q);
++  }
++
++  return _SUCCESS_;
++}
++
++/**
++ * Background quantities of one aether-relic species, on the momentum
++ * grid of the perturbations (the two grids are identical, see input.c).
++ * W = -(1/3) int q^2 dq (df0/dlnq) epsilon w is the relic contribution
++ * to the effective mass of the aether velocity.
++ */
++
++int background_ae_momenta(
++                          struct background *pba,
++                          int n_ncdm,
++                          double a,
++                          double * rho,
++                          double * p,
++                          double * pseudo_p,
++                          double * W
++                          ) {
++  int index_q;
++  double q,wq,epsilon,v,w,R,M,dvdlnp,factor;
++
++  *rho = 0.; *p = 0.; *pseudo_p = 0.; *W = 0.;
++  M = pba->M_ncdm[n_ncdm];
++
++  for (index_q=0; index_q<pba->q_size_ncdm[n_ncdm]; index_q++) {
++    q = pba->q_ncdm[n_ncdm][index_q];
++    wq = q*q*pba->w_ncdm[n_ncdm][index_q];
++    background_ncdm_dispersion(pba,n_ncdm,q,a,&epsilon,&v,&w);
++    R = sqrt(pow(0.5*pba->ae_delta*q,2)+a*a*M*M);
++    dvdlnp = -0.25*pow(pba->ae_delta,2)*a*a*M*M*q/pow(R,3);
++    *rho += wq*epsilon;
++    *p += wq*q*v/3.;
++    /* defined such that dP/dlna = pseudo_p - 5P, as for ordinary ncdm */
++    *pseudo_p += wq*q*(v-dvdlnp)/3.;
++    *W += -wq*pba->dlnf0_dlnq_ncdm[n_ncdm][index_q]*epsilon*w/3.;
++  }
++
++  factor = pba->factor_ncdm[n_ncdm]/pow(a,4);
++  *rho *= factor; *p *= factor; *pseudo_p *= factor; *W *= factor;
++
++  return _SUCCESS_;
++}
++
+ /**
+  * When the user passed the density fraction Omega_ncdm or
+  * omega_ncdm in input but not the mass, infer the mass with Newton iteration method.
+@@ -2262,8 +2364,36 @@ int background_solve(
+                -pba->background_table[pba->index_bg_rho_g])
+     /(7./8.*pow(4./11.,4./3.)*pba->background_table[pba->index_bg_rho_g]);
+ 
++  /** - aether seesaw: stability of a homogeneous tilt. The operator c2[k^2/g+3(calH^2-calH')]-3a^2W must stay positive at all
++      times and for all k; the worst case is k->0, i.e. c2/g > x = max (2/3) W/(rho+p)_tot, or c2 > x/(1-3x/2). */
++  pba->ae_c2_crit = 0.;
++  pba->ae_z_crit = 0.;
++  if (pba->has_ae_relic == _TRUE_) {
++    double x_max=0.,x0,xm,xp;
++    int i_max=0;
++#define ae_x_(i) (2./3.*pba->background_table[(i)*pba->bg_size+pba->index_bg_ae_W]/(pba->background_table[(i)*pba->bg_size+pba->index_bg_rho_tot]+pba->background_table[(i)*pba->bg_size+pba->index_bg_p_tot]))
++    for (index_loga=0; index_loga < pba->bt_size; index_loga++) {
++      x0 = ae_x_(index_loga);
++      if (x0 > x_max) {x_max = x0; i_max = index_loga;}
++    }
++    if ((i_max>0) && (i_max<pba->bt_size-1)) { /* parabolic interpolation of the maximum */
++      xm = ae_x_(i_max-1); x0 = ae_x_(i_max); xp = ae_x_(i_max+1);
++      x_max = x0-0.125*(xp-xm)*(xp-xm)/(xp-2.*x0+xm);
++    }
++#undef ae_x_
++    pba->ae_c2_crit = x_max/(1.-1.5*x_max);
++    pba->ae_z_crit = pba->z_table[i_max];
++    class_test_except((pba->ae_check_stability == _TRUE_) && (x_max > 0.) && (pba->ae_c2 <= pba->ae_c2_crit),
++                      pba->error_message,
++                      free(pvecback);free(pvecback_integration);free(used_in_output),
++                      "aether seesaw: the relics destabilise the aether frame. c2=%e must exceed c2_crit=%e (set at z=%g) for these densities",
++                      pba->ae_c2,pba->ae_c2_crit,pba->ae_z_crit);
++  }
++
+   /** - send information to standard output */
+   if (pba->background_verbose > 0) {
++    if ((pba->has_ae_relic == _TRUE_) || (pba->ae_c2 != 0.))
++      printf(" -> khronometric gravity with c2 = %g; smallest stable c2 = %g (z=%g)\n",pba->ae_c2,pba->ae_c2_crit,pba->ae_z_crit);
+     printf(" -> age = %f Gyr\n",pba->age);
+     printf(" -> conformal age = %f Mpc\n",pba->conformal_age);
+     printf(" -> N_eff = %g (summed over all species that are non-relativistic at early times) \n",pba->Neff);
+diff --git a/source/input.c b/source/input.c
+index 5a441485..6ed57098 100644
+--- a/source/input.c
++++ b/source/input.c
+@@ -2485,6 +2485,9 @@ int input_read_parameters_species(struct file_content * pfc,
+   double f_cdm=1., f_idm=0.;
+   short has_m_budget = _FALSE_, has_cdm_userdefined = _FALSE_;
+   double Omega_m_remaining = 0.;
++  int flag_ae1, flag_ae2, entries_ae;
++  double * mprime_ae = NULL;
++  double dm21_ae = 7.388e-5, dm31_ae = 2.509e-3;
+ 
+ 
+   sigma_B = 2.*pow(_PI_,5.)*pow(_k_B_,4.)/15./pow(_h_P_,3.)/pow(_c_,2);  // [W/(m^2 K^4) = Kg/(K^4 s^3)]
+@@ -2549,6 +2552,21 @@ int input_read_parameters_species(struct file_content * pfc,
+   class_test(pba->Omega0_b<0,errmsg,"You cannot set the baryon density to negative values.");
+ 
+ 
++  /** 2.b) Aether seesaw: khronometric gravity (c2) and relics with E=p+delta p/2-sqrt((delta p/2)^2+m'^2).
++      Give either the list ae_mprime (eV), or ae_mu0sq (eV^2) from which m'_i^2 = delta/2 (mu0^2+dm31-{0,dm21,dm31}). */
++  class_read_double("ae_c2",pba->ae_c2);
++  class_test(pba->ae_c2 < 0.,errmsg,"ae_c2=%g must not be negative",pba->ae_c2);
++  pba->ae_g = 1.+1.5*pba->ae_c2;
++  class_read_double("ae_delta",pba->ae_delta);
++  class_test(pba->ae_delta <= 0.,errmsg,"ae_delta=%g must be positive",pba->ae_delta);
++  class_read_flag("ae_check_stability",pba->ae_check_stability);
++  class_read_double("ae_dm21",dm21_ae);
++  class_read_double("ae_dm31",dm31_ae);
++  class_call(parser_read_double(pfc,"ae_mu0sq",&(pba->ae_mu0sq),&flag_ae1,errmsg),errmsg,errmsg);
++  class_call(parser_read_list_of_doubles(pfc,"ae_mprime",&entries_ae,&mprime_ae,&flag_ae2,errmsg),errmsg,errmsg);
++  class_test((flag_ae1 == _TRUE_) && (flag_ae2 == _TRUE_),errmsg,"You can only enter one of 'ae_mu0sq' or 'ae_mprime'.");
++  if ((flag_ae1 == _TRUE_) || (flag_ae2 == _TRUE_)) pba->has_ae_relic = _TRUE_;
++
+   /** 3) Omega_0_ur (ultra-relativistic species / massless neutrino) */
+   /* Read */
+   class_call(parser_read_double(pfc,"N_ur",&param1,&flag1,errmsg),
+@@ -2570,6 +2588,8 @@ int input_read_parameters_species(struct file_content * pfc,
+      the previous default value of 3.046) */
+   if (class_none_of_three(flag1,flag2,flag3)) {
+     pba->Omega0_ur = 3.044*7./8.*pow(4./11.,4./3.)*pba->Omega0_g;
++    /* the aether relics are all three neutrinos: no other ur species by default */
++    if (pba->has_ae_relic == _TRUE_) pba->Omega0_ur = 0.;
+   }
+   else {
+     if (flag1 == _TRUE_) {
+@@ -2654,7 +2674,30 @@ int input_read_parameters_species(struct file_content * pfc,
+   /** 5) Non-cold relics (ncdm) */
+   /** 5.a) Number of non-cold relics */
+   /* Read */
++  if (pba->has_ae_relic == _TRUE_) N_ncdm = (flag_ae2 == _TRUE_ ? entries_ae : 3);
+   class_read_int("N_ncdm",N_ncdm);
++  if (pba->has_ae_relic == _TRUE_) {
++    class_test((flag_ae2 == _TRUE_) && (entries_ae != N_ncdm),errmsg,"ae_mprime has %d entries but N_ncdm=%d",entries_ae,N_ncdm);
++    class_test((flag_ae1 == _TRUE_) && (N_ncdm != 1) && (N_ncdm != 3),errmsg,"with ae_mu0sq use N_ncdm=3, or N_ncdm=1 (one species of weight 3 with the mean m')");
++    /* defaults giving N_eff=3.044 with a massless Fermi-Dirac distribution */
++    pba->T_ncdm_default = pow(4./11.,1./3.)*pow(3.044/3.,0.25);
++    pba->deg_ncdm_default = 3./N_ncdm;
++    if (flag_ae2 == _TRUE_) {
++      pba->ae_mprime = mprime_ae;
++      for (n=0; n<N_ncdm; n++) class_test(pba->ae_mprime[n]<0.,errmsg,"ae_mprime must not be negative");
++    }
++    else {
++      double m2_ae[3];
++      m2_ae[0] = pba->ae_mu0sq+dm31_ae; m2_ae[1] = m2_ae[0]-dm21_ae; m2_ae[2] = pba->ae_mu0sq;
++      for (n=0; n<3; n++) {
++        class_test(m2_ae[n]<0.,errmsg,"ae_mu0sq=%g makes m'^2 negative",pba->ae_mu0sq);
++        m2_ae[n] = sqrt(0.5*pba->ae_delta*m2_ae[n]);
++      }
++      class_alloc(pba->ae_mprime,N_ncdm*sizeof(double),errmsg);
++      if (N_ncdm == 1) pba->ae_mprime[0] = (m2_ae[0]+m2_ae[1]+m2_ae[2])/3.;
++      else for (n=0; n<3; n++) pba->ae_mprime[n] = m2_ae[n];
++    }
++  }
+   /* Complete set of parameters */
+   if (N_ncdm > 0){
+     pba->N_ncdm = N_ncdm;
+@@ -2724,7 +2767,9 @@ int input_read_parameters_species(struct file_content * pfc,
+          in input_default_params, but the ncdm mass is a bit special and
+          there is no better place for setting its default value). We put an
+          arbitrary value m << 10^-3 eV, i.e. the ultra-relativistic limit. */
+-      if ((pba->Omega0_ncdm[n]==0.0) && (pba->m_ncdm_in_eV[n]==0.0)) {
++      class_test((pba->has_ae_relic == _TRUE_) && ((pba->Omega0_ncdm[n]!=0.) || (pba->m_ncdm_in_eV[n]!=0.) || (pba->got_files[n]==_TRUE_)),
++                 errmsg,"with aether relics do not pass m_ncdm, omega_ncdm or psd files: all ncdm species are relics with m' given by ae_mprime or ae_mu0sq");
++      if ((pba->Omega0_ncdm[n]==0.0) && (pba->m_ncdm_in_eV[n]==0.0) && (pba->has_ae_relic == _FALSE_)) {
+         pba->m_ncdm_in_eV[n]=1.e-5;
+       }
+     }
+@@ -2749,7 +2794,11 @@ int input_read_parameters_species(struct file_content * pfc,
+       class_test(entries_read != N_ncdm, errmsg, "Number of entries in Quadrature strategy, %d, is different from the number of N_cdm species, %d", entries_read, N_ncdm);
+     }
+     else {
+-      class_read_list_of_integers_or_default("ncdm_quadrature_strategy", pba->ncdm_quadrature_strategy, 0, N_ncdm);
++      class_read_list_of_integers_or_default("ncdm_quadrature_strategy", pba->ncdm_quadrature_strategy, (pba->has_ae_relic == _TRUE_ ? (int)qm_Laguerre : 0), N_ncdm);
++    }
++    for (n=0; n<N_ncdm; n++) {
++      class_test((pba->has_ae_relic == _TRUE_) && ((pba->ncdm_quadrature_strategy[n] == (int)qm_auto) || (pba->ksi_ncdm[n] != 0.)),
++                 errmsg,"aether relics need a manual quadrature strategy (background and perturbations must share one momentum grid) and ksi_ncdm=0");
+     }
+ 
+     /** 5.h.1) qmax, if relevant */
+@@ -2770,7 +2819,7 @@ int input_read_parameters_species(struct file_content * pfc,
+       class_test(entries_read != N_ncdm, errmsg, "Number of entries in Number of momentum bins, %d, is different from the number of N_cdm species, %d", entries_read, N_ncdm);
+     }
+     else {
+-      class_read_list_of_integers_or_default("ncdm_N_momentum_bins", pba->ncdm_input_q_size, 150, N_ncdm);
++      class_read_list_of_integers_or_default("ncdm_N_momentum_bins", pba->ncdm_input_q_size, (pba->has_ae_relic == _TRUE_ ? 14 : 150), N_ncdm);
+     }
+ 
+     /** Last step of 5) (i.e. NCDM) -- Calculate the masses and momenta */
+@@ -2782,7 +2831,14 @@ int input_read_parameters_species(struct file_content * pfc,
+        If both are present, we must update the degeneracy parameter to
+        reflect the implicit normalization of the distribution function. */
+     for (n=0; n < N_ncdm; n++){
+-      if (pba->m_ncdm_in_eV[n] != 0.0){
++      if (pba->has_ae_relic == _TRUE_) {
++        double p_ae,pseudo_p_ae,W_ae;
++        /* M_ncdm = m'/T; m_ncdm_in_eV stays 0 (these particles have no mass) */
++        pba->M_ncdm[n] = pba->ae_mprime[n]/_k_B_*_eV_/pba->T_ncdm[n]/pba->T_cmb;
++        class_call(background_ae_momenta(pba,n,1.,&rho_ncdm,&p_ae,&pseudo_p_ae,&W_ae),pba->error_message,errmsg);
++        pba->Omega0_ncdm[n] = rho_ncdm/pba->H0/pba->H0; /* can be negative */
++      }
++      else if (pba->m_ncdm_in_eV[n] != 0.0){
+         /* Case of only mass or mass and Omega/omega: */
+         pba->M_ncdm[n] = pba->m_ncdm_in_eV[n]/_k_B_*_eV_/pba->T_ncdm[n]/pba->T_cmb;
+         class_call(background_ncdm_momenta(pba->q_ncdm_bg[n],
+@@ -2821,7 +2877,7 @@ int input_read_parameters_species(struct file_content * pfc,
+     }
+ 
+   }
+-  class_test(pba->Omega0_ncdm_tot<0,errmsg,"You cannot set the NCDM density to negative values.");
++  class_test((pba->Omega0_ncdm_tot<0) && (pba->has_ae_relic == _FALSE_),errmsg,"You cannot set the NCDM density to negative values.");
+   if (has_m_budget == _TRUE_) {
+     class_test(Omega_m_remaining < pba->Omega0_ncdm_tot, errmsg, "Too much energy density from massive species. At this point only %e is left for Omega_m, but requested 'Omega_ncdm = %e' (summed over all species)",Omega_m_remaining, pba->Omega0_ncdm_tot);
+     Omega_m_remaining-= pba->Omega0_ncdm_tot;
+@@ -3357,26 +3413,29 @@ int input_read_parameters_species(struct file_content * pfc,
+   /* Step 2 */
+   if (flag1 == _FALSE_) {
+     /* Fill with Lambda */
+-    pba->Omega0_lambda= 1. - pba->Omega0_k - Omega_tot;
++    /* khronometric gravity: sum of all Omega_i = rho_i/(3M^2 H0^2) equals g=1+3c2/2 */
++    pba->Omega0_lambda= pba->ae_g - pba->Omega0_k - Omega_tot;
+     if (input_verbose > 0){
+       printf(" -> matched budget equations by adjusting Omega_Lambda = %g\n",pba->Omega0_lambda);
+     }
+   }
+   else if (flag2 == _FALSE_) {
+     /* Fill up with fluid */
+-    pba->Omega0_fld = 1. - pba->Omega0_k - Omega_tot;
++    pba->Omega0_fld = pba->ae_g - pba->Omega0_k - Omega_tot;
+     if (input_verbose > 0){
+       printf(" -> matched budget equations by adjusting Omega_fld = %g\n",pba->Omega0_fld);
+     }
+   }
+   else if ((flag3 == _TRUE_) && (param3 < 0.)){
+     /* Fill up with scalar field */
+-    pba->Omega0_scf = 1. - pba->Omega0_k - Omega_tot;
++    pba->Omega0_scf = pba->ae_g - pba->Omega0_k - Omega_tot;
+     if (input_verbose > 0){
+       printf(" -> matched budget equations by adjusting Omega_scf = %g\n",pba->Omega0_scf);
+     }
+   }
+ 
++  class_test((pba->Omega0_k != 0.) && ((pba->ae_c2 != 0.) || (pba->has_ae_relic == _TRUE_)),errmsg,"aether seesaw / khronometric gravity is coded for a flat universe only");
++
+   /* ** END OF BUDGET EQUATION ** */
+ 
+   /** 8.a) If Omega fluid is different from 0 */
+@@ -6129,6 +6188,17 @@ int input_default_params(struct background *pba,
+   /** 4) CDM density */
+   pba->Omega0_cdm = 0.1201075/pow(pba->h,2);
+ 
++  /** 4.b) aether seesaw */
++  pba->ae_c2 = 0.;
++  pba->ae_g = 1.;
++  pba->has_ae_relic = _FALSE_;
++  pba->ae_delta = 0.01;
++  pba->ae_mu0sq = 0.;
++  pba->ae_mprime = NULL;
++  pba->ae_c2_crit = 0.;
++  pba->ae_z_crit = 0.;
++  pba->ae_check_stability = _TRUE_;
++
+   /** 5) ncdm sector */
+   /** 5.a) Number of distinct species */
+   pba->N_ncdm = 0;
+diff --git a/source/perturbations.c b/source/perturbations.c
+index 53a0d432..bb4156ae 100644
+--- a/source/perturbations.c
++++ b/source/perturbations.c
+@@ -47,6 +47,10 @@
+ #include "parallel.h"
+ 
+ 
++/* extra columns of the k_output when the aether module is on: used for the residual tests of the unused Einstein equations */
++#define _ae_out_ ((pba->ae_c2 != 0.) || (pba->has_ae_relic == _TRUE_))
++#define _ae_syn_ (_ae_out_ && (ppt->gauge == synchronous))
++
+ /**
+  * Source function \f$ S^{X} (k, \tau) \f$ at a given conformal time tau.
+  *
+@@ -574,6 +578,18 @@ int perturbations_init(
+                 "your ur_fluid_approximation is set to %d, out of range defined in perturbations.h",ppr->ur_fluid_approximation);
+   }
+ 
++  if ((pba->ae_c2 != 0.) || (pba->has_ae_relic == _TRUE_)) {
++    class_test(ppt->has_vectors == _TRUE_,ppt->error_message,"khronometric gravity / aether relics: vector modes not coded");
++    class_test((ppt->has_scalars == _TRUE_) && ((ppt->has_bi == _TRUE_) || (ppt->has_cdi == _TRUE_) || (ppt->has_nid == _TRUE_) || (ppt->has_niv == _TRUE_)),
++               ppt->error_message,"khronometric gravity / aether relics: only adiabatic initial conditions are coded");
++    class_test((ppr->tight_coupling_approximation == (int)second_order_CRS) || (ppr->tight_coupling_approximation == (int)second_order_CLASS),
++               ppt->error_message,"khronometric gravity: this tight-coupling scheme uses h'' from the GR trace equation; use compromise_CLASS (default) or a first-order one");
++    class_test((pba->has_fld == _TRUE_) && (pba->use_ppf == _TRUE_) && (pba->ae_c2 != 0.),
++               ppt->error_message,"khronometric gravity: the PPF fluid assumes the GR constraint equations");
++    class_test((pba->has_idm == _TRUE_) || (pba->has_idr == _TRUE_) || (pba->has_dcdm == _TRUE_) || (pba->has_scf == _TRUE_),
++               ppt->error_message,"khronometric gravity / aether relics: not tested with idm, idr, dcdm or scf");
++  }
++
+   if (pba->has_ncdm == _TRUE_) {
+ 
+     class_test ((ppr->ncdm_fluid_approximation < ncdmfa_mb) ||
+@@ -2942,6 +2958,8 @@ int perturbations_workspace_init(
+ 
+     /* newtonian gauge */
+ 
++    class_define_index(ppw->index_mt_theta_ae,_TRUE_,index_mt,1);  /* theta_u */
++
+     if (ppt->gauge == newtonian) {
+       class_define_index(ppw->index_mt_psi,_TRUE_,index_mt,1); /* psi */
+       class_define_index(ppw->index_mt_phi_prime,_TRUE_,index_mt,1); /* phi' */
+@@ -3056,7 +3074,8 @@ int perturbations_workspace_init(
+ 
+   if (_scalars_) {
+ 
+-    if ((ppt->has_density_transfers == _TRUE_) || (ppt->has_velocity_transfers == _TRUE_) || (ppt->has_source_delta_m == _TRUE_)) {
++    ppw->delta_ncdm = NULL;
++    if ((ppt->has_density_transfers == _TRUE_) || (ppt->has_velocity_transfers == _TRUE_) || (ppt->has_source_delta_m == _TRUE_) || (pba->has_ae_relic == _TRUE_)) {
+ 
+       class_alloc(ppw->delta_ncdm,pba->N_ncdm*sizeof(double),ppt->error_message);
+       class_alloc(ppw->theta_ncdm,pba->N_ncdm*sizeof(double),ppt->error_message);
+@@ -3103,7 +3122,7 @@ int perturbations_workspace_free (
+ 
+   if (_scalars_) {
+ 
+-    if ((ppt->has_density_transfers == _TRUE_) || (ppt->has_velocity_transfers == _TRUE_) || (ppt->has_source_delta_m == _TRUE_)) {
++    if (ppw->delta_ncdm != NULL) {
+       free(ppw->delta_ncdm);
+       free(ppw->theta_ncdm);
+       free(ppw->shear_ncdm);
+@@ -3711,6 +3730,17 @@ int perturbations_prepare_k_output(struct background * pba,
+       class_store_columntitle(ppt->scalar_titles, "delta_rho_fld", pba->has_fld);
+       class_store_columntitle(ppt->scalar_titles, "rho_plus_p_theta_fld", pba->has_fld);
+       class_store_columntitle(ppt->scalar_titles, "delta_p_fld", pba->has_fld);
++      class_store_columntitle(ppt->scalar_titles, "theta_ae", _ae_out_);
++      class_store_columntitle(ppt->scalar_titles, "eta", _ae_syn_);
++      class_store_columntitle(ppt->scalar_titles, "h_prime", _ae_syn_);
++      class_store_columntitle(ppt->scalar_titles, "eta_prime", _ae_syn_);
++      class_store_columntitle(ppt->scalar_titles, "theta_ae_syn", _ae_syn_);
++      class_store_columntitle(ppt->scalar_titles, "alpha", _ae_syn_);
++      class_store_columntitle(ppt->scalar_titles, "alpha_prime", _ae_syn_);
++      class_store_columntitle(ppt->scalar_titles, "delta_p_tot", _ae_out_);
++      class_store_columntitle(ppt->scalar_titles, "delta_rho_tot", _ae_out_);
++      class_store_columntitle(ppt->scalar_titles, "rho_plus_p_theta_tot", _ae_out_);
++      class_store_columntitle(ppt->scalar_titles, "rho_plus_p_shear_tot", _ae_out_);
+ 
+       ppt->number_of_scalar_titles =
+         get_number_of_titles(ppt->scalar_titles);
+@@ -4466,9 +4496,24 @@ int perturbations_vector_init(
+       class_alloc(ppv->l_max_ncdm,ppv->N_ncdm*sizeof(double),ppt->error_message);
+       class_alloc(ppv->q_size_ncdm,ppv->N_ncdm*sizeof(double),ppt->error_message);
+ 
++      ppw->ae_streaming = _FALSE_;
++      if ((pba->has_ae_relic == _TRUE_) && (ppt->gauge == synchronous) && (ppr->ae_streaming_approximation == 1) &&
++          (ppw->approx[ppw->index_ap_rsa] == (int)rsa_on))
++        ppw->ae_streaming = _TRUE_;
++
+       for (n_ncdm = 0; n_ncdm < pba->N_ncdm; n_ncdm++){
+         // Set value of ppv->l_max_ncdm:
+-        if (ppw->approx[ppw->index_ap_ncdmfa] == (int)ncdmfa_off){
++        if (ppw->ae_streaming == _TRUE_) {
++          /* aether relics after the rsa switch: nothing to integrate */
++          ppv->l_max_ncdm[n_ncdm] = 2;
++          ppv->q_size_ncdm[n_ncdm] = 0;
++        }
++        else if ((pba->has_ae_relic == _TRUE_) && (ppw->approx[ppw->index_ap_ncdmfa] == (int)ncdmfa_on)) {
++          /* aether relics, fluid closure: keep Psi_0,1,2 for each momentum */
++          ppv->l_max_ncdm[n_ncdm] = 2;
++          ppv->q_size_ncdm[n_ncdm] = pba->q_size_ncdm[n_ncdm];
++        }
++        else if (ppw->approx[ppw->index_ap_ncdmfa] == (int)ncdmfa_off){
+           /* reject inconsistent values of the number of mutipoles in ultra relativistic neutrino hierarchy */
+           class_test(ppr->l_max_ncdm < 4,
+                      ppt->error_message,
+@@ -5749,7 +5794,18 @@ int perturbations_vector_init(
+ 
+           a = ppw->pvecback[pba->index_bg_a];
+           index_pt = ppw->pv->index_pt_psi0_ncdm1;
+-          for (n_ncdm = 0; n_ncdm < ppv->N_ncdm; n_ncdm++){
++          if (pba->has_ae_relic == _TRUE_) {
++            /* aether relics: keep Psi_0,1,2 of each momentum bin (no bins left if ae_streaming is already on) */
++            int index_new = ppv->index_pt_psi0_ncdm1;
++            for (n_ncdm = 0; n_ncdm < ppv->N_ncdm; n_ncdm++){
++              for (index_q=0; index_q < ppv->q_size_ncdm[n_ncdm]; index_q++){
++                for (l=0; l<=2; l++) ppv->y[index_new+l] = ppw->pv->y[index_pt+l];
++                index_new += 3;
++                index_pt += ppw->pv->l_max_ncdm[n_ncdm]+1;
++              }
++            }
++          }
++          else for (n_ncdm = 0; n_ncdm < ppv->N_ncdm; n_ncdm++){
+             // We are in the fluid approximation, so ncdm_l_size is always 3.
+             ncdm_l_size = ppv->l_max_ncdm[n_ncdm]+1;
+             rho_plus_p_ncdm = ppw->pvecback[pba->index_bg_rho_ncdm1+n_ncdm]+
+@@ -6099,7 +6155,7 @@ int perturbations_initial_conditions(struct precision * ppr,
+   double w_fld,dw_over_da_fld,integral_fld;
+   double delta_ur=0.,theta_ur=0.,shear_ur=0.,l3_ur=0.,eta=0.,delta_cdm=0.,alpha, alpha_prime;
+   double delta_dr=0;
+-  double q,epsilon;
++  double q,epsilon,v_ncdm,w_ae;
+   int index_q,n_ncdm,idx;
+   double rho_r,rho_m,rho_nu,rho_m_over_rho_r, rho_cdm =0.,rho_fs;
+   double fracnu,fracg,fracb,fraccdm = 0.,fracidm = 0.;
+@@ -6209,7 +6265,9 @@ int perturbations_initial_conditions(struct precision * ppr,
+        the universe is
+        a = [H(t_0)^2 Omega_m(t_0) a(t_0)^3 / 4] x [tau^2 + 4 tau / omega]
+     */
+-    om = a*rho_m/sqrt(rho_r);
++    /* khronometric gravity: g=1+3c2/2 in the Friedmann equation, see equations.md. gg=1 in GR. */
++    double gg = pba->ae_g;
++    om = a*rho_m/sqrt(gg*rho_r);
+ 
+     /* (k tau)^2, (k tau)^3 */
+     ktau_two=k*k*tau*tau;
+@@ -6243,11 +6301,11 @@ int perturbations_initial_conditions(struct precision * ppr,
+          equations of motion. */
+ 
+       /* photon density */
+-      ppw->pv->y[ppw->pv->index_pt_delta_g] = - ktau_two/3. * (1.-om*tau/5.)
++      ppw->pv->y[ppw->pv->index_pt_delta_g] = - ktau_two/3./gg * (1.-om*tau/5.)
+         * ppr->curvature_ini * s2_squared;
+ 
+       /* photon velocity */
+-      ppw->pv->y[ppw->pv->index_pt_theta_g] = - k*ktau_three/36. * (1.-3.*(1.+5.*fracb-fracnu)/20./(1.-fracnu)*om*tau)
++      ppw->pv->y[ppw->pv->index_pt_theta_g] = - k*ktau_three/36./gg * (1.-3.*(1.+5.*fracb-fracnu)/20./(1.-fracnu)*om*tau)
+         * ppr->curvature_ini * s2_squared;
+ 
+       /* tighly-coupled baryons */
+@@ -6312,10 +6370,14 @@ int perturbations_initial_conditions(struct precision * ppr,
+         /* velocity of ultra-relativistic neutrinos/relics */ //TBC
+         theta_ur = - k*ktau_three/36./(4.*fracnu+15.) * (4.*fracnu+11.+12.*s2_squared-3.*(8.*fracnu*fracnu+50.*fracnu+275.)/20./(2.*fracnu+15.)*tau*om) * ppr->curvature_ini * s2_squared;
+ 
+-        shear_ur = ktau_two/(45.+12.*fracnu) * (3.*s2_squared-1.) * (1.+(4.*fracnu-5.)/4./(2.*fracnu+15.)*tau*om) * ppr->curvature_ini;//TBC /s2_squared; /* shear of ultra-relativistic neutrinos/relics */  //TBC:0
++        if (gg != 1.) /* flat space */
++          theta_ur = k*ktau_three*(-(4.*gg*fracnu+8.*gg+15.)/36./gg/(15.+4.*gg*fracnu)
++                                   +om*tau*(8.*gg*gg*fracnu*fracnu-40.*gg*gg*fracnu+90.*gg*fracnu+50.*gg+225.)/240./gg/(15.+2.*gg*fracnu)/(15.+4.*gg*fracnu)) * ppr->curvature_ini;
++
++        shear_ur = ktau_two/(45.+12.*gg*fracnu) * (3.*s2_squared-1.) * (1.+(4.*gg*fracnu-5.)/4./(2.*gg*fracnu+15.)*tau*om) * ppr->curvature_ini;//TBC /s2_squared; /* shear of ultra-relativistic neutrinos/relics */  //TBC:0
+ 
+         /* leading order of the l=3 equation, d(l3_ur)/dtau = k/7 (6 s_2 s_3 shear_ur - ...), with shear_ur above */
+-        l3_ur = ktau_three*2./7./(12.*fracnu+45.)*(3.*s2_squared-1.)*ppw->s_l[2]*ppw->s_l[3]* ppr->curvature_ini;
++        l3_ur = ktau_three*2./7./(12.*gg*fracnu+45.)*(3.*s2_squared-1.)*ppw->s_l[2]*ppw->s_l[3]* ppr->curvature_ini;
+ 
+         if (pba->has_dr == _TRUE_) delta_dr = delta_ur;
+       }
+@@ -6324,6 +6386,9 @@ int perturbations_initial_conditions(struct precision * ppr,
+       //eta = ppr->curvature_ini * (1.-ktau_two/12./(15.+4.*fracnu)*(5.+4.*fracnu - (16.*fracnu*fracnu+280.*fracnu+325)/10./(2.*fracnu+15.)*tau*om)) /  s2_squared;
+       //eta = ppr->curvature_ini * s2_squared * (1.-ktau_two/12./(15.+4.*fracnu)*(15.*s2_squared-10.+4.*s2_squared*fracnu - (16.*fracnu*fracnu+280.*fracnu+325)/10./(2.*fracnu+15.)*tau*om));
+       eta = ppr->curvature_ini * (1.-ktau_two/12./(15.+4.*fracnu)*(5.+4.*s2_squared*fracnu - (16.*fracnu*fracnu+280.*fracnu+325)/10./(2.*fracnu+15.)*tau*om));
++      if (gg != 1.)
++        eta = ppr->curvature_ini * (1.-ktau_two*(15.-10.*gg+4.*gg*fracnu)/12./gg/(15.+4.*gg*fracnu)
++                                    +ktau_two*om*tau*(16.*gg*gg*fracnu*fracnu+100.*gg*gg*fracnu+180.*gg*fracnu-125.*gg+450.)/120./gg/(15.+2.*gg*fracnu)/(15.+4.*gg*fracnu));
+ 
+     }
+ 
+@@ -6539,7 +6604,8 @@ int perturbations_initial_conditions(struct precision * ppr,
+         velocity_tot += rho_m_over_rho_r*fracidm*ppw->pv->y[ppw->pv->index_pt_theta_idm]/(1.+rho_m_over_rho_r);
+       }
+ 
+-      alpha = (eta + 3./2.*a_prime_over_a*a_prime_over_a/k/k/s2_squared*(delta_tot + 3.*a_prime_over_a/k/k*velocity_tot))/a_prime_over_a;
++      /* comoving Poisson equation: unchanged by c2, but a^2 rho_tot = g (a'/a)^2 */
++      alpha = (eta + 3./2.*pba->ae_g*a_prime_over_a*a_prime_over_a/k/k/s2_squared*(delta_tot + 3.*a_prime_over_a/k/k*velocity_tot))/a_prime_over_a;
+ 
+       ppw->pv->y[ppw->pv->index_pt_phi] = eta - a_prime_over_a*alpha;
+ 
+@@ -6642,7 +6708,7 @@ int perturbations_initial_conditions(struct precision * ppr,
+         double rho_q_ncdm = 0., norm_ncdm;
+         for (index_q=0; index_q < ppw->pv->q_size_ncdm[n_ncdm]; index_q++) {
+           q = pba->q_ncdm[n_ncdm][index_q];
+-          epsilon = sqrt(q*q+a*a*pba->M_ncdm[n_ncdm]*pba->M_ncdm[n_ncdm]);
++          background_ncdm_dispersion(pba,n_ncdm,q,a,&epsilon,&v_ncdm,&w_ae);
+           rho_q_ncdm += q*q*epsilon*pba->w_ncdm[n_ncdm][index_q]*pba->dlnf0_dlnq_ncdm[n_ncdm][index_q];
+         }
+         rho_q_ncdm *= -0.25*pba->factor_ncdm[n_ncdm]/pow(a,4);
+@@ -6652,7 +6718,7 @@ int perturbations_initial_conditions(struct precision * ppr,
+ 
+           q = pba->q_ncdm[n_ncdm][index_q];
+ 
+-          epsilon = sqrt(q*q+a*a*pba->M_ncdm[n_ncdm]*pba->M_ncdm[n_ncdm]);
++          background_ncdm_dispersion(pba,n_ncdm,q,a,&epsilon,&v_ncdm,&w_ae);
+ 
+           ppw->pv->y[idx] = -0.25 * delta_ur * norm_ncdm * pba->dlnf0_dlnq_ncdm[n_ncdm][index_q];
+ 
+@@ -7264,7 +7330,9 @@ int perturbations_approximations(
+     if (pba->has_ncdm == _TRUE_) {
+ 
+       if ((tau/tau_k > ppr->ncdm_fluid_trigger_tau_over_tau_k) &&
+-          (ppr->ncdm_fluid_approximation != ncdmfa_none)) {
++          (ppr->ncdm_fluid_approximation != ncdmfa_none) &&
++          /* aether relics: the q-by-q fluid closure is coded in synchronous gauge only */
++          ((pba->has_ae_relic == _FALSE_) || (ppt->gauge == synchronous))) {
+ 
+         ppw->approx[ppw->index_ap_ncdmfa] = (int)ncdmfa_on;
+       }
+@@ -7463,7 +7531,7 @@ int perturbations_timescale(
+ 
+     *timescale = tau_h;
+ 
+-    if ((ppw->approx[ppw->index_ap_rsa] == (int)rsa_off) || (pba->has_ncdm == _TRUE_))
++    if ((ppw->approx[ppw->index_ap_rsa] == (int)rsa_off) || ((pba->has_ncdm == _TRUE_) && (ppw->ae_streaming == _FALSE_)))
+       *timescale = MIN(tau_k,*timescale);
+ 
+     if (ppw->approx[ppw->index_ap_tca] == (int)tca_off) {
+@@ -7628,6 +7696,21 @@ int perturbations_einstein(
+ 
+       /* equation for phi' */
+       ppw->pvecmetric[ppw->index_mt_phi_prime] = -a_prime_over_a * ppw->pvecmetric[ppw->index_mt_psi] + 1.5 * (a2/k2) * ppw->rho_plus_p_theta;
++      ppw->pvecmetric[ppw->index_mt_theta_ae] = 0.;
++
++      /* khronometric gravity (c14->0). With F = phi'+aH psi:
++         0i:      k2 (2 g F - c2 theta_u) = 3a2 (rho+p)theta          (relic MOMENTUM density)
++         khronon: (c2[k2+3(aH^2-aH')]-3a2W) theta_u - 3 c2 k2 F = S   (relic energy flux minus momentum density) */
++      if (pba->ae_c2 != 0.) {
++        double c2 = pba->ae_c2, g = pba->ae_g;
++        double P_ae = c2*(k2-3.*a*ppw->pvecback[pba->index_bg_H_prime])-ppw->ae_Wa;
++        double det = P_ae-1.5*c2*c2*k2/g;
++        class_test(det <= 0.,ppt->error_message,"aether seesaw: khronon constraint singular at k=%e, a=%e (c2=%e too small)",k,a,c2);
++        double theta_u = (ppw->ae_S+4.5*c2/g*a2*ppw->rho_plus_p_theta)/det;
++        ppw->pvecmetric[ppw->index_mt_theta_ae] = theta_u;
++        ppw->pvecmetric[ppw->index_mt_phi_prime] = -a_prime_over_a * ppw->pvecmetric[ppw->index_mt_psi]
++          + (1.5*a2/k2*ppw->rho_plus_p_theta+0.5*c2*theta_u)/g;
++      }
+ 
+       /* eventually, infer radiation streaming approximation for
+          gamma and ur (this is exactly the right place to do it
+@@ -7654,6 +7737,25 @@ int perturbations_einstein(
+       /* first equation involving total density fluctuation */
+       ppw->pvecmetric[ppw->index_mt_h_prime] =
+         ( k2 * s2_squared * y[ppw->pv->index_pt_eta] + 1.5 * a2 * ppw->delta_rho)/(0.5*a_prime_over_a);  /* h' */
++      ppw->pvecmetric[ppw->index_mt_theta_ae] = 0.;
++
++      /* khronometric gravity (c14->0), flat space: solve together
++         00:      g aH h' + 3 c2 aH theta_u = 2 k2 eta + 3a2 delta_rho = r0
++         khronon: P theta_u + Q h' = S,  P = c2[k2+3(aH^2-aH')]-3a2W,  Q = (c2 k2+B)/2
++         Z = h'/2+theta_u is computed separately because the two terms nearly cancel for k >> aH */
++      double Z_ae = 0.;
++      if (pba->ae_c2 != 0.) {
++        double c2 = pba->ae_c2, g = pba->ae_g;
++        double r0 = 2.*k2*y[ppw->pv->index_pt_eta]+3.*a2*ppw->delta_rho;
++        double m_ae = -3.*c2*a*ppw->pvecback[pba->index_bg_H_prime]-ppw->ae_Wa;
++        double P_ae = c2*k2+m_ae;
++        double Q_ae = 0.5*(c2*k2+ppw->ae_B);
++        double det = a_prime_over_a*(g*P_ae-3.*c2*Q_ae);
++        class_test(det <= 0.,ppt->error_message,"aether seesaw: khronon constraint singular at k=%e, a=%e (c2=%e too small)",k,a,c2);
++        ppw->pvecmetric[ppw->index_mt_h_prime] = (P_ae*r0-3.*c2*a_prime_over_a*ppw->ae_S)/det;
++        ppw->pvecmetric[ppw->index_mt_theta_ae] = (g*a_prime_over_a*ppw->ae_S-Q_ae*r0)/det;
++        Z_ae = (0.5*(m_ae-ppw->ae_B)*r0+a_prime_over_a*ppw->ae_S)/det;
++      }
+ 
+       /* eventually, infer radiation streaming approximation for
+          gamma and ur (this is exactly the right place to do it
+@@ -7666,6 +7768,10 @@ int perturbations_einstein(
+                    ppt->error_message);
+       }
+ 
++      /* aether relics in the free-streaming regime (needs h' and theta_u) */
++      if ((pba->has_ae_relic == _TRUE_) && (ppw->ae_streaming == _TRUE_))
++        perturbations_ae_streaming(pba,ppt,k,y,ppw);
++
+       if ((pba->has_idr==_TRUE_)&&(ppw->approx[ppw->index_ap_rsa_idr] == (int)rsa_idr_on)) {
+ 
+         class_call(perturbations_rsa_idr_delta_and_theta(ppr,pba,pth,ppt,k,y,a_prime_over_a,ppw->pvecthermo,ppw,ppt->error_message),
+@@ -7677,8 +7783,11 @@ int perturbations_einstein(
+ 
+       /* second equation involving total velocity */
+       ppw->pvecmetric[ppw->index_mt_eta_prime] = (1.5 * a2 * ppw->rho_plus_p_theta + 0.5 * pba->K * ppw->pvecmetric[ppw->index_mt_h_prime])/k2/s2_squared;  /* eta' */
++      if (pba->ae_c2 != 0.)
++        ppw->pvecmetric[ppw->index_mt_eta_prime] += 0.5*pba->ae_c2*Z_ae;
+ 
+-      /* third equation involving total pressure */
++      /* third equation involving total pressure. GR only: with c2 != 0 it has extra terms. h'' is used only by the tight-coupling
++         schemes second_order_CRS and second_order_CLASS, which are forbidden in that case. */
+       ppw->pvecmetric[ppw->index_mt_h_prime_prime] =
+         - 2. * a_prime_over_a * ppw->pvecmetric[ppw->index_mt_h_prime]
+         + 2. * k2 * s2_squared * y[ppw->pv->index_pt_eta]
+@@ -7776,6 +7885,75 @@ int perturbations_einstein(
+ 
+ }
+ 
++/**
++ * Aether relics: add the perturbations of one species to the total, and store (delta,theta,shear)_ncdm. Since the energy density of the
++ * relics goes through zero, they are normalised to that of a massless species: delta = delta_rho/(3p), theta = (rho+p)theta/(4p), same for
++ * the shear.
++ */
++
++int perturbations_ae_add_species(
++                                 struct background * pba,
++                                 int n_ncdm,
++                                 struct perturbations_workspace * ppw,
++                                 double delta_rho,
++                                 double rho_plus_p_theta,
++                                 double rho_plus_p_shear,
++                                 double delta_p
++                                 ) {
++  double p = ppw->pvecback[pba->index_bg_p_ncdm1+n_ncdm];
++
++  ppw->delta_ncdm[n_ncdm] = delta_rho/(3.*p);
++  ppw->theta_ncdm[n_ncdm] = rho_plus_p_theta/(4.*p);
++  ppw->shear_ncdm[n_ncdm] = rho_plus_p_shear/(4.*p);
++  ppw->delta_rho += delta_rho;
++  ppw->rho_plus_p_theta += rho_plus_p_theta;
++  ppw->rho_plus_p_shear += rho_plus_p_shear;
++  ppw->delta_p += delta_p;
++
++  return _SUCCESS_;
++}
++
++/**
++ * Aether relics, k tau >> 1, synchronous gauge: slowly varying solution of the collisionless hierarchy for each momentum,
++ * Psi_1 = D (h'/2 + w theta_u)/(3 k v),  Psi_0 = D [ (eta - aH h'/2k^2) epsilon/(q v) - aH h'/2k^2 ],  Psi_2 = 0,  D = dlnf0/dlnq.
++ * For massless particles this is the usual radiation streaming approximation. To be called when h' and theta_u are known.
++ */
++
++int perturbations_ae_streaming(
++                               struct background * pba,
++                               struct perturbations * ppt,
++                               double k,
++                               double * y,
++                               struct perturbations_workspace * ppw
++                               ) {
++  int n_ncdm,index_q;
++  double a,factor,q,wq,D,epsilon,v,w,X,theta_u,Ha,psi0,psi1,drho,mom,dp;
++
++  a = ppw->pvecback[pba->index_bg_a];
++  X = 0.5*ppw->pvecmetric[ppw->index_mt_h_prime];
++  theta_u = ppw->pvecmetric[ppw->index_mt_theta_ae];
++  Ha = a*ppw->pvecback[pba->index_bg_H]*X/k/k; /* aH alpha for k >> aH */
++
++  for (n_ncdm=0; n_ncdm < pba->N_ncdm; n_ncdm++) {
++    factor = pba->factor_ncdm[n_ncdm]/pow(a,4);
++    drho = 0.; mom = 0.; dp = 0.;
++    for (index_q=0; index_q < pba->q_size_ncdm[n_ncdm]; index_q++) {
++      q = pba->q_ncdm[n_ncdm][index_q];
++      wq = q*q*pba->w_ncdm[n_ncdm][index_q];
++      D = pba->dlnf0_dlnq_ncdm[n_ncdm][index_q];
++      background_ncdm_dispersion(pba,n_ncdm,q,a,&epsilon,&v,&w);
++      psi0 = D*((y[ppw->pv->index_pt_eta]-Ha)*epsilon/(q*v)-Ha);
++      psi1 = D*(X+w*theta_u)/(3.*k*v);
++      drho += wq*epsilon*psi0;
++      dp += wq*q*v*psi0/3.;
++      mom += k*wq*q*psi1;
++    }
++    perturbations_ae_add_species(pba,n_ncdm,ppw,factor*drho,factor*mom,0.,factor*dp);
++  }
++
++  return _SUCCESS_;
++}
++
+ /**
+  * Compute total stress-energy tensor (bacvkground and perturbations)
+  *
+@@ -7826,6 +8004,7 @@ int perturbations_total_stress_energy(
+   double rho_plus_p_ncdm;
+   int index_q,n_ncdm,idx;
+   double epsilon,q,q2,cg2_ncdm,w_ncdm,rho_ncdm_bg,p_ncdm_bg,pseudo_p_ncdm;
++  double v_ncdm,w_ae,wq_ae,dlnf0_ae;
+   double w_fld,dw_over_da_fld,integral_fld;
+   double gwncdm,pincdm;
+   double rho_relativistic, rho_fs;
+@@ -8085,8 +8264,49 @@ int perturbations_total_stress_energy(
+       ppw->theta_cb = rho_plus_p_theta_m/rho_plus_p_m;
+ 
+ 
++    ppw->ae_S = 0.;
++    ppw->ae_Wa = 0.;
++    ppw->ae_B = 0.;
++
++    /* aether seesaw relics: moments with E and v of each momentum bin, valid with the full hierarchy and with the q-by-q fluid.
++       (rho+p)theta is the MOMENTUM density k<q Psi_1>; the energy flux k<epsilon v Psi_1> differs by -k<q w Psi_1> and enters only
++       the khronon equation. In the free-streaming regime Psi_l is proportional to h' and theta_u, see perturbations_ae_streaming(). */
++    if (pba->has_ae_relic == _TRUE_) {
++      idx = ppw->pv->index_pt_psi0_ncdm1;
++      for (n_ncdm=0; n_ncdm < pba->N_ncdm; n_ncdm++){
++        rho_delta_ncdm = 0.;
++        rho_plus_p_theta_ncdm = 0.;
++        rho_plus_p_shear_ncdm = 0.;
++        delta_p_ncdm = 0.;
++        factor = pba->factor_ncdm[n_ncdm]/pow(a,4);
++        for (index_q=0; index_q < pba->q_size_ncdm[n_ncdm]; index_q ++) {
++          q = pba->q_ncdm[n_ncdm][index_q];
++          wq_ae = q*q*pba->w_ncdm[n_ncdm][index_q];
++          dlnf0_ae = pba->dlnf0_dlnq_ncdm[n_ncdm][index_q];
++          background_ncdm_dispersion(pba,n_ncdm,q,a,&epsilon,&v_ncdm,&w_ae);
++          ppw->ae_Wa -= a2*factor*wq_ae*dlnf0_ae*epsilon*w_ae;
++          if (ppw->ae_streaming == _TRUE_) {
++            /* Psi_1 = dlnf0 (h'/2 + w theta_u)/(3 k v) */
++            ppw->ae_B += a2*factor*wq_ae*q*w_ae*dlnf0_ae/v_ncdm;
++            ppw->ae_Wa -= a2*factor*wq_ae*q*w_ae*w_ae*dlnf0_ae/v_ncdm;
++          }
++          else {
++            rho_delta_ncdm += wq_ae*epsilon*y[idx];
++            rho_plus_p_theta_ncdm += wq_ae*q*y[idx+1];
++            rho_plus_p_shear_ncdm += wq_ae*q*v_ncdm*y[idx+2];
++            delta_p_ncdm += wq_ae*q*v_ncdm*y[idx];
++            ppw->ae_S -= 3.*a2*k*factor*wq_ae*q*w_ae*y[idx+1];
++            idx+=(ppw->pv->l_max_ncdm[n_ncdm]+1);
++          }
++        }
++        perturbations_ae_add_species(pba,n_ncdm,ppw,factor*rho_delta_ncdm,k*factor*rho_plus_p_theta_ncdm,2./3.*factor*rho_plus_p_shear_ncdm,factor*delta_p_ncdm/3.);
++        ppw->rho_plus_p_tot += ppw->pvecback[pba->index_bg_rho_ncdm1+n_ncdm]+ppw->pvecback[pba->index_bg_p_ncdm1+n_ncdm];
++      }
++      /* The relics are not counted as matter: delta_m = delta_cb and theta_m = theta_cb (their density goes through zero). */
++    }
++
+     /* non-cold dark matter contribution */
+-    if (pba->has_ncdm == _TRUE_) {
++    if ((pba->has_ncdm == _TRUE_) && (pba->has_ae_relic == _FALSE_)) {
+       idx = ppw->pv->index_pt_psi0_ncdm1;
+       if (ppw->approx[ppw->index_ap_ncdmfa] == (int)ncdmfa_on){
+         // The perturbations are evolved integrated:
+@@ -8127,12 +8347,12 @@ int perturbations_total_stress_energy(
+ 
+             q = pba->q_ncdm[n_ncdm][index_q];
+             q2 = q*q;
+-            epsilon = sqrt(q2+pba->M_ncdm[n_ncdm]*pba->M_ncdm[n_ncdm]*a2);
++            background_ncdm_dispersion(pba,n_ncdm,q,a,&epsilon,&v_ncdm,&w_ae);
+ 
+             rho_delta_ncdm += q2*epsilon*pba->w_ncdm[n_ncdm][index_q]*y[idx];
+             rho_plus_p_theta_ncdm += q2*q*pba->w_ncdm[n_ncdm][index_q]*y[idx+1];
+-            rho_plus_p_shear_ncdm += q2*q2/epsilon*pba->w_ncdm[n_ncdm][index_q]*y[idx+2];
+-            delta_p_ncdm += q2*q2/epsilon*pba->w_ncdm[n_ncdm][index_q]*y[idx];
++            rho_plus_p_shear_ncdm += q2*q*v_ncdm*pba->w_ncdm[n_ncdm][index_q]*y[idx+2];
++            delta_p_ncdm += q2*q*v_ncdm*pba->w_ncdm[n_ncdm][index_q]*y[idx];
+ 
+             //Jump to next momentum bin:
+             idx+=(ppw->pv->l_max_ncdm[n_ncdm]+1);
+@@ -8444,9 +8664,9 @@ int perturbations_total_stress_energy(
+ 
+           q = pba->q_ncdm[n_ncdm][index_q];
+           q2 = q*q;
+-          epsilon = sqrt(q2+pba->M_ncdm[n_ncdm]*pba->M_ncdm[n_ncdm]*a2);
++          background_ncdm_dispersion(pba,n_ncdm,q,a,&epsilon,&v_ncdm,&w_ae);
+ 
+-          pincdm += q2*q2/epsilon*pba->w_ncdm[n_ncdm][index_q]*(y[idx+1]+y[idx+3]);
++          pincdm += q2*q*v_ncdm*pba->w_ncdm[n_ncdm][index_q]*(y[idx+1]+y[idx+3]);
+ 
+           /* Jump to next momentum bin: */
+           idx+=(ppw->pv->l_max_ncdm[n_ncdm]+1);
+@@ -8547,9 +8767,9 @@ int perturbations_total_stress_energy(
+ 
+           q = pba->q_ncdm[n_ncdm][index_q];
+           q2 = q*q;
+-          epsilon = sqrt(q2+pba->M_ncdm[n_ncdm]*pba->M_ncdm[n_ncdm]*a2);
++          background_ncdm_dispersion(pba,n_ncdm,q,a,&epsilon,&v_ncdm,&w_ae);
+ 
+-          gwncdm += q2*q2/epsilon*pba->w_ncdm[n_ncdm][index_q]*(1./15.*y[idx]+2./21.*y[idx+2]+1./35.*y[idx+4]);
++          gwncdm += q2*q*v_ncdm*pba->w_ncdm[n_ncdm][index_q]*(1./15.*y[idx]+2./21.*y[idx+2]+1./35.*y[idx+4]);
+ 
+           /* Jump to next momentum bin: */
+           idx+=(ppw->pv->l_max_ncdm[n_ncdm]+1);
+@@ -9485,7 +9705,7 @@ int perturbations_print_variables(double tau,
+   double rho_plus_p_shear_ncdm = 0.0;
+   double delta_p_ncdm = 0.0;
+   double factor = 0.0;
+-  double q,q2,epsilon;
++  double q,q2,epsilon,v_ncdm,w_ae;
+   double p_prime_over_rho_ncdm = 0.0;
+   double delta_ncdm_syn = 0.0;
+   /** - ncdm sector ends */
+@@ -9712,7 +9932,16 @@ int perturbations_print_variables(double tau,
+     if (pba->has_ncdm == _TRUE_) {
+       /** - --> Get delta, deltaP/rho, theta, shear and store in array */
+       idx = ppw->pv->index_pt_psi0_ncdm1;
+-      if (ppw->approx[ppw->index_ap_ncdmfa] == (int)ncdmfa_on){
++      if (pba->has_ae_relic == _TRUE_) {
++        /* normalised as in perturbations_ae_add_species(); no sound speed */
++        for (n_ncdm=0; n_ncdm < pba->N_ncdm; n_ncdm++){
++          delta_ncdm[n_ncdm] = ppw->delta_ncdm[n_ncdm];
++          theta_ncdm[n_ncdm] = ppw->theta_ncdm[n_ncdm];
++          shear_ncdm[n_ncdm] = ppw->shear_ncdm[n_ncdm];
++          delta_p_over_delta_rho_ncdm[n_ncdm] = 0.;
++        }
++      }
++      else if (ppw->approx[ppw->index_ap_ncdmfa] == (int)ncdmfa_on){
+         // The perturbations are evolved integrated:
+         for (n_ncdm=0; n_ncdm < pba->N_ncdm; n_ncdm++){
+           rho_ncdm_bg = pvecback[pba->index_bg_rho_ncdm1+n_ncdm];
+@@ -9741,12 +9970,12 @@ int perturbations_print_variables(double tau,
+ 
+             q = pba->q_ncdm[n_ncdm][index_q];
+             q2 = q*q;
+-            epsilon = sqrt(q2+pba->M_ncdm[n_ncdm]*pba->M_ncdm[n_ncdm]*a2);
++            background_ncdm_dispersion(pba,n_ncdm,q,a,&epsilon,&v_ncdm,&w_ae);
+ 
+             rho_delta_ncdm += q2*epsilon*pba->w_ncdm[n_ncdm][index_q]*y[idx];
+             rho_plus_p_theta_ncdm += q2*q*pba->w_ncdm[n_ncdm][index_q]*y[idx+1];
+-            rho_plus_p_shear_ncdm += q2*q2/epsilon*pba->w_ncdm[n_ncdm][index_q]*y[idx+2];
+-            delta_p_ncdm += q2*q2/epsilon*pba->w_ncdm[n_ncdm][index_q]*y[idx];
++            rho_plus_p_shear_ncdm += q2*q*v_ncdm*pba->w_ncdm[n_ncdm][index_q]*y[idx+2];
++            delta_p_ncdm += q2*q*v_ncdm*pba->w_ncdm[n_ncdm][index_q]*y[idx];
+ 
+             //Jump to next momentum bin:
+             idx+=(ppw->pv->l_max_ncdm[n_ncdm]+1);
+@@ -9841,7 +10070,15 @@ int perturbations_print_variables(double tau,
+         theta_idm += k*k*alpha;
+       }
+ 
+-      if (pba->has_ncdm == _TRUE_) {
++      if (pba->has_ae_relic == _TRUE_) {
++        for (n_ncdm=0; n_ncdm < pba->N_ncdm; n_ncdm++){
++          rho_ncdm_bg = pvecback[pba->index_bg_rho_ncdm1+n_ncdm];
++          p_ncdm_bg = pvecback[pba->index_bg_p_ncdm1+n_ncdm];
++          delta_ncdm[n_ncdm] -= a*H*(rho_ncdm_bg+p_ncdm_bg)/p_ncdm_bg*alpha;
++          theta_ncdm[n_ncdm] += k*k*alpha*(rho_ncdm_bg+p_ncdm_bg)/(4.*p_ncdm_bg);
++        }
++      }
++      else if (pba->has_ncdm == _TRUE_) {
+         for (n_ncdm=0; n_ncdm < pba->N_ncdm; n_ncdm++){
+           rho_ncdm_bg = pvecback[pba->index_bg_rho_ncdm1+n_ncdm];
+           p_ncdm_bg = pvecback[pba->index_bg_p_ncdm1+n_ncdm];
+@@ -9959,6 +10196,17 @@ int perturbations_print_variables(double tau,
+     class_store_double(dataptr, ppw->delta_rho_fld, pba->has_fld, storeidx);
+     class_store_double(dataptr, ppw->rho_plus_p_theta_fld, pba->has_fld, storeidx);
+     class_store_double(dataptr, ppw->delta_p_fld, pba->has_fld, storeidx);
++    class_store_double(dataptr, pvecmetric[ppw->index_mt_theta_ae]+((ppt->gauge==synchronous)&&(ppt->get_perturbations_in_current_gauge==_FALSE_)?k*k*pvecmetric[ppw->index_mt_alpha]:0.), _ae_out_, storeidx);
++    class_store_double(dataptr, y[ppw->pv->index_pt_eta], _ae_syn_, storeidx);
++    class_store_double(dataptr, pvecmetric[ppw->index_mt_h_prime], _ae_syn_, storeidx);
++    class_store_double(dataptr, pvecmetric[ppw->index_mt_eta_prime], _ae_syn_, storeidx);
++    class_store_double(dataptr, pvecmetric[ppw->index_mt_theta_ae], _ae_syn_, storeidx);
++    class_store_double(dataptr, pvecmetric[ppw->index_mt_alpha], _ae_syn_, storeidx);
++    class_store_double(dataptr, pvecmetric[ppw->index_mt_alpha_prime], _ae_syn_, storeidx);
++    class_store_double(dataptr, ppw->delta_p, _ae_out_, storeidx);
++    class_store_double(dataptr, ppw->delta_rho, _ae_out_, storeidx);
++    class_store_double(dataptr, ppw->rho_plus_p_theta, _ae_out_, storeidx);
++    class_store_double(dataptr, ppw->rho_plus_p_shear, _ae_out_, storeidx);
+     //fprintf(ppw->perturbations_output_file,"\n");
+ 
+   }
+@@ -10303,12 +10551,12 @@ int perturbations_print_variables(double tau,
+ 
+           q = pba->q_ncdm[n_ncdm][index_q];
+           q2 = q*q;
+-          epsilon = sqrt(q2+pba->M_ncdm[n_ncdm]*pba->M_ncdm[n_ncdm]*a2);
++          background_ncdm_dispersion(pba,n_ncdm,q,a,&epsilon,&v_ncdm,&w_ae);
+ 
+           rho_delta_ncdm += q2*epsilon*pba->w_ncdm[n_ncdm][index_q]*y[idx];
+           rho_plus_p_theta_ncdm += q2*q*pba->w_ncdm[n_ncdm][index_q]*y[idx+1];
+-          rho_plus_p_shear_ncdm += q2*q2/epsilon*pba->w_ncdm[n_ncdm][index_q]*y[idx+2];
+-          delta_p_ncdm += q2*q2/epsilon*pba->w_ncdm[n_ncdm][index_q]*y[idx];
++          rho_plus_p_shear_ncdm += q2*q*v_ncdm*pba->w_ncdm[n_ncdm][index_q]*y[idx+2];
++          delta_p_ncdm += q2*q*v_ncdm*pba->w_ncdm[n_ncdm][index_q]*y[idx];
+ 
+           //Jump to next momentum bin:
+           idx+=(ppw->pv->l_max_ncdm[n_ncdm]+1);
+@@ -10433,6 +10681,7 @@ int perturbations_derivs(double tau,
+   /* for use with non-cold dark matter (ncdm): */
+   int index_q,n_ncdm,idx;
+   double q,epsilon,dlnf0_dlnq,qk_div_epsilon;
++  double v_ncdm,w_ae,metric_ae;
+   double rho_ncdm_bg,p_ncdm_bg,pseudo_p_ncdm,w_ncdm,ca2_ncdm,ceff2_ncdm=0.,cvis2_ncdm=0.;
+ 
+   /* for use with curvature */
+@@ -11289,9 +11538,26 @@ int perturbations_derivs(double tau,
+ 
+       idx = pv->index_pt_psi0_ncdm1;
+ 
++      /** - ----> aether relics with l_max=2 for each momentum: same closure as ufa_class (Psi_3 from the l_max=2 truncation,
++          leading source at k tau >> 1), with the velocity v and the force from the aether */
++      if ((pba->has_ae_relic == _TRUE_) && (ppw->approx[ppw->index_ap_ncdmfa] == (int)ncdmfa_on)) {
++        for (n_ncdm=0; n_ncdm<pv->N_ncdm; n_ncdm++) {
++          for (index_q=0; index_q < pv->q_size_ncdm[n_ncdm]; index_q++) {
++            dlnf0_dlnq = pba->dlnf0_dlnq_ncdm[n_ncdm][index_q];
++            q = pba->q_ncdm[n_ncdm][index_q];
++            background_ncdm_dispersion(pba,n_ncdm,q,a,&epsilon,&v_ncdm,&w_ae);
++            metric_ae = w_ae*pvecmetric[ppw->index_mt_theta_ae];
++            dy[idx] = -k*v_ncdm*y[idx+1]+(metric_continuity+metric_ae)*dlnf0_dlnq/3.;
++            dy[idx+1] = k*v_ncdm/3.*(y[idx]-2.*y[idx+2]);
++            dy[idx+2] = k*v_ncdm*y[idx+1]-3./tau*y[idx+2]-(metric_ufa_class+metric_ae)*dlnf0_dlnq/3.;
++            idx += 3;
++          }
++        }
++      }
++
+       /** - ----> first case: use a fluid approximation (ncdmfa) */
+       //TBC: curvature
+-      if (ppw->approx[ppw->index_ap_ncdmfa] == (int)ncdmfa_on) {
++      else if (ppw->approx[ppw->index_ap_ncdmfa] == (int)ncdmfa_on) {
+ 
+         /** - -----> loop over species */
+ 
+@@ -11381,12 +11647,15 @@ int perturbations_derivs(double tau,
+ 
+             dlnf0_dlnq = pba->dlnf0_dlnq_ncdm[n_ncdm][index_q];
+             q = pba->q_ncdm[n_ncdm][index_q];
+-            epsilon = sqrt(q*q+a2*pba->M_ncdm[n_ncdm]*pba->M_ncdm[n_ncdm]);
+-            qk_div_epsilon = k*q/epsilon;
++            background_ncdm_dispersion(pba,n_ncdm,q,a,&epsilon,&v_ncdm,&w_ae);
++            qk_div_epsilon = k*v_ncdm;
+ 
+             /** - -----> ncdm density for given momentum bin */
+ 
+-            dy[idx] = -qk_div_epsilon*y[idx+1]+metric_continuity*dlnf0_dlnq/3.;
++            /* metric_ae: force of the perturbed aether on the relics (w_ae=0 for ordinary particles) */
++            metric_ae = w_ae*pvecmetric[ppw->index_mt_theta_ae];
++
++            dy[idx] = -qk_div_epsilon*y[idx+1]+(metric_continuity+metric_ae)*dlnf0_dlnq/3.;
+ 
+             /** - -----> ncdm velocity for given momentum bin */
+ 
+@@ -11396,7 +11665,7 @@ int perturbations_derivs(double tau,
+             /** - -----> ncdm shear for given momentum bin */
+ 
+             dy[idx+2] = qk_div_epsilon/5.0*(2*s_l[2]*y[idx+1]-3.*s_l[3]*y[idx+3])
+-              -s_l[2]*metric_shear*2./15.*dlnf0_dlnq;
++              -s_l[2]*(metric_shear+metric_ae)*2./15.*dlnf0_dlnq;
+ 
+             /** - -----> ncdm l>3 for given momentum bin */
+ 
+@@ -11802,8 +12071,8 @@ int perturbations_derivs(double tau,
+ 
+           dlnf0_dlnq = pba->dlnf0_dlnq_ncdm[n_ncdm][index_q];
+           q = pba->q_ncdm[n_ncdm][index_q];
+-          epsilon = sqrt(q*q+a2*pba->M_ncdm[n_ncdm]*pba->M_ncdm[n_ncdm]);
+-          qk_div_epsilon = k*q/epsilon;
++          background_ncdm_dispersion(pba,n_ncdm,q,a,&epsilon,&v_ncdm,&w_ae);
++          qk_div_epsilon = k*v_ncdm;
+ 
+           /* The metric terms: in synchronous gauge, the metric changes
+              the momentum by dq/dtau = -q h'_ij n^i n^j / 2 for any mass
+@@ -12061,8 +12330,8 @@ int perturbations_derivs(double tau,
+ 
+           dlnf0_dlnq = pba->dlnf0_dlnq_ncdm[n_ncdm][index_q];
+           q = pba->q_ncdm[n_ncdm][index_q];
+-          epsilon = sqrt(q*q+a2*pba->M_ncdm[n_ncdm]*pba->M_ncdm[n_ncdm]);
+-          qk_div_epsilon = k*q/epsilon;
++          background_ncdm_dispersion(pba,n_ncdm,q,a,&epsilon,&v_ncdm,&w_ae);
++          qk_div_epsilon = k*v_ncdm;
+ 
+           /** - ----> ncdm density for given momentum bin */
+ 
+diff --git a/source/thermodynamics.c b/source/thermodynamics.c
+index 64c3ac74..3d9493c4 100644
+--- a/source/thermodynamics.c
++++ b/source/thermodynamics.c
+@@ -750,6 +750,10 @@ int thermodynamics_helium_from_bbn(
+    */
+   DeltaNeff = Neff_bbn - 3.046;
+ 
++  /* khronometric gravity: H^2 = rho/g during BBN while the lab G is unchanged. The helium abundance is set by H at
++     weak freeze-out (g_*=43/4), where H^2 -> H^2/g is the same as Delta N_eff = -(43/7)(1-1/g). */
++  DeltaNeff -= 43./7.*(1.-1./pba->ae_g);
++
+   /* the following file is assumed to contain (apart from comments and blank lines):
+      - the two numbers (num_omegab, num_deltaN) = number of values of BBN free parameters
+      - three columns (omegab, deltaN, YHe) where omegab = Omega0_b h^2 and deltaN = Neff-3.046 by definition

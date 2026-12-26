@@ -1,0 +1,79 @@
+== 1. three-flavour fit to the real data (NO, IO), massive neutrinos
+   NO: chi2=604.619  s12=0.30195+-0.0054 s13=0.021948+-0.00061 s23=0.51382+-0.061 d21=7.4098e-05+-7e-07 d31=0.0025048+-1.9e-05 {'JUNO': 177.82, 'DayaBay': 214.21, 'KamLAND': 91.95, 'DeepCore': 119.21, 'Solar': 1.43}
+   IO: chi2=607.464  s12=0.30184+-0.0054 s13=0.021897+-0.0006 s23=0.5138+-0.062 d21=7.4093e-05+-7e-07 d31=-0.0024754+-1.9e-05 {'JUNO': 178.25, 'DayaBay': 214.14, 'KamLAND': 92.02, 'DeepCore': 121.55, 'Solar': 1.52}
+== 2. aether seesaw, benchmarks refitted (all five oscillation parameters free)
+   d=0.01 mu0^2=0 ln=None: chi2-chi2(3nu)=-1.30e-05  best fit [3.01949950e-01 2.19479495e-02 5.13815493e-01 7.40984520e-05
+ 2.50482165e-03]
+   d=0.01 mu0^2=0 ln=39.1: chi2-chi2(3nu)=+4.18e-03  best fit [3.01949733e-01 2.19480096e-02 5.13839463e-01 7.40984614e-05
+ 2.50481115e-03]
+   d=0.01 mu0^2=0.1 ln=39.1: chi2-chi2(3nu)=+4.18e-03  best fit [3.01949733e-01 2.19480096e-02 5.13839463e-01 7.40984614e-05
+ 2.50481115e-03]
+   d=5e-06 mu0^2=0 ln=None: chi2-chi2(3nu)=-1.30e-05  best fit [3.01949950e-01 2.19479495e-02 5.13815493e-01 7.40984520e-05
+ 2.50482165e-03]
+   d=0.028 mu0^2=0 ln=39.1: chi2-chi2(3nu)=+1.18e-02  best fit [3.01949127e-01 2.19481288e-02 5.13885752e-01 7.40984815e-05
+ 2.50479533e-03]
+   DeepCore profile in dm31: polynomial residual 0.016; 3nu chi2 with this shortcut 604.647 (full 604.619)
+== 3. delta scan, oscillation parameters refitted at each point
+   mu0^2=0, no loop term
+      log10 d=-14.75  dchi2= 5589.526   {'JUNO': 50.26, 'DayaBay': 5500.49, 'KamLAND': -3.94, 'Solar': 24.96, 'DeepCore': 17.76}
+      log10 d=-14.50  dchi2=  714.446   {'JUNO': 9.57, 'DayaBay': 685.53, 'KamLAND': -3.56, 'Solar': 20.78, 'DeepCore': 2.12}
+      log10 d=-14.25  dchi2=   65.397   {'JUNO': 7.39, 'DayaBay': 43.52, 'KamLAND': -2.47, 'Solar': 16.66, 'DeepCore': 0.29}
+      log10 d=-14.00  dchi2=   15.547   {'JUNO': 2.53, 'DayaBay': 2.11, 'KamLAND': -1.49, 'Solar': 12.2, 'DeepCore': 0.2}
+      log10 d=-13.75  dchi2=    9.144   {'JUNO': 0.9, 'DayaBay': 0.35, 'KamLAND': -0.9, 'Solar': 8.7, 'DeepCore': 0.1}
+      log10 d=-13.50  dchi2=    5.987   {'JUNO': 0.32, 'DayaBay': 0.15, 'KamLAND': -0.51, 'Solar': 5.97, 'DeepCore': 0.06}
+      log10 d=-13.25  dchi2=    3.733   {'JUNO': 0.11, 'DayaBay': 0.07, 'KamLAND': -0.29, 'Solar': 3.81, 'DeepCore': 0.03}
+      log10 d=-13.00  dchi2=    2.117   {'JUNO': 0.05, 'DayaBay': 0.04, 'KamLAND': -0.17, 'Solar': 2.18, 'DeepCore': 0.02}
+      log10 d=-12.75  dchi2=    1.083   {'JUNO': 0.02, 'DayaBay': 0.02, 'KamLAND': -0.1, 'Solar': 1.13, 'DeepCore': 0.01}
+      log10 d=-12.50  dchi2=    0.516   {'JUNO': 0.01, 'DayaBay': 0.01, 'KamLAND': -0.06, 'Solar': 0.55, 'DeepCore': 0.0}
+      log10 d=-12.25  dchi2=    0.240   {'JUNO': 0.01, 'DayaBay': 0.01, 'KamLAND': -0.03, 'Solar': 0.26, 'DeepCore': 0.0}
+      log10 d=-12.00  dchi2=    0.114   {'JUNO': 0.0, 'DayaBay': 0.0, 'KamLAND': -0.02, 'Solar': 0.13, 'DeepCore': 0.0}
+      log10 d=-11.75  dchi2=    0.056   {'JUNO': 0.0, 'DayaBay': 0.0, 'KamLAND': -0.01, 'Solar': 0.06, 'DeepCore': 0.0}
+      log10 d=-11.50  dchi2=    0.029   {'JUNO': 0.0, 'DayaBay': 0.0, 'KamLAND': -0.01, 'Solar': 0.03, 'DeepCore': 0.0}
+      log10 d=-11.25  dchi2=    0.015   {'JUNO': 0.0, 'DayaBay': 0.0, 'KamLAND': -0.0, 'Solar': 0.02, 'DeepCore': 0.0}
+      log10 d= -9.00  dchi2=    0.000   {'JUNO': 0.0, 'DayaBay': 0.0, 'KamLAND': -0.0, 'Solar': 0.0, 'DeepCore': 0.0}
+      log10 d= -6.00  dchi2=    0.000   {'JUNO': 0.0, 'DayaBay': -0.0, 'KamLAND': -0.0, 'Solar': 0.0, 'DeepCore': 0.0}
+      log10 d= -4.00  dchi2=    0.000   {'JUNO': 0.0, 'DayaBay': 0.0, 'KamLAND': -0.0, 'Solar': 0.0, 'DeepCore': 0.0}
+   mu0^2=0.1, no loop term
+      log10 d=-13.14  dchi2=  114.154   {'JUNO': 36.31, 'DayaBay': 53.38, 'KamLAND': -3.62, 'Solar': 26.82, 'DeepCore': 1.27}
+      log10 d=-12.89  dchi2=   58.686   {'JUNO': 23.4, 'DayaBay': 15.23, 'KamLAND': -3.86, 'Solar': 21.76, 'DeepCore': 2.16}
+      log10 d=-12.64  dchi2=   30.936   {'JUNO': 9.8, 'DayaBay': 5.93, 'KamLAND': -2.52, 'Solar': 16.68, 'DeepCore': 1.05}
+      log10 d=-12.39  dchi2=   16.913   {'JUNO': 3.3, 'DayaBay': 2.48, 'KamLAND': -1.54, 'Solar': 12.22, 'DeepCore': 0.46}
+      log10 d=-12.14  dchi2=   10.039   {'JUNO': 0.97, 'DayaBay': 1.0, 'KamLAND': -0.89, 'Solar': 8.71, 'DeepCore': 0.23}
+      log10 d=-11.89  dchi2=    6.363   {'JUNO': 0.39, 'DayaBay': 0.44, 'KamLAND': -0.57, 'Solar': 5.98, 'DeepCore': 0.12}
+      log10 d=-11.64  dchi2=    3.950   {'JUNO': 0.15, 'DayaBay': 0.2, 'KamLAND': -0.28, 'Solar': 3.82, 'DeepCore': 0.07}
+      log10 d=-11.39  dchi2=    2.229   {'JUNO': 0.06, 'DayaBay': 0.09, 'KamLAND': -0.16, 'Solar': 2.19, 'DeepCore': 0.04}
+      log10 d=-11.14  dchi2=    1.148   {'JUNO': 0.03, 'DayaBay': 0.05, 'KamLAND': -0.09, 'Solar': 1.13, 'DeepCore': 0.02}
+      log10 d=-10.89  dchi2=    0.552   {'JUNO': 0.02, 'DayaBay': 0.03, 'KamLAND': -0.05, 'Solar': 0.55, 'DeepCore': 0.01}
+      log10 d=-10.64  dchi2=    0.259   {'JUNO': 0.01, 'DayaBay': 0.01, 'KamLAND': -0.03, 'Solar': 0.26, 'DeepCore': 0.01}
+      log10 d=-10.39  dchi2=    0.123   {'JUNO': 0.0, 'DayaBay': 0.01, 'KamLAND': -0.02, 'Solar': 0.13, 'DeepCore': 0.0}
+      log10 d=-10.14  dchi2=    0.061   {'JUNO': 0.0, 'DayaBay': 0.0, 'KamLAND': -0.01, 'Solar': 0.06, 'DeepCore': 0.0}
+      log10 d= -9.89  dchi2=    0.031   {'JUNO': 0.0, 'DayaBay': 0.0, 'KamLAND': -0.01, 'Solar': 0.03, 'DeepCore': 0.0}
+      log10 d= -9.64  dchi2=    0.017   {'JUNO': 0.0, 'DayaBay': 0.0, 'KamLAND': -0.0, 'Solar': 0.02, 'DeepCore': 0.0}
+      log10 d= -9.00  dchi2=    0.004   {'JUNO': 0.0, 'DayaBay': 0.0, 'KamLAND': -0.0, 'Solar': 0.0, 'DeepCore': 0.0}
+      log10 d= -6.00  dchi2=   -0.001   {'JUNO': -0.0, 'DayaBay': 0.0, 'KamLAND': -0.0, 'Solar': -0.0, 'DeepCore': -0.0}
+      log10 d= -4.00  dchi2=    0.000   {'JUNO': 0.0, 'DayaBay': 0.0, 'KamLAND': -0.0, 'Solar': 0.0, 'DeepCore': 0.0}
+   mu0^2=0 with loop term, ln=39.1 (delta>1 is outside the draft theory, shown only to see where DeepCore becomes sensitive)
+      log10 d= -3.00  dchi2=    0.000
+      log10 d= -2.00  dchi2=    0.004
+      log10 d= -1.50  dchi2=    0.013
+      log10 d= -1.00  dchi2=    0.043
+      log10 d= -0.50  dchi2=    0.147
+      log10 d=  0.00  dchi2=    0.571
+      log10 d=  0.50  dchi2=    2.888
+      log10 d=  1.00  dchi2=   18.427
+== 4. mu0^2 dependence of the oscillation-only lower edge of delta
+   mu0^2=0: log10 d(95%) = -13.25, i.e. d > 5.6e-14
+   mu0^2=0.01: log10 d(95%) = -12.53, i.e. d > 3.0e-13
+   mu0^2=0.1: log10 d(95%) = -11.61, i.e. d > 2.5e-12
+   mu0^2=1: log10 d(95%) = -10.62, i.e. d > 2.4e-11
+   mu0^2=10: log10 d(95%) = -9.62, i.e. d > 2.4e-10
+== 5. test of the L/E law on data: phase = dm2 L/(2 E0) (E/E0)^n, massive or aether predict n=-1
+   JUNO                                 n = -0.9978 +- 0.0191   chi2(n=-1)-chi2(best)=0.02
+   KamLAND                              n = -0.8061 +- 0.0694   chi2(n=-1)-chi2(best)=3.49
+   DayaBay                              n = -1.0216 +- 0.0574   chi2(n=-1)-chi2(best)=0.15
+   DeepCore                             n = -0.9242 +- nan   chi2(n=-1)-chi2(best)=0.21
+   JUNO+DayaBay+KamLAND+DeepCore        n = -1.0055 +- 0.0062   chi2(n=-1)-chi2(best)=0.35
+   JUNO      : energy-independent phase (n=0) dchi2 = 561.5 ;  phase ~ L E (n=+1) dchi2 = 199.3
+   KamLAND   : energy-independent phase (n=0) dchi2 = 36.3 ;  phase ~ L E (n=+1) dchi2 = 3.5
+   DayaBay   : energy-independent phase (n=0) dchi2 = 157.5 ;  phase ~ L E (n=+1) dchi2 = 53.9
+   DeepCore  : energy-independent phase (n=0) dchi2 = 91.3 ;  phase ~ L E (n=+1) dchi2 = 101.3

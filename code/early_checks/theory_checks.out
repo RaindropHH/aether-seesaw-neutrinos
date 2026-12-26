@@ -1,0 +1,78 @@
+== 1. oscillations: full 6x6 (nonlinear Schur reduction, exact) minus 3-flavour, max |dP| over 9 channels
+   Daya Bay nubar 1.7km 1.8-9MeV    1.9e-10  9.8e-14  7.9e-12  6.0e-14
+   JUNO nubar 52.5km 1.8-9MeV       6.2e-09  3.0e-12  2.5e-10  1.1e-12
+   KamLAND nubar 180km              2.2e-08  1.1e-11  9.1e-10  4.1e-12
+   T2K nu 295km                     2.9e-14  4.8e-15  1.7e-13  5.4e-15
+   NOvA nu 810km                    5.9e-15  6.3e-15  1.4e-13  6.3e-15
+   NOvA nubar 810km                 4.9e-15  4.1e-15  1.2e-13  3.3e-15
+   atm nu 12700km 1-100GeV          3.9e-14  7.0e-14  2.2e-12  4.6e-14
+   atm nubar 12700km                3.3e-14  5.4e-14  1.6e-12  3.6e-14
+   columns (d,mu0^2) = [(5e-06, 0.0), (0.01, 0.0), (0.01, 0.1), (0.027, 0.0)]
+   solver check at 1 keV: light eigenvalues 6x6 [-1.25449843e-06 -1.21699852e-06 -2.76736684e-16]  Schur [-1.25449843e-06 -1.21699852e-06  7.86582076e-23]  closed form [-1.25449843e-06 -1.21699852e-06  0.00000000e+00]
+== 2. solar: adiabatic day P_ee, centre rho=150, Ye=0.67
+   E= 0.10 MeV  3nu 0.54520   model-3nu: -2.7e-08 -1.4e-11 -5.6e-10 -5.0e-12
+   E= 0.30 MeV  3nu 0.53865   model-3nu: -3.0e-09 -1.5e-12 -6.2e-11 -5.6e-13
+   E= 0.86 MeV  3nu 0.51897   model-3nu: -3.6e-10 -1.8e-13 -7.8e-12 -8.3e-14
+   E= 1.44 MeV  3nu 0.49694   model-3nu: -1.3e-10 -6.0e-14 -2.6e-12 -2.1e-14
+   E= 3.00 MeV  3nu 0.43647   model-3nu: -2.7e-11 -1.8e-14 -6.8e-13 -9.8e-15
+   E= 5.00 MeV  3nu 0.37683   model-3nu: -8.6e-12 -1.0e-14 1.5e-13 -1.4e-15
+   E= 8.00 MeV  3nu 0.33269   model-3nu: -2.8e-12 -1.0e-15 1.1e-13 9.4e-16
+   E=12.00 MeV  3nu 0.31181   model-3nu: -1.1e-12 7.2e-15 1.3e-13 -9.2e-15
+== 3. density of states seen by the weak current (one channel): claim rho=E^2+m'^2/(1+d) exactly
+   d=0.01, m'=1: [(0.1, '0.0000000000', '0.5893'), (0.5, '-0.0000000000', '0.8666'), (0.99, '-0.0000000000', '0.9900'), (1.01, '-0.0000000000', '0.9901'), (3, '-0.0000000000', '0.9901'), (30, '-0.0000000000', '0.9901')] (E, filled residual, unfilled rho-E^2)
+   d=0.30, m'=1: [(0.1, '-0.0000000000', '0.4623'), (0.5, '-0.0000000000', '0.6802'), (0.99, '-0.0000000000', '0.7692'), (1.01, '-0.0000000000', '0.7692'), (3, '-0.0000000000', '0.7692'), (30, '-0.0000000000', '0.7692')] (E, filled residual, unfilled rho-E^2)
+== 4. observables
+   ordering d mu0^2 | m'_i [eV] | m_beta^2_eff [eV^2] | Sum_eff [eV] | p*max [eV] | y_max | theta^2(1MeV) | z*
+   NO 5.0e-06 0.00 ['7.92e-05', '7.80e-05', '0.00e+00'] -1.22e-08  -1.57e-04  15.8  4.5e-16  2.5e-10  30003
+   NO 1.0e-03 0.00 ['1.12e-03', '1.10e-03', '0.00e+00'] -2.43e-06  -2.22e-03  1.12  6.4e-15  1.3e-12  2122
+   NO 1.0e-02 0.00 ['3.54e-03', '3.49e-03', '0.00e+00'] -2.41e-05  -7.03e-03  0.354  2.0e-14  1.3e-13  671
+   NO 1.0e-02 0.03 ['1.27e-02', '1.27e-02', '1.22e-02'] -3.21e-04  -3.77e-02  1.27  7.3e-14  1.6e-12  2415
+   NO 1.0e-02 0.10 ['2.26e-02', '2.26e-02', '2.24e-02'] -1.01e-03  -6.76e-02  2.26  1.3e-13  5.1e-12  4288
+   NO 2.7e-02 0.00 ['5.82e-03', '5.73e-03', '0.00e+00'] -6.39e-05  -1.16e-02  0.216  3.3e-14  4.6e-14  408
+   IO 5.0e-06 0.00 ['1.37e-05', '0.00e+00', '8.00e-05'] -5.35e-10  -9.36e-05  16  4.6e-16  2.6e-10  30289
+   IO 1.0e-03 0.00 ['1.94e-04', '0.00e+00', '1.13e-03'] -1.07e-07  -1.32e-03  1.13  6.5e-15  1.3e-12  2142
+   IO 1.0e-02 0.00 ['6.12e-04', '0.00e+00', '3.58e-03'] -1.06e-06  -4.19e-03  0.358  2.1e-14  1.3e-13  677
+   IO 1.0e-02 0.03 ['1.23e-02', '1.22e-02', '1.28e-02'] -2.98e-04  -3.73e-02  1.28  7.3e-14  1.6e-12  2417
+   IO 1.0e-02 0.10 ['2.24e-02', '2.24e-02', '2.26e-02'] -9.91e-04  -6.74e-02  2.26  1.3e-13  5.1e-12  4289
+   IO 2.7e-02 0.00 ['1.01e-03', '0.00e+00', '5.88e-03'] -2.81e-06  -6.88e-03  0.218  3.4e-14  4.7e-14  412
+   massive minimum: m_beta NO 0.0088 IO 0.0495 ; Sum NO 0.0588 IO 0.1004
+   degenerate portal: m_beta^2(1+d) = -(2/9) Sum^2 ; Sum=-0.101 -> -2.27e-03 eV^2
+== 5. relic neutrinos: energy shift summed over channels, averaged over FD momenta, vs redshift
+   d=1.0e-02 mu0^2=0.00 [(0, '-7.03e-03'), (10, '-6.97e-03'), (100, '-6.52e-03'), (1100, '-3.60e-03'), (10000.0, '-6.48e-04')]
+   d=1.0e-02 mu0^2=0.10 [(0, '-6.76e-02'), (10, '-6.75e-02'), (100, '-6.68e-02'), (1100, '-5.96e-02'), (10000.0, '-2.84e-02')]
+   d=2.7e-02 mu0^2=0.00 [(0, '-1.15e-02'), (10, '-1.14e-02'), (100, '-1.02e-02'), (1100, '-4.41e-03'), (10000.0, '-6.61e-04')]
+   relic capture factor NO 0.511 IO 0.651 (relative to massless active)
+== 6. radiative active-sector term: dc = d |M^2| ln(Lam/mu)/(16 pi^2 v^2)
+   Lam=1.2e+28 eV ln=39.1 |M2_mutau|=1.199e-03  c_mutau/d=9.80e-27  d<0.028 (IceCube 2.7e-28, 90%)  E for O(1) shift of Dm2, d=0.01: 2.47 TeV
+   Lam=1.0e+22 eV ln=25.1 |M2_mutau|=1.199e-03  c_mutau/d=6.29e-27  d<0.043 (IceCube 2.7e-28, 90%)  E for O(1) shift of Dm2, d=0.01: 3.09 TeV
+   fractional Dm2 shift d=0.01 at 1e+09 eV: 1.6e-07
+   fractional Dm2 shift d=0.01 at 1e+10 eV: 1.6e-05
+   fractional Dm2 shift d=0.01 at 1e+11 eV: 1.6e-03
+   fractional Dm2 shift d=0.01 at 1e+12 eV: 1.6e-01
+   fractional Dm2 shift d=0.01 at 1e+13 eV: 1.6e+01
+== 7. supernova: V=7.63e-14*rho*Yn/2, rho=3e14,Yn=.7: 8.0115 eV; d_res(5,10,30,100 MeV)= ['1.6e-06', '8.0e-07', '2.7e-07', '8.0e-08'] LZ exponent pi|M2|h/p (3km,10MeV)=12.0
+== 8. d<0: Gamma ~ theta^2 (1/14) G_F^2 E^5 (2|d|)^3/192pi^3, decay length
+   E=1e+14 |d|=1e-06  L=1.2e+16 m (1 Gpc=3.1e25 m)
+   E=1e+15 |d|=1e-06  L=1.2e+13 m (1 Gpc=3.1e25 m)
+   E=1e+15 |d|=1e-12  L=1.2e+25 m (1 Gpc=3.1e25 m)
+   E=6e+15 |d|=1e-12  L=5.6e+22 m (1 Gpc=3.1e25 m)
+   |d| max for 1 Gpc survival: 100TeV 2.0e-11, 1PeV 6.2e-13, 6PeV 4.2e-14
+== 9. S production before BBN, Delta N_eff per channel (order of magnitude)
+   [('5e-06', '1.6e-08'), ('1e-04', '1.4e-09'), ('1e-02', '3.6e-11')]
+== 10. Fermi pocket (particles+antiparticles): -m'^4/(12 pi^2) per channel; rho_Lambda=2.6e-11 eV^4
+   d=1.0e-02 mu0^2=0.00  -2.6e-12 eV^4 ; weak filling G_F^2 m'^10 t0=5e-38 eV^4 ; aether: (m'/F)^2 m'^5 t0<2.6e-12 -> F>6e+04 GeV
+   d=2.7e-02 mu0^2=0.00  -1.9e-11 eV^4 ; weak filling G_F^2 m'^10 t0=7e-36 eV^4 ; aether: (m'/F)^2 m'^5 t0<2.6e-12 -> F>3e+05 GeV
+   d=1.0e-02 mu0^2=0.10  -6.5e-09 eV^4 ; weak filling G_F^2 m'^10 t0=9e-30 eV^4 ; aether: (m'/F)^2 m'^5 t0<2.6e-12 -> F>5e+07 GeV
+== 11. low-energy active-S mixing sin^2(2theta)/2 = averaged active loss, d=5e-6 / 1e-2
+   E=1e+00 eV  ['5.0e-01', '1.7e-01']
+   E=1e+01 eV  ['4.5e-01', '2.5e-03']
+   E=1e+02 eV  ['4.6e-02', '2.5e-05']
+   E=1e+03 eV  ['5.0e-04', '2.5e-07']
+   E=1e+04 eV  ['5.0e-06', '2.5e-09']
+   E=1e+05 eV  ['5.0e-08', '2.5e-11']
+   E=1e+06 eV  ['5.0e-10', '2.5e-13']
+== 12. rejected refractive option: nu-like eigenvalue/M^2 at y=E/E_R=0.01, M=0.05 eV
+   m_chi=1.00: 0.0099  nu content 1.00
+   m_chi=0.01: 1.0400  nu content 0.96
+   loop M^4/16pi^2 / rho_DM = 0.013
+   time of flight, 10 kpc, 10 MeV: early by 1.3e-05 s

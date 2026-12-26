@@ -1,0 +1,33 @@
+(a few output points around the switch of the photon streaming approximation at a~0.1 give larger values in GR too: spline derivative across a jump)
+trace: g(h''+2Hh')-2k^2 eta+3c2(thu'+2H thu)+9a^2 dP=0 (CLASS density units), 95th percentile of |residual| over that of the largest term;  shear: alpha'+... as d(alpha)/dtau / alpha' - 1
+ranges of a: [1e-5,1e-4] [1e-4,9e-4] [9e-4,1e-2] [1e-2,1]
+GR
+  k=0.0001  trace nan 2e-07 7e-09 6e-07   shear nan 2e-04 5e-08 1e-06
+  k=0.001  trace nan 3e-08 4e-09 6e-07   shear nan 2e-04 1e-08 1e-06
+  k=0.01  trace 5e-08 6e-09 3e-09 7e-07   shear 1e-06 9e-05 9e-09 1e-06
+  k=0.05  trace 1e-08 3e-09 3e-09 2e-08   shear 4e-07 1e-05 6e-09 4e-08
+c2=2.41e-3, massless
+  k=0.0001  trace nan 2e-07 7e-09 5e-07   shear nan 2e-04 4e-08 1e-06
+  k=0.001  trace nan 3e-08 4e-09 5e-07   shear nan 2e-04 1e-08 1e-06
+  k=0.01  trace 5e-08 6e-09 3e-09 7e-07   shear 1e-06 1e-04 9e-09 1e-06
+  k=0.05  trace 1e-08 3e-09 3e-09 2e-08   shear 4e-07 1e-05 6e-09 4e-08
+B c2=2.5e-3
+  k=0.0001  trace nan 1e-07 4e-08 5e-07   shear nan 7e-05 1e-07 1e-06
+  k=0.001  trace nan 1e-07 4e-08 5e-07   shear nan 1e-04 1e-07 1e-06
+  k=0.01  trace 2e-07 1e-07 4e-08 6e-07   shear 6e-07 1e-04 1e-07 1e-06
+  k=0.05  trace 2e-07 1e-07 4e-08 2e-08   shear 5e-07 1e-05 9e-08 5e-08
+B c2=2.5e-3, no relic fluid/streaming
+  k=0.0001  trace nan 1e-07 4e-08 5e-07   shear nan 7e-05 1e-07 1e-06
+  k=0.001  trace nan 1e-07 4e-08 5e-07   shear nan 1e-04 1e-07 1e-06
+  k=0.01  trace 2e-07 1e-07 4e-08 6e-07   shear 6e-07 1e-04 1e-07 1e-06
+  k=0.05  trace 2e-07 1e-07 4e-08 6e-07   shear 5e-07 1e-05 8e-08 1e-06
+B c2=1e-2
+  k=0.0001  trace nan 1e-07 4e-08 5e-07   shear nan 7e-05 1e-07 1e-06
+  k=0.001  trace nan 1e-07 4e-08 6e-07   shear nan 1e-04 1e-07 1e-06
+  k=0.01  trace 2e-07 1e-07 4e-08 6e-07   shear 6e-07 1e-04 1e-07 1e-06
+  k=0.05  trace 2e-07 1e-07 4e-08 2e-08   shear 5e-07 1e-05 9e-08 5e-08
+A c2=2.41e-3
+  k=0.0001  trace nan 2e-07 5e-08 5e-07   shear nan 1e-04 1e-07 9e-07
+  k=0.001  trace nan 1e-07 5e-08 6e-07   shear nan 2e-04 1e-07 1e-06
+  k=0.01  trace 2e-07 1e-07 5e-08 6e-07   shear 6e-07 1e-04 1e-07 1e-06
+  k=0.05  trace 2e-07 1e-07 4e-08 2e-08   shear 5e-07 1e-05 1e-07 4e-08

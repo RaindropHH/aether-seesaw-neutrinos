@@ -1,0 +1,90 @@
+== calibration: published c_tautau=2e-31 at delta=0 shifts a flavour fraction by (60 TeV, 100 TeV, 1 PeV) ['0.104', '0.251', '0.338']
+== c_crit(delta): calibrated | 0.05 ; then calibrated with aligned term x0.3, x0.1, x0
+  1e-07  2.05e-31 | 3.98e-32 ; 2.1e-31 2.1e-31 2.1e-31
+  2e-06  2.30e-31 | 4.47e-32 ; 2.1e-31 2.1e-31 2.1e-31
+  1e-05  3.55e-31 | 6.88e-32 ; 2.5e-31 2.2e-31 2.1e-31
+  1e-04  1.73e-30 | 3.35e-31 ; 6.7e-31 3.5e-31 2.1e-31
+  1e-03  1.58e-29 | 2.99e-30 ; 4.9e-30 1.7e-30 2.1e-31
+  1e-02  1.54e-28 | 2.99e-29 ; 4.6e-29 1.6e-29 2.1e-31
+  5e-02  7.72e-28 | 1.50e-28 ; 2.3e-28 7.7e-29 2.1e-31
+c2 {'A': np.float64(0.0002757794679351124), 'B': np.float64(0.002414973907988366)} s0 {'A': np.float64(37.12582699877842), 'B': np.float64(109.6872165373625)} c_crit {'A': np.float64(1.539926526059492e-28), 'B': np.float64(1.539926526059492e-28)}
+== benchmark A
+  sym  eta=None xi=0.00  flav 9.3e+11 (0.05: 4.2e+11, face value 2e-31: 3.6e+10) egam 1.4e+13 nue 2.2e+13 c13 1.7e+12 ksc 1.1e+13 | kVF +5.00e-08 kSF -2.17e-08 k13 -1.85 | natural: all 9.3e+11, no flavour 1.7e+12
+  sym  eta=None xi=0.17  flav 9.6e+11 (0.05: 4.3e+11, face value 2e-31: 3.7e+10) egam 1.4e+13 nue 2.2e+13 c13 1.7e+12 ksc 1.1e+13 | kVF +5.00e-08 kSF -2.04e-08 k13 -1.85 | natural: all 9.6e+11, no flavour 1.7e+12
+  sym  eta=None xi=1.00  flav 1.1e+11 (0.05: 5.0e+10, face value 2e-31: 4.3e+09) egam 1.2e+13 nue 1.8e+13 c13 1.7e+12 ksc 1.1e+13 | kVF +5.00e-08 kSF +1.72e-06 k13 -1.85 | natural: all 1.1e+11, no flavour 1.7e+12
+  k    eta=None xi=0.00  flav 5.7e+10 (0.05: 2.5e+10, face value 2e-31: 2.2e+09) egam 8.1e+12 nue 1.2e+13 c13 6.4e+11 ksc 1.1e+13 | kVF +6.66e-08 kSF +6.97e-06 k13 -13.41 | natural: all 5.7e+10, no flavour 6.4e+11
+  k    eta=None xi=0.17  flav 9.1e+11 (0.05: 4.1e+11, face value 2e-31: 3.5e+10) egam 1.2e+13 nue 1.9e+13 c13 6.4e+11 ksc 1.1e+13 | kVF +6.66e-08 kSF -2.22e-08 k13 -13.41 | natural: all 6.4e+11, no flavour 6.4e+11
+  k    eta=None xi=1.00  flav 1.2e+10 (0.05: 5.2e+09, face value 2e-31: 4.5e+08) egam 2.2e+12 nue 3.2e+12 c13 6.4e+11 ksc 1.1e+13 | kVF +6.66e-08 kSF +1.78e-04 k13 -13.41 | natural: all 1.2e+10, no flavour 6.4e+11
+  eta  eta=c2 xi=0.00  flav 4.8e+10 (0.05: 2.1e+10, face value 2e-31: 1.8e+09) egam 3.9e+11 nue 6.8e+11 c13 6.4e+11 ksc 1.1e+13 | kVF +5.75e-05 kSF +1.15e-05 k13 -13.41 | natural: all 4.8e+10, no flavour 3.9e+11
+  eta  eta=c2 xi=0.17  flav 3.6e+10 (0.05: 1.6e+10, face value 2e-31: 1.4e+09) egam 3.9e+11 nue 6.8e+11 c13 6.4e+11 ksc 1.1e+13 | kVF +5.75e-05 kSF +1.91e-05 k13 -13.41 | natural: all 3.6e+10, no flavour 3.9e+11
+  eta  eta=c2 xi=1.00  flav 1.2e+10 (0.05: 5.3e+09, face value 2e-31: 4.6e+08) egam 4.0e+11 nue 6.9e+11 c13 6.4e+11 ksc 1.1e+13 | kVF +5.75e-05 kSF -1.71e-04 k13 -13.41 | natural: all 1.2e+10, no flavour 4.0e+11
+  eta  eta=0.01 xi=0.00  flav 8.2e+09 (0.05: 3.7e+09, face value 2e-31: 3.2e+08) egam 6.4e+10 nue 1.2e+11 c13 6.4e+11 ksc 1.1e+13 | kVF +2.08e-03 kSF +4.17e-04 k13 -13.41 | natural: all 8.2e+09, no flavour 6.4e+10
+  eta  eta=0.01 xi=0.17  flav 6.2e+09 (0.05: 2.8e+09, face value 2e-31: 2.4e+08) egam 6.4e+10 nue 1.2e+11 c13 6.4e+11 ksc 1.1e+13 | kVF +2.08e-03 kSF +6.94e-04 k13 -13.41 | natural: all 6.2e+09, no flavour 6.4e+10
+  eta  eta=0.01 xi=1.00  flav 2.0e+09 (0.05: 9.1e+08, face value 2e-31: 8.0e+07) egam 6.5e+10 nue 1.2e+11 c13 6.4e+11 ksc 1.1e+13 | kVF +2.08e-03 kSF -6.25e-03 k13 -13.41 | natural: all 2.0e+09, no flavour 6.5e+10
+  full eta=None xi=0.00  flav 3.1e+08 (0.05: 1.4e+08, face value 2e-31: 1.2e+07) egam 2.2e+09 nue 4.4e+09 c13 6.4e+11 ksc 1.1e+13 | kVF +1.67e+00 kSF +3.33e-01 k13 -13.41 | natural: all 3.1e+08, no flavour 2.2e+09
+  full eta=None xi=0.17  flav 2.4e+08 (0.05: 1.1e+08, face value 2e-31: 9.5e+06) egam 2.2e+09 nue 4.4e+09 c13 6.4e+11 ksc 1.1e+13 | kVF +1.67e+00 kSF +5.56e-01 k13 -13.41 | natural: all 2.4e+08, no flavour 2.2e+09
+  full eta=None xi=1.00  flav 7.9e+07 (0.05: 3.5e+07, face value 2e-31: 3.2e+06) egam 2.2e+09 nue 4.4e+09 c13 6.4e+11 ksc 1.1e+13 | kVF +1.67e+00 kSF -5.00e+00 k13 -13.41 | natural: all 7.9e+07, no flavour 2.2e+09
+== benchmark B
+  sym  eta=None xi=0.00  flav 1.0e+12 (0.05: 4.5e+11, face value 2e-31: 3.9e+10) egam 1.4e+13 nue 2.2e+13 c13 1.7e+12 ksc 2.2e+12 | kVF +5.00e-08 kSF -1.85e-08 k13 -1.86 | natural: all 7.5e+11, no flavour 7.5e+11
+  sym  eta=None xi=0.17  flav 9.6e+11 (0.05: 4.3e+11, face value 2e-31: 3.7e+10) egam 1.4e+13 nue 2.2e+13 c13 1.7e+12 ksc 2.2e+12 | kVF +5.00e-08 kSF -2.04e-08 k13 -1.86 | natural: all 7.5e+11, no flavour 7.5e+11
+  sym  eta=None xi=1.00  flav 1.1e+11 (0.05: 4.9e+10, face value 2e-31: 4.2e+09) egam 1.2e+13 nue 1.8e+13 c13 1.7e+12 ksc 2.2e+12 | kVF +5.00e-08 kSF +1.81e-06 k13 -1.86 | natural: all 1.1e+11, no flavour 7.5e+11
+  k    eta=None xi=0.00  flav 3.3e+10 (0.05: 1.5e+10, face value 2e-31: 1.3e+09) egam 5.6e+12 nue 8.2e+12 c13 3.8e+11 ksc 2.2e+12 | kVF +6.67e-08 kSF +2.15e-05 k13 -37.61 | natural: all 3.3e+10, no flavour 3.8e+11
+  k    eta=None xi=0.17  flav 9.1e+11 (0.05: 4.1e+11, face value 2e-31: 3.5e+10) egam 1.2e+13 nue 1.9e+13 c13 3.8e+11 ksc 2.2e+12 | kVF +6.67e-08 kSF -2.22e-08 k13 -37.61 | natural: all 3.8e+11, no flavour 3.8e+11
+  k    eta=None xi=1.00  flav 6.7e+09 (0.05: 3.0e+09, face value 2e-31: 2.6e+08) egam 1.3e+12 nue 1.9e+12 c13 3.8e+11 ksc 2.2e+12 | kVF +6.67e-08 kSF +5.40e-04 k13 -37.61 | natural: all 6.7e+09, no flavour 3.8e+11
+  eta  eta=c2 xi=0.00  flav 1.7e+10 (0.05: 7.4e+09, face value 2e-31: 6.4e+08) egam 1.3e+11 nue 2.3e+11 c13 3.8e+11 ksc 2.2e+12 | kVF +5.03e-04 kSF +1.01e-04 k13 -37.61 | natural: all 1.7e+10, no flavour 1.3e+11
+  eta  eta=c2 xi=0.17  flav 1.2e+10 (0.05: 5.6e+09, face value 2e-31: 4.8e+08) egam 1.3e+11 nue 2.3e+11 c13 3.8e+11 ksc 2.2e+12 | kVF +5.03e-04 kSF +1.68e-04 k13 -37.61 | natural: all 1.2e+10, no flavour 1.3e+11
+  eta  eta=c2 xi=1.00  flav 4.1e+09 (0.05: 1.8e+09, face value 2e-31: 1.6e+08) egam 1.3e+11 nue 2.4e+11 c13 3.8e+11 ksc 2.2e+12 | kVF +5.03e-04 kSF -1.51e-03 k13 -37.61 | natural: all 4.1e+09, no flavour 1.3e+11
+  eta  eta=0.01 xi=0.00  flav 8.2e+09 (0.05: 3.7e+09, face value 2e-31: 3.2e+08) egam 6.4e+10 nue 1.2e+11 c13 3.8e+11 ksc 2.2e+12 | kVF +2.08e-03 kSF +4.17e-04 k13 -37.61 | natural: all 8.2e+09, no flavour 6.4e+10
+  eta  eta=0.01 xi=0.17  flav 6.2e+09 (0.05: 2.8e+09, face value 2e-31: 2.4e+08) egam 6.4e+10 nue 1.2e+11 c13 3.8e+11 ksc 2.2e+12 | kVF +2.08e-03 kSF +6.94e-04 k13 -37.61 | natural: all 6.2e+09, no flavour 6.4e+10
+  eta  eta=0.01 xi=1.00  flav 2.0e+09 (0.05: 9.1e+08, face value 2e-31: 8.0e+07) egam 6.5e+10 nue 1.2e+11 c13 3.8e+11 ksc 2.2e+12 | kVF +2.08e-03 kSF -6.25e-03 k13 -37.61 | natural: all 2.0e+09, no flavour 6.5e+10
+  full eta=None xi=0.00  flav 3.1e+08 (0.05: 1.4e+08, face value 2e-31: 1.2e+07) egam 2.2e+09 nue 4.4e+09 c13 3.8e+11 ksc 2.2e+12 | kVF +1.67e+00 kSF +3.33e-01 k13 -37.61 | natural: all 3.1e+08, no flavour 2.2e+09
+  full eta=None xi=0.17  flav 2.4e+08 (0.05: 1.1e+08, face value 2e-31: 9.5e+06) egam 2.2e+09 nue 4.4e+09 c13 3.8e+11 ksc 2.2e+12 | kVF +1.67e+00 kSF +5.56e-01 k13 -37.61 | natural: all 2.4e+08, no flavour 2.2e+09
+  full eta=None xi=1.00  flav 7.9e+07 (0.05: 3.5e+07, face value 2e-31: 3.2e+06) egam 2.2e+09 nue 4.4e+09 c13 3.8e+11 ksc 2.2e+12 | kVF +1.67e+00 kSF -5.00e+00 k13 -37.61 | natural: all 7.9e+07, no flavour 2.2e+09
+== low-energy sizes at 1e9,1e10,1e11 GeV, xi=0
+   A sym None | v_g-v_e +3.8e-29 +3.6e-27 +3.5e-25 | v_numu-v_nutau +1.3e-34 +1.5e-32 +1.6e-30 | c13 -2.0e-21 -2.0e-19 -2.0e-17
+   A k None | v_g-v_e +8.6e-29 +8.8e-27 +8.9e-25 | v_numu-v_nutau -4.0e-32 -4.5e-30 -4.9e-28 | c13 -1.5e-20 -1.5e-18 -1.5e-16
+   A eta None | v_g-v_e +4.4e-26 +4.2e-24 +4.0e-22 | v_numu-v_nutau -5.7e-32 -6.3e-30 -6.8e-28 | c13 -1.5e-20 -1.5e-18 -1.5e-16
+   A eta 0.01 | v_g-v_e +1.6e-24 +1.5e-22 +1.5e-20 | v_numu-v_nutau -2.1e-30 -2.3e-28 -2.5e-26 | c13 -1.5e-20 -1.5e-18 -1.5e-16
+   A full None | v_g-v_e +1.3e-21 +1.2e-19 +1.2e-17 | v_numu-v_nutau -1.7e-27 -1.8e-25 -2.0e-23 | c13 -1.5e-20 -1.5e-18 -1.5e-16
+   B sym None | v_g-v_e +3.8e-29 +3.6e-27 +3.5e-25 | v_numu-v_nutau +1.1e-34 +1.3e-32 +1.4e-30 | c13 -2.1e-21 -2.1e-19 -2.1e-17
+   B k None | v_g-v_e +1.6e-28 +1.7e-26 +1.8e-24 | v_numu-v_nutau -1.2e-31 -1.4e-29 -1.5e-27 | c13 -4.1e-20 -4.1e-18 -4.1e-16
+   B eta None | v_g-v_e +3.8e-25 +3.7e-23 +3.5e-21 | v_numu-v_nutau -5.0e-31 -5.5e-29 -6.0e-27 | c13 -4.1e-20 -4.1e-18 -4.1e-16
+   B eta 0.01 | v_g-v_e +1.6e-24 +1.5e-22 +1.5e-20 | v_numu-v_nutau -2.1e-30 -2.3e-28 -2.5e-26 | c13 -4.1e-20 -4.1e-18 -4.1e-16
+   B full None | v_g-v_e +1.3e-21 +1.2e-19 +1.2e-17 | v_numu-v_nutau -1.7e-27 -1.8e-25 -2.0e-23 | c13 -4.1e-20 -4.1e-18 -4.1e-16
+== eta threshold: tilt at which the flavour Lambda drops to 1/sqrt2 of the symmetric value, and tilt allowed at 1e11 and 1e10 GeV
+   A L=1e+10 eta < 6.7e-03 (flavour), 3.9e-01 (photon-electron)
+   A L=1e+11 eta < 6.3e-05 (flavour), 4.1e-03 (photon-electron)
+   A tilt equal to |kSF_sym|: 5.2e-07 ; to kSF_k: 1.7e-04
+   B L=1e+10 eta < 6.7e-03 (flavour), 3.9e-01 (photon-electron)
+   B L=1e+11 eta < 6.3e-05 (flavour), 4.1e-03 (photon-electron)
+   B tilt equal to |kSF_sym|: 4.4e-07 ; to kSF_k: 5.2e-04
+== Lambda=1e11: passes calibrated flavour / published photon-electron / c13 ?  ratio effect/limit; mu0^2=0
+   sym None xi=0 d=1e-05:7.6/5.7e-05 d=1e-04:1.3/5.8e-05 d=1e-03:0.12/5.8e-05 d=1e-02:0.011/5.8e-05 d=5e-02:0.002/5.8e-05
+   sym None xi=1 d=1e-05:2.6e+02/7.1e-05 d=1e-04:62/7.4e-05 d=1e-03:7.3/7.5e-05 d=1e-02:0.78/7.6e-05 d=5e-02:0.16/7.6e-05
+   k None xi=0 d=1e-05:2.1e+02/8.7e-05 d=1e-04:88/9.9e-05 d=1e-03:18/0.00012 d=1e-02:3.2/0.00015 d=5e-02:0.83/0.00017
+   k None xi=1 d=1e-05:5.9e+03/0.00038 d=1e-04:2.3e+03/0.00066 d=1e-03:4.6e+02/0.0011 d=1e-02:81/0.0019 d=5e-02:21/0.0024
+   eta None xi=0 d=1e-05:69/0.0027 d=1e-04:47/0.0083 d=1e-03:16/0.025 d=1e-02:4.4/0.067 d=5e-02:1.5/0.11
+   eta None xi=1 d=1e-05:1.1e+03/0.0027 d=1e-04:8.1e+02/0.0081 d=1e-03:2.8e+02/0.024 d=1e-02:78/0.065 d=5e-02:27/0.11
+   eta 0.01 xi=0 d=1e-05:7e+04/2.4 d=1e-04:1.4e+04/2.4 d=1e-03:1.6e+03/2.4 d=1e-02:1.6e+02/2.4 d=5e-02:32/2.4
+   eta 0.01 xi=1 d=1e-05:1.2e+06/2.4 d=1e-04:2.6e+05/2.4 d=1e-03:2.8e+04/2.4 d=1e-02:2.9e+03/2.4 d=5e-02:5.7e+02/2.4
+   full None xi=0 d=1e-05:5.6e+07/1.9e+03 d=1e-04:1.1e+07/1.9e+03 d=1e-03:1.2e+06/1.9e+03 d=1e-02:1.3e+05/1.9e+03 d=5e-02:2.6e+04/1.9e+03
+   full None xi=1 d=1e-05:1e+09/1.9e+03 d=1e-04:2e+08/1.9e+03 d=1e-03:2.2e+07/1.9e+03 d=1e-02:2.3e+06/1.9e+03 d=5e-02:4.6e+05/1.9e+03
+== c14 dependence (natural Lambda, all / without flavour), spin-1 speed 1 and s0
+   A c14=2.0e-07 ksc(sT=1)=1.1e+13 sym,sT=1: 9.3e+11/1.7e+12; sym,sT=s0: 9.3e+11/9.3e+11; k,sT=1: 5.7e+10/6.4e+11; k,sT=s0: 5.7e+10/1.9e+11; eta,sT=1: 4.8e+10/3.9e+11; eta,sT=s0: 4.8e+10/1.9e+11;
+   A c14=2.0e-08 ksc(sT=1)=6.4e+11 sym,sT=1: 2.1e+11/2.1e+11; sym,sT=s0: 7.9e+11/7.9e+11; k,sT=1: 9.8e+10/2.1e+11; k,sT=s0: 9.8e+10/1.0e+11; eta,sT=1: 4.8e+10/2.1e+11; eta,sT=s0: 4.8e+10/1.0e+11;
+   A c14=3.2e-09 ksc(sT=1)=6.5e+10 sym,sT=1: 2.2e+10/2.2e+10; sym,sT=s0: 7.1e+11/7.1e+11; k,sT=1: 2.2e+10/2.2e+10; k,sT=s0: 6.6e+10/6.6e+10; eta,sT=1: 2.2e+10/2.2e+10; eta,sT=s0: 4.8e+10/6.6e+10;
+   A c14=1.0e-09 ksc(sT=1)=1.5e+10 sym,sT=1: 5.0e+09/5.0e+09; sym,sT=s0: 6.8e+11/6.8e+11; k,sT=1: 5.0e+09/5.0e+09; k,sT=s0: 4.9e+10/4.9e+10; eta,sT=1: 5.0e+09/5.0e+09; eta,sT=s0: 4.8e+10/4.9e+10;
+   A c14=1.0e-10 ksc(sT=1)=8.5e+08 sym,sT=1: 2.8e+08/2.8e+08; sym,sT=s0: 4.7e+11/4.7e+11; k,sT=1: 2.8e+08/2.8e+08; k,sT=s0: 2.8e+10/2.8e+10; eta,sT=1: 2.8e+08/2.8e+08; eta,sT=s0: 2.8e+10/2.8e+10;
+   B c14=2.0e-07 ksc(sT=1)=2.2e+12 sym,sT=1: 7.5e+11/7.5e+11; sym,sT=s0: 7.9e+11/7.9e+11; k,sT=1: 3.3e+10/3.8e+11; k,sT=s0: 3.3e+10/1.1e+11; eta,sT=1: 1.7e+10/1.3e+11; eta,sT=s0: 1.7e+10/1.1e+11;
+   B c14=2.0e-08 ksc(sT=1)=1.3e+11 sym,sT=1: 4.2e+10/4.2e+10; sym,sT=s0: 7.0e+11/7.0e+11; k,sT=1: 4.2e+10/4.2e+10; k,sT=s0: 5.7e+10/6.1e+10; eta,sT=1: 1.7e+10/4.2e+10; eta,sT=s0: 1.7e+10/6.1e+10;
+   B c14=3.2e-09 ksc(sT=1)=1.3e+10 sym,sT=1: 4.2e+09/4.2e+09; sym,sT=s0: 6.5e+11/6.5e+11; k,sT=1: 4.2e+09/4.2e+09; k,sT=s0: 3.8e+10/3.8e+10; eta,sT=1: 4.2e+09/4.2e+09; eta,sT=s0: 1.7e+10/3.8e+10;
+   B c14=1.0e-09 ksc(sT=1)=3.0e+09 sym,sT=1: 9.9e+08/9.9e+08; sym,sT=s0: 6.2e+11/6.2e+11; k,sT=1: 9.9e+08/9.9e+08; k,sT=s0: 2.9e+10/2.9e+10; eta,sT=1: 9.9e+08/9.9e+08; eta,sT=s0: 1.7e+10/2.9e+10;
+   B c14=1.0e-10 ksc(sT=1)=1.7e+08 sym,sT=1: 5.6e+07/5.6e+07; sym,sT=s0: 2.7e+11/2.7e+11; k,sT=1: 5.6e+07/5.6e+07; k,sT=s0: 1.6e+10/1.6e+10; eta,sT=1: 5.6e+07/5.6e+07; eta,sT=s0: 1.6e+10/1.6e+10;
+== k13 two regulators at s_T=1 and s0: {'A': ['-1.86/-1.68', '-0.01/1.47'], 'B': ['-1.87/-1.86', '-0.00/2.01']}
+== conditional cosmic-ray limits, Lambda max
+   proton galactic 10 kpc c13>-4.0e-15 {'Asym': '1.4e+12', 'Ak': '5.2e+11', 'Bsym': '1.4e+12', 'Bk': '3.1e+11'}
+   proton 3e11 GeV, 10 Mpc c13>-1.2e-16 {'Asym': '2.4e+11', 'Ak': '9.0e+10', 'Bsym': '2.4e+11', 'Bk': '5.4e+10'}
+   iron 3e11 GeV, 10 Mpc c13>-5.0e-14 {'Asym': '4.9e+12', 'Ak': '1.8e+12', 'Bsym': '4.9e+12', 'Bk': '1.1e+12'}
+   Gagnon-Moore c1-c1/2<1.4e-23 (single proton): {'AsymNone': '5.0e+11', 'AkNone': '4.4e+11', 'AetaNone': '1.5e+10', 'Aeta0.01': '2.5e+09', 'AfullNone': '8.7e+07', 'BsymNone': '5.0e+11', 'BkNone': '4.4e+11', 'BetaNone': '5.0e+09', 'Beta0.01': '2.5e+09', 'BfullNone': '8.7e+07'}
+== S loop Delta c13 at 1e11:  {'A': '7.3e-20', 'B': '1.1e-19'}  Lambda max from it: {'A': '1.4e+13', 'B': '1.1e+13'}
+== paper estimate for comparison c2 X0(1e11): {'A': '3.0e-21', 'B': '2.7e-20'}  transfer numt at 1e11 [ 6.37171539e-06 -6.17660706e-06 -1.95108329e-07]

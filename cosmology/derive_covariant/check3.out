@@ -1,0 +1,15 @@
+(A) synchronous
+  energy: aether + relic exchange, on khronon eq: residual = 0
+  momentum: aether part conserved identically: residual = 0
+(A) newtonian
+  energy: residual = 0
+  momentum: residual = 0
+(A2) Einstein: eq 00 and 0i propagate given trace+traceless and total conservation (synchronous)
+  E00' : residual = 0
+  E0i' : residual = 0
+(B) gauge map, alpha=(h'+6eta')/2k^2: phi=eta-H al, psi=al'+H al, th_N=th_S+k^2 al, scalars s_N=s_S-sbar' al, Psi_N=Psi_S-(dlnf0/dlnq)(H al - i k mu al a e/q)
+  dK_N = dK_S + al*(3H_ph)': residual = 0
+  acceleration invariant: residual = 0
+  khronon rhs D_iK invariant: residual = 0
+  relic Boltzmann eq: residual = 0 with Psi_N=Psi_S+dlnf0/dlnq*(+1 H al +1 i k mu al a e/q)
+(C) spin-0 speed^2 with gravity (sub-horizon, no matter):  -c2*(c14 - 2)/(c14*(3*c2 + 2))  ; literature c123(2-c14)/(c14(1-c13)(2+c13+3c2)) at c13=0: c2(2-c14)/(c14(2+3c2))

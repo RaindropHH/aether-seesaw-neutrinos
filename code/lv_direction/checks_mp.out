@@ -1,0 +1,20 @@
+kappa=1e-9 Daya Bay 1.6km nubar     max|P_LV-P_std|=1.5e-6
+kappa=1e-9 KamLAND 180km nubar      max|P_LV-P_std|=0.00011
+kappa=1e-9 T2K 295km nu             max|P_LV-P_std|=9.7e-11
+kappa=1e-9 NOvA 810km nubar         max|P_LV-P_std|=3.9e-12
+kappa=1e-9 Up-going 12000km nu      max|P_LV-P_std|=3.1e-11
+kappa=1e-6 Daya Bay 1.6km nubar     max|P_LV-P_std|=1.5e-9
+kappa=1e-6 KamLAND 180km nubar      max|P_LV-P_std|=1.1e-7
+kappa=1e-6 T2K 295km nu             max|P_LV-P_std|=1.1e-13
+kappa=1e-6 NOvA 810km nubar         max|P_LV-P_std|=2.7e-15
+kappa=1e-6 Up-going 12000km nu      max|P_LV-P_std|=3.1e-14
+kappa=1e-4 Daya Bay 1.6km nubar     max|P_LV-P_std|=1.1e-11
+kappa=1e-4 KamLAND 180km nubar      max|P_LV-P_std|=1.1e-9
+kappa=1e-4 T2K 295km nu             max|P_LV-P_std|=3.9e-16
+kappa=1e-4 NOvA 810km nubar         max|P_LV-P_std|=2.7e-17
+kappa=1e-4 Up-going 12000km nu      max|P_LV-P_std|=3.1e-16
+kappa=1e-2 Daya Bay 1.6km nubar     max|P_LV-P_std|=1.5e-13
+kappa=1e-2 KamLAND 180km nubar      max|P_LV-P_std|=1.1e-11
+kappa=1e-2 T2K 295km nu             max|P_LV-P_std|=3.8e-18
+kappa=1e-2 NOvA 810km nubar         max|P_LV-P_std|=4.7e-19
+kappa=1e-2 Up-going 12000km nu      max|P_LV-P_std|=3.1e-18

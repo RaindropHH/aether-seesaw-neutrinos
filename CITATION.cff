@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below. It is exploratory, was developed with AI (Claude), and has not been peer reviewed."
+title: "Aether seesaw: neutrino oscillation without neutrino mass"
+type: software
+authors:
+  - name: "RaindropHH"
+repository-code: "https://github.com/RaindropHH/aether-seesaw-neutrinos"
+date-released: 2026-12-25
+license: MIT
+keywords:
+  - neutrino oscillation
+  - Lorentz violation
+  - khronometric gravity
+  - Einstein-aether theory
+  - cosmology
+references:
+  - type: unpublished
+    title: "Neutrino oscillation with zero vacuum mass: the aether seesaw"
+    authors:
+      - name: "RaindropHH"
+    year: 2026
+    notes: "Version 3. papers/theory_final/theory_final.pdf, CC BY 4.0"
+  - type: unpublished
+    title: "Does Lorentz violation leak through gravity? A one-loop calculation for the aether seesaw"
+    authors:
+      - name: "RaindropHH"
+    year: 2026
+    notes: "Version 2. papers/gravity_leakage/gravity_leakage.pdf, CC BY 4.0"
+  - type: unpublished
+    title: "Do cosmological data allow neutrinos with zero vacuum mass? A fit of benchmark B of the aether seesaw to CMB, BAO and supernova data"
+    authors:
+      - name: "RaindropHH"
+    year: 2026
+    notes: "papers/benchmark_b_fit/benchmark_b_fit.pdf, CC BY 4.0"

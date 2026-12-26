@@ -1,0 +1,14 @@
+{'ae_mu0sq': 0.1, 'N_ncdm': 1, 'ae_delta': 0.01, 'omega_cdm': 0.12, 'omega_b': 0.02237} CLASS 0.0024385091611613023 helper rel. diff -7.9e-07 z 265
+{'ae_mu0sq': 0.1, 'N_ncdm': 3, 'ae_delta': 0.01, 'omega_cdm': 0.12, 'omega_b': 0.02237} CLASS 0.002438493710557662 helper rel. diff -7.9e-07 z 265
+{'ae_mu0sq': 0.0, 'N_ncdm': 3, 'ae_delta': 0.01, 'omega_cdm': 0.12, 'omega_b': 0.02237} CLASS 0.0002764619597040827 helper rel. diff -6.2e-07 z 54
+{'ae_mu0sq': 0.03, 'N_ncdm': 3, 'ae_delta': 0.01, 'omega_cdm': 0.117, 'omega_b': 0.0222} CLASS 0.0014487192141435874 helper rel. diff -7.1e-07 z 166
+{'ae_mu0sq': 0.01, 'N_ncdm': 1, 'ae_delta': 0.01, 'omega_cdm': 0.117, 'omega_b': 0.0222} CLASS 0.0008993688738323622 helper rel. diff -6.6e-07 z 108
+{'ae_mu0sq': 0.1, 'N_ncdm': 1, 'ae_delta': 0.02, 'omega_cdm': 0.115, 'omega_b': 0.0225} CLASS 0.003224001505437489 helper rel. diff -1.0e-06 z 294
+{'ae_mu0sq': 1.0, 'N_ncdm': 1, 'ae_delta': 0.01, 'omega_cdm': 0.118, 'omega_b': 0.0223} CLASS 0.006688811106387989 helper rel. diff -1.1e-06 z 615
+{'ae_mu0sq': 0.3, 'N_ncdm': 1, 'ae_delta': 0.01, 'omega_cdm': 0.118, 'omega_b': 0.0223} CLASS 0.004018442139372872 helper rel. diff -8.9e-07 z 398
+one mean species vs three, c2=1.02 crit(3):
+ mu0sq=0 tt 7.2e-05 9.0e-05 | te 7.6e-05 8.8e-05 | ee 1.7e-04 1.4e-04 | pp 9.8e-05 3.1e-04 | Plin 1.6e-04 | Pnl 2.3e-04
+ mu0sq=0.003 tt 9.3e-06 5.4e-06 | te 1.3e-05 6.3e-06 | ee 2.0e-05 9.4e-06 | pp 6.3e-06 5.0e-06 | Plin 5.5e-06 | Pnl 5.8e-06
+ mu0sq=0.01 tt 2.6e-06 3.6e-04 | te 3.4e-06 2.3e-05 | ee 7.5e-06 2.0e-04 | pp 2.0e-06 1.5e-05 | Plin 2.8e-06 | Pnl 1.9e-06
+ mu0sq=0.03 tt 2.1e-06 4.2e-07 | te 4.8e-06 8.9e-07 | ee 4.6e-06 2.6e-06 | pp 4.9e-07 1.7e-06 | Plin 2.4e-06 | Pnl 1.8e-06
+ mu0sq=0.1 tt 1.1e-06 3.2e-07 | te 1.0e-06 9.1e-07 | ee 8.0e-07 2.8e-06 | pp 1.4e-07 2.3e-06 | Plin 2.6e-06 | Pnl 1.7e-06

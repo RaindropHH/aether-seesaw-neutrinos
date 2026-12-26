@@ -1,0 +1,22 @@
+== 1. integrate out the longitudinal aether
+ k a - w theta = -I*(h00*k**2 + 2*h0z*k*omega + hii*omega**2)/2  (no W left)
+ extremum of c14|a|^2-c2|theta|^2 = c14*c2*rho**2/(-c14*omega**2 + c2*k**2)
+== 2. exact resummed propagator
+ Delta K^-1 = 2*c14*c2/(c14*c2*k**2 + 3*c14*c2*omega**2 + 2*c14*omega**2 - 2*c2*k**2) ; minus closed form: 0
+ K_GR^-1 r + diag(1,1,1,1) after a gauge transformation: [[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]]  conservation k_m r^mn: [0, 0, 0, 0]
+== 3. photon, fermion, scalar in g00=1+phi, gij=-(1-phi); second order, <phi phi>=1, angular average, even in omega
+ fermion by hand minus trace form: 0
+ V-F = 1/(3*(y**2 + 1)**2)
+ S-F minus formula of the text: 0
+== 4. integrals: k = (2c14/(2-c14)) (2/pi) Int dy s^2/(s^2+y^2) g(y) [1/(1+y^2)]
+  VF O4 J/2 = s*(3*s**2 + 9*s + 8)/(24*(s + 1)**3)  minus text: 0  s->oo: 1/4
+  VF |k| J/2 = s*(s + 2)/(6*(s + 1)**2)  minus text: 0  s->oo: 1/3
+  SF O4 J/2 = -s*(s**2 + 15*s + 12)/(24*(s + 1)**3)  minus text: 0  s->oo: -1/12
+  SF |k| J/2 = s*(3*s**2 - s - 3)/(6*(s + 1)**2)  minus text: 0  s->oo: 1
+ |k| cut-off, S-F, coefficient of s for general xi: (6*xi - 1)**2
+== 5. Einstein part: zero for O(4), eta/24 with a tilted cut-off cone w^2+(1+eta)k^2<L^2
+ Int g/(1+y^2) = 0 ; Int g = pi ; d/deta Int g/(1+eta+y^2) = pi/8  -> k = (2/pi) x that x (5/6 or 1/6): 5/24 1/24  and full |k| cut: 5/3 1/3
+== 6. aether loop kinetic term, wave-number cut-off, from the pair amplitudes of the text
+ k13 = 0 (difference from the text)
+ <BLL^2>/trB^2, <BLT^2>/trB^2 = 2/15 1/5
+== 7. limits: Delta K^-1 at c2->0: 0  c14->0: 0

@@ -1,0 +1,14 @@
+G/p = w          max rel diff 3.0e-16  
+sync h           max rel diff 2.2e-16  
+sync theta_u     max rel diff 3.3e-16  
+sync eta         max rel diff 6.5e-12  
+00 sync          max rel diff 1.6e-11  
+khronon sync     max rel diff 1.5e-11  
+Psi0 src S       max rel diff 2.5e-16  
+Psi2 src S       max rel diff 2.5e-16  
+Psi0 src N       max rel diff 5.4e-13  
+0i N             max rel diff 1.9e-16  
+00 N             max rel diff 2.2e-16  
+khronon N        max rel diff 1.8e-15  
+IC eta           max rel diff 2.7e-16  
+IC theta_nu      max rel diff 2.6e-16  

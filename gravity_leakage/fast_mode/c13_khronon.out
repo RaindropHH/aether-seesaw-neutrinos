@@ -1,0 +1,14 @@
+== 1. wave-number cut-off: adiabatic perturbation theory
+kinetic 3/(5*l)  gradient -l/3  k13(khronon) = -l/3 - 3/(5*l)
+general vector minus khronon at large t: 4/(3*x) - 4*x/5 + O(x**2)  -> diverges as 4t/3: the limit c1->oo is NOT the khronon with this cut-off
+== 2. same kinetic term from exact numerical evolution of one oscillator (no perturbation theory)
+  l=1: numerical 0.564299, 0.563045 (slower) ; formula 9/(16 l) = 0.562500
+  l=3: numerical 0.187604, 0.187558 (slower) ; formula 9/(16 l) = 0.187500
+== 3. energy (proper-time) cut-off; X=sqrt(m)q has the Euclidean operator D=-d_t^2+l^2 k^2+k''/k ; heat kernel to order B^2
+  beta_kin = 7/(10*l**3)  ; beta_grad = 1/(6 l)
+  k13(khronon, energy cut-off) = (5*l**2 - 21)/(30*l**3)  ; limit t->oo of the general vector formula = (5*l**2 - 21)/(30*l**3)  ; difference 0
+== 4. gradient part checked on S^3 (radius 1): scalar lam=n(n+2), deg (n+1)^2 ; coexact lam=(n+1)^2, deg 2n(n+2)
+  scalar   profile exp(-x^2): a = 0.16646 (expected 0.16667)
+  scalar   profile exp(-x^4): a = 0.16643 (expected 0.16667)
+  coexact  profile exp(-x^2): a = -0.66662 (expected -0.66667)
+  coexact  profile exp(-x^4): a = -0.66662 (expected -0.66667)

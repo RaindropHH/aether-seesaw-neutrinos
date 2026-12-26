@@ -1,0 +1,23 @@
+B, c2=0.0026, fixed h. c2_crit=2.43849e-03 at z=266
+sync fit precision                          12.7s   tt 0.0e+00 0.0e+00 | te 0.0e+00 0.0e+00 | ee 0.0e+00 0.0e+00 | pp 0.0e+00 0.0e+00 | Plin 0.0e+00 | Pnl 0.0e+00
+relic fluid+streaming off, l_max_ncdm=45   321.6s   tt 1.5e-04 8.5e-05 | te 1.8e-05 3.1e-05 | ee 2.7e-06 7.9e-05 | pp 2.1e-04 1.4e-04 | Plin 1.6e-04 | Pnl 1.5e-04
+streaming off, fluid on                     29.5s   tt 5.7e-08 1.6e-07 | te 4.8e-10 2.3e-07 | ee 2.5e-08 4.7e-07 | pp 2.7e-06 3.7e-06 | Plin 9.1e-06 | Pnl 8.4e-06
+streaming on, fluid off, l_max 45           33.3s   tt 1.5e-04 8.5e-05 | te 1.8e-05 3.0e-05 | ee 2.7e-06 7.9e-05 | pp 2.1e-04 1.4e-04 | Plin 1.7e-04 | Pnl 1.5e-04
+l_max_ncdm=8                                10.8s   tt 5.0e-05 3.0e-03 | te 1.2e-05 1.4e-03 | ee 8.4e-05 3.2e-03 | pp 6.7e-05 1.1e-02 | Plin 1.4e-02 | Pnl 6.5e-03
+l_max_ncdm=30                               14.8s   tt 4.1e-07 2.3e-05 | te 8.9e-08 1.0e-05 | ee 5.5e-07 2.3e-05 | pp 3.9e-07 9.4e-05 | Plin 3.0e-04 | Pnl 7.8e-05
+q nodes 6                                   11.1s   tt 5.5e-05 9.8e-05 | te 5.4e-05 7.4e-05 | ee 9.4e-05 1.5e-04 | pp 7.0e-05 6.8e-04 | Plin 7.5e-04 | Pnl 5.7e-04
+q nodes 10                                  10.1s   tt 5.1e-06 2.9e-06 | te 6.5e-06 4.3e-06 | ee 3.5e-06 6.3e-06 | pp 1.1e-06 1.9e-05 | Plin 1.1e-05 | Pnl 8.5e-06
+q nodes 20                                  13.7s   tt 8.1e-07 2.7e-07 | te 1.4e-06 8.4e-07 | ee 2.0e-06 2.4e-06 | pp 1.2e-07 2.7e-06 | Plin 2.7e-06 | Pnl 1.9e-06
+q nodes 30                                  17.2s   tt 2.7e-07 3.6e-07 | te 8.9e-07 8.3e-07 | ee 2.2e-06 2.2e-06 | pp 1.6e-07 1.6e-06 | Plin 3.3e-06 | Pnl 2.7e-06
+fluid trigger 60                            12.4s   tt 1.4e-04 5.7e-04 | te 1.7e-05 3.1e-04 | ee 9.2e-06 4.9e-04 | pp 1.6e-04 1.1e-03 | Plin 2.7e-03 | Pnl 8.1e-04
+fluid trigger 100                           13.7s   tt 1.5e-04 5.6e-04 | te 1.8e-05 3.1e-04 | ee 8.6e-06 4.9e-04 | pp 1.9e-04 1.0e-03 | Plin 2.8e-03 | Pnl 8.1e-04
+tol 1e-6                                    18.4s   tt 2.3e-06 1.0e-06 | te 1.9e-06 4.2e-06 | ee 5.4e-06 1.1e-05 | pp 3.7e-08 2.9e-06 | Plin 1.9e-06 | Pnl 1.7e-06
+tol 1e-7, sampling .05                      28.1s   tt 9.5e-04 6.7e-04 | te 8.2e-04 3.7e-04 | ee 9.0e-04 1.4e-04 | pp 2.0e-04 1.9e-03 | Plin 1.9e-06 | Pnl 1.7e-06
+ndf15                                       37.0s   tt 3.3e-06 1.1e-04 | te 2.0e-06 5.5e-05 | ee 9.6e-06 1.6e-04 | pp 9.1e-06 2.3e-05 | Plin 3.7e-04 | Pnl 3.3e-04
+one species, mean m'                         8.1s   tt 6.2e-07 2.4e-07 | te 5.3e-07 8.2e-07 | ee 7.0e-07 2.2e-06 | pp 1.4e-07 8.6e-07 | Plin 1.5e-06 | Pnl 1.4e-06
+first_order TCA (CLASS)                     11.4s   tt 9.9e-05 8.7e-04 | te 6.7e-03 9.6e-03 | ee 2.0e-02 2.6e-02 | pp 2.1e-05 2.3e-05 | Plin 5.9e-05 | Pnl 5.8e-05
+Newtonian, l_max_ncdm=45                   334.6s   tt 1.9e-04 8.6e-05 | te 1.5e-04 6.9e-05 | ee 3.2e-04 2.5e-04 | pp 2.1e-04 1.4e-04 | Plin 2.1e-04 | Pnl 2.1e-04
+Newtonian, l_max_ncdm=60                   448.5s   tt 1.9e-04 8.6e-05 | te 1.5e-04 6.9e-05 | ee 3.2e-04 2.5e-04 | pp 2.1e-04 1.4e-04 | Plin 2.5e-04 | Pnl 2.1e-04
+sync no relic approx, l_max 60             441.7s   tt 1.5e-04 8.5e-05 | te 1.8e-05 3.1e-05 | ee 2.9e-06 7.9e-05 | pp 2.1e-04 1.4e-04 | Plin 1.5e-04 | Pnl 1.5e-04
+Newtonian(60) vs sync no relic approx(60): tt 1.1e-04 7.5e-05 | te 1.4e-04 6.0e-05 | ee 3.2e-04 2.5e-04 | pp 4.1e-06 4.8e-05 | Plin 2.1e-04 | Pnl 2.1e-04
+  unlensed tt 1.1e-04 7.5e-05 | te 1.4e-04 6.1e-05 | ee 3.3e-04 2.5e-04 | pp 4.1e-06 4.8e-05 | Plin 2.1e-04 | Pnl 2.1e-04

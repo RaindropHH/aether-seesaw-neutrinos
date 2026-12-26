@@ -1,0 +1,9 @@
+Weyl: M_s[eta,eta] (must vanish for photon, fermion, xi=1/6 scalar)
+   scalar xi=0 -9585216/145579
+   scalar xi=1/6 -2971/49
+   fermion -6966/49
+   photon 0
+Ward: B[k xi, h] symmetrised over k->-k must be species independent
+   [25281048/343, 25281048/343, 25281048/343] 25281048/343
+   [965900713/16807, 965900713/16807, 965900713/16807] 965900713/16807
+   [-74510917/343, -74510917/343, -74510917/343] -74510917/343

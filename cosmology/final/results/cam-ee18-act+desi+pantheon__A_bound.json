@@ -1,0 +1,84 @@
+{
+ "params": {
+  "100*theta_s": 1.0418823210037846,
+  "omega_b": 0.02226121469594874,
+  "omega_cdm": 0.11845078733436246,
+  "ln10^{10}A_s": 3.0400136407901894,
+  "n_s": 0.96603762816536,
+  "tau_reio": 0.0542808935873824
+ },
+ "nuis": {
+  "A_planck": 1.0013278629063083,
+  "calTE": 0.9966624718179614,
+  "calEE": 0.9975390711187805,
+  "amp_143": 17.591411734590434,
+  "amp_217": 11.435481851128136,
+  "amp_143x217": 8.346941216493548,
+  "n_143": 1.0415133124836506,
+  "n_217": 1.544866368406953,
+  "n_143x217": 1.729202337745339
+ },
+ "chi2": {
+  "lowTT": 23.089877093336497,
+  "lowEE": 396.03355192814894,
+  "camspec": 10542.88514284043,
+  "actlens": 20.131440074178478,
+  "desi": 11.598540377328915,
+  "pantheonplus": 1405.8833527722334
+ },
+ "chi2_like_total": 12399.621905085654,
+ "chi2_prior": 0.45406783691512975,
+ "chi2_total": 12400.07597292257,
+ "chi2_total_smooth_lowE": 12400.061417378254,
+ "derived": {
+  "H0": 68.36522553321355,
+  "Omega_m": 0.30077738515499125,
+  "rdrag": 147.6853081333784,
+  "sigma8": 0.8213727215255308,
+  "100theta_s": 1.0418818853932934,
+  "zreio": 7.6665496826171875,
+  "YHe": 0.24519275626899806
+ },
+ "history": [
+  [
+   12411.127693126502,
+   12400.019438792076
+  ],
+  [
+   12400.256428468747,
+   12400.061771781293
+  ]
+ ],
+ "fixed": {
+  "output": "tCl,pCl,lCl,mPk",
+  "lensing": "yes",
+  "non_linear": "hmcode",
+  "hmcode_version": "2015",
+  "P_k_max_1/Mpc": 1.0,
+  "l_max_scalars": 4000,
+  "l_logstep": 1.025,
+  "l_linstep": 20,
+  "l_max_g": 40,
+  "l_max_ur": 35,
+  "l_max_pol_g": 60,
+  "ur_fluid_approximation": 2,
+  "ur_fluid_trigger_tau_over_tau_k": 130.0,
+  "radiation_streaming_approximation": 2,
+  "radiation_streaming_trigger_tau_over_tau_k": 240.0,
+  "ae_mu0sq": 0.0,
+  "N_ncdm": 3,
+  "ae_x": 0.0001
+ },
+ "class_dir": "class_aether",
+ "seconds": 107.0550000667572,
+ "name": "cam-ee18-act+desi+pantheon|A bound",
+ "c2": 0.0002796812625062133,
+ "keys": [
+  "lowTT",
+  "lowEE",
+  "camspec",
+  "actlens",
+  "desi",
+  "pantheonplus"
+ ]
+}

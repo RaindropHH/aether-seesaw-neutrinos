@@ -1,0 +1,11 @@
+(1) d/dc1 of every coefficient (speed, m^2 log, p^2 log; Higgs xi^0..2 and fermion, minus photon), generic c2,c14, gauge (1,1,1): {('H', 'v2'): [0, 0, 0], ('f', 'v2'): [0], ('H', 'm2'): [0, 0, 0], ('f', 'm2'): [0], ('H', 'e2'): [0, 0, 0], ('f', 'e2'): [0]}  free of c1: True
+(2) A c1=2e-07 identical to c1=2e-7: True
+(2) A c1=2.9e-05 identical to c1=2e-7: True
+(2) A c1=0.00028 identical to c1=2e-7: True
+(2) A c1=0.28 identical to c1=2e-7: True
+(2) B c1=2e-07 identical to c1=2e-7: True
+(2) B c1=0.00035 identical to c1=2e-7: True
+(2) B c1=0.00247 identical to c1=2e-7: True
+(2) B c1=2.47 identical to c1=2e-7: True
+(3) indices: the code uses u^m; khronon needs u_i=d_i chi, i.e. u_T(lower)=0 -> v^i_T=h_0i^T (from u_i=g_i0+g_ij v^j)
+    <h h>(general vector) - <h h>(khronon), all 10x10 components, symbolic c1,c2,c14, gauge (3/2,7/5,3/4): zero = True

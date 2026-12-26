@@ -1,0 +1,33 @@
+--- c2_crit vs the two derivations and with parameters (c2 of the run 0.003)
+derive_covariant h.677 wb.0224 wc.12 (quoted 2.438e-3)     c2_crit=2.43802e-03 z=266.1
+derive_action h.68 wb.0223 wc.1194 (quoted 2.449e-3)       c2_crit=2.44901e-03 z=265.8
+Planck-like                                                c2_crit=2.43849e-03 z=266.1
+wc=.115                                                    c2_crit=2.51927e-03 z=263.9
+wc=.125                                                    c2_crit=2.36279e-03 z=268.2
+h=.72                                                      c2_crit=2.43849e-03 z=266.1
+A                                                          c2_crit=2.76462e-04 z=53.6
+B one mean species                                         c2_crit=2.43851e-03 z=266.1
+B 30 nodes                                                 c2_crit=2.43849e-03 z=266.1
+mu0^2=.05                                                  c2_crit=1.78444e-03 z=203.5
+delta=.02                                                  c2_crit=3.12411e-03 z=296.8
+--- stability error
+c2=crit(1-1e-4) ERROR: _init(L:1034) :error in background_solve(ppr,pba);
+=>background_solve(L:2386) :condition ((pba->ae_check_stability == _TRUE_) && (x_max > 0.) && (pba->ae_c2 <= pba->ae_c2_crit)) is true; aether seesaw: the relics destabilise the aether frame. c2=2.438250e-03 must exceed c2_crit=2.438494e-03 (set at z=266.061) for these densities
+c2=crit(1+1e-4) ok h=0.67360 theta=1.039673 Om=0.31103
+c2=0 ERROR: _init(L:1034) :error in background_solve(ppr,pba);
+=>background_solve(L:2386) :condition ((pba->ae_check_stability == _TRUE_) && (x_max > 0.) && (pba->ae_c2 <= pba->ae_c2_crit)) is true; aether seesaw: the relics destabilise the aether frame. c2=0.000000e+00 must exceed c2_crit=2.438494e-03 (set at z=266.061) for these densities
+100theta_s input ok h=0.68029 theta=1.041700 Om=0.30487
+CLASS failed ound_solve(ppr,pba);
+=>background_solve(L:2386) :condition ((pba->ae_check_stability == _TRUE_) && (x_max > 0.) && (pba->ae_c2 <= pba->ae_c2_crit)) is true; aether seesaw: the relics destabilise the aether frame. c2=2.300000e-03 must exceed c2_crit=2.438040e-03 (set at z=266.061) for these densities
+fitlib.theory below c2_crit -> None
+fitlib.theory above -> H0,Om,rd,s8..  [ 68.06143338   0.30469105 147.50690158   0.85672299   1.04169953
+   7.71217346   0.24498059]
+--- wrong use
+    (pba->m_ncdm_in_eV[n]!=0.) || (pba->got_files[n]==_TRUE_))) is true; with aether relics do not pass m_ncdm, omega_ncdm or psd files: all ncdm species are relics with m' given by ae_mprime or ae_mu0sq
+   d_parameters_species(L:3437) :condition ((pba->Omega0_k != 0.) && ((pba->ae_c2 != 0.) || (pba->has_ae_relic == _TRUE_))) is true; aether seesaw / khronometric gravity is coded for a flat universe only
+   (ppt->has_bi == _TRUE_) || (ppt->has_cdi == _TRUE_) || (ppt->has_nid == _TRUE_) || (ppt->has_niv == _TRUE_))) is true; khronometric gravity / aether relics: only adiabatic initial conditions are coded
+   ppr,pba,pth,ppt, input_verbose, errmsg); =>input_read_parameters_species(L:2567) :condition ((flag_ae1 == _TRUE_) && (flag_ae2 == _TRUE_)) is true; You can only enter one of 'ae_mu0sq' or 'ae_mprime'.
+--- timing, fit precision, l_max 4000
+2 threads [('B, 1 species', 7.7), ('B, 3 species', 9.9), ('ref m06', 6.9)]
+4 threads [('B, 1 species', 7.5), ('B, 3 species', 9.6), ('ref m06', 6.7)]
+14 threads [('B, 1 species', 4.4), ('B, 3 species', 5.7), ('ref m06', 4.2)]

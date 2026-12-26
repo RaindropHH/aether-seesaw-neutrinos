@@ -1,0 +1,85 @@
+{
+ "params": {
+  "100*theta_s": 1.0426449559048288,
+  "omega_b": 0.022200646770601348,
+  "omega_cdm": 0.11745695008481201,
+  "ln10^{10}A_s": 3.0296327973180057,
+  "n_s": 0.9660338200936696,
+  "tau_reio": 0.050759431823149445,
+  "ae_c2": 0.004276475598909337
+ },
+ "nuis": {
+  "A_planck": 1.000464835387176,
+  "calTE": 0.9965022729563686,
+  "calEE": 0.9985154122570404,
+  "amp_143": 17.833292713531932,
+  "amp_217": 11.67698626388137,
+  "amp_143x217": 8.5961508927172,
+  "n_143": 1.032571590331024,
+  "n_217": 1.503621021459113,
+  "n_143x217": 1.670114478461068
+ },
+ "chi2": {
+  "lowTT": 22.90348594919965,
+  "lowEE": 395.63921691380995,
+  "camspec": 10542.018644477177,
+  "actlens": 19.68162245229696,
+  "desi": 10.7665677922157,
+  "desdovekie": 1635.4027271768116
+ },
+ "chi2_like_total": 12626.412264761511,
+ "chi2_prior": 0.17895246233031595,
+ "chi2_total": 12626.591217223842,
+ "chi2_total_smooth_lowE": 12626.611044092346,
+ "derived": {
+  "H0": 68.12027675650127,
+  "Omega_m": 0.3004230492784078,
+  "rdrag": 148.45669004655193,
+  "sigma8": 0.823407218762675,
+  "100theta_s": 1.0426445092575427,
+  "zreio": 7.2945404052734375,
+  "YHe": 0.24467888099325238
+ },
+ "history": [
+  [
+   12653.094873569047,
+   12626.59028125454
+  ],
+  [
+   12626.714573943427,
+   12626.611299451633
+  ]
+ ],
+ "fixed": {
+  "output": "tCl,pCl,lCl,mPk",
+  "lensing": "yes",
+  "non_linear": "hmcode",
+  "hmcode_version": "2015",
+  "P_k_max_1/Mpc": 1.0,
+  "l_max_scalars": 4000,
+  "l_logstep": 1.025,
+  "l_linstep": 20,
+  "l_max_g": 40,
+  "l_max_ur": 35,
+  "l_max_pol_g": 60,
+  "ur_fluid_approximation": 2,
+  "ur_fluid_trigger_tau_over_tau_k": 130.0,
+  "radiation_streaming_approximation": 2,
+  "radiation_streaming_trigger_tau_over_tau_k": 240.0,
+  "N_ur": 2.0308,
+  "N_ncdm": 1,
+  "m_ncdm": 0.06
+ },
+ "class_dir": "class_aether",
+ "seconds": 111.42993760108948,
+ "name": "cam-ee18-act+desi+dovekie|m06+c2",
+ "c2": 0.004276475598909337,
+ "keys": [
+  "lowTT",
+  "lowEE",
+  "camspec",
+  "actlens",
+  "desi",
+  "desdovekie"
+ ]
+}

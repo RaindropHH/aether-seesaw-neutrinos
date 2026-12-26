@@ -1,0 +1,6 @@
+fit vs high precision, B:  tt 1.0e-03 5.9e-04 | te 1.1e-03 3.7e-04 | ee 9.2e-04 1.3e-04 | pp 2.2e-04 8.6e-03 | Plin 3.4e+02 | Pnl 5.8e+01 
+                      GR:  tt 8.8e-04 6.0e-04 | te 1.2e-03 3.6e-04 | ee 9.9e-04 1.3e-04 | pp 2.2e-04 9.8e-03 | Plin 3.4e+02 | Pnl 5.7e+01 
+ times [16.6, 8.0, 11.8, 5.4]
+ change of the B/GR ratio between the two settings: tt 2.8e-04 ee 1.9e-04 pp 2.1e-03
+GR, first-order TCA: tt 9.9e-05 8.7e-04 | te 6.6e-03 9.6e-03 | ee 2.0e-02 2.6e-02 | pp 2.1e-05 2.4e-05 | Plin 5.9e-05 | Pnl 5.8e-05 
+GR, tol 1e-7 + sampling .05: tt 9.2e-04 6.4e-04 | te 9.3e-04 3.7e-04 | ee 8.6e-04 1.5e-04 | pp 1.9e-04 2.0e-03 | Plin 1.6e-06 | Pnl 1.4e-06

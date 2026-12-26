@@ -1,0 +1,35 @@
+CLASS runs in BOBYQA 2496 bad 0
+main          B         best smooth 10991.785 stock 10991.766  all seeds [10991.912, 10991.785] c2 2.47 tau 0.0464 {'TT': 22.97, 'EE': 395.91, 'TTTEEE': 10541.68, 'ACTDR6Len': 20.33, 'desi_bao_': 10.58, 'prior': 0.4}
+main          c2        best smooth 10990.279 stock 10990.260  all seeds [10990.351, 10990.279] c2 3.17 tau 0.0509 {'TT': 23.02, 'EE': 395.65, 'TTTEEE': 10541.41, 'ACTDR6Len': 19.8, 'desi_bao_': 10.29, 'prior': 0.17}
+main          m06       best smooth 11001.129 stock 11001.110  all seeds [11001.129] c2 0.00 tau 0.0603 {'TT': 22.73, 'EE': 397.47, 'TTTEEE': 10546.15, 'ACTDR6Len': 20.86, 'desi_bao_': 12.71, 'prior': 1.25}
+main          massless  best smooth 10995.518 stock 10995.509  all seeds [10995.564, 10995.518] c2 0.00 tau 0.0566 {'TT': 23.04, 'EE': 396.44, 'TTTEEE': 10543.94, 'ACTDR6Len': 20.23, 'desi_bao_': 11.33, 'prior': 0.62}
+main_pr3      B         best smooth 10981.545 stock 10981.521  all seeds [10981.545, 10981.547] c2 2.47 tau 0.0452 {'TT': 22.88, 'EE': 396.1, 'TTTEEE': 10541.73, 'native': 9.87, 'desi_bao_': 10.84, 'prior': 0.23}
+main_pr3      c2        best smooth 10979.395 stock 10979.381  all seeds [10979.945, 10979.395] c2 2.87 tau 0.0499 {'TT': 22.97, 'EE': 395.65, 'TTTEEE': 10541.53, 'native': 8.85, 'desi_bao_': 10.29, 'prior': 0.17}
+main_pr3      massless  best smooth 10983.769 stock 10983.770  all seeds [10983.769] c2 0.00 tau 0.0545 {'TT': 22.96, 'EE': 396.04, 'TTTEEE': 10544.3, 'native': 9.09, 'desi_bao_': 11.16, 'prior': 0.26}
+main_pr4      B         best smooth 10981.890 stock 10981.860  all seeds [10981.988, 10981.89] c2 2.47 tau 0.0442 {'TT': 22.89, 'EE': 396.29, 'TTTEEE': 10541.72, 'PlanckPR4': 9.96, 'desi_bao_': 10.89, 'prior': 0.25}
+main_pr4      c2        best smooth 10979.067 stock 10979.070  all seeds [10979.581, 10979.067] c2 2.74 tau 0.0500 {'TT': 22.93, 'EE': 395.67, 'TTTEEE': 10541.64, 'PlanckPR4': 8.49, 'desi_bao_': 10.29, 'prior': 0.15}
+main_pr4      massless  best smooth 10983.249 stock 10983.232  all seeds [10983.249] c2 0.00 tau 0.0549 {'TT': 22.92, 'EE': 396.08, 'TTTEEE': 10544.43, 'PlanckPR4': 8.55, 'desi_bao_': 11.15, 'prior': 0.19}
+main_sr_pr4   B         best smooth 10978.134 stock 10978.111  all seeds [10978.231, 10978.134] c2 2.47 tau 0.0517 {'TT': 22.92, 'EE_sroll2': 390.55, 'TTTEEE': 10541.67, 'PlanckPR4': 11.4, 'desi_bao_': 11.28, 'prior': 0.41}
+main_sr_pr4   c2        best smooth 10973.623 stock 10973.601  all seeds [10973.856, 10973.623] c2 2.32 tau 0.0550 {'TT': 23.0, 'EE_sroll2': 390.0, 'TTTEEE': 10541.68, 'PlanckPR4': 8.52, 'desi_bao_': 10.29, 'prior': 0.2}
+main_sr_pr4   m06       best smooth 10981.465 stock 10981.432  all seeds [10981.465] c2 0.00 tau 0.0615 {'TT': 22.82, 'EE_sroll2': 390.82, 'TTTEEE': 10546.19, 'PlanckPR4': 8.88, 'desi_bao_': 12.55, 'prior': 0.26}
+main_sr_pr4   massless  best smooth 10976.809 stock 10976.834  all seeds [10976.825, 10976.809] c2 0.00 tau 0.0583 {'TT': 23.04, 'EE_sroll2': 390.21, 'TTTEEE': 10544.16, 'PlanckPR4': 8.39, 'desi_bao_': 10.94, 'prior': 0.18}
+pact          B         best smooth 823.282 stock 823.246  all seeds [823.282] c2 2.47 tau 0.0539 {'TT': 22.12, 'EE_sroll2': 390.22, 'PlanckAct': 221.04, 'ACTDR6CMB': 156.62, 'ACTDR6Len': 20.96, 'desi_bao_': 11.21, 'prior': 1.06}
+pact          c2        best smooth 819.734 stock 819.683  all seeds [819.734] c2 2.18 tau 0.0586 {'TT': 22.14, 'EE_sroll2': 390.11, 'PlanckAct': 220.55, 'ACTDR6CMB': 156.66, 'ACTDR6Len': 19.86, 'desi_bao_': 10.33, 'prior': 0.03}
+pact          massless  best smooth 822.133 stock 822.102  all seeds [822.133] c2 0.00 tau 0.0605 {'TT': 22.09, 'EE_sroll2': 390.48, 'PlanckAct': 220.75, 'ACTDR6CMB': 158.16, 'ACTDR6Len': 19.7, 'desi_bao_': 10.79, 'prior': 0.13}
+plik_pr3      B         best smooth 1019.960 stock 1019.934  all seeds [1019.96] c2 2.47 tau 0.0475 {'TT': 22.81, 'EE': 395.79, 'TTTEEE_li': 579.55, 'native': 11.01, 'desi_bao_': 10.76, 'prior': 0.01}
+plik_pr3      c2        best smooth 1018.943 stock 1018.909  all seeds [1018.943] c2 3.16 tau 0.0518 {'TT': 22.8, 'EE': 395.65, 'TTTEEE_li': 580.82, 'native': 9.33, 'desi_bao_': 10.31, 'prior': 0.0}
+plik_pr3      massless  best smooth 1023.404 stock 1023.399  all seeds [1023.404] c2 0.00 tau 0.0563 {'TT': 22.76, 'EE': 396.29, 'TTTEEE_li': 584.55, 'native': 8.8, 'desi_bao_': 10.89, 'prior': 0.1}
+plik_pr4      B         best smooth 1020.964 stock 1020.932  all seeds [1020.964] c2 2.47 tau 0.0456 {'TT': 22.64, 'EE': 396.07, 'TTTEEE_li': 580.04, 'PlanckPR4': 11.28, 'desi_bao_': 10.86, 'prior': 0.03}
+plik_pr4      c2        best smooth 1019.011 stock 1018.985  all seeds [1019.011] c2 2.95 tau 0.0507 {'TT': 22.74, 'EE': 395.63, 'TTTEEE_li': 581.32, 'PlanckPR4': 8.97, 'desi_bao_': 10.32, 'prior': 0.0}
+plik_pr4      massless  best smooth 1022.977 stock 1022.950  all seeds [1022.977] c2 0.00 tau 0.0564 {'TT': 22.64, 'EE': 396.28, 'TTTEEE_li': 584.67, 'PlanckPR4': 8.36, 'desi_bao_': 10.9, 'prior': 0.1}
+plik_sr_pr4   B         best smooth 1016.797 stock 1016.775  all seeds [1016.797] c2 2.47 tau 0.0525 {'TT': 22.78, 'EE_sroll2': 390.39, 'TTTEEE_li': 579.33, 'PlanckPR4': 12.93, 'desi_bao_': 11.23, 'prior': 0.12}
+plik_sr_pr4   c2        best smooth 1013.315 stock 1013.279  all seeds [1013.315] c2 2.45 tau 0.0562 {'TT': 22.81, 'EE_sroll2': 389.95, 'TTTEEE_li': 580.97, 'PlanckPR4': 9.24, 'desi_bao_': 10.31, 'prior': 0.0}
+plik_sr_pr4   massless  best smooth 1016.387 stock 1016.346  all seeds [1016.387] c2 0.00 tau 0.0598 {'TT': 22.76, 'EE_sroll2': 390.35, 'TTTEEE_li': 584.04, 'PlanckPR4': 8.35, 'desi_bao_': 10.76, 'prior': 0.08}
+main {'c2-massless': (-5.24, 'stock', -5.25), 'B-massless': (-3.73, 'stock', -3.74), 'B-c2': (1.51, 'stock', 1.51), 'm06-massless': (5.61, 'stock', 5.6)}
+main_pr3 {'c2-massless': (-4.37, 'stock', -4.39), 'B-massless': (-2.22, 'stock', -2.25), 'B-c2': (2.15, 'stock', 2.14)}
+main_pr4 {'c2-massless': (-4.18, 'stock', -4.16), 'B-massless': (-1.36, 'stock', -1.37), 'B-c2': (2.82, 'stock', 2.79)}
+main_sr_pr4 {'c2-massless': (-3.19, 'stock', -3.23), 'B-massless': (1.33, 'stock', 1.28), 'B-c2': (4.51, 'stock', 4.51), 'm06-massless': (4.66, 'stock', 4.6)}
+pact {'c2-massless': (-2.4, 'stock', -2.42), 'B-massless': (1.15, 'stock', 1.14), 'B-c2': (3.55, 'stock', 3.56)}
+plik_pr3 {'c2-massless': (-4.46, 'stock', -4.49), 'B-massless': (-3.44, 'stock', -3.47), 'B-c2': (1.02, 'stock', 1.02)}
+plik_pr4 {'c2-massless': (-3.97, 'stock', -3.97), 'B-massless': (-2.01, 'stock', -2.02), 'B-c2': (1.95, 'stock', 1.95)}
+plik_sr_pr4 {'c2-massless': (-3.07, 'stock', -3.07), 'B-massless': (0.41, 'stock', 0.43), 'B-c2': (3.48, 'stock', 3.5)}

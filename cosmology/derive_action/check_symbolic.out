@@ -1,0 +1,18 @@
+PASS background Friedmann 3 M^2 (1+3c2/2) H^2=rho 
+PASS background trace: rho+P=-2 M^2 g dH/dt 
+PASS 00 (unitary) 
+PASS 0i (unitary) 
+PASS traceless (unitary)  s'+2H s-C-A=(3/2)a^2(rho+P)sigma/(k^2M^2) 
+PASS trace (unitary) a^2 dP/M^2 = -(1/3)[2g((aK)'+2H aK)+2k^2(C+A)-6g(H'-H^2)A] 
+PASS sync 00 
+PASS sync 0i 
+PASS sync traceless (GR form, no u) 
+PASS sync trace 
+PASS Newt 00 
+PASS Newt 0i 
+PASS Newt traceless 
+PASS d(00)/dt+H(00)-H(trace)+(0i) = -(khronon eq.) (unitary) 
+PASS d(0i)/dt+2H(0i)+(k^2/3)(trace)+(2k^4/3)(traceless)=0 given Euler 
+PASS sync khronon 
+PASS Newt khronon 
+passed 17 of 17

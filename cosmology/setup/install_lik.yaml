@@ -1,0 +1,12 @@
+likelihood:
+  planck_2018_lowl.TT:
+  planck_2018_lowl.EE:
+  planck_2018_lowl.EE_sroll2:
+  planck_2018_highl_plik.TTTEEE_lite_native:
+  planck_NPIPE_highl_CamSpec.TTTEEE:
+  planck_2018_lensing.native:
+  bao.desi_dr2.desi_bao_all:
+  sn.pantheonplus:
+  sn.desy5:
+  sn.desdovekie:
+  sn.union3:

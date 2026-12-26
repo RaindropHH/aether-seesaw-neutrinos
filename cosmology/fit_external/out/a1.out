@@ -1,0 +1,9 @@
+c2: a^4 theta^2|_2 - 3a^2(H^2-H')V^2 - d/dt(3 H a^2 V^2) = 0 (no B)
+c1: a^4 F^2|_2 + 2 (aV)'^2 - 2 a^2 (dzV)^2 = 0
+c4: a^4 a_i a^i|_2 + (aV)'^2 = 0
+GR: EL_B[sqrt(-g)R]/(a^2 B_zz) = 1
+  => with this sign of R the vector part is (M^2/4) a^2 (dzB)^2
+GR sign: EL_h (a=1) = Derivative(h(t, z), (t, 2)) - Derivative(h(t, z), (z, 2))  [positive-energy graviton L=(M^2/4)(h_t^2-h_z^2) has EL=-(M^2/2)(h_tt-h_zz)]
+relic H1 - [q.B - (q - v E) n.V] = 0    (w q = q - vE)
+<H2> = V**2*(2*Ep*E(q)**2 + q*(2*Ep**2*E(q) - Ep*q + Epp*E(q)**2 - 3*E(q)))/(6*q)
+q^2 f0<H2> - (1/6) q^3 f0' E w V^2 - d/dq(boundary) = 0

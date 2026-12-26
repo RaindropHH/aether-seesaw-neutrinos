@@ -1,0 +1,30 @@
+A k=0.00e+00/Mpc: c2_crit(k)=2.7639e-04  worst z=   53.4
+A k=1.00e-04/Mpc: c2_crit(k)=2.7570e-04  worst z=   54.3
+A k=2.26e-04/Mpc: c2_crit(k)=2.7296e-04  worst z=   56.2
+A k=5.00e-04/Mpc: c2_crit(k)=2.6146e-04  worst z=   64.5
+A k=1.00e-03/Mpc: c2_crit(k)=2.3200e-04  worst z=   87.9
+A k=2.00e-03/Mpc: c2_crit(k)=1.7626e-04  worst z=  139.6
+A k=3.00e-03/Mpc: c2_crit(k)=1.3519e-04  worst z=  188.2
+A k=5.00e-03/Mpc: c2_crit(k)=8.4418e-05  worst z=  269.2
+A k=1.00e-02/Mpc: c2_crit(k)=3.4334e-05  worst z=  398.2
+A k=2.00e-02/Mpc: c2_crit(k)=1.0818e-05  worst z=  513.9
+A k=5.00e-02/Mpc: c2_crit(k)=1.9007e-06  worst z=  588.7
+A k=1.00e-01/Mpc: c2_crit(k)=4.8258e-07  worst z=  598.8
+B k=0.00e+00/Mpc: c2_crit(k)=2.4379e-03  worst z=  266.9
+B k=1.00e-04/Mpc: c2_crit(k)=2.4367e-03  worst z=  266.9
+B k=2.26e-04/Mpc: c2_crit(k)=2.4319e-03  worst z=  266.9
+B k=5.00e-04/Mpc: c2_crit(k)=2.4095e-03  worst z=  276.2
+B k=1.00e-03/Mpc: c2_crit(k)=2.3332e-03  worst z=  300.7
+B k=2.00e-03/Mpc: c2_crit(k)=2.1088e-03  worst z=  378.4
+B k=3.00e-03/Mpc: c2_crit(k)=1.8698e-03  worst z=  472.0
+B k=5.00e-03/Mpc: c2_crit(k)=1.4666e-03  worst z=  668.8
+B k=1.00e-02/Mpc: c2_crit(k)=8.6575e-04  worst z= 1113.2
+B k=2.00e-02/Mpc: c2_crit(k)=3.9749e-04  worst z= 1775.7
+B k=5.00e-02/Mpc: c2_crit(k)=9.8713e-05  worst z= 2832.1
+B k=1.00e-01/Mpc: c2_crit(k)=2.8141e-05  worst z= 3442.5
+B {} c2_crit=2.4379e-03
+B {'wc': 0.115} c2_crit=2.5186e-03
+B {'wc': 0.125} c2_crit=2.3622e-03
+B {'h': 0.7} c2_crit=2.4379e-03
+B {'Neff': 3.0} c2_crit=2.4117e-03
+B {'wb': 0.0228} c2_crit=2.4316e-03

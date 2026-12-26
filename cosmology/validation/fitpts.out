@@ -1,0 +1,15 @@
+Loading ACT DR6 lensing likelihood v1.2...
+  it0 (CLASS 18s) chi2 at centre 11025.679 -> surrogate min 10995.584  max|step/h| 0.41  t=22s
+  it1 (CLASS 16s) chi2 at centre 10995.558 -> surrogate min 10995.557  max|step/h| 0.00  t=41s
+GR massless chi2 10995.55 (smooth lowE 10995.56) {'lowTT': 22.97, 'lowEE': 396.33, 'camspec': 10543.95, 'actlens': 20.27, 'desi': 11.3} {'100*theta_s': 1.04185, 'omega_b': 0.02229, 'omega_cdm': 0.11821, 'ln10^{10}A_s': 3.04428, 'n_s': 0.96705, 'tau_reio': 0.05613} {'H0': 68.4286, 'Omega_m': 0.3001, 'rdrag': 147.6776, 'sigma8': 0.8191, '100theta_s': 1.0419, 'zreio': 7.8455, 'YHe': 0.2452} 47s
+  it0 (CLASS 20s) chi2 at centre 11032.370 -> surrogate min 11001.150  max|step/h| 0.64  t=23s
+  it1 (CLASS 20s) chi2 at centre 11001.162 -> surrogate min 11001.159  max|step/h| 0.02  t=45s
+GR 0.06 chi2 11001.17 (smooth lowE 11001.16) {'lowTT': 22.72, 'lowEE': 397.08, 'camspec': 10546.01, 'actlens': 21.03, 'desi': 12.96} {'100*theta_s': 1.0419, 'omega_b': 0.02232, 'omega_cdm': 0.11771, 'ln10^{10}A_s': 3.05077, 'n_s': 0.96825, 'tau_reio': 0.05901} {'H0': 68.1244, 'Omega_m': 0.3031, 'rdrag': 147.7726, 'sigma8': 0.807, '100theta_s': 1.0419, 'zreio': 8.1256, 'YHe': 0.2453} 54s
+  it0 (CLASS 16s) chi2 at centre 11042.180 -> surrogate min 10990.520  max|step/h| 1.82  t=20s
+  it1 (CLASS 16s) chi2 at centre 10990.644 -> surrogate min 10990.565  max|step/h| 0.01  t=38s
+  it2 (CLASS 16s) chi2 at centre 10990.566 -> surrogate min 10990.566  max|step/h| 0.00  t=55s
+c2=2.5e-3, massless chi2 10990.58 (smooth lowE 10990.57) {'lowTT': 23.02, 'lowEE': 395.7, 'camspec': 10541.44, 'actlens': 19.84, 'desi': 10.35} {'100*theta_s': 1.0423, 'omega_b': 0.02223, 'omega_cdm': 0.11791, 'ln10^{10}A_s': 3.0316, 'n_s': 0.96602, 'tau_reio': 0.05126} {'H0': 68.4927, 'Omega_m': 0.2976, 'rdrag': 148.103, 'sigma8': 0.8283, '100theta_s': 1.0423, 'zreio': 7.3458, 'YHe': 0.2449} 62s
+  it0 (CLASS 22s) chi2 at centre 11046.870 -> surrogate min 10991.931  max|step/h| 2.26  t=26s
+  it1 (CLASS 22s) chi2 at centre 10992.474 -> surrogate min 10991.898  max|step/h| 0.03  t=50s
+  it2 (CLASS 22s) chi2 at centre 10991.899 -> surrogate min 10991.899  max|step/h| 0.00  t=74s
+B c2=2.6e-3 chi2 10991.91 (smooth lowE 10991.90) {'lowTT': 23.01, 'lowEE': 395.98, 'camspec': 10541.55, 'actlens': 20.2, 'desi': 10.7} {'100*theta_s': 1.04224, 'omega_b': 0.02226, 'omega_cdm': 0.11809, 'ln10^{10}A_s': 3.01862, 'n_s': 0.96444, 'tau_reio': 0.0461} {'H0': 68.8052, 'Omega_m': 0.2938, 'rdrag': 148.1878, 'sigma8': 0.8408, '100theta_s': 1.0422, 'zreio': 6.7906, 'YHe': 0.2449} 84s

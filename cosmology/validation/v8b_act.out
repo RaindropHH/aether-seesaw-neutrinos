@@ -1,0 +1,26 @@
+linear lensing, fixed parameters: GR massless            {'lowTT': -0.0, 'lowEE': np.float64(-0.003), 'camspec': np.float64(1.237), 'actlens': np.float64(4.083), 'desi': 0.0} total +5.316
+linear lensing, fixed parameters: GR 0.06                {'lowTT': -0.0, 'lowEE': np.float64(-0.003), 'camspec': np.float64(1.434), 'actlens': np.float64(4.926), 'desi': 0.0} total +6.357
+linear lensing, fixed parameters: c2=2.5e-3, massless    {'lowTT': -0.0, 'lowEE': np.float64(-0.003), 'camspec': np.float64(0.791), 'actlens': np.float64(3.229), 'desi': 0.0} total +4.016
+linear lensing, fixed parameters: B c2=2.6e-3            {'lowTT': -0.0, 'lowEE': np.float64(-0.004), 'camspec': np.float64(0.336), 'actlens': np.float64(1.943), 'desi': 0.0} total +2.275
+Warning: The FITS format without the 'sacc_ordering' column is deprecated
+Assuming data rows are in the correct order as it was before version 1.0.
+  it0 (CLASS 28s) chi2 at centre 838.590 -> surrogate min 822.134  max|step/h| 1.68  t=32s
+  it1 (CLASS 28s) chi2 at centre 822.134 -> surrogate min 822.128  max|step/h| 0.02  t=63s
+GR massless P-ACT-L+DESI chi2 822.13 {'lowTT': 22.1, 'lowEEsroll2': 390.47, 'planckcut': 220.71, 'actlite': 158.18, 'actlens': 19.7, 'desi': 10.79} {'100*theta_s': 1.04174, 'omega_b': 0.02254, 'omega_cdm': 0.11798, 'ln10^{10}A_s': 3.05354, 'n_s': 0.9735, 'tau_reio': 0.06045} 75s
+  it0 (CLASS 38s) chi2 at centre 856.354 -> surrogate min 823.494  max|step/h| 1.88  t=44s
+  it1 (CLASS 37s) chi2 at centre 823.553 -> surrogate min 823.536  max|step/h| 0.01  t=84s
+B c2=2.6e-3 P-ACT-L+DESI chi2 823.54 {'lowTT': 22.13, 'lowEEsroll2': 390.31, 'planckcut': 221.18, 'actlite': 156.48, 'actlens': 21.01, 'desi': 11.25} {'100*theta_s': 1.04206, 'omega_b': 0.02254, 'omega_cdm': 0.11784, 'ln10^{10}A_s': 3.03157, 'n_s': 0.97145, 'tau_reio': 0.05348} 99s
+P-ACT-L time sampling .05            {'GR massless': np.float64(-0.12), 'B c2=2.6e-3': np.float64(-0.164)}
+P-ACT-L ODE tol 1e-6                 {'GR massless': np.float64(0.001), 'B c2=2.6e-3': np.float64(-0.0)}
+P-ACT-L relic l_max 30, trigger 60   {'B c2=2.6e-3': np.float64(0.043)}
+P-ACT-L P_k_max 10                   {'GR massless': np.float64(0.0), 'B c2=2.6e-3': np.float64(0.0)}
+P-ACT-L halofit                      {'GR massless': np.float64(-0.054), 'B c2=2.6e-3': np.float64(0.171)}
+timing 2 threads l_max 4000 GR massless: 6.9 s
+timing 2 threads l_max 4000 B 1 species: 9.7 s
+timing 2 threads l_max 9100 B 1 species: 20.6 s
+timing 4 threads l_max 4000 GR massless: 4.3 s
+timing 4 threads l_max 4000 B 1 species: 6.2 s
+timing 4 threads l_max 9100 B 1 species: 12.2 s
+timing 8 threads l_max 4000 GR massless: 3.0 s
+timing 8 threads l_max 4000 B 1 species: 4.6 s
+timing 8 threads l_max 9100 B 1 species: 8.0 s

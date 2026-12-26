@@ -1,0 +1,35 @@
+S8: {'LCDM .06 eV': 0.8111, 'massless': 0.8192, 'massless+c2': 0.8266, 'B x=1e-4': 0.8354, 'B x=.25': 0.8372, 'B x=1': 0.8421}
+
+WL                                                                                 LCDM .06 eV    massless massless+c2    B x=1e-4     B x=.25       B x=1
+KiDS-Legacy shear (2503.19441)                                                            0.03        0.07        0.52        1.62        1.92        2.86
+DES Y6 shear NLA (2602.10065)                                                             0.88        2.30        4.17        7.13        7.83        9.91
+DES Y6 shear TATT (2602.10065)                                                            2.19        3.64        5.26        7.60        8.13        9.66
+DES Y6 3x2pt (2601.14559)                                                                 3.40        6.35        9.80       14.94       16.12       19.55
+HSC Y3 shear, DESI n(z) (2511.18134v5)                                                    0.14        0.64        1.41        2.73        3.05        4.01
+HSC Y3 shear Cl orig. (2304.00701)                                                        1.21        1.83        2.50        3.44        3.65        4.26
+DES Y3 3x2pt (2105.13549)                                                                 4.27        6.47        8.85       12.20       12.95       15.10
+DES Y3+KiDS-1000 shear (2305.17173)                                                       1.38        2.64        4.13        6.36        6.87        8.37
+
+RSD                                                                                LCDM .06 eV    massless massless+c2    B x=1e-4     B x=.25       B x=1
+SDSS DR7-16 f s8, 6 points, marginal over DM,DH (2007.08991 T.III + public cov)           6.60        6.29        6.08        5.96        5.96        5.99
+SDSS same, conditional on each model's DM,DH (LRG/QSO blocks)                            13.16       12.08       11.19       10.43       10.30       10.10
+DESI DR1 ShapeFit f s_s8, 6 points, marginal (2411.12021 App. A)                          3.91        3.72        3.59        3.54        3.55        3.58
+DESI DR1 ShapeFit+BAO f s_s8, marginal                                                    5.07        4.77        4.54        4.37        4.35        4.34
+
+naive sum KiDS-Legacy + DES Y6 shear NLA + HSC Y3(DESI nz), overlaps ignored: {'LCDM .06 eV': 1.06, 'massless': 3.01, 'massless+c2': 6.1, 'B x=1e-4': 11.48, 'B x=.25': 12.8, 'B x=1': 16.78}
+
+Delta chi2 (model - reference):
+  KiDS-Legacy shear (2503.19441)                                                   B x=1e-4-LCDM .06 eV +1.59; B x=1e-4-massless +1.55; B x=1e-4-massless+c2 +1.10;
+  DES Y6 shear NLA (2602.10065)                                                    B x=1e-4-LCDM .06 eV +6.25; B x=1e-4-massless +4.83; B x=1e-4-massless+c2 +2.96;
+  DES Y6 shear TATT (2602.10065)                                                   B x=1e-4-LCDM .06 eV +5.41; B x=1e-4-massless +3.96; B x=1e-4-massless+c2 +2.34;
+  DES Y6 3x2pt (2601.14559)                                                        B x=1e-4-LCDM .06 eV +11.53; B x=1e-4-massless +8.59; B x=1e-4-massless+c2 +5.13;
+  HSC Y3 shear, DESI n(z) (2511.18134v5)                                           B x=1e-4-LCDM .06 eV +2.59; B x=1e-4-massless +2.08; B x=1e-4-massless+c2 +1.32;
+  HSC Y3 shear Cl orig. (2304.00701)                                               B x=1e-4-LCDM .06 eV +2.24; B x=1e-4-massless +1.62; B x=1e-4-massless+c2 +0.95;
+  DES Y3 3x2pt (2105.13549)                                                        B x=1e-4-LCDM .06 eV +7.93; B x=1e-4-massless +5.73; B x=1e-4-massless+c2 +3.35;
+  DES Y3+KiDS-1000 shear (2305.17173)                                              B x=1e-4-LCDM .06 eV +4.98; B x=1e-4-massless +3.72; B x=1e-4-massless+c2 +2.23;
+  SDSS DR7-16 f s8, 6 points, marginal over DM,DH (2007.08991 T.III + public cov)  B x=1e-4-LCDM .06 eV -0.63; B x=1e-4-massless -0.33; B x=1e-4-massless+c2 -0.12;
+  SDSS same, conditional on each model's DM,DH (LRG/QSO blocks)                    B x=1e-4-LCDM .06 eV -2.74; B x=1e-4-massless -1.65; B x=1e-4-massless+c2 -0.76;
+  DESI DR1 ShapeFit f s_s8, 6 points, marginal (2411.12021 App. A)                 B x=1e-4-LCDM .06 eV -0.37; B x=1e-4-massless -0.18; B x=1e-4-massless+c2 -0.05;
+  DESI DR1 ShapeFit+BAO f s_s8, marginal                                           B x=1e-4-LCDM .06 eV -0.70; B x=1e-4-massless -0.40; B x=1e-4-massless+c2 -0.17;
+
+f sigma8(0.51): {'LCDM .06 eV': 0.4693, 'massless': 0.4742, 'massless+c2': 0.4795, 'B x=1e-4': 0.4862, 'B x=.25': 0.4876, 'B x=1': 0.4912}

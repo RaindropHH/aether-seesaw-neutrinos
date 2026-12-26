@@ -1,0 +1,85 @@
+{
+ "params": {
+  "100*theta_s": 1.0426613896440111,
+  "omega_b": 0.022209062779912317,
+  "omega_cdm": 0.11736954235405578,
+  "ln10^{10}A_s": 3.029765479548268,
+  "n_s": 0.9662329085934411,
+  "tau_reio": 0.05091517967678217,
+  "ae_c2": 0.00434101949479711
+ },
+ "nuis": {
+  "A_planck": 1.0004629240788498,
+  "calTE": 0.9964657147448881,
+  "calEE": 0.9984934621120679,
+  "amp_143": 17.79367559444002,
+  "amp_217": 11.64064497967558,
+  "amp_143x217": 8.557996969914894,
+  "n_143": 1.032150366235261,
+  "n_217": 1.5070553267656195,
+  "n_143x217": 1.6740841782844726
+ },
+ "chi2": {
+  "lowTT": 22.871965167188876,
+  "lowEE": 395.6691175853114,
+  "camspec": 10542.07067843057,
+  "actlens": 19.677264909458216,
+  "desi": 10.601987635612916,
+  "pantheonplus": 1406.070578188702
+ },
+ "chi2_like_total": 12396.961591916845,
+ "chi2_prior": 0.18189607916739955,
+ "chi2_total": 12397.143487996012,
+ "chi2_total_smooth_lowE": 12397.135217243995,
+ "derived": {
+  "H0": 68.16128860205666,
+  "Omega_m": 0.2998638508321529,
+  "rdrag": 148.47811273877994,
+  "sigma8": 0.8235776393311972,
+  "100theta_s": 1.042660943089351,
+  "zreio": 7.3071746826171875,
+  "YHe": 0.24467492592797288
+ },
+ "history": [
+  [
+   12423.708177275452,
+   12397.138405675578
+  ],
+  [
+   12397.21835500591,
+   12397.135466945365
+  ]
+ ],
+ "fixed": {
+  "output": "tCl,pCl,lCl,mPk",
+  "lensing": "yes",
+  "non_linear": "hmcode",
+  "hmcode_version": "2015",
+  "P_k_max_1/Mpc": 1.0,
+  "l_max_scalars": 4000,
+  "l_logstep": 1.025,
+  "l_linstep": 20,
+  "l_max_g": 40,
+  "l_max_ur": 35,
+  "l_max_pol_g": 60,
+  "ur_fluid_approximation": 2,
+  "ur_fluid_trigger_tau_over_tau_k": 130.0,
+  "radiation_streaming_approximation": 2,
+  "radiation_streaming_trigger_tau_over_tau_k": 240.0,
+  "N_ur": 2.0308,
+  "N_ncdm": 1,
+  "m_ncdm": 0.06
+ },
+ "class_dir": "class_aether",
+ "seconds": 98.76666283607483,
+ "name": "cam-ee18-act+desi+pantheon|m06+c2",
+ "c2": 0.00434101949479711,
+ "keys": [
+  "lowTT",
+  "lowEE",
+  "camspec",
+  "actlens",
+  "desi",
+  "pantheonplus"
+ ]
+}

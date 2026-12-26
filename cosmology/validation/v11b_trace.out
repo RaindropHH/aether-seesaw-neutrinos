@@ -1,0 +1,24 @@
+chpad/v0.npz {'thetastar': 1.04115, 'rstar': 144.975743, 'zstar': 1089.828823, 'rdrag': 147.673933}
+chpad/v1.npz {'thetastar': 1.04115, 'rstar': 144.976117, 'zstar': 1089.828741, 'rdrag': 147.674313}
+chpad/v3.npz {'thetastar': 1.04115, 'rstar': 144.975742, 'zstar': 1089.828829, 'rdrag': 147.673933}
+chpad/v2.npz {'thetastar': 1.04115, 'rstar': 144.976116, 'zstar': 1089.828747, 'rdrag': 147.674313}
+chpad/v8.npz {'thetastar': 1.0416, 'rstar': 145.379023, 'zstar': 1089.803139, 'rdrag': 148.103615}
+chpad/v4.npz {'thetastar': 1.041595, 'rstar': 145.375692, 'zstar': 1089.803842, 'rdrag': 148.100224}
+chpad/v6.npz {'thetastar': 1.041595, 'rstar': 145.375692, 'zstar': 1089.803842, 'rdrag': 148.100224}
+chpad/v9.npz {'thetastar': 1.041176, 'rstar': 145.098515, 'zstar': 1089.862461, 'rdrag': 147.81868}
+chpad/v7.npz {'thetastar': 1.041595, 'rstar': 145.375692, 'zstar': 1089.803842, 'rdrag': 148.100224}
+chpad/v5.npz {'thetastar': 1.041595, 'rstar': 145.375691, 'zstar': 1089.80385, 'rdrag': 148.100125}
+CLASS   GR 10545.187  c2 10542.227  GR at c2 point 10547.722   high: GR 10545.155 c2 10542.140
+EFTCAMB GR flag0                         camspec 10545.169
+EFTCAMB GR via Horava c2=1e-7            camspec 10545.173
+EFTCAMB GR via Horava c2=1e-7 acc2       camspec 10545.145
+EFTCAMB GR flag0 acc2                    camspec 10545.147
+EFTCAMB c2                               camspec 10541.444
+EFTCAMB c2 acc2                          camspec 10542.071
+EFTCAMB c2 on=1e-6                       camspec 10542.092
+EFTCAMB c2 on=1e-8                       camspec 10541.567
+EFTCAMB c2 c14=1e-4                      camspec 10542.501
+EFTCAMB GR params, flag0 at c2 point     camspec 10547.845
+c2 point: CLASS with EFTCAMB tt only 10541.544, te only 10542.144, ee only 10542.220
+c2/GR response at the c2 point tt CLASS-EFTCAMB in bands of 250 from l=2, mean/rms [1e-4]: +0.2/0.3 +0.4/0.8 +0.3/1.1 +0.5/1.4 +1.2/1.8 +1.6/1.5 +1.7/2.0 +2.0/3.3 +2.6/2.1 +3.1/1.5
+c2/GR response at the c2 point ee CLASS-EFTCAMB in bands of 250 from l=2, mean/rms [1e-4]: -0.7/1.0 -0.9/0.8 -0.2/1.0 +0.0/1.1 +0.1/1.3 +0.3/1.0 +1.3/1.1 +2.3/0.9 +2.7/1.2 +2.9/0.9

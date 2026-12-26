@@ -1,0 +1,28 @@
+calH                         max rel diff 1.68e-16  OK
+calH^2-calH'                 max rel diff 2.94e-16  OK
+rho_nu                       max rel diff 2.10e-16  OK
+P_nu                         max rel diff 4.73e-16  OK
+W                            max rel diff 6.92e-11  OK
+eps                          max rel diff 2.13e-16  OK
+v=e_p                        max rel diff 0.00e+00  OK
+G/p=w                        max rel diff 4.96e-13  OK
+c14=0 S theta_u              max rel diff 4.38e-09  OK
+c14=0 S h'                   max rel diff 2.52e-15  OK
+c14=0 S eta'                 max rel diff 3.99e-12  OK
+c14=0 S Psi_l'               max rel diff 6.74e-15  OK
+c14=0 N theta_u              max rel diff 1.53e-13  OK
+c14=0 N phi'                 max rel diff 2.32e-15  OK
+c14=0 N psi                  max rel diff 8.82e-15  OK
+c14=0 N Psi_l'               max rel diff 1.61e-15  OK
+c14>0 S theta_u              max rel diff 0.00e+00  OK
+c14>0 S h'                   max rel diff 2.96e-15  OK
+c14>0 S eta'                 max rel diff 6.50e-15  OK
+c14>0 S Psi_l'               max rel diff 1.50e-15  OK
+c14>0 S theta_u''            max rel diff 1.61e-14  OK
+IC h D1-D2 = 0 | g=1 minus CLASS = -
+IC eta D1-D2 = 0 | g=1 minus CLASS = 0
+IC thg D1-D2 = 0 | g=1 minus CLASS = 0
+IC thn D1-D2 = 0 | g=1 minus CLASS = 0
+IC sig D1-D2 = 0 | g=1 minus CLASS = 0
+IC thu D1-D2 = 0 | g=1 minus CLASS = -
+Newtonian khronon eq at finite c14: D1-D2 = 0

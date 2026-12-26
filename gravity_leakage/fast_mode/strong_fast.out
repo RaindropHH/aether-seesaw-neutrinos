@@ -1,0 +1,46 @@
+== khronon against general vector with c1->oo: LL->LL amplitude, units k^2/M^2 c2^.5 c14^-1.5
+  c14=2e-07 c2=0.0002803 cos=0: khronon 4.000000 ; c1=100: 3.999994 c1=1e+06: 4.000000
+  c14=2e-07 c2=0.0002803 cos=0.3: khronon 3.999486 ; c1=100: 3.999480 c1=1e+06: 3.999486
+  c14=2e-07 c2=0.0002803 cos=0.7: khronon 3.997204 ; c1=100: 3.997188 c1=1e+06: 3.997204
+   khronon J=0: M0=3.9981 -> k_sc=3.546 M c14^.75 c2^-.25 = 6.22e+14 GeV
+  c14=2e-07 c2=0.00247 cos=0: khronon 4.000000 ; c1=100: 3.999951 c1=1e+06: 4.000000
+  c14=2e-07 c2=0.00247 cos=0.3: khronon 3.999942 ; c1=100: 3.999883 c1=1e+06: 3.999942
+  c14=2e-07 c2=0.00247 cos=0.7: khronon 3.999683 ; c1=100: 3.999538 c1=1e+06: 3.999683
+   khronon J=0: M0=3.9998 -> k_sc=3.545 M c14^.75 c2^-.25 = 3.61e+14 GeV
+== LL, J=0: M0(c1) is 4-b c2/c1 : fit of b
+  c2=0.0002803 c1/c2=0.05: M0=-190.1563  b=9.7078  k_sc=0.514
+  c2=0.0002803 c1/c2=0.142: M0=-64.3661  b=9.7080  k_sc=0.884
+  c2=0.0002803 c1/c2=0.4: M0=-20.2712  b=9.7085  k_sc=1.575
+  c2=0.0002803 c1/c2=1: M0=-5.7096  b=9.7096  k_sc=2.967
+  c2=0.0002803 c1/c2=3: M0=0.7622  b=9.7134  k_sc=8.121
+  c2=0.0002803 c1/c2=30: M0=3.6745  b=9.7648  k_sc=3.699
+  c2=0.00247 c1/c2=0.05: M0=-190.2992  b=9.7150  k_sc=0.514
+  c2=0.00247 c1/c2=0.142: M0=-64.4153  b=9.7150  k_sc=0.883
+  c2=0.00247 c1/c2=0.4: M0=-20.2876  b=9.7150  k_sc=1.574
+  c2=0.00247 c1/c2=1: M0=-5.7152  b=9.7152  k_sc=2.966
+  c2=0.00247 c1/c2=3: M0=0.7615  b=9.7156  k_sc=8.125
+  c2=0.00247 c1/c2=30: M0=3.6760  b=9.7214  k_sc=3.698
+== khronon, other frames (total momentum not zero; strong2.py run): amplitude, same units
+  k2=(0.3,0,-0.90) k1, direction (0.4, 0.3): 4.17973
+  k2=(0.3,0,-0.90) k1, direction (1.2, 0.8): 3.69002
+  k2=(0.3,0,-0.90) k1, direction (2.0, 2.2): 3.7255
+  k2=(0.6,0,-0.80) k1, direction (0.4, 0.3): 5.59477
+  k2=(0.6,0,-0.80) k1, direction (1.2, 0.8): 3.37079
+  k2=(0.6,0,-0.80) k1, direction (2.0, 2.2): 3.81219
+== general vector; wave numbers in units M c14^.75 c2^-.25 at which |a0|=1/2.  LL: only spin-0 quanta. TT: spin-1 quanta. coupled: largest eigenvalue, wave number of the T quanta
+  A c14=2.0e-07 c1=2.02e-07 c1/c2=0.000721 | LL 0.061 (v1 formula 0.064) | TT even 0.411 odd 37.8 | coupled 0.411 | smallest 1.07e+13 GeV | a:  -1.789e+07 -2.562e+06 -5.492e+08 -6.472e+04
+  A c14=2.0e-07 c1=2.90e-05 c1/c2=0.103 | LL 0.748 (v1 formula 0.772) | TT even 1.43 odd 4.86 | coupled 1.4 | smallest 1.31e+14 GeV | a:  -1.193e+05 -5.554e+04 -3.138e+05 -2.736e+04
+  A c14=2.0e-07 c1=1.00e-04 c1/c2=0.357 | LL 1.472 (v1 formula 1.434) | TT even 2 odd 3.55 | coupled 1.81 | smallest 2.58e+14 GeV | a:  -3.084e+04 -1.637e+04 -4.698e+04 -1.488e+04
+  A c14=2.0e-07 c1=2.80e-04 c1/c2=1 | LL 2.967 (v1 formula 2.400) | TT even 2.74 odd 2.74 | coupled 2.45 | smallest 4.29e+14 GeV | a:  -7585 -2818 -8915 -8910
+  A c14=3.2e-09 c1=3.23e-09 c1/c2=1.15e-05 | LL 0.008 (v1 formula 0.008) | TT even 0.146 odd 106 | coupled 0.146 | smallest 6.10e+10 GeV | a:  -8.85e+09 -4.504e+08 -2.146e+12 -4.045e+06
+  A c14=3.2e-09 c1=2.90e-05 c1/c2=0.103 | LL 0.748 (v1 formula 0.772) | TT even 1.43 odd 4.82 | coupled 1.4 | smallest 5.90e+12 GeV | a:  -9.443e+05 -4.391e+05 -2.483e+06 -2.192e+05
+  A c14=3.2e-09 c1=1.00e-04 c1/c2=0.357 | LL 1.471 (v1 formula 1.434) | TT even 2 odd 3.54 | coupled 1.81 | smallest 1.16e+13 GeV | a:  -2.44e+05 -1.294e+05 -3.717e+05 -1.181e+05
+  A c14=3.2e-09 c1=2.80e-04 c1/c2=1 | LL 2.965 (v1 formula 2.400) | TT even 2.74 odd 2.74 | coupled 2.45 | smallest 1.93e+13 GeV | a:  -6.003e+04 -2.228e+04 -7.054e+04 -7.054e+04
+  B c14=2.0e-07 c1=2.02e-07 c1/c2=8.18e-05 | LL 0.021 (v1 formula 0.022) | TT even 0.238 odd 65.2 | coupled 0.238 | smallest 2.09e+12 GeV | a:  -5.316e+07 -4.416e+06 -4.841e+09 -6.472e+04
+  B c14=2.0e-07 c1=3.50e-04 c1/c2=0.142 | LL 0.882 (v1 formula 0.903) | TT even 1.56 odd 4.46 | coupled 1.5 | smallest 8.98e+13 GeV | a:  -2.889e+04 -1.418e+04 -6.559e+04 -7975
+  B c14=2.0e-07 c1=1.00e-03 c1/c2=0.405 | LL 1.585 (v1 formula 1.527) | TT even 2.07 odd 3.43 | coupled 1.86 | smallest 1.61e+14 GeV | a:  -8949 -4715 -1.299e+04 -4722
+  B c14=2.0e-07 c1=2.47e-03 c1/c2=1 | LL 2.966 (v1 formula 2.400) | TT even 2.74 odd 2.74 | coupled 2.45 | smallest 2.49e+14 GeV | a:  -2558 -949.4 -3005 -3005
+  B c14=3.2e-09 c1=3.23e-09 c1/c2=1.31e-06 | LL 0.003 (v1 formula 0.003) | TT even 0.0848 odd 183 | coupled 0.0848 | smallest 1.19e+10 GeV | a:  -2.627e+10 -7.76e+08 -1.891e+13 -4.045e+06
+  B c14=3.2e-09 c1=3.50e-04 c1/c2=0.142 | LL 0.882 (v1 formula 0.903) | TT even 1.56 odd 4.46 | coupled 1.5 | smallest 4.04e+12 GeV | a:  -2.284e+05 -1.121e+05 -5.186e+05 -6.312e+04
+  B c14=3.2e-09 c1=1.00e-03 c1/c2=0.405 | LL 1.585 (v1 formula 1.527) | TT even 2.07 odd 3.43 | coupled 1.86 | smallest 7.26e+12 GeV | a:  -7.076e+04 -3.727e+04 -1.027e+05 -3.734e+04
+  B c14=3.2e-09 c1=2.47e-03 c1/c2=1 | LL 2.965 (v1 formula 2.400) | TT even 2.74 odd 2.74 | coupled 2.45 | smallest 1.12e+13 GeV | a:  -2.022e+04 -7506 -2.376e+04 -2.376e+04

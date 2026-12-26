@@ -1,0 +1,31 @@
+O4 (Lmax/k_sc)^2: max 1.00, fraction of grid >0.05: 0.11, >0.3: 0.05
+   delta=0.01 mu=0 c2=2.8e-04 Lmax=4.17e+11 ksc=1.14e+13 ratio^2=0.001
+   delta=0.01 mu=0.1 c2=2.4e-03 Lmax=4.49e+11 ksc=2.24e+12 ratio^2=0.040
+   delta=0.05 mu=0.1 c2=4.0e-03 Lmax=1.01e+12 ksc=1.53e+12 ratio^2=0.433
+   delta=0.01 mu=10 c2=1.5e-02 Lmax=4.62e+11 ksc=5.70e+11 ratio^2=0.657
+   delta=0.05 mu=10 c2=2.1e-02 Lmax=4.37e+11 ksc=4.37e+11 ratio^2=1.000
+k (Lmax/k_sc)^2: max 0.00, fraction of grid >0.05: 0.00, >0.3: 0.00
+   delta=0.01 mu=0 c2=2.8e-04 Lmax=2.54e+10 ksc=1.14e+13 ratio^2=0.000
+   delta=0.01 mu=0.1 c2=2.4e-03 Lmax=1.47e+10 ksc=2.24e+12 ratio^2=0.000
+   delta=0.05 mu=0.1 c2=4.0e-03 Lmax=2.85e+10 ksc=1.53e+12 ratio^2=0.000
+   delta=0.01 mu=10 c2=1.5e-02 Lmax=9.39e+09 ksc=5.70e+11 ratio^2=0.000
+   delta=0.05 mu=10 c2=2.1e-02 Lmax=1.89e+10 ksc=4.37e+11 ratio^2=0.002
+c2 (Lmax/k_sc)^2: max 0.00, fraction of grid >0.05: 0.00, >0.3: 0.00
+   delta=0.01 mu=0 c2=2.8e-04 Lmax=2.15e+10 ksc=1.14e+13 ratio^2=0.000
+   delta=0.01 mu=0.1 c2=2.4e-03 Lmax=7.41e+09 ksc=2.24e+12 ratio^2=0.000
+   delta=0.05 mu=0.1 c2=4.0e-03 Lmax=1.27e+10 ksc=1.53e+12 ratio^2=0.000
+   delta=0.01 mu=10 c2=1.5e-02 Lmax=3.04e+09 ksc=5.70e+11 ratio^2=0.000
+   delta=0.05 mu=10 c2=2.1e-02 Lmax=5.62e+09 ksc=4.37e+11 ratio^2=0.000
+LV (Lmax/k_sc)^2: max 0.00, fraction of grid >0.05: 0.00, >0.3: 0.00
+   delta=0.01 mu=0 c2=2.8e-04 Lmax=1.41e+08 ksc=1.14e+13 ratio^2=0.000
+   delta=0.01 mu=0.1 c2=2.4e-03 Lmax=1.41e+08 ksc=2.24e+12 ratio^2=0.000
+   delta=0.05 mu=0.1 c2=4.0e-03 Lmax=3.09e+08 ksc=1.53e+12 ratio^2=0.000
+   delta=0.01 mu=10 c2=1.5e-02 Lmax=1.41e+08 ksc=5.70e+11 ratio^2=0.000
+   delta=0.05 mu=10 c2=2.1e-02 Lmax=3.09e+08 ksc=4.37e+11 ratio^2=0.000
+O4 A |v_mu-v_tau|=2e-31 (IceCube published c_tautau) at Lambda=3.58e+10  ; ratio at 1e11: 8.2
+O4 B |v_mu-v_tau|=2e-31 (IceCube published c_tautau) at Lambda=3.85e+10  ; ratio at 1e11: 7.0
+k A |v_mu-v_tau|=2e-31 (IceCube published c_tautau) at Lambda=2.19e+09  ; ratio at 1e11: 2441.5
+k B |v_mu-v_tau|=2e-31 (IceCube published c_tautau) at Lambda=1.27e+09  ; ratio at 1e11: 7521.3
+c2 A |v_mu-v_tau|=2e-31 (IceCube published c_tautau) at Lambda=1.84e+09  ; ratio at 1e11: 3408.8
+c2 B |v_mu-v_tau|=2e-31 (IceCube published c_tautau) at Lambda=6.38e+08  ; ratio at 1e11: 29848.3
+ccrit(.01) 2.9853826189179696e-29 ccrit(1e-6) 4.2169650342858225e-32 aligned term / vacuum at 100 TeV: 380.84886801291447

@@ -1,0 +1,4 @@
+l=1 t=1: |k| kin 2.2000 (closed 2.2000) | K-cut: grad 0.000 kin 1.388 k13 -1.388
+l=37.1 t=1: |k| kin 2.3742 (closed 2.3742) | K-cut: grad -0.491 kin 1.192 k13 -1.683
+l=109.7 t=1: |k| kin 2.3910 (closed 2.3910) | K-cut: grad -0.669 kin 1.192 k13 -1.861
+l=37.1 t=37.1: |k| kin 0.0593 (closed 0.0593) | K-cut: grad 1.474 kin 0.003 k13 1.471

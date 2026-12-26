@@ -1,0 +1,5 @@
+tensors, BB (l=5,80,400) change vs ur: ur                   bb +0.00e+00/+0.00e+00/+0.00e+00
+tensors, BB (l=5,80,400) change vs ur: relic m'=0           bb +3.36e-08/+8.89e-08/-1.95e-07
+tensors, BB (l=5,80,400) change vs ur: B 2.6e-3             bb -1.93e-03/+6.23e-05/-8.27e-04
+tensors, BB (l=5,80,400) change vs ur: c2=2.6e-3            bb -8.50e-04/-6.98e-04/-1.09e-03
+tensors, BB (l=5,80,400) change vs ur: B massless approx    bb -1.94e-03/+2.16e-05/-5.92e-04

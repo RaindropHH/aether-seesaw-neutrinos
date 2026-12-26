@@ -1,0 +1,60 @@
+== A. solver validation
+  1 keV, 1 m               d=5e-06: |light-Jacobi| 8.2e-05   |light-3nu| 4.7e-04   |double eigh-Jacobi| 2.7e-13
+  50 keV, 5 km             d=5e-06: |light-Jacobi| 1.1e-07   |light-3nu| 2.9e-05   |double eigh-Jacobi| 1.4e-06
+  3 MeV, 180 km, matter    d=5e-06: |light-Jacobi| 1.8e-11   |light-3nu| 3.6e-09   |double eigh-Jacobi| 1.2e-03
+  3 MeV, 52.5 km           d=0.001: |light-Jacobi| 1.0e-13   |light-3nu| 3.8e-12   |double eigh-Jacobi| 5.7e-02
+  1 GeV, 295 km            d=5e-06: |light-Jacobi| 1.9e-14   |light-3nu| 1.7e-14   |double eigh-Jacobi| 1.7e-01
+  RK4 E=0.5 eV (p*=1.12 eV), 4299 steps: max|P_RK4-P_eig|=9.0e-14  P_ee=0.9405  3nu formula=0.9567
+  RK4 E=3.0 eV (p*=1.12 eV), 4722 steps: max|P_RK4-P_eig|=4.9e-12  P_ee=0.8402  3nu formula=0.9310
+  RK4 E=30.0 eV (p*=1.12 eV), 366415 steps: max|P_RK4-P_eig|=1.4e-08  P_ee=0.9718  3nu formula=0.9717
+== B. all-channel |P_model - P_3nu| with updated inputs (JUNO 2609.37895), both orderings, without / with the radiative term (ln=39.1)
+   columns: (delta,mu0^2)= [(5e-06, 0.0), (0.01, 0.0), (0.01, 0.1), (0.028, 0.0)]
+   Daya Bay nubar 1.66 km, 1.8-9 MeV    no loop: 2.0e-10 1.0e-13 8.2e-12 4.2e-14   with loop: 2.0e-10 7.3e-12 7.3e-12 2.0e-11
+   JUNO nubar 52.5 km                   no loop: 6.8e-09 3.4e-12 2.7e-10 1.3e-12   with loop: 6.8e-09 2.2e-10 2.2e-10 6.1e-10
+   KamLAND nubar 180 km                 no loop: 2.5e-08 1.2e-11 9.8e-10 4.2e-12   with loop: 2.5e-08 5.8e-10 8.1e-10 1.6e-09
+   T2K nu 295 km, 0.2-3 GeV             no loop: 2.5e-14 9.3e-15 2.8e-13 1.3e-14   with loop: 1.4e-10 2.8e-07 2.8e-07 7.7e-07
+   T2K nubar                            no loop: 3.0e-14 1.3e-14 3.1e-13 1.0e-14   with loop: 1.4e-10 2.8e-07 2.8e-07 7.7e-07
+   NOvA nu 810 km, 0.8-5 GeV            no loop: 8.7e-15 1.1e-14 3.2e-13 1.6e-14   with loop: 9.2e-10 1.8e-06 1.8e-06 5.2e-06
+   NOvA nubar                           no loop: 1.3e-14 1.0e-14 3.9e-13 1.5e-14   with loop: 9.2e-10 1.8e-06 1.8e-06 5.2e-06
+   atm nu 12742 km, 1-100 GeV           no loop: 1.1e-13 1.2e-13 5.2e-12 1.2e-13   with loop: 2.4e-07 4.7e-04 4.7e-04 1.3e-03
+   atm nubar                            no loop: 1.0e-13 9.6e-14 4.1e-12 1.2e-13   with loop: 2.3e-07 4.7e-04 4.7e-04 1.3e-03
+   atm nu 12742 km, 0.1-30 TeV          no loop: 8.7e-15 9.0e-15 4.5e-14 9.2e-15   with loop: 2.7e-07 3.9e-02 3.9e-02 2.8e-01
+== C. loop term: old-fashioned (Hamiltonian) perturbation theory, independent of the covariant calculation in the draft
+   shell 30-300 p: dE/p = -2.916607e-02 y^2 ; draft -2A = -2.916258e-02 y^2 ; ratio 1.00012
+   shell 100-10000 p: dE/p = -5.832548e-02 y^2 ; draft -2A = -5.832516e-02 y^2 ; ratio 1.00001
+   draft inputs             Lambda=1.22e19 GeV (Planck)                           ln= 39.1 |c_mutau|/d=9.813e-27  d_max(2.7e-28)=0.0275  E_LV(d=.01)=2.47 TeV
+   draft inputs             Lambda=2.4e18 GeV (reduced Planck)                    ln= 37.5 |c_mutau|/d=9.406e-27  d_max(2.7e-28)=0.0287  E_LV(d=.01)=2.53 TeV
+   draft inputs             Lambda=1e13 GeV                                       ln= 25.1 |c_mutau|/d=6.298e-27  d_max(2.7e-28)=0.0429  E_LV(d=.01)=3.09 TeV
+   draft inputs             Lambda=1e11 GeV (draft Sec.12 needs this for d=0.01)  ln= 20.5 |c_mutau|/d=5.143e-27  d_max(2.7e-28)=0.0525  E_LV(d=.01)=3.41 TeV
+   JUNO 2609.37895 inputs   Lambda=1.22e19 GeV (Planck)                           ln= 39.1 |c_mutau|/d=9.831e-27  d_max(2.7e-28)=0.0275  E_LV(d=.01)=2.47 TeV
+   JUNO 2609.37895 inputs   Lambda=2.4e18 GeV (reduced Planck)                    ln= 37.5 |c_mutau|/d=9.422e-27  d_max(2.7e-28)=0.0287  E_LV(d=.01)=2.53 TeV
+   JUNO 2609.37895 inputs   Lambda=1e13 GeV                                       ln= 25.1 |c_mutau|/d=6.309e-27  d_max(2.7e-28)=0.0428  E_LV(d=.01)=3.09 TeV
+   JUNO 2609.37895 inputs   Lambda=1e11 GeV (draft Sec.12 needs this for d=0.01)  ln= 20.5 |c_mutau|/d=5.152e-27  d_max(2.7e-28)=0.0524  E_LV(d=.01)=3.41 TeV
+== D. density of states (numerical, 3 channels and both branches), claim rho = E^2 + m'^2/(1+d)
+   d=0.01: numerical rho-E^2 at E=.3,1.5,5 m' : [0.990099 0.990099 0.990099]   claim 0.990099
+   d=0.3: numerical rho-E^2 at E=.3,1.5,5 m' : [0.769231 0.769231 0.769231]   claim 0.769231
+   d=5e-06: numerical rho-E^2 at E=.3,1.5,5 m' : [0.999995 0.999995 0.999995]   claim 0.999995
+== E. observables recomputed with updated inputs
+   draft inputs NO d=0.01 mu0^2=0: m'=[3.541892 3.488553 0.      ] meV  m_beta^2=-2.41e-05  Sum=-0.0070 (z=0 -0.0070, z=1100 -0.0036)  p*=0.354 eV  relic=0.511
+   draft inputs NO d=0.01 mu0^2=0.1: m'=[22.639457 22.631173 22.36068 ] meV  m_beta^2=-1.01e-03  Sum=-0.0676 (z=0 -0.0676, z=1100 -0.0596)  p*=2.26 eV  relic=0.500
+   massive minimum NO: m_beta=8.82 meV  Sum=0.0588 eV
+   draft inputs IO d=0.01 mu0^2=0: m'=[0.612372 0.       3.575612] meV  m_beta^2=-1.06e-06  Sum=-0.0042 (z=0 -0.0042, z=1100 -0.0019)  p*=0.358 eV  relic=0.651
+   draft inputs IO d=0.01 mu0^2=0.1: m'=[22.369063 22.36068  22.644757] meV  m_beta^2=-9.91e-04  Sum=-0.0674 (z=0 -0.0674, z=1100 -0.0594)  p*=2.26 eV  relic=0.500
+   massive minimum IO: m_beta=49.50 meV  Sum=0.1004 eV
+   new inputs NO d=0.01 mu0^2=0: m'=[3.541892 3.489355 0.      ] meV  m_beta^2=-2.41e-05  Sum=-0.0070 (z=0 -0.0070, z=1100 -0.0036)  p*=0.354 eV  relic=0.511
+   new inputs NO d=0.01 mu0^2=0.1: m'=[22.639457 22.631297 22.36068 ] meV  m_beta^2=-1.01e-03  Sum=-0.0676 (z=0 -0.0676, z=1100 -0.0596)  p*=2.26 eV  relic=0.500
+   massive minimum NO: m_beta=8.74 meV  Sum=0.0587 eV
+   new inputs IO d=0.01 mu0^2=0: m'=[0.607783 0.       3.574829] meV  m_beta^2=-1.05e-06  Sum=-0.0042 (z=0 -0.0042, z=1100 -0.0019)  p*=0.357 eV  relic=0.649
+   new inputs IO d=0.01 mu0^2=0.1: m'=[22.368938 22.36068  22.644633] meV  m_beta^2=-9.91e-04  Sum=-0.0674 (z=0 -0.0674, z=1100 -0.0594)  p*=2.26 eV  relic=0.500
+   massive minimum IO: m_beta=49.50 meV  Sum=0.1004 eV
+== F. other estimates
+   SN core |V_NC|=7.95 eV ; d(5 MeV)=1.59e-06; LZ exponent 2pi m'^2/|dV/dr| at V=dp, V/h gradient: 11.9
+   pocket m'^4/12pi^2 (A) summed over channels: 2.65e-12 eV^4 ; pocket integral check 0.9852 x m'^4/12pi^2
+   d=-1e-6, 1 PeV decay length 1.21e+13 m ; |d| for 1 Gpc: 6.3e-13
+   covariant relation p^2/M^2-1 = -2.500015e-03, draft -theta^2 = -2.500000e-03, with (1+d/2): -2.512500e-03
+   Earth mass from the shells 5.975e27 g (true 5.972e27)
+   largest delta-dependent effect on oscillations at 1 MeV: 2theta^2=5.0e-10; at 0.1 MeV 5.0e-08
+== G. not in the draft: M^2<0 makes nu nubar emission by a free fast charged particle kinematically open (k < gamma*|M| in the u frame)
+   |M|=0.05 eV: rest-frame rate ~ G_F^2 |M|^5/192pi^3 = 7.1e-57 eV, lifetime 9.2e+40 s (dimensional estimate): harmless
+   |M|=0.32 eV: rest-frame rate ~ G_F^2 |M|^5/192pi^3 = 7.7e-53 eV, lifetime 8.6e+36 s (dimensional estimate): harmless
+   draft consistency: weak point 3 wants Lambda<~1e11 GeV at d=0.01, benchmarks use Lambda=M_Pl; with 1e11 GeV E_LV=3.41 TeV and d_max=0.052

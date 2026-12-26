@@ -1,0 +1,12 @@
+y=0.0 xi=0.000 2(V-F)=-0.83334 theirs S-F | 2(S-F-mass)=-0.16667 theirs -0.166667 | 2(S-V)=0.66667
+y=0.0 xi=0.167 2(V-F)=-0.83334 theirs S-F | 2(S-F-mass)=-0.27778 theirs -0.277778 | 2(S-V)=0.55556
+y=0.0 xi=1.000 2(V-F)=-0.83334 theirs S-F | 2(S-F-mass)=2.50001 theirs 2.500000 | 2(S-V)=3.33334
+y=0.4 xi=0.000 2(V-F)=-0.32204 theirs S-F | 2(S-F-mass)=-0.06441 theirs -0.064407 | 2(S-V)=0.25763
+y=0.4 xi=0.167 2(V-F)=-0.32204 theirs S-F | 2(S-F-mass)=-0.10735 theirs -0.107346 | 2(S-V)=0.21469
+y=0.4 xi=1.000 2(V-F)=-0.32204 theirs S-F | 2(S-F-mass)=0.96611 theirs 0.966112 | 2(S-V)=1.28815
+y=1.0 xi=0.000 2(V-F)=0.41667 theirs S-F | 2(S-F-mass)=0.08333 theirs 0.083333 | 2(S-V)=-0.33333
+y=1.0 xi=0.167 2(V-F)=0.41667 theirs S-F | 2(S-F-mass)=0.13889 theirs 0.138889 | 2(S-V)=-0.27778
+y=1.0 xi=1.000 2(V-F)=0.41667 theirs S-F | 2(S-F-mass)=-1.25000 theirs -1.250000 | 2(S-V)=-1.66667
+y=2.5 xi=0.000 2(V-F)=0.28141 theirs S-F | 2(S-F-mass)=0.05628 theirs 0.056282 | 2(S-V)=-0.22513
+y=2.5 xi=0.167 2(V-F)=0.28141 theirs S-F | 2(S-F-mass)=0.09380 theirs 0.093804 | 2(S-V)=-0.18761
+y=2.5 xi=1.000 2(V-F)=0.28141 theirs S-F | 2(S-F-mass)=-0.84423 theirs -0.844233 | 2(S-V)=-1.12564

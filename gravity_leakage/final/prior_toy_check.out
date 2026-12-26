@@ -1,0 +1,57 @@
+== 0 reproduce headline flavour/e-gamma/c13 at xi=0
+{'A': np.float64(0.0002757794679351124), 'B': np.float64(0.002414973907988366)} 2.9853826189179696e-29
+A O4 {'tau': '4.2e+11', 'egam': '1.4e+13', 'nue': '2.2e+13', 'c13': '1.4e+12', 'c13sign': '-1.0e+00', 'ksc': '1.1e+13', 'gm_iron': '1.3e+13', 'gm_proton': '5.0e+11'}
+A k {'tau': '2.5e+10', 'egam': '8.1e+12', 'nue': '1.2e+13', 'c13': '5.2e+11', 'c13sign': '-1.0e+00', 'ksc': '1.1e+13', 'gm_iron': '1.1e+13', 'gm_proton': '4.4e+11'}
+A c2 {'tau': '2.1e+10', 'egam': '3.9e+11', 'nue': '6.8e+11', 'c13': '5.2e+11', 'c13sign': '-1.0e+00', 'ksc': '1.1e+13', 'gm_iron': '3.8e+11', 'gm_proton': '1.5e+10'}
+A LV {'tau': '1.4e+08', 'egam': '2.2e+09', 'nue': '4.4e+09', 'c13': '5.2e+11', 'c13sign': '-1.0e+00', 'ksc': '1.1e+13', 'gm_iron': '2.2e+09', 'gm_proton': '8.7e+07'}
+B O4 {'tau': '4.5e+11', 'egam': '1.4e+13', 'nue': '2.2e+13', 'c13': '1.4e+12', 'c13sign': '-1.0e+00', 'ksc': '2.2e+12', 'gm_iron': '1.3e+13', 'gm_proton': '5.0e+11'}
+B k {'tau': '1.5e+10', 'egam': '5.6e+12', 'nue': '8.2e+12', 'c13': '3.1e+11', 'c13sign': '-1.0e+00', 'ksc': '2.2e+12', 'gm_iron': '1.1e+13', 'gm_proton': '4.4e+11'}
+B c2 {'tau': '7.4e+09', 'egam': '1.3e+11', 'nue': '2.3e+11', 'c13': '3.1e+11', 'c13sign': '-1.0e+00', 'ksc': '2.2e+12', 'gm_iron': '1.3e+11', 'gm_proton': '5.0e+09'}
+B LV {'tau': '1.4e+08', 'egam': '2.2e+09', 'nue': '4.4e+09', 'c13': '3.1e+11', 'c13sign': '-1.0e+00', 'ksc': '2.2e+12', 'gm_iron': '2.2e+09', 'gm_proton': '8.7e+07'}
+== 1 calibrate flavour criterion on the published c_tautau=2e-31 (delta=0, no aligned term)
+E=6e+13 eV max shift of a fraction for c=+-2e-31: 0.104 0.085
+E=1e+14 eV max shift of a fraction for c=+-2e-31: 0.251 0.245
+E=1e+15 eV max shift of a fraction for c=+-2e-31: 0.338 0.338
+E=2e+15 eV max shift of a fraction for c=+-2e-31: 0.338 0.338
+shift 0.050 -> c_crit(delta=.01)=2.99e-29 {'AO4': '4.2e+11', 'Ak': '2.5e+10', 'Ac2': '2.1e+10', 'ALV': '1.4e+08', 'BO4': '4.5e+11', 'Bk': '1.5e+10', 'Bc2': '7.4e+09', 'BLV': '1.4e+08'}
+shift 0.200 -> c_crit(delta=.01)=1.06e-28 {'AO4': '7.8e+11', 'Ak': '4.7e+10', 'Ac2': '4.0e+10', 'ALV': '2.6e+08', 'BO4': '8.4e+11', 'Bk': '2.7e+10', 'Bc2': '1.4e+10', 'BLV': '2.6e+08'}
+shift 0.251 -> c_crit(delta=.01)=1.58e-28 {'AO4': '9.5e+11', 'Ak': '5.8e+10', 'Ac2': '4.9e+10', 'ALV': '3.2e+08', 'BO4': '1.0e+12', 'Bk': '3.3e+10', 'Bc2': '1.7e+10', 'BLV': '3.2e+08'}
+dependence of c_crit(0.01) on the size of the aligned loop term (counterterm):
+   aligned term x 1 3.0e-29
+   aligned term x 0.3 8.9e-30
+   aligned term x 0.1 3.0e-30
+   aligned term x 0 4.0e-32
+   aligned term x -1 3.0e-29
+== 2 c2 cosmology limit: effect of the log-flat prior [-13,0.1] of 2005.14705
+massless quoted 6.31e-04 | sharp-edge likelihood: edge 2.07e-03 | gaussian sigma 1.90e-03, flat-prior 95% 3.72e-03, Delta chi2 at A 0.02 B 1.62 | exponential: Delta chi2 A 0.18 B 1.62
+massive quoted 1.58e-03 | sharp-edge likelihood: edge 5.46e-03 | gaussian sigma 5.02e-03, flat-prior 95% 9.84e-03, Delta chi2 at A 0.00 B 0.23 | exponential: Delta chi2 A 0.07 B 0.61
+== 3 gravitational Cherenkov, Moore-Nelson eq 3.4/4.1: n-1<sqrt(mpl^2/(p^3 t)), p=0.1E/A
+  their galactic p     n-1<1.9e-15  c13>-3.7e-15 {'AO4': '1.4e+12', 'Ak': '5.0e+11', 'BO4': '1.4e+12', 'Bk': '3.0e+11'}
+  p 3e11, 10 Mpc       n-1<5.9e-17  c13>-1.2e-16 {'AO4': '2.4e+11', 'Ak': '9.0e+10', 'BO4': '2.4e+11', 'Bk': '5.4e+10'}
+  p 1e11, 50 Mpc       n-1<1.4e-16  c13>-2.8e-16 {'AO4': '3.7e+11', 'Ak': '1.4e+11', 'BO4': '3.7e+11', 'Bk': '8.2e+10'}
+  p 1e10, 100 Mpc      n-1<3.1e-15  c13>-6.2e-15 {'AO4': '1.7e+12', 'Ak': '6.5e+11', 'BO4': '1.7e+12', 'Bk': '3.9e+11'}
+  N 1e11, 50 Mpc       n-1<7.2e-15  c13>-1.4e-14 {'AO4': '2.7e+12', 'Ak': '9.9e+11', 'BO4': '2.7e+12', 'Bk': '5.9e+11'}
+  Fe 3e11, 10 Mpc      n-1<2.5e-14  c13>-5.0e-14 {'AO4': '4.9e+12', 'Ak': '1.8e+12', 'BO4': '4.9e+12', 'Bk': '1.1e+12'}
+  Fe 3e11, 10 kpc      n-1<7.9e-13  c13>-1.6e-12 {'AO4': '2.8e+13', 'Ak': '1.0e+13', 'BO4': '2.8e+13', 'Bk': '6.2e+12'}
+  their Z-burst neutrino: 3e11 GeV point-like, 2 Gpc: 1.4e-19
+== 4 c14 at the pulsar value, s_T=1
+A 2e-07 k_sc(s_T=1)=1.1e+13 {'O4': '4.2e+11', 'k': '2.5e+10'}
+A 3.2e-09 k_sc(s_T=1)=6.5e+10 {'O4': '6.5e+10', 'k': '6.5e+10'}
+B 2e-07 k_sc(s_T=1)=2.2e+12 {'O4': '4.5e+11', 'k': '1.5e+10'}
+B 3.2e-09 k_sc(s_T=1)=1.3e+10 {'O4': '1.3e+10', 'k': '1.3e+10'}
+== 5 completion Lorentz violation at the size of delta instead of c2 (regulator cone 1+eta, eta=0.01)
+A flavour 3.7e+09  e-gamma 6.4e+10
+B flavour 3.7e+09  e-gamma 6.4e+10
+== 6 Lambda=1e11 with O4: smallest delta that passes flavour, xi=0 and xi=1
+  xi 0.0 delta 1e-05 ratio to c_crit 38.10
+  xi 0.0 delta 1e-04 ratio to c_crit 6.52
+  xi 0.0 delta 3e-04 ratio to c_crit 2.12
+  xi 0.0 delta 1e-03 ratio to c_crit 0.62
+  xi 0.0 delta 1e-02 ratio to c_crit 0.05
+  xi 0.0 delta 5e-02 ratio to c_crit 0.01
+  xi 1.0 delta 1e-05 ratio to c_crit 1310.41
+  xi 1.0 delta 1e-04 ratio to c_crit 317.51
+  xi 1.0 delta 3e-04 ratio to c_crit 117.73
+  xi 1.0 delta 1e-03 ratio to c_crit 38.62
+  xi 1.0 delta 1e-02 ratio to c_crit 4.04
+  xi 1.0 delta 5e-02 ratio to c_crit 0.82

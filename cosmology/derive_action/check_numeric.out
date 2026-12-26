@@ -1,0 +1,33 @@
+(a) Bianchi, random states, 12 (k,a) points, full equations: max rel. residual traceless 4.8e-07, trace 7.8e-04
+(a) Bianchi, random states, 12 (k,a) points, relic force on u dropped (R=0): max rel. residual traceless 4.8e-02, trace 9.4e-02
+(a) Bianchi, random states, 12 (k,a) points, w source in Boltzmann dropped: max rel. residual traceless 4.7e-02, trace 8.6e-02
+N        k=0.001 c2=0.003: max|diff|/max vs sync c14=0:  phi:1.5e-05  psi:1.7e-05  thuN:2.5e-05  dcS:1.4e-05  (11s)
+N        k=0.001 c2=0.03: max|diff|/max vs sync c14=0:  phi:1.5e-05  psi:1.7e-05  thuN:1.7e-05  dcS:1.4e-05  (11s)
+N        k=0.01 c2=0.003: max|diff|/max vs sync c14=0:  phi:8.5e-06  psi:9.0e-06  thuN:9.3e-06  dcS:1.2e-05  (36s)
+N        k=0.01 c2=0.03: max|diff|/max vs sync c14=0:  phi:8.6e-06  psi:9.7e-06  thuN:1.4e-05  dcS:1.2e-05  (36s)
+N        k=0.05 c2=0.003: max|diff|/max vs sync c14=0:  phi:2.7e-06  psi:2.8e-06  thuN:9.2e-06  dcS:7.5e-06  (147s)
+N        k=0.05 c2=0.03: max|diff|/max vs sync c14=0:  phi:2.8e-06  psi:2.9e-06  thuN:9.4e-06  dcS:7.6e-06  (154s)
+c142e-5  k=0.001 c2=0.003: max|diff|/max vs sync c14=0:  phi:8.2e-06  psi:9.1e-06  thuN:4.8e-04  dcS:8.7e-07  (15s)
+c142e-5  k=0.001 c2=0.03: max|diff|/max vs sync c14=0:  phi:1.1e-05  psi:1.2e-05  thuN:1.8e-04  dcS:4.6e-06  (16s)
+c142e-5  k=0.01 c2=0.003: max|diff|/max vs sync c14=0:  phi:2.3e-05  psi:2.6e-05  thuN:2.5e-03  dcS:3.1e-05  (57s)
+c142e-5  k=0.01 c2=0.03: max|diff|/max vs sync c14=0:  phi:2.7e-05  psi:3.0e-05  thuN:2.6e-04  dcS:3.2e-05  (51s)
+c142e-5  k=0.05 c2=0.003: max|diff|/max vs sync c14=0:  phi:1.0e-05  psi:1.1e-05  thuN:4.6e-03  dcS:4.5e-05  (212s)
+c142e-5  k=0.05 c2=0.03: max|diff|/max vs sync c14=0:  phi:1.3e-05  psi:1.4e-05  thuN:4.7e-04  dcS:4.7e-05  (219s)
+c142e-7  k=0.001 c2=0.003: max|diff|/max vs sync c14=0:  phi:5.0e-06  psi:6.0e-06  thuN:4.8e-06  dcS:4.4e-09  (15s)
+c142e-7  k=0.001 c2=0.03: max|diff|/max vs sync c14=0:  phi:7.0e-06  psi:9.1e-06  thuN:1.8e-06  dcS:4.2e-08  (16s)
+c142e-7  k=0.01 c2=0.003: max|diff|/max vs sync c14=0:  phi:7.5e-07  psi:9.2e-07  thuN:2.5e-05  dcS:2.7e-07  (59s)
+c142e-7  k=0.01 c2=0.03: max|diff|/max vs sync c14=0:  phi:4.2e-07  psi:4.3e-07  thuN:2.5e-06  dcS:3.0e-07  (52s)
+c142e-7  k=0.05 c2=0.003: max|diff|/max vs sync c14=0:  phi:1.0e-07  psi:1.1e-07  thuN:4.6e-05  dcS:4.6e-07  (207s)
+c142e-7  k=0.05 c2=0.03: max|diff|/max vs sync c14=0:  phi:1.2e-07  psi:1.3e-07  thuN:4.5e-06  dcS:4.0e-07  (220s)
+mean     k=0.001 c2=0.003: max|diff|/max vs sync c14=0:  phi:2.5e-07  psi:2.9e-07  thuN:1.7e-05  dcS:7.1e-09  (3s)
+mean     k=0.01 c2=0.003: max|diff|/max vs sync c14=0:  phi:1.3e-08  psi:1.8e-08  thuN:1.0e-06  dcS:5.7e-09  (8s)
+mean     k=0.05 c2=0.003: max|diff|/max vs sync c14=0:  phi:1.0e-08  psi:9.7e-09  thuN:2.2e-06  dcS:3.4e-08  (29s)
+nq       k=0.001 c2=0.003: max|diff|/max vs sync c14=0:  phi:1.2e-06  psi:1.3e-06  thuN:3.6e-06  dcS:4.1e-08  (20s)
+nq       k=0.01 c2=0.003: max|diff|/max vs sync c14=0:  phi:9.2e-07  psi:7.9e-07  thuN:3.1e-06  dcS:6.4e-07  (78s)
+nq       k=0.05 c2=0.003: max|diff|/max vs sync c14=0:  phi:7.0e-07  psi:6.3e-07  thuN:5.3e-06  dcS:2.3e-06  (328s)
+
+real	6m47.013s
+user	39m2.970s
+sys	0m43.600s
+
+[exited with code 0]

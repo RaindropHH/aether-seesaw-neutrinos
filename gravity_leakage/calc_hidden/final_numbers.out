@@ -1,0 +1,90 @@
+=== (0) regulator demonstration: Delta M^2 from R3 (static S^3) and from shear K_ijK_ij, units L^2/pi^2
+  scalar exp(-w^4/L^4): coefficient of L^2 a in E0 = +0.11072; divided by Int x f dx: +0.24986; Delta M^2 = -0.020822 L_eff^2/pi^2 (L_eff^2=2 Int x f)
+  scalar exp(-w^2/L^2): coefficient of L^2 a in E0 = +0.12494; divided by Int x f dx: +0.24988; Delta M^2 = -0.020823 L_eff^2/pi^2 (L_eff^2=2 Int x f)
+  Weyl   exp(-w^4/L^4): coefficient of L^2 a in E0 = +0.11078; divided by Int x f dx: +0.25000; Delta M^2 = -0.020834 L_eff^2/pi^2 (L_eff^2=2 Int x f)
+  Weyl   exp(-w^2/L^2): coefficient of L^2 a in E0 = +0.12500; divided by Int x f dx: +0.25000; Delta M^2 = -0.020834 L_eff^2/pi^2 (L_eff^2=2 Int x f)
+  analytic, mode-energy cut: scalar and Weyl -1/48=-0.020833; covariant proper-time cut: both +1/96=0.010417 (opposite sign)
+  shear part (adiabatic, frame cut): scalar 1/240, Weyl 1/80  => induced c13 at delta=0: scalar -(1/48+1/240)=-1/40, Weyl -(1/48+1/80)=-1/30 (units L^2/pi^2 M^2)
+
+=== (1) S loop, Delta c13=-Delta c2 = N_S (1-(1+d)^-2)/(1+d) L^2/(96 pi^2 M^2); Delta c14=0; c1=-c4=-(s-1/s)^2/2*...; frame-tied cut N_S L^2/(30 pi^2 M^2)
+  A L=1e+09: dM2/M2=3.63e-22 dc13=7.15e-24 dc1=-7.19e-26  c_T-1=3.6e-24 | frame-tied |dc13|=1.2e-21
+  A L=1e+10: dM2/M2=3.63e-20 dc13=7.15e-22 dc1=-7.19e-24  c_T-1=3.6e-22 | frame-tied |dc13|=1.2e-19
+  A L=1e+11: dM2/M2=3.63e-18 dc13=7.15e-20 dc1=-7.19e-22  c_T-1=3.6e-20 | frame-tied |dc13|=1.2e-17
+  A L=1e+13: dM2/M2=3.63e-14 dc13=7.15e-16 dc1=-7.19e-18  c_T-1=3.6e-16 | frame-tied |dc13|=1.2e-13
+  A: |dc13|<1e-15 needs L<1.2e+13 (covariant), L<9.2e+11 (frame-tied)
+  B L=1e+09: dM2/M2=5.44e-22 dc13=1.07e-23 dc1=-1.08e-25  c_T-1=5.4e-24 | frame-tied |dc13|=1.8e-21
+  B L=1e+10: dM2/M2=5.44e-20 dc13=1.07e-21 dc1=-1.08e-23  c_T-1=5.4e-22 | frame-tied |dc13|=1.8e-19
+  B L=1e+11: dM2/M2=5.44e-18 dc13=1.07e-19 dc1=-1.08e-21  c_T-1=5.4e-20 | frame-tied |dc13|=1.8e-17
+  B L=1e+13: dM2/M2=5.44e-14 dc13=1.07e-15 dc1=-1.08e-17  c_T-1=5.4e-16 | frame-tied |dc13|=1.8e-13
+  B: |dc13|<1e-15 needs L<9.7e+12 (covariant), L<7.5e+11 (frame-tied)
+  A: m' loop dc1=-dc3=dc14= Sum m'^2 ln(L/mu)/(6 pi^2 M^2) = 3.7e-60 (L=1e11, mu=0.01 eV); y two-loop size y^2 L^2/(16pi^2)^2M^2 = 2.8e-47
+  B: m' loop dc1=-dc3=dc14= Sum m'^2 ln(L/mu)/(6 pi^2 M^2) = 2.3e-58 (L=1e11, mu=0.01 eV); y two-loop size y^2 L^2/(16pi^2)^2M^2 = 1.2e-45
+
+=== (2) aether self-loops: Delta c_i=(beta_i - c_i beta_R) L_E^2/(16 pi^2 M^2)
+  A: s_L=37.4 s_T=1.0 (c1=2.0e-07) beta: {'R': -0.662, 'c13': -1.86, 'c2': 2800.0, 'c1': -1.41, 'c14': -1.82}
+     L=1e+09: energy cut dc13=-2.0e-21 dc14/c14=-1.0e-14 dc2/c2=+1.1e-14 | all freq. to s_L*L (x s_L^2; exact momentum cut only if s_T=s_L) dc13=-2.9e-18 dc14/c14=-1.4e-11 dc2/c2=+1.5e-11
+     L=1e+10: energy cut dc13=-2.0e-19 dc14/c14=-1.0e-12 dc2/c2=+1.1e-12 | all freq. to s_L*L (x s_L^2; exact momentum cut only if s_T=s_L) dc13=-2.9e-16 dc14/c14=-1.4e-09 dc2/c2=+1.5e-09
+     L=1e+11: energy cut dc13=-2.0e-17 dc14/c14=-1.0e-10 dc2/c2=+1.1e-10 | all freq. to s_L*L (x s_L^2; exact momentum cut only if s_T=s_L) dc13=-2.9e-14 dc14/c14=-1.4e-07 dc2/c2=+1.5e-07
+     L=1e+13: energy cut dc13=-2.0e-13 dc14/c14=-1.0e-06 dc2/c2=+1.1e-06 | all freq. to s_L*L (x s_L^2; exact momentum cut only if s_T=s_L) dc13=-2.9e-10 dc14/c14=-1.4e-03 dc2/c2=+1.5e-03
+     max L: c13<1e-15: 7.0e+11 (E) 1.9e+10 (k); |dc14|<c14: 1.0e+16 (E) 2.7e+14 (k)
+  A: s_L=37.4 s_T=3.0 (c1=1.8e-06) beta: {'R': -0.218, 'c13': -0.262, 'c2': 104.0, 'c1': -1.85, 'c14': -1.87}
+     L=1e+09: energy cut dc13=-2.9e-22 dc14/c14=-1.0e-14 dc2/c2=+4.1e-16 | all freq. to s_L*L (x s_L^2; exact momentum cut only if s_T=s_L) dc13=-4.0e-19 dc14/c14=-1.4e-11 dc2/c2=+5.7e-13
+     L=1e+10: energy cut dc13=-2.9e-20 dc14/c14=-1.0e-12 dc2/c2=+4.1e-14 | all freq. to s_L*L (x s_L^2; exact momentum cut only if s_T=s_L) dc13=-4.0e-17 dc14/c14=-1.4e-09 dc2/c2=+5.7e-11
+     L=1e+11: energy cut dc13=-2.9e-18 dc14/c14=-1.0e-10 dc2/c2=+4.1e-12 | all freq. to s_L*L (x s_L^2; exact momentum cut only if s_T=s_L) dc13=-4.0e-15 dc14/c14=-1.4e-07 dc2/c2=+5.7e-09
+     L=1e+13: energy cut dc13=-2.9e-14 dc14/c14=-1.0e-06 dc2/c2=+4.1e-08 | all freq. to s_L*L (x s_L^2; exact momentum cut only if s_T=s_L) dc13=-4.0e-11 dc14/c14=-1.4e-03 dc2/c2=+5.7e-05
+     max L: c13<1e-15: 1.9e+12 (E) 5.0e+10 (k); |dc14|<c14: 9.9e+15 (E) 2.6e+14 (k)
+  A: s_L=37.4 s_T=37.4 (c1=2.8e-04) beta: {'R': -0.0134, 'c13': -0.0134, 'c2': 0.0936, 'c1': 9.42, 'c14': -0.0534}
+     L=1e+09: energy cut dc13=-1.5e-23 dc14/c14=-2.9e-16 dc2/c2=+3.7e-19 | all freq. to s_L*L (x s_L^2; exact momentum cut only if s_T=s_L) dc13=-2.1e-20 dc14/c14=-4.1e-13 dc2/c2=+5.1e-16
+     L=1e+10: energy cut dc13=-1.5e-21 dc14/c14=-2.9e-14 dc2/c2=+3.7e-17 | all freq. to s_L*L (x s_L^2; exact momentum cut only if s_T=s_L) dc13=-2.1e-18 dc14/c14=-4.1e-11 dc2/c2=+5.1e-14
+     L=1e+11: energy cut dc13=-1.5e-19 dc14/c14=-2.9e-12 dc2/c2=+3.7e-15 | all freq. to s_L*L (x s_L^2; exact momentum cut only if s_T=s_L) dc13=-2.1e-16 dc14/c14=-4.1e-09 dc2/c2=+5.1e-12
+     L=1e+13: energy cut dc13=-1.5e-15 dc14/c14=-2.9e-08 dc2/c2=+3.7e-11 | all freq. to s_L*L (x s_L^2; exact momentum cut only if s_T=s_L) dc13=-2.1e-12 dc14/c14=-4.1e-05 dc2/c2=+5.1e-08
+     max L: c13<1e-15: 8.2e+12 (E) 2.2e+11 (k); |dc14|<c14: 5.8e+16 (E) 1.6e+15 (k)
+   strong coupling (power counting) E ~ M (c14 c2)^1/4 = 6.6e+15, k ~ M c14^3/4 c2^-1/4 = 1.8e+14 GeV
+  B: s_L=109.5 s_T=1.0 (c1=2.0e-07) beta: {'R': -0.665, 'c13': -1.87, 'c2': 24000.0, 'c1': -7.4, 'c14': -1.94}
+     L=1e+09: energy cut dc13=-2.1e-21 dc14/c14=-1.1e-14 dc2/c2=+1.1e-14 | all freq. to s_L*L (x s_L^2; exact momentum cut only if s_T=s_L) dc13=-2.5e-17 dc14/c14=-1.3e-10 dc2/c2=+1.3e-10
+     L=1e+10: energy cut dc13=-2.1e-19 dc14/c14=-1.1e-12 dc2/c2=+1.1e-12 | all freq. to s_L*L (x s_L^2; exact momentum cut only if s_T=s_L) dc13=-2.5e-15 dc14/c14=-1.3e-08 dc2/c2=+1.3e-08
+     L=1e+11: energy cut dc13=-2.1e-17 dc14/c14=-1.1e-10 dc2/c2=+1.1e-10 | all freq. to s_L*L (x s_L^2; exact momentum cut only if s_T=s_L) dc13=-2.5e-13 dc14/c14=-1.3e-06 dc2/c2=+1.3e-06
+     L=1e+13: energy cut dc13=-2.1e-13 dc14/c14=-1.1e-06 dc2/c2=+1.1e-06 | all freq. to s_L*L (x s_L^2; exact momentum cut only if s_T=s_L) dc13=-2.5e-09 dc14/c14=-1.3e-02 dc2/c2=+1.3e-02
+     max L: c13<1e-15: 7.0e+11 (E) 6.4e+09 (k); |dc14|<c14: 9.7e+15 (E) 8.8e+13 (k)
+  B: s_L=109.5 s_T=3.0 (c1=1.8e-06) beta: {'R': -0.221, 'c13': -0.265, 'c2': 889.0, 'c1': -7.5, 'c14': -1.99}
+     L=1e+09: energy cut dc13=-2.9e-22 dc14/c14=-1.1e-14 dc2/c2=+4.1e-16 | all freq. to s_L*L (x s_L^2; exact momentum cut only if s_T=s_L) dc13=-3.5e-18 dc14/c14=-1.3e-10 dc2/c2=+4.9e-12
+     L=1e+10: energy cut dc13=-2.9e-20 dc14/c14=-1.1e-12 dc2/c2=+4.1e-14 | all freq. to s_L*L (x s_L^2; exact momentum cut only if s_T=s_L) dc13=-3.5e-16 dc14/c14=-1.3e-08 dc2/c2=+4.9e-10
+     L=1e+11: energy cut dc13=-2.9e-18 dc14/c14=-1.1e-10 dc2/c2=+4.1e-12 | all freq. to s_L*L (x s_L^2; exact momentum cut only if s_T=s_L) dc13=-3.5e-14 dc14/c14=-1.3e-06 dc2/c2=+4.9e-08
+     L=1e+13: energy cut dc13=-2.9e-14 dc14/c14=-1.1e-06 dc2/c2=+4.1e-08 | all freq. to s_L*L (x s_L^2; exact momentum cut only if s_T=s_L) dc13=-3.5e-10 dc14/c14=-1.3e-02 dc2/c2=+4.9e-04
+     max L: c13<1e-15: 1.9e+12 (E) 1.7e+10 (k); |dc14|<c14: 9.6e+15 (E) 8.7e+13 (k)
+  B: s_L=109.5 s_T=109.5 (c1=2.4e-03) beta: {'R': -0.00456, 'c13': -0.00457, 'c2': 0.032, 'c1': 27.4, 'c14': -0.0183}
+     L=1e+09: energy cut dc13=-5.0e-24 dc14/c14=-1.0e-16 dc2/c2=+1.5e-20 | all freq. to s_L*L (x s_L^2; exact momentum cut only if s_T=s_L) dc13=-6.0e-20 dc14/c14=-1.2e-12 dc2/c2=+1.8e-16
+     L=1e+10: energy cut dc13=-5.0e-22 dc14/c14=-1.0e-14 dc2/c2=+1.5e-18 | all freq. to s_L*L (x s_L^2; exact momentum cut only if s_T=s_L) dc13=-6.0e-18 dc14/c14=-1.2e-10 dc2/c2=+1.8e-14
+     L=1e+11: energy cut dc13=-5.0e-20 dc14/c14=-1.0e-12 dc2/c2=+1.5e-16 | all freq. to s_L*L (x s_L^2; exact momentum cut only if s_T=s_L) dc13=-6.0e-16 dc14/c14=-1.2e-08 dc2/c2=+1.8e-12
+     L=1e+13: energy cut dc13=-5.0e-16 dc14/c14=-1.0e-08 dc2/c2=+1.5e-12 | all freq. to s_L*L (x s_L^2; exact momentum cut only if s_T=s_L) dc13=-6.0e-12 dc14/c14=-1.2e-04 dc2/c2=+1.8e-08
+     max L: c13<1e-15: 1.4e+13 (E) 1.3e+11 (k); |dc14|<c14: 1.0e+17 (E) 9.1e+14 (k)
+   strong coupling (power counting) E ~ M (c14 c2)^1/4 = 1.1e+16, k ~ M c14^3/4 c2^-1/4 = 1.0e+14 GeV
+
+=== (3) RG-fed speed differences, X=c2 L^2/(16 pi^2 M^2) times O(1) kappa differences
+  A L=1e+09 X=3.08e-25 | numt_nm=1.6e-30 num_ne=5.7e-33 e_gam=2.2e-25 mu_gam=2.2e-25 mu_e=9.0e-33 nue_e=7.4e-27 u_gam=1.1e-25
+  A L=1e+10 X=3.08e-23 | numt_nm=1.8e-28 num_ne=6.3e-31 e_gam=2.1e-23 mu_gam=2.1e-23 mu_e=1.0e-30 nue_e=8.3e-25 u_gam=1.0e-23
+  A L=1e+11 X=3.08e-21 | numt_nm=2.0e-26 num_ne=7.0e-29 e_gam=2.0e-21 mu_gam=2.0e-21 mu_e=1.1e-28 nue_e=9.1e-23 u_gam=9.4e-22
+  A L=1e+13 X=3.08e-17 | numt_nm=2.3e-22 num_ne=8.1e-25 e_gam=1.8e-17 mu_gam=1.8e-17 mu_e=1.3e-24 nue_e=1.0e-18 u_gam=8.0e-18
+     A: numt_nm<1.0e-29 -> L <  2.4e+09
+     A: e_gam<6.0e-21 -> L <  1.8e+11
+     A: e_gam<2.5e-20 -> L <  3.6e+11
+     A: mu_gam<3.0e-11 -> L <  1.4e+16
+     A: nue_e<2.1e-22 -> L <  1.5e+11
+     A: u_gam<3.0e-23 -> L <  1.7e+10
+  B L=1e+09 X=2.64e-24 | numt_nm=1.4e-29 num_ne=4.9e-32 e_gam=1.8e-24 mu_gam=1.8e-24 mu_e=7.7e-32 nue_e=6.3e-26 u_gam=9.5e-25
+  B L=1e+10 X=2.64e-22 | numt_nm=1.5e-27 num_ne=5.4e-30 e_gam=1.8e-22 mu_gam=1.8e-22 mu_e=8.7e-30 nue_e=7.1e-24 u_gam=8.7e-23
+  B L=1e+11 X=2.64e-20 | numt_nm=1.7e-25 num_ne=6.0e-28 e_gam=1.7e-20 mu_gam=1.7e-20 mu_e=9.5e-28 nue_e=7.8e-22 u_gam=8.1e-21
+  B L=1e+13 X=2.64e-16 | numt_nm=1.9e-21 num_ne=6.9e-24 e_gam=1.5e-16 mu_gam=1.5e-16 mu_e=1.1e-23 nue_e=8.7e-18 u_gam=6.8e-17
+     B: numt_nm<1.0e-29 -> L <  8.6e+08
+     B: e_gam<6.0e-21 -> L <  5.9e+10
+     B: e_gam<2.5e-20 -> L <  1.2e+11
+     B: mu_gam<3.0e-11 -> L <  4.7e+15
+     B: nue_e<2.1e-22 -> L <  5.3e+10
+     B: u_gam<3.0e-23 -> L <  5.8e+09
+
+=== (4) SUSY: W = kappa u^m S d_m S^c  -> fermion pair: (w-sp)S + kappa w S^c*; spectrum
+  kappa=0.1: w/p=1.00504, 1+kappa^2/2=1.00500
+  kappa=0.1414: w/p=1.01015, 1+kappa^2/2=1.01000
+  adding Dirac Yukawa m S^c nu (allowed by same quantum numbers): v=(kap w, m); w^2-p^2 = {0, kap^2 w^2+m^2}: numerically
+   p=1 roots w: [-1.01035144  1.          1.01035144]  -> one root exactly w=p: massless, no 1/E term
+   p=0.01 roots w: [-0.02258763  0.01        0.02258763]  -> one root exactly w=p: massless, no 1/E term

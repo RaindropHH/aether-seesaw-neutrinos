@@ -1,0 +1,56 @@
+== flavour criterion c_crit(delta) (|c_tautau| shifting a flavour fraction by 0.05 / 0.2 at 100 TeV; 0.05 at 1 PeV)
+  delta=1e-07  4.0e-32  1.4e-31  7.1e-34
+  delta=1e-06  4.2e-32  1.5e-31  3.3e-33
+  delta=1e-05  7.1e-32  2.5e-31  3.0e-32
+  delta=1e-04  3.3e-31  1.3e-30  3.0e-31
+  delta=1e-03  3.0e-30  1.1e-29  3.0e-30
+  delta=1e-02  3.0e-29  1.1e-28  3.0e-29
+  delta=5e-02  1.5e-28  5.3e-28  1.5e-28
+== benchmarks, c14=2e-7, s_T=1 : largest Lambda [GeV] for each condition
+-- A: c2 required 2.758e-04, s0=37.1, c_crit=2.99e-29, Sum m'=0.0070 eV
+  O4  xi=0.00 V-F +5.00e-08 S-F -2.17e-08 c13 -1.86 | 1e11: v_mu-v_tau +1.6e-30 v_g-v_e +3.5e-25 v_e-v_nu -1.6e-26 | Lmax: tau=4.2e+11 egam=1.4e+13 nue=2.2e+13 c13=1.4e+12 ksc=1.1e+13 gm_iron=1.3e+13 gm_proton=5.0e+11
+  O4  xi=0.17 V-F +5.00e-08 S-F -2.04e-08 c13 -1.86 | 1e11: v_mu-v_tau +1.5e-30 v_g-v_e +3.5e-25 v_e-v_nu -1.6e-26 | Lmax: tau=4.3e+11 egam=1.4e+13 nue=2.2e+13 c13=1.4e+12 ksc=1.1e+13 gm_iron=1.3e+13 gm_proton=5.0e+11
+  O4  xi=1.00 V-F +5.00e-08 S-F +1.72e-06 c13 -1.86 | 1e11: v_mu-v_tau -1.2e-28 v_g-v_e +4.5e-25 v_e-v_nu -2.3e-26 | Lmax: tau=5.0e+10 egam=1.2e+13 nue=1.8e+13 c13=1.4e+12 ksc=1.1e+13 gm_iron=1.3e+13 gm_proton=5.0e+11
+  k   xi=0.00 V-F +6.66e-08 S-F +6.97e-06 c13 -13.42 | 1e11: v_mu-v_tau -4.9e-28 v_g-v_e +8.9e-25 v_e-v_nu -4.8e-26 | Lmax: tau=2.5e+10 egam=8.1e+12 nue=1.2e+13 c13=5.2e+11 ksc=1.1e+13 gm_iron=1.1e+13 gm_proton=4.4e+11
+  k   xi=0.17 V-F +6.66e-08 S-F -2.22e-08 c13 -13.42 | 1e11: v_mu-v_tau +1.7e-30 v_g-v_e +4.6e-25 v_e-v_nu -2.1e-26 | Lmax: tau=4.1e+11 egam=1.2e+13 nue=1.9e+13 c13=5.2e+11 ksc=1.1e+13 gm_iron=1.1e+13 gm_proton=4.4e+11
+  k   xi=1.00 V-F +6.66e-08 S-F +1.78e-04 c13 -13.42 | 1e11: v_mu-v_tau -1.2e-26 v_g-v_e +1.1e-23 v_e-v_nu -7.1e-25 | Lmax: tau=5.2e+09 egam=2.2e+12 nue=3.2e+12 c13=5.2e+11 ksc=1.1e+13 gm_iron=1.1e+13 gm_proton=4.4e+11
+  c2  xi=0.00 V-F +5.75e-05 S-F +1.15e-05 c13 -13.42 | 1e11: v_mu-v_tau -6.8e-28 v_g-v_e +4.0e-22 v_e-v_nu -1.8e-23 | Lmax: tau=2.1e+10 egam=3.9e+11 nue=6.8e+11 c13=5.2e+11 ksc=1.1e+13 gm_iron=3.8e+11 gm_proton=1.5e+10
+  c2  xi=0.17 V-F +5.75e-05 S-F +1.92e-05 c13 -13.42 | 1e11: v_mu-v_tau -1.2e-27 v_g-v_e +4.0e-22 v_e-v_nu -1.8e-23 | Lmax: tau=1.6e+10 egam=3.9e+11 nue=6.8e+11 c13=5.2e+11 ksc=1.1e+13 gm_iron=3.8e+11 gm_proton=1.5e+10
+  c2  xi=1.00 V-F +5.75e-05 S-F -1.72e-04 c13 -13.42 | 1e11: v_mu-v_tau +1.2e-26 v_g-v_e +3.9e-22 v_e-v_nu -1.8e-23 | Lmax: tau=5.3e+09 egam=4.0e+11 nue=6.9e+11 c13=5.2e+11 ksc=1.1e+13 gm_iron=3.8e+11 gm_proton=1.5e+10
+  LV  xi=0.00 V-F +1.67e+00 S-F +3.33e-01 c13 -13.42 | 1e11: v_mu-v_tau -2.0e-23 v_g-v_e +1.2e-17 v_e-v_nu -5.3e-19 | Lmax: tau=1.4e+08 egam=2.2e+09 nue=4.4e+09 c13=5.2e+11 ksc=1.1e+13 gm_iron=2.2e+09 gm_proton=8.7e+07
+  LV  xi=0.17 V-F +1.67e+00 S-F +5.56e-01 c13 -13.42 | 1e11: v_mu-v_tau -3.5e-23 v_g-v_e +1.2e-17 v_e-v_nu -5.3e-19 | Lmax: tau=1.1e+08 egam=2.2e+09 nue=4.4e+09 c13=5.2e+11 ksc=1.1e+13 gm_iron=2.2e+09 gm_proton=8.7e+07
+  LV  xi=1.00 V-F +1.67e+00 S-F -5.00e+00 c13 -13.42 | 1e11: v_mu-v_tau +3.5e-22 v_g-v_e +1.1e-17 v_e-v_nu -5.1e-19 | Lmax: tau=3.5e+07 egam=2.2e+09 nue=4.4e+09 c13=5.2e+11 ksc=1.1e+13 gm_iron=2.2e+09 gm_proton=8.7e+07
+-- B: c2 required 2.415e-03, s0=109.7, c_crit=2.99e-29, Sum m'=0.0676 eV
+  O4  xi=0.00 V-F +5.00e-08 S-F -1.85e-08 c13 -1.87 | 1e11: v_mu-v_tau +1.4e-30 v_g-v_e +3.5e-25 v_e-v_nu -1.6e-26 | Lmax: tau=4.5e+11 egam=1.4e+13 nue=2.2e+13 c13=1.4e+12 ksc=2.2e+12 gm_iron=1.3e+13 gm_proton=5.0e+11
+  O4  xi=0.17 V-F +5.00e-08 S-F -2.04e-08 c13 -1.87 | 1e11: v_mu-v_tau +1.5e-30 v_g-v_e +3.5e-25 v_e-v_nu -1.6e-26 | Lmax: tau=4.3e+11 egam=1.4e+13 nue=2.2e+13 c13=1.4e+12 ksc=2.2e+12 gm_iron=1.3e+13 gm_proton=5.0e+11
+  O4  xi=1.00 V-F +5.00e-08 S-F +1.81e-06 c13 -1.87 | 1e11: v_mu-v_tau -1.3e-28 v_g-v_e +4.6e-25 v_e-v_nu -2.3e-26 | Lmax: tau=4.9e+10 egam=1.2e+13 nue=1.8e+13 c13=1.4e+12 ksc=2.2e+12 gm_iron=1.3e+13 gm_proton=5.0e+11
+  k   xi=0.00 V-F +6.67e-08 S-F +2.15e-05 c13 -37.62 | 1e11: v_mu-v_tau -1.5e-27 v_g-v_e +1.8e-24 v_e-v_nu -1.0e-25 | Lmax: tau=1.5e+10 egam=5.6e+12 nue=8.2e+12 c13=3.1e+11 ksc=2.2e+12 gm_iron=1.1e+13 gm_proton=4.4e+11
+  k   xi=0.17 V-F +6.67e-08 S-F -2.22e-08 c13 -37.62 | 1e11: v_mu-v_tau +1.7e-30 v_g-v_e +4.6e-25 v_e-v_nu -2.1e-26 | Lmax: tau=4.1e+11 egam=1.2e+13 nue=1.9e+13 c13=3.1e+11 ksc=2.2e+12 gm_iron=1.1e+13 gm_proton=4.4e+11
+  k   xi=1.00 V-F +6.67e-08 S-F +5.40e-04 c13 -37.62 | 1e11: v_mu-v_tau -3.8e-26 v_g-v_e +3.3e-23 v_e-v_nu -2.1e-24 | Lmax: tau=3.0e+09 egam=1.3e+12 nue=1.9e+12 c13=3.1e+11 ksc=2.2e+12 gm_iron=1.1e+13 gm_proton=4.4e+11
+  c2  xi=0.00 V-F +5.03e-04 S-F +1.01e-04 c13 -37.62 | 1e11: v_mu-v_tau -6.0e-27 v_g-v_e +3.5e-21 v_e-v_nu -1.6e-22 | Lmax: tau=7.4e+09 egam=1.3e+11 nue=2.3e+11 c13=3.1e+11 ksc=2.2e+12 gm_iron=1.3e+11 gm_proton=5.0e+09
+  c2  xi=0.17 V-F +5.03e-04 S-F +1.68e-04 c13 -37.62 | 1e11: v_mu-v_tau -1.1e-26 v_g-v_e +3.5e-21 v_e-v_nu -1.6e-22 | Lmax: tau=5.6e+09 egam=1.3e+11 nue=2.3e+11 c13=3.1e+11 ksc=2.2e+12 gm_iron=1.3e+11 gm_proton=5.0e+09
+  c2  xi=1.00 V-F +5.03e-04 S-F -1.51e-03 c13 -37.62 | 1e11: v_mu-v_tau +1.1e-25 v_g-v_e +3.4e-21 v_e-v_nu -1.5e-22 | Lmax: tau=1.8e+09 egam=1.3e+11 nue=2.4e+11 c13=3.1e+11 ksc=2.2e+12 gm_iron=1.3e+11 gm_proton=5.0e+09
+  LV  xi=0.00 V-F +1.67e+00 S-F +3.33e-01 c13 -37.62 | 1e11: v_mu-v_tau -2.0e-23 v_g-v_e +1.2e-17 v_e-v_nu -5.3e-19 | Lmax: tau=1.4e+08 egam=2.2e+09 nue=4.4e+09 c13=3.1e+11 ksc=2.2e+12 gm_iron=2.2e+09 gm_proton=8.7e+07
+  LV  xi=0.17 V-F +1.67e+00 S-F +5.56e-01 c13 -37.62 | 1e11: v_mu-v_tau -3.5e-23 v_g-v_e +1.2e-17 v_e-v_nu -5.3e-19 | Lmax: tau=1.1e+08 egam=2.2e+09 nue=4.4e+09 c13=3.1e+11 ksc=2.2e+12 gm_iron=2.2e+09 gm_proton=8.7e+07
+  LV  xi=1.00 V-F +1.67e+00 S-F -5.00e+00 c13 -37.62 | 1e11: v_mu-v_tau +3.5e-22 v_g-v_e +1.1e-17 v_e-v_nu -5.1e-19 | Lmax: tau=3.5e+07 egam=2.2e+09 nue=4.4e+09 c13=3.1e+11 ksc=2.2e+12 gm_iron=2.2e+09 gm_proton=8.7e+07
+== benchmark table: v_gamma-v_e , v_numu-v_nutau (after running), Dc13 at 1e9,1e10,1e11,1e13
+  A O4 v_V-v_F at Lambda +5.5e-29 +5.5e-27 +5.5e-25 +5.5e-21 | v_g-v_e +3.8e-29 +3.6e-27 +3.5e-25 +3.2e-21 | flavour +1.3e-34 +1.5e-32 +1.6e-30 +1.9e-26 | c13 -2.0e-21 -2.0e-19 -2.0e-17 -2.0e-13
+  A k v_V-v_F at Lambda +7.3e-29 +7.3e-27 +7.3e-25 +7.3e-21 | v_g-v_e +8.6e-29 +8.8e-27 +8.9e-25 +9.1e-21 | flavour -4.0e-32 -4.5e-30 -4.9e-28 -5.7e-24 | c13 -1.5e-20 -1.5e-18 -1.5e-16 -1.5e-12
+  A c2 v_V-v_F at Lambda +6.3e-26 +6.3e-24 +6.3e-22 +6.3e-18 | v_g-v_e +4.4e-26 +4.2e-24 +4.0e-22 +3.7e-18 | flavour -5.7e-32 -6.3e-30 -6.8e-28 -7.7e-24 | c13 -1.5e-20 -1.5e-18 -1.5e-16 -1.5e-12
+  A LV v_V-v_F at Lambda +1.8e-21 +1.8e-19 +1.8e-17 +1.8e-13 | v_g-v_e +1.3e-21 +1.2e-19 +1.2e-17 +1.1e-13 | flavour -1.7e-27 -1.8e-25 -2.0e-23 -2.2e-19 | c13 -1.5e-20 -1.5e-18 -1.5e-16 -1.5e-12
+  B O4 v_V-v_F at Lambda +5.5e-29 +5.5e-27 +5.5e-25 +5.5e-21 | v_g-v_e +3.8e-29 +3.6e-27 +3.5e-25 +3.2e-21 | flavour +1.1e-34 +1.3e-32 +1.4e-30 +1.6e-26 | c13 -2.1e-21 -2.1e-19 -2.1e-17 -2.1e-13
+  B k v_V-v_F at Lambda +7.3e-29 +7.3e-27 +7.3e-25 +7.3e-21 | v_g-v_e +1.6e-28 +1.7e-26 +1.8e-24 +1.9e-20 | flavour -1.2e-31 -1.4e-29 -1.5e-27 -1.7e-23 | c13 -4.1e-20 -4.1e-18 -4.1e-16 -4.1e-12
+  B c2 v_V-v_F at Lambda +5.5e-25 +5.5e-23 +5.5e-21 +5.5e-17 | v_g-v_e +3.8e-25 +3.7e-23 +3.5e-21 +3.2e-17 | flavour -5.0e-31 -5.5e-29 -6.0e-27 -6.8e-23 | c13 -4.1e-20 -4.1e-18 -4.1e-16 -4.1e-12
+  B LV v_V-v_F at Lambda +1.8e-21 +1.8e-19 +1.8e-17 +1.8e-13 | v_g-v_e +1.3e-21 +1.2e-19 +1.2e-17 +1.1e-13 | flavour -1.7e-27 -1.8e-25 -2.0e-23 -2.2e-19 | c13 -4.1e-20 -4.1e-18 -4.1e-16 -4.1e-12
+== dependence on c14 and s_T (benchmark A,B): Lmax = min over {tau,egam,nue,c13,ksc}, and which one
+  A c14=2.0e-07 O4,sT=1: 4.2e+11 (tau) O4,sT=sL: 4.2e+11 (tau) k,sT=1: 2.5e+10 (tau) k,sT=sL: 2.5e+10 (tau)
+  A c14=2.0e-08 O4,sT=1: 6.4e+11 (ksc) O4,sT=sL: 1.4e+12 (tau) k,sT=1: 4.4e+10 (tau) k,sT=sL: 4.4e+10 (tau)
+  A c14=3.2e-09 O4,sT=1: 6.5e+10 (ksc) O4,sT=sL: 3.5e+12 (tau) k,sT=1: 6.5e+10 (ksc) k,sT=sL: 6.6e+10 (c13)
+  A c14=1.0e-09 O4,sT=1: 1.5e+10 (ksc) O4,sT=sL: 6.3e+12 (tau) k,sT=1: 1.5e+10 (ksc) k,sT=sL: 4.9e+10 (c13)
+  A c14=1.0e-10 O4,sT=1: 8.5e+08 (ksc) O4,sT=sL: 1.4e+12 (ksc) k,sT=1: 8.5e+08 (ksc) k,sT=sL: 2.8e+10 (c13)
+  B c14=2.0e-07 O4,sT=1: 4.5e+11 (tau) O4,sT=sL: 4.5e+11 (tau) k,sT=1: 1.5e+10 (tau) k,sT=sL: 1.5e+10 (tau)
+  B c14=2.0e-08 O4,sT=1: 1.3e+11 (ksc) O4,sT=sL: 1.4e+12 (tau) k,sT=1: 2.6e+10 (tau) k,sT=sL: 2.6e+10 (tau)
+  B c14=3.2e-09 O4,sT=1: 1.3e+10 (ksc) O4,sT=sL: 3.6e+12 (tau) k,sT=1: 1.3e+10 (ksc) k,sT=sL: 3.8e+10 (c13)
+  B c14=1.0e-09 O4,sT=1: 3.0e+09 (ksc) O4,sT=sL: 4.6e+12 (ksc) k,sT=1: 3.0e+09 (ksc) k,sT=sL: 2.9e+10 (c13)
+  B c14=1.0e-10 O4,sT=1: 1.7e+08 (ksc) O4,sT=sL: 8.2e+11 (ksc) k,sT=1: 1.7e+08 (ksc) k,sT=sL: 1.6e+10 (c13)
+== extragalactic gravitational Cherenkov (graviton slower), |c13|<4e-19, s_T=1: {'AO4': '1.4e+10', 'Ak': '5.2e+09', 'BO4': '1.4e+10', 'Bk': '3.1e+09'}

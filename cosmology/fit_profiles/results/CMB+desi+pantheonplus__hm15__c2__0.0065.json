@@ -1,0 +1,117 @@
+{
+ "params": {
+  "100*theta_s": 1.0429925993401639,
+  "omega_b": 0.02213061056827146,
+  "omega_cdm": 0.11761123194076574,
+  "ln10^{10}A_s": 3.0107945402018954,
+  "n_s": 0.9641757776396355,
+  "tau_reio": 0.0431412852713688
+ },
+ "nuis": {
+  "A_planck": 0.9983570794036719,
+  "calTE": 0.996015173877794,
+  "calEE": 0.9986548391034762,
+  "amp_143": 18.159551958489835,
+  "amp_217": 12.008841270657719,
+  "amp_143x217": 8.94828367348315,
+  "n_143": 1.017017416348925,
+  "n_217": 1.4449716118993008,
+  "n_143x217": 1.5881555047170308
+ },
+ "chi2": {
+  "lowTT": 23.183757652964402,
+  "lowEE": 396.4793934673042,
+  "camspec": 10544.957333059345,
+  "actlens": 20.4376068612228,
+  "desi": 10.799657610622669,
+  "pantheonplus": 1407.1974397262238
+ },
+ "chi2_like_total": 12403.055188377684,
+ "chi2_prior": 0.6087530643517652,
+ "chi2_total": 12403.663941442037,
+ "chi2_total_smooth_lowE": 12403.655517855235,
+ "derived": {
+  "H0": 68.52037818145327,
+  "Omega_m": 0.2947630901227674,
+  "rdrag": 148.75115382010372,
+  "sigma8": 0.8434796292783691,
+  "100theta_s": 1.04299215839802,
+  "zreio": 6.4838409423828125,
+  "YHe": 0.24437495736155182
+ },
+ "history": [
+  [
+   12403.677602331732,
+   12403.6606275052
+  ]
+ ],
+ "fixed": {
+  "output": "tCl,pCl,lCl,mPk",
+  "lensing": "yes",
+  "non_linear": "hmcode",
+  "hmcode_version": "2015",
+  "P_k_max_1/Mpc": 1.0,
+  "l_max_scalars": 4000,
+  "l_logstep": 1.025,
+  "l_linstep": 20,
+  "l_max_g": 40,
+  "l_max_ur": 35,
+  "l_max_pol_g": 60,
+  "ur_fluid_approximation": 2,
+  "ur_fluid_trigger_tau_over_tau_k": 130.0,
+  "radiation_streaming_approximation": 2,
+  "radiation_streaming_trigger_tau_over_tau_k": 240.0,
+  "N_ur": 3.044,
+  "ae_c2": 0.0065
+ },
+ "class_dir": "class_aether",
+ "seconds": 116.25082683563232,
+ "job": {
+  "name": "CMB+desi+pantheonplus|hm15|c2|0.0065",
+  "data": "CMB+desi+pantheonplus",
+  "keys": [
+   "lowTT",
+   "lowEE",
+   "camspec",
+   "actlens",
+   "desi",
+   "pantheonplus"
+  ],
+  "nl": "hm15",
+  "model": "c2",
+  "coord": "0.0065",
+  "fixed": {
+   "output": "tCl,pCl,lCl,mPk",
+   "lensing": "yes",
+   "non_linear": "hmcode",
+   "hmcode_version": "2015",
+   "P_k_max_1/Mpc": 1.0,
+   "l_max_scalars": 4000,
+   "l_logstep": 1.025,
+   "l_linstep": 20,
+   "l_max_g": 40,
+   "l_max_ur": 35,
+   "l_max_pol_g": 60,
+   "ur_fluid_approximation": 2,
+   "ur_fluid_trigger_tau_over_tau_k": 130.0,
+   "radiation_streaming_approximation": 2,
+   "radiation_streaming_trigger_tau_over_tau_k": 240.0,
+   "N_ur": 3.044,
+   "ae_c2": 0.0065
+  },
+  "free": {},
+  "start": null,
+  "h": {}
+ },
+ "start_used": {
+  "100*theta_s": 1.0429933303728147,
+  "omega_b": 0.022126733230325865,
+  "omega_cdm": 0.11768704692826974,
+  "ln10^{10}A_s": 3.0111088230431053,
+  "n_s": 0.9641107215408845,
+  "tau_reio": 0.04328086318430743
+ },
+ "c2": 0.0065,
+ "c2_crit": 0.0,
+ "nfree": 6
+}

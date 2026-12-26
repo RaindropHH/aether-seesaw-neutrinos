@@ -1,0 +1,4 @@
+l=1 t=1 kin |k|: 2.2000 (closed 2.2000)  O4: grad 0.000 kin 1.687 k13 -1.687  | authors energy cut-off -2.000
+l=37.1 t=1 kin |k|: 2.3742 (closed 2.3742)  O4: grad -0.491 kin 70.163 k13 -70.654  | authors energy cut-off -1.862
+l=109.7 t=1 kin |k|: 2.3910 (closed 2.3910)  O4: grad -0.669 kin 603.046 k13 -603.715  | authors energy cut-off -1.865
+l=37.1 t=37.1 kin |k|: 0.0593 (closed 0.0593)  O4: grad 1.474 kin 0.003 k13 1.470  | authors energy cut-off -0.014

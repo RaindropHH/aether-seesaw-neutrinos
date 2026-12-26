@@ -1,0 +1,12 @@
+PASS unitary: Psi'+ik mu v Psi = D[C'-k^2mu^2 s+ik mu (eps/q) A] 
+PASS general gauge: Psi_s'+ik mu v Psi_s = D[C'-k^2mu^2 s+ik mu(eps/q)A + mu^2 theta_u w], theta_u=k^2 chi 
+PASS synchronous source = -D[eta'-mu^2 (h'+6eta'+2 w theta_u)/2] 
+passed 3 of 3
+closed forms E, v=1+d*eta/(2R), w=eta^2(1+d/2)/(R p): max rel. error 7.644590590424576e-15
+z=      0 W_paper=-1.61879253e+00 W_here=-1.61879253e+00 rho+P-Y=-1.61879253e+00 W_inf/W0=-0.0251
+z=     30 W_paper=-1.25686270e-02 W_here=-1.25686270e-02 rho+P-Y=-1.25686270e-02 W_inf/W0=-3.1966
+z=    100 W_paper=+2.36603193e-02 W_here=+2.36603193e-02 rho+P-Y=+2.36603193e-02 W_inf/W0=1.6612
+z=    261 W_paper=+3.17887084e-02 W_here=+3.17887084e-02 rho+P-Y=+3.17887084e-02 W_inf/W0=1.1755
+z=   1100 W_paper=+2.78334399e-02 W_here=+2.78334399e-02 rho+P-Y=+2.78334399e-02 W_inf/W0=1.0323
+z=  10000 W_paper=+3.54914065e-03 W_here=+3.54914065e-03 rho+P-Y=+3.54914066e-03 W_inf/W0=1.0018
+max |W_paper/W_here-1| = 1.3300471835009375e-13 PASS

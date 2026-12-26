@@ -1,0 +1,19 @@
+Lmax from flavour with the paper value c_tautau=1e-29, xi=0 ; then for shift 0.2
+A {'O4': '2.4e+11 / 7.8e+11', 'k': '1.5e+10 / 4.7e+10', 'c2': '1.3e+10 / 4.0e+10', 'LV': '8.3e+07 / 2.6e+08'}
+   paper coefficient c2 with full running, 1e-29: 2.5e+09 ; 3e-29: 4.3e+09
+   best c14 for the widest window: O4 s_T= 1 : c14=3.2e-08 Lmax=1.1e+12 ; smallest c14 with Lmax>2.2e8: 3.5e-11
+   best c14 for the widest window: O4 s_T= sL/4 : c14=2.5e-09 Lmax=3.9e+12 ; smallest c14 with Lmax>2.2e8: 1.0e-13
+   best c14 for the widest window: O4 s_T= sL : c14=8.3e-10 Lmax=6.9e+12 ; smallest c14 with Lmax>2.2e8: 1.0e-13
+   best c14 for the widest window: k s_T= 1 : c14=3.6e-09 Lmax=6.6e+10 ; smallest c14 with Lmax>2.2e8: 3.5e-11
+   best c14 for the widest window: k s_T= sL/4 : c14=4.4e-11 Lmax=1.9e+11 ; smallest c14 with Lmax>2.2e8: 1.0e-13
+   best c14 for the widest window: k s_T= sL : c14=3.6e-09 Lmax=6.6e+10 ; smallest c14 with Lmax>2.2e8: 1.0e-13
+B {'O4': '2.6e+11 / 8.4e+11', 'k': '8.6e+09 / 2.7e+10', 'c2': '4.3e+09 / 1.4e+10', 'LV': '8.3e+07 / 2.6e+08'}
+   paper coefficient c2 with full running, 1e-29: 8.7e+08 ; 3e-29: 1.5e+09
+   best c14 for the widest window: O4 s_T= 1 : c14=8.5e-08 Lmax=7.0e+11 ; smallest c14 with Lmax>2.2e8: 1.3e-10
+   best c14 for the widest window: O4 s_T= sL/4 : c14=4.0e-09 Lmax=3.2e+12 ; smallest c14 with Lmax>2.2e8: 1.0e-13
+   best c14 for the widest window: O4 s_T= sL : c14=1.3e-09 Lmax=5.5e+12 ; smallest c14 with Lmax>2.2e8: 1.0e-13
+   best c14 for the widest window: k s_T= 1 : c14=7.4e-09 Lmax=3.3e+10 ; smallest c14 with Lmax>2.2e8: 1.3e-10
+   best c14 for the widest window: k s_T= sL/4 : c14=4.4e-11 Lmax=1.1e+11 ; smallest c14 with Lmax>2.2e8: 1.0e-13
+   best c14 for the widest window: k s_T= sL : c14=3.6e-09 Lmax=3.9e+10 ; smallest c14 with Lmax>2.2e8: 1.0e-13
+S-loop alone: Dc13 at 1e10,1e11 GeV [['7.3e-22', '7.3e-20'], ['1.1e-21', '1.1e-19']]
+loop corrections to c14 (calc_hidden beta_14=-(20-14)/3=-2 at s_T=1, energy cut-off): Dc14/c14 at 1e11 = -1.1e-10

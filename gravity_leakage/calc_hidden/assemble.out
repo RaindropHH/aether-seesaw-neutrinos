@@ -1,0 +1,13 @@
+check P4-bR   = 0
+check P5c-P1  = 0
+check b123-(b13+b2) = 0
+beta_R = -(4*s_L - s_T)/(6*s_L*s_T)
+   s_L=s_T=1: -1/2 | s_L->inf at fixed s_T: (-2 + O(x))/(3*s_T)
+beta_c13 = -(20*s_L**4*s_T**2 + 36*s_L**4 + 15*s_L**3*s_T**3 + 36*s_L**3*s_T - 5*s_L**2*s_T**4 - 24*s_L**2*s_T**2 + 21*s_L*s_T**3 + 21*s_T**4)/(30*s_L**3*s_T**3*(s_L + s_T))
+   s_L=s_T=1: -2 | s_L->inf at fixed s_T: (-18 - 10*s_T**2 + O(x))/(15*s_T**3)
+beta_c2 = (60*s_L**6 + 60*s_L**5*s_T + 20*s_L**4*s_T**2 + 12*s_L**4 + 45*s_L**3*s_T**3 + 12*s_L**3*s_T + 25*s_L**2*s_T**4 - 8*s_L**2*s_T**2 + 7*s_L*s_T**3 + 7*s_T**4)/(30*s_L**3*s_T**3*(s_L + s_T))
+   s_L=s_T=1: 4 | s_L->inf at fixed s_T: (30 + 6*x**2 + 10*s_T**2*x**2 + O(x**3))/(15*s_T**3*x**2)
+beta_c1 = -(5*s_L**5*s_T**3 - 15*s_L**4*s_T**4 - 160*s_L**4*s_T**2 + 76*s_L**4 + 160*s_L**3*s_T**5 - 290*s_L**3*s_T**3 + 76*s_L**3*s_T - 180*s_L**2*s_T**6 + 350*s_L**2*s_T**4 - 184*s_L**2*s_T**2 - 100*s_L*s_T**5 + 61*s_L*s_T**3 - 100*s_T**6 + 61*s_T**4)/(60*s_L**3*s_T**3*(s_L + s_T))
+   s_L=s_T=1: 2 | s_L->inf at fixed s_T: (-76*x + 160*s_T**2*x - 5*s_T**3 + 20*s_T**4*x + O(x**2))/(60*s_T**3*x)
+beta_c14 = -(20*s_L**4*s_T**2 - 14*s_L**4 - s_L**3*s_T**3 - 14*s_L**3*s_T - 7*s_L**2*s_T**4 + 12*s_L**2*s_T**2 - 2*s_L**2 - s_L*s_T**3 - 2*s_L*s_T - s_T**4 - 2*s_T**2)/(3*s_L**3*s_T**3*(s_L + s_T))
+   s_L=s_T=1: 2 | s_L->inf at fixed s_T: (14 - 20*s_T**2 + O(x))/(3*s_T**3)

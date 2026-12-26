@@ -1,0 +1,5 @@
+gauge invariance residual: 0
+A0 = -1/(c14 - 2)  (=1/2 * 2/(2-c14)... G_N/G= -2/(c14 - 2) )
+alpha1 = -4*c14 
+alpha2 = -c14*(2*c14*c2 + c14 - c2)/(c2*(c14 - 2))
+minus quoted formula: 0  numeric c14=2e-7,c2=2.47e-3: -9.99919e-8

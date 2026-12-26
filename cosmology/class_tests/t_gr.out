@@ -1,0 +1,22 @@
+max relative differences; Cl bands l=2-29, 30-2500 (lensed)
+massless GR: class_aether vs class_ref                         tt 0.0e+00 0.0e+00 | te 0.0e+00 0.0e+00 | ee 0.0e+00 0.0e+00 | pp 0.0e+00 0.0e+00 | Plin 0.0e+00 | Pnl 0.0e+00
+m=0.06 GR: class_aether vs class_ref                           tt 9.3e-07 4.3e-06 | te 4.1e-07 1.0e-06 | ee 2.7e-07 8.2e-07 | pp 5.6e-07 5.1e-07 | Plin 2.7e-05 | Pnl 2.7e-05
+3x0.05 eV (closure of the ncdm path)                           tt 3.4e-06 7.0e-06 | te 1.3e-06 1.4e-06 | ee 4.4e-07 1.7e-07 | pp 6.3e-07 2.4e-07 | Plin 1.8e-05 | Pnl 1.8e-05
+halofit m=.06                                                  tt 9.3e-07 4.3e-06 | te 4.1e-07 1.0e-06 | ee 2.7e-07 8.2e-07 | pp 5.6e-07 5.1e-07 | Plin 2.7e-05 | Pnl 2.7e-05
+massless GR Newtonian: aether vs ref                           tt 0.0e+00 0.0e+00 | te 0.0e+00 0.0e+00 | ee 0.0e+00 0.0e+00 | pp 0.0e+00 0.0e+00 | Plin 0.0e+00 | Pnl 0.0e+00
+relic code m'=0, c2=0 vs ref ur 3.044                          tt 4.1e-07 3.3e-04 | te 6.7e-07 1.1e-04 | ee 5.3e-06 3.3e-04 | pp 5.0e-07 5.1e-04 | Plin 1.0e-03 | Pnl 4.4e-04
+relic code m'=0, c2=0 vs ref ncdm massless                     tt 6.3e-04 6.5e-04 | te 4.4e-04 5.8e-04 | ee 3.4e-04 1.5e-03 | pp 3.0e-04 2.2e-03 | Plin 2.7e-03 | Pnl 2.3e-03
+   (ref ncdm massless vs ref ur)                               tt 6.3e-04 8.7e-04 | te 4.4e-04 6.0e-04 | ee 3.4e-04 1.5e-03 | pp 3.0e-04 2.8e-03 | Plin 3.7e-03 | Pnl 2.7e-03
+relic code m'=1e-6 eV, c2=0 vs m'=0                            tt 5.4e-07 3.5e-07 | te 4.4e-07 8.5e-07 | ee 2.1e-06 2.0e-06 | pp 3.7e-07 4.2e-07 | Plin 2.4e-06 | Pnl 2.4e-06
+relic m'=0,c2=1e-9 (new Einstein solver) vs c2=0               tt 2.8e-07 1.9e-07 | te 3.5e-07 3.1e-07 | ee 4.9e-07 8.8e-07 | pp 1.8e-07 2.6e-07 | Plin 3.0e-06 | Pnl 2.3e-06
+relic m'=1e-5,c2=1e-6 vs m'=0,c2=0                             tt 1.2e-06 3.4e-04 | te 3.4e-06 4.6e-04 | ee 9.7e-06 1.2e-03 | pp 1.3e-05 9.3e-05 | Plin 2.1e-05 | Pnl 2.8e-05
+ur, c2=1e-10 vs GR                                             tt 1.5e-07 2.5e-07 | te 9.2e-07 7.1e-07 | ee 2.5e-06 2.1e-06 | pp 6.3e-08 2.9e-07 | Plin 2.9e-06 | Pnl 2.4e-06
+Newtonian ur, c2=1e-10 vs GR Newt.                             tt 1.0e-06 4.0e-07 | te 7.7e-07 2.8e-07 | ee 1.7e-06 1.4e-06 | pp 1.8e-06 3.8e-06 | Plin 2.5e-05 | Pnl 2.5e-05
+3.8 3.6 6.0 5.3 5.6 5.6 8.5 6.4 5.7 6.2 5.9 3.4 3.7 3.5 3.3 2.8 2.8 
+--- with the "fit" precision settings
+massless: aether vs ref                                        tt 0.0e+00 0.0e+00 | te 0.0e+00 0.0e+00 | ee 0.0e+00 0.0e+00 | pp 0.0e+00 0.0e+00 | Plin 0.0e+00 | Pnl 0.0e+00
+relic code m'=0 vs ur                                          tt 3.4e-07 8.9e-05 | te 5.2e-07 3.0e-05 | ee 9.3e-07 7.9e-05 | pp 1.6e-06 1.8e-04 | Plin 4.2e-04 | Pnl 6.9e-05
+same, l_max_ncdm=35                                            tt 3.4e-07 7.8e-05 | te 5.1e-07 2.3e-05 | ee 1.2e-06 6.5e-05 | pp 1.8e-06 2.7e-04 | Plin 7.1e-04 | Pnl 1.5e-04
+ndf15 vs rk (both ref)                                         tt 3.2e-06 3.3e-04 | te 2.7e-06 1.8e-04 | ee 1.2e-05 3.4e-04 | pp 1.2e-05 4.9e-04 | Plin 1.0e-03 | Pnl 6.3e-04
+ndf15 aether vs ref                                            tt 0.0e+00 0.0e+00 | te 0.0e+00 0.0e+00 | ee 0.0e+00 0.0e+00 | pp 0.0e+00 0.0e+00 | Plin 0.0e+00 | Pnl 0.0e+00
+Newtonian vs synchronous, GR                                   tt 1.5e-05 3.4e-05 | te 2.1e-05 4.9e-05 | ee 8.7e-05 9.6e-05 | pp 1.5e-06 1.9e-05 | Plin 7.9e-05 | Pnl 7.9e-05

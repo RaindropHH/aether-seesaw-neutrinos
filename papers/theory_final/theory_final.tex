@@ -1,0 +1,932 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,slashed,booktabs,tabularx,longtable,enumitem}
+\usepackage{graphicx}
+\usepackage{placeins}
+\graphicspath{{figures/}}
+\usepackage[hidelinks]{hyperref}
+\allowdisplaybreaks
+\newtheorem{claim}{Claim}
+\newcommand{\eV}{\,\mathrm{eV}}\newcommand{\GeV}{\,\mathrm{GeV}}\newcommand{\MeV}{\,\mathrm{MeV}}
+\newcommand{\us}{\slashed{u}}\newcommand{\ps}{\slashed{p}}\newcommand{\Hc}{\mathrm{h.c.}}
+\newcommand{\mm}{m'^{\dagger}m'}\newcommand{\Msq}{\mathsf{M}^2}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\sloppy
+\title{\vspace{-3.5em}Neutrino oscillation with zero vacuum mass:\\ the aether seesaw}
+\author{RaindropHH}
+\date{Version 3, 25 December 2026}
+\begin{document}
+\maketitle
+\vspace{-1.5em}
+
+\begin{center}
+\fbox{\parbox{0.94\textwidth}{\small\textbf{Status of this document.} The theory, the calculations, the internal review and this text were developed with an AI system (Claude). Nothing here has been peer reviewed. ``Referee'' in this paper means another run of the AI system, not an independent scientist. Two companion papers belong to this one: a one-loop calculation of gravity loops \cite{Leakage} and a fit to cosmological data \cite{Cosmo}.}}
+\end{center}
+
+\begin{abstract}
+\noindent
+I construct a theory of neutrino oscillation in which the vacuum neutrino mass is zero. Every neutral fermion is a left-handed Weyl field with lepton number $+1$, so no Dirac or Majorana mass can be written, at any loop order. The active neutrinos mix, through a chirality-conserving coupling to a preferred timelike vector $u^\mu$ (the ``aether''), with gauge-singlet fermions $S$ whose limiting speed is $1+\delta$. The coupling is constant in energy and the detuning grows as $E$, so second-order perturbation theory gives a phase that scales as $L/E$. The PMNS matrix, both splittings, the antineutrino rule and the ordinary matter effect follow. The theory gives up exact Lorentz invariance.
+
+\textbf{What the result is.} The theory is not excluded by the data tested here, and it is not favoured by them. In propagation it is an effective \emph{negative mass-squared}. In a combined fit to JUNO, Daya Bay, KamLAND, IceCube DeepCore and solar data its $\chi^2$ differs from that of massive neutrinos by at most $0.012$, with more parameters. The difference in any oscillation probability is below $3\times10^{-8}$ at tree level. With the theory's own loop term at $\delta=0.01$ it reaches $2.2\times10^{-4}$ for atmospheric neutrinos at 1--100~GeV and $9\times10^{-3}$ up to 30~TeV. The core Hamiltonian is not new: it is Labe's 2010 ``tricycle'' model.
+
+\textbf{What cosmology says.} Relic neutrinos in this theory carry a small negative energy shift, and the preferred vector changes gravity through a coupling $c_2$. A full fit to the cosmic microwave background (CMB) and to DESI galaxy data is reported in a companion paper \cite{Cosmo}. Two benchmarks are used, both with $\delta=0.01$: A has the smallest possible shift, and B has a larger one. \emph{Benchmark B is not preferred by the data, and it is not excluded by the baseline data.} Its $\chi^2$ is 9.4 lower than that of ordinary neutrinos with a mass sum of $0.06\eV$. But 5.6 of this comes from having massless neutrinos at all, and the same gravity with ordinary neutrinos fits better than B. In 7 of the 22 likelihood combinations tried, B lies outside the 95\% range of its own family of models. A non-zero $c_2$ is not detected. Benchmark A is allowed; the data cannot tell it apart from ordinary massless neutrinos with the same gravity.
+
+\textbf{Conditions and open problems.} (i) The relic neutrinos make the preferred frame unstable unless $c_2>2.80\times10^{-4}$ (A) or $2.47\times10^{-3}$ (B). These bounds hold if $u^\mu$ is the gradient of a time function (a \emph{khronon}). A general vector needs in addition a second coupling $c_1\gtrsim2.9\times10^{-5}$ (A) or $3.5\times10^{-4}$ (B), or a larger $c_2$. The required pattern $c_{13},c_{14}\ll c_2$ is chosen, not explained. (ii) A second, nearly untestable region at very small $\delta$ is open. (iii) Gravity transmits the Lorentz violation to ordinary matter. A one-loop calculation \cite{Leakage} neither excludes nor certifies the theory. If the unknown physics at the cut-off $\Lambda$ breaks Lorentz symmetry at the level of $c_2$, naturalness needs $\Lambda\lesssim5\times10^{10}\GeV$ (A) or $2\times10^{10}\GeV$ (B). Depending on that physics the value ranges from $3\times10^{8}$ to $10^{12}\GeV$. All loop numbers here use $\Lambda=10^{10}\GeV$.
+
+The theory predicts $m_\beta^2\le0$, no neutrinoless double beta decay, and a relic energy shift $\le0$. It has no known ultraviolet completion, and ordinary neutrino mass remains the simpler explanation.
+\end{abstract}
+
+\clearpage
+{\footnotesize\setlength{\parskip}{0pt}\tableofcontents}
+
+\section{What is and is not being claimed}\label{sec:claims}
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Vacuum mass is zero.} There is no Higgs-generated Dirac mass, no Weinberg operator and no Majorana mass. There is no energy gap and no rest frame.
+\item \textbf{The assumption given up is Lorentz invariance.} The vacuum contains a preferred timelike direction $u^\mu$. If $u^\mu$ is removed, the $L/E$ oscillation disappears. I take $u^\mu$ at rest in the cosmic rest frame. That is a stable choice only if the conditions of Section~\ref{sec:tilt} hold: a lower bound on the gravitational coupling $c_2$ and, unless $u^\mu$ is the gradient of a time function, a lower bound on a second coupling $c_1$.
+\item \textbf{Is the $1/E$ term a ``mass''?} \emph{In propagation, yes in effect.} At $E\gg p_*$ (Eq.~\eqref{eq:pstar}) each state obeys $p^2=M_i^2\le0$, so its phase, its group velocity $1+|M_i^2|/2p^2$ and its time of flight are those of a negative mass-squared. The term differs from a mass in these testable ways: it does not flip chirality or helicity, it conserves lepton number, it opens no energy gap, it gives a different density of states in beta decay, and it switches off for $p\lesssim p_*$. ``Zero vacuum mass'' in this paper therefore means \emph{no Dirac or Majorana term and no gap}. It does not mean a lightlike dispersion relation. Oscillation experiments alone cannot tell the difference.
+\item \textbf{No support is claimed from oscillation data.} The theory is built to match them. The mixing angles, $\delta_{CP}$ and the splittings are inputs, as they are in the massive theory.
+\end{enumerate}
+\noindent\textbf{On the motivation.} That kinematic searches have so far given only upper limits is a real fact, and it leaves room for this kind of theory. It is not evidence for zero mass by itself, because oscillation experiments have measured two \emph{non-zero} splittings. Simplicity of the $3\times3$ mixing matrix is not an argument against it either; the theory below still needs the same matrix, plus more.
+
+\medskip
+\noindent\textbf{On the word ``aether''.} It is used here in its modern sense: the field $u^\mu$ of Einstein--aether theory and khronometric gravity, a unit timelike vector that marks a preferred frame at every point and has its own dynamics \cite{JM2001,BPS2011}. It is not the light medium of the nineteenth century. Light needs no carrier here, and Maxwell's equations are unchanged.
+
+\medskip
+\noindent\textbf{Conventions.} $\hbar=c=1$, metric $(+,-,-,-)$, $\sigma^\mu=(1,\boldsymbol\sigma)$, $\bar\sigma^\mu=(1,-\boldsymbol\sigma)$. All fermions below are left-handed. $v=174\GeV$ is defined by $\langle H\rangle=(0,v)^T$. $E$ and $p$ are energy and $|\mathbf p|$ in the rest frame of $u$.
+
+\section{Why something must be given up}\label{sec:nogo}
+\begin{claim}[Lorentz-invariant vacuum]\label{cl:LI}
+In a Lorentz-invariant empty vacuum, an oscillation phase that depends on $L/E$ requires spectral weight at $\mu^2>0$, however many hidden states are added.
+\end{claim}
+\noindent\emph{Argument.} Lorentz invariance and positivity give the K\"all\'en--Lehmann form for the chirality-preserving propagator of the fields $\nu_a$,
+\begin{equation}
+G_{ab}(p)=\int_0^\infty d\mu^2\,\frac{i\,\ps\,\rho_{ab}(\mu^2)}{p^2-\mu^2+i\epsilon},\qquad \rho(\mu^2)\ \text{a positive matrix}.
+\end{equation}
+At fixed $E$ and large $L$, the pole at $p=\sqrt{E^2-\mu^2}\simeq E-\mu^2/2E$ gives
+\begin{equation}
+A_{ab}(L)\propto\int_0^\infty d\mu^2\,\rho_{ab}(\mu^2)\,e^{-i\mu^2L/2E}.
+\end{equation}
+If $\rho_{ab}\propto\delta(\mu^2)$ there is no phase. $\square$
+
+\begin{claim}[Three active flavours only]\label{cl:trace}
+Let $h(E)$ be a Hermitian $N\times N$ matrix whose entries are polynomials in $E$ (local Lorentz-violating, equivalence-principle-violating or torsion operators of finite dimension). If \emph{all} eigenvalue differences fall as $1/E$ at large $E$, there is no oscillation at all.
+\end{claim}
+\noindent\emph{Proof.} Let $h'=h-\tfrac1N\mathrm{Tr}\,h$. The eigenvalues of $h'$ are averages of eigenvalue differences of $h$, hence $O(1/E)$, so $\mathrm{Tr}\,h'^2=O(1/E^2)$. But $\mathrm{Tr}\,h'^2$ is a polynomial in $E$. A polynomial that vanishes at infinity is zero. For Hermitian $h'$, $\mathrm{Tr}\,h'^2=\sum_{ij}|h'_{ij}|^2=0$ implies $h'=0$. $\square$
+
+\noindent The statement is asymptotic. In a finite energy window an active-only model could still imitate $1/E$. That possibility was tested by explicit fits: Ref.~\cite{Barger2011} examined 19 direction-independent three-flavour structures and found none that fits solar and KamLAND data together with atmospheric and long-baseline data.
+
+\noindent Together the two claims leave a short list: a medium that is not empty, or extra states \emph{and} broken Lorentz invariance. The second is developed here. The first is discussed in Section~\ref{sec:rejected}.
+
+\section{The theory}\label{sec:theory}
+\subsection{Fields and Lagrangian}
+\begin{center}
+\begin{tabular}{lcccc}
+\toprule
+Field & $SU(2)_L\times U(1)_Y$ & chirality & lepton number & $Z_2$\\ \midrule
+$L_a=(\nu_a,e_a)$, $a=1,2,3$ & $(2,-\tfrac12)$ & left & $+1$ & $+$\\
+$S_i$, $i=1,2$ or $1,2,3$ & $(1,0)$ & left & $+1$ & $-$\\
+$H$ & $(2,+\tfrac12)$ & -- & 0 & $+$\\
+$u^\mu$, $u^2=1$ & $(1,0)$ & -- & 0 & $-$\\ \bottomrule
+\end{tabular}
+\end{center}
+\begin{align}
+\mathcal L={}&\mathcal L_{\rm SM}+\bar S\,i\slashed\partial\,S+\delta\,\bar S\left(i\slashed\partial-\us\,i\,u\!\cdot\!\partial\right)S
+-\Big[y_{ia}\,\bar S_i\,\us\,(\tilde H^\dagger L_a)+\Hc\Big]+\mathcal L_u, \label{eq:L}\\
+\mathcal L_u={}&-\tfrac{F^2}{2}K^{\alpha\beta}{}_{\mu\nu}\nabla_\alpha u^\mu\nabla_\beta u^\nu+\lambda(u^2-1). \label{eq:Lu}
+\end{align}
+Here $\tilde H=i\sigma_2H^*$, and $\mathcal L_u$ is the standard Einstein--aether form \cite{JM2001}, with scale $F$. The SM part contains no right-handed neutrino.
+
+\paragraph{Which kind of $u^\mu$.} In the usual notation $F^2K$ stands for $M^2$ times four dimensionless couplings $c_1,\dots,c_4$, where $M$ is the reduced Planck mass; $c_{13}=c_1+c_3$ and $c_{14}=c_1+c_4$. I take $u_\mu$ to be the unit gradient of a scalar time function (the khronon \cite{BPS2011,Jacobson2013}), or a general unit vector with a large enough $c_1$. ``Large enough'' means $c_1\gtrsim2.9\times10^{-5}$ for benchmark A and $3.5\times10^{-4}$ for benchmark B, if $c_2$ is at its smallest allowed value (Section~\ref{sec:tilt}). Nothing in the oscillation part of this paper depends on this choice.
+
+\paragraph{Checks.}
+\begin{itemize}[leftmargin=*]
+\item \emph{Gauge invariance.} $\tilde H^\dagger L$ is an $SU(2)$ singlet with hypercharge $\tfrac12-\tfrac12=0$.
+\item \emph{Chirality.} $\bar S\gamma^\mu P_L(\cdot)$ is non-zero for two left-handed fields. A scalar coupling $\bar S(\tilde H^\dagger L)$ vanishes identically.
+\item \emph{Dimension.} $\tfrac32+1+\tfrac32=4$.
+\item \emph{Limiting speed of $S$.} In the $u$ frame the kinetic operator is $\gamma^0p_0-(1+\delta)\boldsymbol\gamma\!\cdot\!\mathbf p$, so $S$ has $E=(1+\delta)p$.
+\end{itemize}
+I take $\delta$ to be flavour-universal. This is protected by a $U(N_S)$ symmetry acting on $S_i$ that is broken only by $y$, so loops split $\delta$ by a relative amount of order $yy^\dagger/8\pi^2\lesssim10^{-28}$.
+
+\paragraph{The hypothesis about visible-sector Lorentz violation.}\label{par:boundary} The symmetries also allow the dimension-4 operator
+\begin{equation}
+c_{ab}\,\bar L_a\,\us\,(i\,u\!\cdot\!\partial)\,L_b \label{eq:cab}
+\end{equation}
+with an arbitrary Hermitian matrix $c_{ab}$, and a similar speed term for every Standard Model field. These are independent parameters. The loop of Section~\ref{sec:loop} is divergent, so $c_{ab}$ needs a counterterm, and $U(N_S)$ does not constrain it. The theory needs the following \emph{assumption}: Lorentz violation enters the visible sector only through $y$ and through gravity. It is technically natural. For $y\to0$ and gravity switched off, the visible and hidden sectors have separate Poincar\'e symmetries, and all these coefficients vanish.
+
+The assumption also fixes the flavour structure. Lepton flavour $U(3)_L$ is broken only by $y$ and by the charged-lepton Yukawa matrix $Y_e$. With $\delta$ universal, every term that vanishes with $y$ has the form
+\begin{equation}
+c=\kappa_1\,y^\dagger y+\kappa_2\{y^\dagger y,\,Y_eY_e^\dagger\}+\dots,\qquad \kappa_2/\kappa_1\sim Y_\tau^2/16\pi^2\sim10^{-6}. \label{eq:spurion}
+\end{equation}
+So $c$ is aligned with $\mm$ to about one part in $10^6$. Its \emph{coefficient} is not predicted, because a counterterm can change it. The flavour-blind gravitational contribution is treated in Section~\ref{sec:gravity}.
+
+\subsection{Why the vacuum mass is zero}\label{sec:zeromass}
+\paragraph{No invariant mass term exists.} Bilinears of left-handed Weyl fields $\psi_A\in\{\nu_a,S_i\}$ without derivatives are of two types.
+\begin{itemize}[leftmargin=*]
+\item $\psi_A^TC\psi_B$ (a Majorana mass, or a ``Dirac'' mass written in Weyl fields) has lepton number $+2$. It is forbidden by $U(1)_L$. A Dirac mass would need a left-handed field with $L=-1$, i.e.\ the conjugate of a right-handed neutrino. There is none.
+\item $\bar\psi_A\gamma^\mu\psi_B$ conserves chirality and is a four-vector. It needs a background vector and is a chemical-potential-like term, not a mass.
+\end{itemize}
+
+\paragraph{Loops.} The symmetry $U(1)_L$ is exact in perturbation theory, so every $\Delta L=2$ self-energy vanishes at every order. The Weinberg operator $(\tilde H^\dagger L)^2/\Lambda$ also has $\Delta L=2$. Standard-Model instantons change $L$ by 3 units, not 2, and cannot produce a mass either.
+
+\paragraph{Background values.} The Higgs value produces only $m'_{ia}\,\bar S_i\gamma^0\nu_a$ (below). QCD condensates $\langle\bar qq\rangle$ flip quark chirality but would need a chirality-flipping neutrino bilinear, which is absent. The value of $u^\mu$ gives chirality-conserving terms only.
+
+\paragraph{What $u$ may generate.} Under $Z_2$: $u\to-u$, $S\to-S$. Every operator $\bar L\cdots L$ or $\bar S\cdots S$ must contain an even number of $u$'s. The terms $\bar L\us L$ and $\bar S\us S$ (energy-independent phases, which would ruin $L/E$) have one $u$ and are therefore never generated. The lowest allowed active-sector term is the dimension-4 speed term $\bar L\,\us\,i u\!\cdot\!\partial L$. It \emph{is} generated, and its logarithm is computed in Section~\ref{sec:loop}.
+
+\paragraph{No gap can open.} This is stronger than the absence of a mass term. Take any $N$ left-handed Weyl fields with the same conserved charge and a rotation-invariant quadratic Hamiltonian
+\begin{equation}
+h_\mp(p)=A\pm pK ,\qquad K>0,
+\end{equation}
+for helicity $\mp\tfrac12$ respectively, where $A,K$ are $N\times N$ Hermitian matrices. At $p=0$ both helicities have the eigenvalues $a_k$ of $A$. As $p$ grows, every eigenvalue of $h_-$ rises monotonically to $+\infty$ and every eigenvalue of $h_+$ falls to $-\infty$. If $a_k<0$, a branch of $h_-$ crosses zero. If $a_k>0$, a branch of $h_+$ crosses zero. If $a_k=0$, the crossing is at $p=0$. Hence there are exactly $N$ gapless points or surfaces, for any $A$. $\square$
+
+\paragraph{Caveats, stated plainly.}
+(i) $U(1)_L$ is a global symmetry and cannot be promoted to a gauged $B-L$ with this field content. If quantum gravity breaks it, a Weinberg operator of size $v^2/M_{\rm Pl}\sim2.5\times10^{-6}\eV$ can appear. That is far too small to produce the splittings, but ``exactly zero'' would become ``negligible''. A Majorana mass $M_S\,S^TCS$ would also become possible, and must then be assumed small.
+(ii) Dvali and Funcke \cite{Dvali2016} argue that the gravitational anomaly condenses massless neutrinos and generates a mass. If that is correct, it applies here too.
+
+\section{Derivation of the oscillation Hamiltonian}\label{sec:deriv}
+\subsection{Equation of motion}
+Set $H\to(0,v)^T$, so $\tilde H^\dagger L_a\to v\,\nu_a$, and define
+\begin{equation}
+m'_{ia}\equiv v\,y_{ia}\qquad(\text{dimension of energy, not a mass}).
+\end{equation}
+In the $u$ frame, $\us=\gamma^0$ and $\bar S\gamma^0\nu=S^\dagger\nu$. In two-component form
+\begin{align}
+\mathcal L&=\nu^\dagger i(\partial_t-\boldsymbol\sigma\!\cdot\!\nabla)\nu+S^\dagger i\big(\partial_t-(1+\delta)\boldsymbol\sigma\!\cdot\!\nabla\big)S-S^\dagger m'\nu-\nu^\dagger m'^\dagger S-\nu^\dagger V\nu .
+\end{align}
+$V$ is the ordinary matter potential, derived in Section~\ref{sec:msw}. Varying with respect to $\nu^\dagger$ and $S^\dagger$, for plane waves $e^{-iEt+i\mathbf p\cdot\mathbf x}$:
+\begin{align}
+(E+\boldsymbol\sigma\!\cdot\!\mathbf p)\,\nu&=V\nu+m'^\dagger S,\label{eq:eom1}\\
+\big(E+(1+\delta)\boldsymbol\sigma\!\cdot\!\mathbf p\big)S&=m'\nu .\label{eq:eom2}
+\end{align}
+For helicity $-\tfrac12$, $\boldsymbol\sigma\!\cdot\!\mathbf p\to-p$, and
+\begin{equation}
+E\begin{pmatrix}\nu\\S\end{pmatrix}=
+\begin{pmatrix}p+V&m'^\dagger\\ m'&(1+\delta)p\end{pmatrix}\begin{pmatrix}\nu\\S\end{pmatrix}. \label{eq:H6}
+\end{equation}
+
+\subsection{The same result as coherent forward scattering}
+The background $u^\mu$ acts as an external field. A $\nu$ scatters on it into $S$ with amplitude $-im'$, propagates as $S$, and scatters back with $-im'^\dagger$. The forward self-energy at second order is
+\begin{equation}
+-i\Sigma(E,p)=(-im'^\dagger)\,\frac{i}{E-(1+\delta)p}\,(-im')
+\;\Rightarrow\;\Sigma(E,p)=\frac{m'^\dagger m'}{E-(1+\delta)p}. \label{eq:sigma}
+\end{equation}
+Summing the geometric series $G=G_0+G_0\Sigma G_0+\cdots$ with $G_0=(E-p-V)^{-1}$ gives
+\begin{equation}
+G(E,p)=\big[E-p-V-\Sigma(E,p)\big]^{-1}. \label{eq:G}
+\end{equation}
+This is identical to eliminating $S=[E-(1+\delta)p]^{-1}m'\nu$ from Eq.~\eqref{eq:H6}.
+
+\subsection{Effective Hamiltonian}
+On the neutrino branch $E=p+\varepsilon$ with $|\varepsilon|\ll\delta p$:
+\begin{equation}
+\frac1{E-(1+\delta)p}=\frac1{\varepsilon-\delta p}=-\frac1{\delta p}\Big[1+\frac{\varepsilon}{\delta p}+\dots\Big].
+\end{equation}
+Therefore
+\begin{equation}
+\boxed{\;H_{\rm eff}=p+V-\frac{\mm}{\delta\,p}\equiv p+V+\frac{\Msq}{2p},\qquad \Msq=-\frac{2}{\delta}\,\mm\;}\label{eq:Heff}
+\end{equation}
+Two ingredients, one constant in $E$ and one linear in $E$, combine to give exactly $1/E$. This is a seesaw whose ``heavy scale'' is the kinetic detuning $\delta p$. For $\delta>0$ all eigenvalues of $\Msq$ are $\le0$. The relative corrections are
+\begin{equation}
+\frac{\varepsilon}{\delta p}\sim\theta^2\ \text{and}\ \frac{V}{\delta p},\qquad
+\theta^2\equiv\frac{m'^2}{(\delta p)^2}=\frac{|\Msq|}{2\delta\,p^2}. \label{eq:theta}
+\end{equation}
+$\theta^2$ is also the probability of finding $S$ in a propagating neutrino.
+
+\subsection{Exact one-channel solution at all energies}\label{sec:exact}
+Without matter and with universal $\delta$, the matrix $\mm$ is diagonalised once for all energies. In each channel $(E-p)(E-(1+\delta)p)=m'^2$, so
+\begin{equation}
+E_\mp(p)=\Big(1+\frac\delta2\Big)p\mp\sqrt{\frac{\delta^2p^2}{4}+m'^2},\qquad
+\tan2\theta=\frac{2m'}{\delta p}. \label{eq:exact}
+\end{equation}
+The scale that separates the regimes is
+\begin{equation}
+p_*\equiv\frac{m'}{\delta}=\sqrt{\frac{|\Msq|}{2\delta}} . \label{eq:pstar}
+\end{equation}
+\begin{center}
+\begin{tabularx}{\textwidth}{lXX}
+\toprule
+Regime & Neutrino branch $E_-$ & Behaviour\\ \midrule
+$p\gg p_*$ & $p-|\Msq|/2p$ & standard $L/E$ flavour oscillation, $S$ admixture $\theta^2\propto1/p^2$\\
+$p\sim p_*$ & Eq.~\eqref{eq:exact} & smooth crossover; no vacuum resonance, because the detuning $\delta p$ never changes sign for $\delta>0$\\
+$p\ll p_*$ & $(1+\tfrac\delta2)p-m'$ & maximal $\nu$--$S$ mixing, energy-independent phase $2m'L$, group velocity $1+\delta/2$\\
+$p<p_F=m'/\sqrt{1+\delta}$ & $E_-<0$ & Fermi pocket, Section~\ref{sec:problems}\\ \bottomrule
+\end{tabularx}
+\end{center}
+The one-channel survival probability at any energy is
+\begin{equation}
+P_{\nu\nu}=1-\frac{4m'^2}{\delta^2p^2+4m'^2}\,\sin^2\!\Big(\tfrac L2\sqrt{\delta^2p^2+4m'^2}\Big).
+\end{equation}
+The averaged loss to $S$ is $2\theta^2$ at high energy. For $\delta=5\times10^{-6}$ it is $5\times10^{-10}$ at 1~MeV, $5\times10^{-6}$ at 10~keV and $5\times10^{-4}$ at 1~keV. The breakdown of $L/E$ is therefore confined to energies well below those of any detected neutrino.
+
+A resonance does exist \emph{in matter}, where $V=\delta p$. For $\delta\ge5\times10^{-6}$ and $E\ge0.1\MeV$ (both benchmarks lie far inside) this needs $V\ge0.5\eV$. The Sun and the Earth have $V\sim10^{-13}$--$10^{-11}\eV$. Only a supernova core or a neutron star reaches this value (Section~\ref{sec:constraints}).
+
+\subsection{Frame independence}\label{sec:cov}
+Let $K_S=\ps+\delta(\ps-\us\,u\!\cdot\!p)=\slashed k'$ with $k'=(1+\delta)p-\delta(u\!\cdot\!p)u$. Eliminating $S$ gives
+\begin{equation}
+\Big[\ps-m'^\dagger\frac{\us\,\slashed k'\,\us}{k'^2}m'\Big]\nu=0 .
+\end{equation}
+Use $\us\slashed k'\us=2(u\!\cdot\!k')\us-\slashed k'$ and $u\!\cdot\!k'=u\!\cdot\!p$:
+\begin{equation}
+\us\slashed k'\us=(2+\delta)(u\!\cdot\!p)\us-(1+\delta)\ps .
+\end{equation}
+At leading order $p^2\simeq0$, so
+\begin{equation}
+k'^2=(u\!\cdot\!p)^2+(1+\delta)^2\big[p^2-(u\!\cdot\!p)^2\big]\simeq-\delta(2+\delta)(u\!\cdot\!p)^2,
+\end{equation}
+and the $\ps$ term is a relative correction of order $\theta^2$ to the kinetic term. The result is
+\begin{equation}
+\Big[\ps-\Msq\,\frac{\us}{2\,u\!\cdot\!p}\Big]\nu=0\;\;\Rightarrow\;\;
+p^2=\Msq+O(\theta^2\Msq). \label{eq:CG}
+\end{equation}
+To see the last step, write the operator as $\slashed P$ with $P=p-\Msq u/(2u\!\cdot\!p)$ and set $P^2=0$. The factors $u\!\cdot\!p$ cancel, so \emph{the oscillation phase is a Lorentz scalar although a preferred frame exists}. Keeping the next order of Eq.~\eqref{eq:exact},
+\begin{equation}
+p^2=\Msq\Big[1-\theta^2\big(1+O(\delta)\big)\Big],\qquad \theta^2=\frac{|\Msq|}{2\delta(u\!\cdot\!p)^2}.
+\end{equation}
+The Earth's motion, $\beta\simeq1.2\times10^{-3}$, produces a sidereal or annual modulation of relative size $2\beta\theta^2\lesssim10^{-12}$ at 1~MeV. This cancellation requires that the portal and the $S$ kinetic term contain the \emph{same} vector $u$. Equation~\eqref{eq:CG} has the form of the Cohen--Glashow very-special-relativity term \cite{Cohen2006} with their lightlike vector replaced by a timelike one, obtained here from a local Lagrangian.
+
+\subsection{Three flavours: PMNS matrix and both splittings}
+Diagonalise $\mm=U\,\mathrm{diag}(m_1'^2,m_2'^2,m_3'^2)\,U^\dagger$, so that $\Msq=U\,\mathrm{diag}(M_1^2,M_2^2,M_3^2)\,U^\dagger$ with $M_i^2=-2m_i'^2/\delta$. $U$ is the PMNS matrix. The splittings are
+\begin{equation}
+\Delta m^2_{ij}=M_i^2-M_j^2=\frac{2}{\delta}\,(m_j'^2-m_i'^2). \label{eq:split}
+\end{equation}
+The order is inverted: the \emph{most weakly} coupled state plays the role of the heaviest one. Given the data, the portal is
+\begin{equation}
+m_i'^2=\frac\delta2\big(\mu_0^2+\Delta m^2_{{\rm max},i}\big),\qquad
+\Delta m^2_{{\rm max},i}=\begin{cases}(\Delta m^2_{31},\ \Delta m^2_{31}-\Delta m^2_{21},\ 0)&\text{normal}\\(\Delta m^2_{21},\ 0,\ |\Delta m^2_{31}|+\Delta m^2_{21})&\text{inverted.}\end{cases}\label{eq:portal}
+\end{equation}
+$\mu_0^2\ge0$ is a common offset, which oscillations cannot see. Two $S$ fields suffice if $\mu_0^2=0$. The amplitude follows from Eq.~\eqref{eq:Heff}:
+\begin{align}
+P(\nu_a\to\nu_b)&=\Big|\sum_iU_{bi}\,e^{-iM_i^2L/2E}\,U^*_{ai}\Big|^2\\
+&=\delta_{ab}-4\sum_{i>j}\mathrm{Re}(X_{ij})\sin^2\frac{\Delta m^2_{ij}L}{4E}+2\sum_{i>j}\mathrm{Im}(X_{ij})\sin\frac{\Delta m^2_{ij}L}{2E},
+\end{align}
+with $X_{ij}=U^*_{ai}U_{bi}U_{aj}U^*_{bj}$. This is the standard formula.
+
+\paragraph{Antineutrinos.} An antineutrino is the absence of a negative-energy state of helicity $+\tfrac12$. Its amplitude therefore evolves with $-h_+^*$, where $h_+$ is the matrix of Eq.~\eqref{eq:H6} with $p\to-p$ in the kinetic terms:
+\begin{equation}
+-h_+^*=-\begin{pmatrix}-p+V&m'^\dagger\\m'&-(1+\delta)p\end{pmatrix}^{\!*}=\begin{pmatrix}p-V&-m'^T\\-m'^*&(1+\delta)p\end{pmatrix}.
+\end{equation}
+So $m'\to-m'^*$ and $V\to-V$, while $\delta$ is unchanged. $\Msq$ is quadratic in $m'$, so $\Msq\to(\Msq)^*$, i.e.\ $U\to U^*$ with the \emph{same} splittings. That is the ordinary antineutrino rule. There is no additional CPT asymmetry in the $1/E$ term.
+
+\subsection{Ordinary matter effect}\label{sec:msw}
+After a Fierz rearrangement, $W$ exchange gives
+\begin{equation}
+\mathcal L_{CC}=-2\sqrt2\,G_F(\bar\nu_{eL}\gamma^\mu\nu_{eL})(\bar e_L\gamma_\mu e_L).
+\end{equation}
+In unpolarised matter at rest $\langle\bar e_L\gamma_0e_L\rangle=\tfrac12n_e$ and the spatial part vanishes. Hence $\mathcal L_{CC}\to-\sqrt2G_Fn_e\,\nu_e^\dagger\nu_e$, which is a potential $V_{CC}=+\sqrt2G_Fn_e$. $Z$ exchange gives $V_{NC}=-\tfrac{1}{\sqrt2}G_Fn_n$ for each active flavour and zero for $S$. So
+\begin{equation}
+V=\mathrm{diag}(V_{CC},0,0)+V_{NC}\,\mathbf 1 .
+\end{equation}
+In Eq.~\eqref{eq:Heff}, $V_{NC}\mathbf 1$ is common to the three light states and drops out. The remaining Hamiltonian
+\begin{equation}
+i\frac{d}{dx}\nu=\Big[\frac{1}{2E}U\,\mathrm{diag}(0,\Delta m^2_{21},\Delta m^2_{31})U^\dagger+\mathrm{diag}(\pm\sqrt2G_Fn_e,0,0)\Big]\nu
+\end{equation}
+is the standard MSW equation, for neutrinos ($+$) and antineutrinos ($-$, with $U\to U^*$). The correction is $V/\delta p\lesssim10^{-10}$ in the Sun. The solar upturn is therefore the standard one.
+
+\section{Numerical check and comparison with data}\label{sec:num}
+\subsection{Solver and inputs}
+The code (\texttt{code/core.py}) solves the full $6\times6$ problem \eqref{eq:H6}. It uses an exact block diagonalisation, without expansion in $1/E$, because direct diagonalisation in double precision loses the oscillation phase (errors up to 0.17 at 1~GeV). It agrees with a long-double brute-force diagonalisation to $2\times10^{-11}$ at 3~MeV and 180~km, and to $2\times10^{-14}$ at 1~GeV and 295~km. A direct time integration of the wave equation agrees to $10^{-8}$.
+
+Inputs: $\Delta m^2_{21}=7.388\times10^{-5}\eV^2$ and $\sin^2\theta_{12}=0.3036$ (JUNO \cite{JUNO2026}, which replaces the older values \cite{JUNO2025} used in the draft); $\Delta m^2_{31}=2.509\times10^{-3}\eV^2$ \cite{JUNO2026}; $\sin^2\theta_{13}=0.0217$, $\sin^2\theta_{23}=0.51$, $\delta_{CP}=1.2\pi$ (representative values; the first two are close to the fit below).
+
+\subsection{Difference from the massive formula}
+\begin{center}
+\small
+\begin{tabular}{lcccc}
+\toprule
+Largest $|P_{\rm theory}-P_{3\nu}|$, all channels, & \multicolumn{2}{c}{tree level} & \multicolumn{2}{c}{with loop term, $\Lambda=10^{10}\GeV$}\\
+both orderings, $\mu_0^2=0$ & $\delta=5\times10^{-6}$ & $\delta=0.01$ & $\delta=0.01$ & $\delta=0.059$\\ \midrule
+Reactor $\bar\nu$, 1.7--180 km & $2.5\times10^{-8}$ & $1.2\times10^{-11}$ & $2.7\times10^{-10}$ & $1.6\times10^{-9}$\\
+T2K-like, $\nu,\bar\nu$ & $<10^{-12}$ & $<10^{-12}$ & $1.3\times10^{-7}$ & $7.6\times10^{-7}$\\
+NOvA-like, $\nu,\bar\nu$ & $<10^{-12}$ & $<10^{-12}$ & $8.6\times10^{-7}$ & $5.1\times10^{-6}$\\
+Atmospheric, 12\,742 km, 1--100 GeV & $<10^{-12}$ & $<10^{-12}$ & $2.2\times10^{-4}$ & $1.3\times10^{-3}$\\
+Atmospheric, 12\,742 km, 0.1--30 TeV & $<10^{-12}$ & $<10^{-12}$ & $8.6\times10^{-3}$ & $0.27$\\ \bottomrule
+\end{tabular}
+\end{center}
+The solar adiabatic $P_{ee}$ differs by at most $3\times10^{-8}$ at $\delta=5\times10^{-6}$. For $\mu_0^2=0.1\eV^2$ and $\delta=0.01$ the tree-level differences stay below $10^{-9}$. Figure~\ref{fig:diff} shows the energy dependence. The draft's statement ``below $3\times10^{-8}$ in every channel'' was wrong, because it left out the loop term.
+
+\begin{figure}[htb]\centering
+\includegraphics[width=\textwidth]{fig5_probability_difference.png}
+\caption{Largest difference between the theory and massive neutrinos in any channel. Left: tree level. Right: with the loop term.}\label{fig:diff}
+\end{figure}
+
+\subsection{Fits to published data}\label{sec:fits}
+I fitted JUNO (207 days \cite{JUNO2026}), Daya Bay (3158 days \cite{DayaBay2022}; baselines and powers from \cite{DayaBay2016}), KamLAND (4th result \cite{KamLAND2010}; reactor list from \cite{Bandyopadhyay2002}), IceCube DeepCore (three-year public sample \cite{DeepCore2019}, flux from \cite{Honda2015}) and solar data (Borexino low-energy points \cite{Borexino2018}; Super-Kamiokande plus SNO quadratic fit \cite{SK2023}; solar model \cite{BSB2005}). T2K \cite{T2K2023} and NOvA \cite{NOvA2021} publish no unoscillated spectrum in tabular form that I could find, so only their best-fit parameters were compared.
+
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+Combined fit, all five oscillation parameters free & $\chi^2$ & $\chi^2-\chi^2_{\rm mass,NO}$\\ \midrule
+Massive neutrinos, normal ordering & 604.62 & 0\\
+Massive neutrinos, inverted ordering & 607.46 & $+2.8$\\
+Theory A or B ($\delta=0.01$), tree level & 604.62 & $-1\times10^{-5}$\\
+Theory A or B ($\delta=0.01$), loop term with $\Lambda=10^{10}\GeV$ & 604.62 & $+0.002$\\
+Theory at the upper edge ($\delta=0.059$), same loop term & 604.63 & $+0.012$\\ \bottomrule
+\end{tabular}
+\end{center}
+There are roughly 565 degrees of freedom. The separate contributions are JUNO 177.8, Daya Bay 214.2, KamLAND 92.0, DeepCore 119.2 and solar 1.4. At the reference point of the JUNO release my code gives 177.712, the value the collaboration quotes. \textbf{The theory gains nothing over mass.} It agrees because it is built to agree. Caveats: the KamLAND, DeepCore and solar likelihoods are simplified, and the JUNO flux model already uses some Daya Bay information.
+
+\begin{figure}[htb]\centering
+\includegraphics[width=\textwidth]{fig1_reactor.png}
+\caption{Reactor antineutrino data with massive neutrinos (blue) and the theory at $\delta=0.01$ (orange, dashed). The curves coincide.}\label{fig:reactor}
+\end{figure}
+\begin{figure}[htb]\centering
+\includegraphics[width=\textwidth]{fig2_atmospheric.png}
+\caption{Left and centre: DeepCore data. Right: predicted vertical muon-neutrino survival at TeV energies, with $\Lambda=10^{10}\GeV$. No TeV event data were fitted.}\label{fig:atm}
+\end{figure}
+
+\subsection{Direct test of the \texorpdfstring{$L/E$}{L/E} law}
+I replaced the phase by $\Delta m^2L/(2E_0)\,(E/E_0)^n$ and fitted $n$. Mass and this theory both predict $n=-1$.
+\begin{center}
+\begin{tabular}{lccc}
+\toprule
+Data & fitted $n$ & $\Delta\chi^2$ for $n=0$ & $\Delta\chi^2$ for $n=+1$\\ \midrule
+JUNO & $-0.998\pm0.019$ & 562 & 199\\
+Daya Bay & $-1.022\pm0.057$ & 158 & 54\\
+DeepCore & $-0.93\pm0.12$ & 91 & 101\\
+KamLAND & $-0.81\pm0.08$ & 36 & 3.5\\
+All four together & $-1.004\pm0.006$ & &\\ \bottomrule
+\end{tabular}
+\end{center}
+The joint 95\% range is $[-1.016,-0.993]$. The KamLAND value lies $1.8\sigma$ from $-1$. I attribute this to my approximate KamLAND model and not to physics. The last two columns come from a grid in one angle and one splitting. This table is the main reason why non-standard interactions ($n=0$) and different speeds for the active flavours ($n=+1$) cannot be the leading effect.
+
+\begin{figure}[htb]\centering
+\includegraphics[width=\textwidth]{fig9_energy_law.png}
+\caption{Left: measured energy exponent of the phase. Right: published values of $\Delta m^2_{31}$ against energy, and the running predicted by Eq.~\eqref{eq:ELV}.}\label{fig:law}
+\end{figure}
+\begin{figure}[htb]\centering
+\includegraphics[width=0.62\textwidth]{fig4_solar.png}
+\caption{Solar $P_{ee}$. The theory has the standard matter upturn. A step-by-step evolution through the Sun agrees with the adiabatic formula to about $5\times10^{-4}$. Earth regeneration is not included. For $\delta=10^{-14}$ low-energy neutrinos would leak into $S$, which the data exclude.}\label{fig:solar}
+\end{figure}
+\begin{figure}[htb]\centering
+\includegraphics[width=0.8\textwidth]{fig3_long_baseline.png}
+\caption{T2K and NOvA probabilities at the published best-fit parameters, for neutrinos and antineutrinos. This is a comparison of formulas, not a fit to event data.}\label{fig:lbl}
+\end{figure}
+
+\FloatBarrier
+\section{Loop correction, cut-off and the TeV effect}\label{sec:loop}
+\subsection{The logarithm}
+The $S$--$H$ loop renormalises the $L$ kinetic term. With $k$ the $S$ momentum, and $\delta,m_H$ neglected inside the loop,
+\begin{equation}
+-i\Sigma_L(p)=\int\!\frac{d^4k}{(2\pi)^4}(-iy^\dagger\us)\frac{i\slashed k}{k^2}(-iy\us)\frac{i}{(p-k)^2}
+=y^\dagger y\int\!\frac{d^4k}{(2\pi)^4}\frac{\us\slashed k\us}{k^2(p-k)^2}.
+\end{equation}
+Using $\us\slashed k\us=2(u\!\cdot\!k)\us-\slashed k$ and
+$\displaystyle\int\!\frac{d^4k}{(2\pi)^4}\frac{k^\mu}{k^2(p-k)^2}=\frac{i}{16\pi^2}\frac{p^\mu}{2}\ln\frac{\Lambda^2}{\mu^2}+\text{finite}$,
+\begin{equation}
+\Sigma_L=-A\big[2(u\!\cdot\!p)\us-\ps\big],\qquad A=\frac{y^\dagger y}{16\pi^2}\ln\frac\Lambda\mu .
+\end{equation}
+The inverse propagator is $\ps-\Sigma_L=(1-A)\ps+2A(u\!\cdot\!p)\us$. Its time component is multiplied by $1+A$ and its space component by $1-A$, so $E=(1-2A)p$. With $y^\dagger y=\mm/v^2=\delta|\Msq|/2v^2$,
+\begin{equation}
+E=p\,(1-\hat c),\qquad \hat c=2A=\frac{\delta\,|\Msq|}{16\pi^2v^2}\ln\frac{\Lambda}{\mu}. \label{eq:c}
+\end{equation}
+The electron-type partner in $L_a$ receives the same shift. The active fields become slightly \emph{slower} than light, which is the safe sign for Cherenkov-type losses.
+
+The key structural fact is that $\hat c\propto\Msq$ as a matrix. It commutes with the leading term, so the mixing matrix is unchanged and all splittings are rescaled together:
+\begin{equation}
+\boxed{\;\Delta m^2_{ij}(E)=\Delta m^2_{ij}\Big[1+\Big(\frac{E}{E_{LV}}\Big)^2\Big],\qquad
+E_{LV}=v\sqrt{\frac{8\pi^2}{\delta\ln(\Lambda/\mu)}}\simeq3.6\,\mathrm{TeV}\sqrt{\frac{10^{-2}}{\delta}}\;}\label{eq:ELV}
+\end{equation}
+for $\Lambda=10^{10}\GeV$ and $\mu=125\GeV$, i.e.\ $\ln=18.2$. To verify, $-\hat cE-|\Msq|/2E=-(|\Msq|/2E)[1+2E^2\hat c/|\Msq|]$ with $2\hat c/|\Msq|=\delta\ln(\Lambda/\mu)/8\pi^2v^2$. The effect is the same for $\nu$ and $\bar\nu$. An independent calculation with time-ordered Hamiltonian perturbation theory reproduces the sign and the coefficient to one part in $10^5$ (\texttt{code/tests.py}).
+
+\paragraph{Status of Eq.~\eqref{eq:ELV}.} The \emph{alignment}, i.e.\ unchanged mixing angles, follows from the assumption of Section~\ref{sec:theory} and Eq.~\eqref{eq:spurion}. The \emph{size} is the leading logarithm only. A counterterm of the same form can change it. Equation~\eqref{eq:ELV} is therefore the natural size, not a sharp prediction, and the limits on $\delta$ below hold only if there is no cancellation.
+
+\subsection{Which cut-off? Leakage through gravity}\label{sec:gravity}
+The first draft used $\Lambda=M_{\rm Pl}$ here and, elsewhere, required $\Lambda\lesssim10^{11}\GeV$, which was inconsistent. Version 1 then used power-counting estimates. A one-loop calculation now exists \cite{Leakage}, and this section gives its results. $M=2.4\times10^{18}\GeV$ is the reduced Planck mass. Speeds are compared as $v_X-v_Y$. ``Khronon'' and ``allowed vector'' are the two cases of Section~\ref{sec:theory}; the vector range is $c_1^{\min}\le c_1\le c_2$, with $c_1^{\min}=2.9\times10^{-5}$ (A) or $3.5\times10^{-4}$ (B). Effects on matter are the same in all these cases.
+\begin{enumerate}[leftmargin=*]
+\item \emph{$\delta$ reaches matter only at two loops.} $S$ couples to ordinary fields only through $y$ or gravity, so a matter self-energy feels $\delta$ only if its graviton line contains an $S$ loop. The size is $\delta[\Lambda^2/16\pi^2M^2]^2\sim10^{-40}$ at $10^{10}\GeV$.
+\item \emph{The speed of gravity changes at one loop.} The observed range is $-6\times10^{-15}<c_{13}<1.4\times10^{-15}$. The $S$ loop gives $\Delta c_{13}=+2\delta N_S\Lambda^2/(96\pi^2M^2)$, so gravitons become faster. Loops of the aether itself, which version 1 missed, are up to $10^4$ times larger. Their size and even their sign depend on how the momentum integral is cut off and on the kind of $u^\mu$. With a cut-off on the wave number a khronon makes gravitons slower and an allowed vector makes them faster. The observed range then needs $\Lambda\lesssim4\times10^{11}$ to $2.4\times10^{12}\GeV$ (khronon) or $1.1\times10^{11}$ to $9\times10^{11}\GeV$ (allowed vector), depending on the cut-off. At $\Lambda=10^{10}\GeV$ the largest value is $|\Delta c_{13}|=1.2\times10^{-17}$, about 100 times below the limit.
+\item \emph{The calculable leak into matter is small.} With a Lorentz-symmetric cut-off, the known low-energy modes split the photon and fermion speeds by
+\begin{equation}
+|v_\gamma-v_f|\simeq\frac{c_{14}\Lambda^2}{64\pi^2M^2},
+\end{equation}
+with $c_{14}\le2\times10^{-7}$. Version 1 had $c_2\Lambda^2/(16\pi^2M^2)$, which is larger by a factor of $4c_2/c_{14}$. That is $6\times10^{3}$ (A) or $5\times10^{4}$ (B). The part that does not depend on the regulator is a logarithm, at most about $10^{-39}$.
+\item \emph{The physics at $\Lambda$ may add a larger leak.} Ordinary graviton loops cancel between species only if that physics respects Lorentz symmetry. If it breaks it by a relative amount $\eta$, then
+\begin{equation}
+v_\gamma-v_f\sim\frac{5\eta}{24}\,\frac{\Lambda^2}{16\pi^2M^2},\qquad |v_H-v_f|\sim\frac{\eta}{24}\,\frac{\Lambda^2}{16\pi^2M^2}.
+\end{equation}
+The low-energy theory cannot predict $\eta$. I use $\eta=c_2$ as the reference case. Published photon--electron limits are one-sided, $v_\gamma-v_e<6\times10^{-21}$ and $v_e-v_\gamma<3\times10^{-20}$. They then need $\Lambda\lesssim4\times10^{11}\GeV$ (A) or $1.3\times10^{11}\GeV$ (B). For a vector with $c_1=c_2$ the speed of gravity is slightly stricter: $1.9\times10^{11}$ (A) or $1.1\times10^{11}\GeV$ (B).
+\item \emph{The strictest condition is flavour.} The $\tau$ Yukawa loop turns the flavour-blind difference between the Higgs and the leptons into a flavour-dependent one, which is \emph{not} aligned with $\Msq$. At $\Lambda=10^{10}\GeV$ it is $6\times10^{-30}$ (A) or $6\times10^{-29}$ (B) between $\nu_\mu$ and $\nu_\tau$. The condition is that it stays below $1.5\times10^{-28}$ at $\delta=0.01$. That number is a recast of the IceCube flavour limit made for this theory, not a published limit (Section~\ref{sec:icecube}). It needs $\Lambda\lesssim5\times10^{10}\GeV$ (A) or $2\times10^{10}\GeV$ (B).
+\end{enumerate}
+\begin{center}
+\small
+\begin{tabular}{lcc}
+\toprule
+Lorentz symmetry of the physics at $\Lambda$ & \multicolumn{2}{c}{largest natural $\Lambda$ [GeV]}\\
+ & A & B\\ \midrule
+respected, khronon & $9\times10^{11}$ & $1.0\times10^{12}$\\
+respected, allowed vector & 7--$9\times10^{11}$ & 6--$7\times10^{11}$\\
+\textbf{broken at the level of $c_2$ (reference)} & $\mathbf{5\times10^{10}}$ & $\mathbf{2\times10^{10}}$\\
+fully broken in the graviton loops & $3\times10^{8}$ & $3\times10^{8}$\\ \bottomrule
+\end{tabular}
+\end{center}
+The last two rows hold for a khronon and for any allowed vector. The scale at which the aether becomes strongly coupled is about $9\times10^{13}\GeV$ or higher at $c_{14}=2\times10^{-7}$ and sets no limit.
+
+\textbf{Status: undecided.} These numbers are naturalness estimates, so gravity leakage does not exclude the theory. It does not certify it either. A decision needs a concrete high-energy model, in which $\eta$ can be computed. None is known. New physics that restores Lorentz invariance should therefore appear below a few times $10^{10}\GeV$. I use $\Lambda=10^{10}\GeV$ in every number of this paper. The dependence is only logarithmic:
+\begin{center}
+\begin{tabular}{lccccc}
+\toprule
+$\Lambda$ [GeV] & $10^{9}$ & $\mathbf{10^{10}}$ & $10^{11}$ (version 1) & $10^{13}$ & $M_{\rm Pl}$ (draft)\\ \midrule
+$|\hat c_{\mu\tau}|/\delta$ [$10^{-27}$] & 4.0 & \textbf{4.6} & 5.2 & 6.3 & 9.8\\
+largest $\delta$ (90\%) & 0.068 & \textbf{0.059} & 0.052 & 0.043 & 0.027\\
+$E_{LV}$ at $\delta=0.01$ [TeV] & 3.9 & \textbf{3.6} & 3.4 & 3.1 & 2.5\\ \bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Limits from IceCube}\label{sec:icecube}
+\paragraph{Atmospheric limit.} IceCube finds $|\mathrm{Re}\,\hat c^{(4)}_{\mu\tau}|<2.7\times10^{-28}$ at 90\% C.L.\ and $3.9\times10^{-28}$ at 99\% \cite{IceCube2018}. With $|\hat c_{\mu\tau}|=4.6\times10^{-27}\,\delta$ this gives $\delta\lesssim0.06$, barring cancellation against a counterterm. I used the published limit and did not fit the TeV event data.
+
+\paragraph{Astrophysical flavour ratios.} IceCube quotes $\hat c^{(4)}_{\tau\tau}<2\times10^{-31}$ (Bayes factor $>10$) from flavour ratios \cite{IceCube2022}. That limit describes a new operator that competes with the mass term. Here the aligned term already exceeds $\Msq/2E$ by a factor of about 760 at 100~TeV ($\delta=0.01$), and averaged flavour ratios do not change if everything is aligned. What matters is the \emph{relative misalignment}. I computed it for a $(1:2:0)$ source by setting $\delta_i=\delta(1+x,1,1-x)$, keeping $\Msq$ fixed, and drawing 300 random rotations of the $S$ basis (\texttt{code/rev\_loops.py}):
+\begin{center}
+\begin{tabular}{lccccc}
+\toprule
+Largest shift of a flavour fraction & $x=10^{-4}$ & $10^{-3}$ & $10^{-2}$ & $10^{-1}$ & $0.3$\\ \midrule
+A: $\mu_0^2=0$ & $<0.001$ & 0.002 & 0.020 & 0.039 & 0.039\\
+B: $\mu_0^2=0.1\eV^2$ & 0.008 & 0.041 & 0.20 & 0.31 & 0.32\\ \bottomrule
+\end{tabular}
+\end{center}
+Benchmark A needs almost no protection. Benchmark B needs $\delta_i$ equal at the per-mille to per-cent level, because its nearly degenerate portal amplifies a misalignment by about $\mu_0^2/\Delta m^2$. A bare misaligned term $c_{ab}$ of size $10^{-30}$ shifts a fraction by at most 0.03, one of size $10^{-29}$ by 0.05, and one of size $10^{-28}$ by 0.3 (benchmark A).
+
+\paragraph{Which value is the limit?} The published $\hat c_{\tau\tau}<2\times10^{-31}$ shifts a flavour fraction by 0.25 at 100~TeV when no aligned term is present. With the aligned term at $\delta=0.01$, the same shift needs $1.5\times10^{-28}$. The companion paper \cite{Leakage} uses this value, $c_{\rm crit}(\delta)$, as the condition on misaligned terms. It is a recast, not a published limit, and it falls to $1.6\times10^{-29}$ if a counterterm makes the aligned term ten times smaller. At \emph{face value} the published limit is exceeded in the reference case of Section~\ref{sec:gravity} at $\Lambda=10^{10}\GeV$, by a factor of about 30 (A) or 280 (B). The theory evades it only through the aligned term.
+
+\section{Kinematic observables: where the theory differs from mass}\label{sec:kin}
+\subsection{Beta decay: an exact sum rule}\label{sec:beta}
+The electron spectrum is $d\Gamma/dK=C\,F(Z,K)\,p_eE_e\,\rho_e(\varepsilon)$, with $\varepsilon=K_0-K$ and $\rho_e(\varepsilon)$ the density of states projected on $\nu_e$. The nucleus absorbs the recoil, so only the neutrino energy matters. Massless Weyl spinors do not depend on $p$, so the weak matrix element has no $m/E$ correction. In one channel, with $c\equiv1+\delta$,
+\begin{equation}
+\rho(E)=\int_0^\infty p^2dp\sum_\pm\cos^2\theta_\pm\,\delta(E-E_\pm(p))=\sum_{\rm roots}p_r^2\left|\frac{E-cp_r}{D'(p_r)}\right|,\quad D(p)=(E-p)(E-cp)-m'^2 .
+\end{equation}
+Write $D=cp^2-E(1+c)p+E^2-m'^2$, with roots $p_1<p_2$,
+\begin{equation}
+s=p_1+p_2=\frac{E(1+c)}{c},\qquad q=p_1p_2=\frac{E^2-m'^2}{c},\qquad D'(p_{2,1})=\pm c(p_2-p_1).
+\end{equation}
+At a root $(E-p)(E-cp)=m'^2>0$, so $E-cp_1>0$ and $E-cp_2<0$. Then for $E>m'$
+\begin{align}
+\rho&=\frac{p_1^2(E-cp_1)-p_2^2(E-cp_2)}{c(p_2-p_1)}=\frac{E(p_1^2-p_2^2)+c(p_2^3-p_1^3)}{c(p_2-p_1)}\nonumber\\
+&=-\frac{Es}{c}+(s^2-q)=E^2\Big[\frac{(1+c)^2}{c^2}-\frac{1+c}{c^2}-\frac1c\Big]+\frac{m'^2}{c}=E^2+\frac{m'^2}{1+\delta}. \label{eq:dos}
+\end{align}
+The bracket is exactly 1. There is no $O(m'^4)$ correction. For $0<E<m'$ the root $p_1$ is negative. It describes a hole of opposite helicity, and Eq.~\eqref{eq:dos} still holds if the pocket of Section~\ref{sec:problems} is filled. If the pocket is empty the spectrum differs from Eq.~\eqref{eq:dos} only within $m'$ of the endpoint and extends beyond $K_0$ by at most $m'$. I verified Eq.~\eqref{eq:dos} numerically to $10^{-10}$ for $\delta=0.01$ and $0.3$.
+
+Summing channels with weights $|U_{ei}|^2$ and comparing with a real mass, $\varepsilon\sqrt{\varepsilon^2-m^2}\simeq\varepsilon^2-m^2/2$:
+\begin{equation}
+\boxed{\;m_\beta^2\big|_{\rm eff}=-\frac{2}{1+\delta}\sum_i|U_{ei}|^2m_i'^2=-\frac{\delta}{1+\delta}\sum_i|U_{ei}|^2|M_i^2|\;\le0\;}\label{eq:mbeta}
+\end{equation}
+Beta decay sees the oscillation scale only after multiplication by $\delta$. Equation~\eqref{eq:dos} is exact, but Eq.~\eqref{eq:mbeta} is a translation into the language of a mass fit. I fitted a simulated KATRIN-like integral spectrum of the theory with the standard formula (simplified response, no scattering losses or molecular states). The fit returns $-2.41\times10^{-5}\eV^2$ (A) and $-1.02\times10^{-3}\eV^2$ (B), against $-2.41\times10^{-5}$ and $-1.01\times10^{-3}$ from the formula. The two differ by 7--13\% when the effective value reaches $-0.1$ to $-0.3\eV^2$. Whether the negative-energy pocket is filled does not matter at this precision.
+
+\begin{figure}[htb]\centering
+\includegraphics[width=\textwidth]{fig8_katrin.png}
+\caption{Tritium beta decay. Left: end of the spectrum. Centre: change of the integrated rate after refitting endpoint and normalisation. Right: predictions compared with the KATRIN value.}\label{fig:katrin}
+\end{figure}
+
+\subsection{Relic neutrinos and cosmology}\label{sec:cosmo}
+\paragraph{Energy per particle.} Relic neutrinos start at $p\gg p_*$ on the branch $E_-$ and redshift through $p_*$. In every channel with $m'\ne0$ the branch splitting is at least $2m'$, here $\gtrsim10^{-4}\eV$ in normal ordering. This exceeds the Hubble rate by many orders of magnitude, so they stay on $E_-$. For $p\ll p_*$,
+\begin{equation}
+E_-\simeq(1+\tfrac\delta2)p-m' .
+\end{equation}
+They remain relativistic for ever. They never become matter and never cluster.
+
+\paragraph{Does the shift $-m'$ gravitate?} A constant shift would not gravitate if it came from a gauge potential, so this must be derived. Take $ds^2=N^2dt^2-a^2d\mathbf x^2$. The unit norm fixes $u_\mu=(N,\mathbf 0)$. The portal is then $\sqrt{-g}\,m'\bar S\gamma^\mu u_\mu\nu=Na^3\,m'S^\dagger\nu$, because the vierbein cancels the $N$ in $u_0$. The fermion action is $\int dt\,(\cdots-N\,\mathcal H)$ with $\mathcal H$ the \emph{full} Hamiltonian of Eq.~\eqref{eq:H6} at $p=k/a$. Varying $N$ gives the Friedmann constraint
+\begin{equation}
+3M_{\rm Pl,\,eff}^2H^2=\rho_{\rm other}+\sum_i\int\!\frac{2\,d^3p}{(2\pi)^3}f_i(p)\,E_{-,i}(p),
+\end{equation}
+where the factor 2 counts $\nu$ and $\bar\nu$. The shift does gravitate, and dilutes as $-m'n_\nu\propto a^{-3}$. The gradient terms of $u$ only rescale the Planck mass on this background, $M_{\rm Pl,\,eff}^2=M^2(1+\tfrac32c_2)$ at $c_{13}=0$. For benchmark B at its smallest $c_2$ this lowers $H^2$ by 0.37\%. Whether the background is stable is the subject of Section~\ref{sec:tilt}.
+
+\paragraph{Late-time energy shift.} When all $p\ll p_*$ the neutrinos carry an extra energy density $n_\nu\Sigma_{\rm shift}$, where $n_\nu$ is the density of one flavour ($\nu+\bar\nu$) and
+\begin{equation}
+\boxed{\;\Sigma_{\rm shift}=-\sum_im_i'\;\le0\;}\label{eq:sum}
+\end{equation}
+An ordinary mass gives $+n_\nu\sum m_\nu$ instead. In the draft I called this quantity $\sum m_\nu^{\rm eff}$. \textbf{That was wrong: it is not the parameter that DESI reports.}
+
+\paragraph{Why this is not a negative mass sum.} The effective parameter of Elbers et al.\ \cite{Elbers2024}, used by DESI \cite{DESI2025}, reverses the sign of the \emph{massive-neutrino} effect. That effect is almost absent at recombination and grows later. Here the shift is linear in $m'$ and is present as soon as $p<p_*$. For benchmark B, 88\% of it exists already at redshift $z=1100$, where it is $-0.060\eV$, or $-10\%$ of the energy density of one massless species (Fig.~\ref{fig:cosmo}, left). A shift that scales as $a^{-3}$ at all relevant times is nearly degenerate with a change of the cold-dark-matter density, so most of it is absorbed. Published limits on $\sum m_\nu$ or on its effective version therefore cannot be applied to $\Sigma_{\rm shift}$. The theory must be fitted to the data directly.
+
+\paragraph{The direct fit.} Versions 1 and 2 had only an estimate from the background expansion. The companion paper \cite{Cosmo} now replaces it. There the perturbations of the relic neutrinos and of $u^\mu$ are added to the public code CLASS, checked against an independent solver, and fitted to CMB spectra (Planck, ACT), CMB lensing, the DESI DR2 distances \cite{DESIBAO2025} and supernovae, in a flat universe with a cosmological constant. Because the theory changes both the neutrinos and gravity, it must be compared with models that change only one of them. The main result is
+\begin{center}
+\small
+\begin{tabular}{lcc}
+\toprule
+$\chi^2$ minus $\chi^2$(three massless neutrinos, general relativity) & CMB+DESI & P-ACT-L+DESI\\ \midrule
+Ordinary neutrinos, $\sum m_\nu=0.06\eV$, general relativity & $+5.6$ & $+4.2$\\
+Ordinary neutrinos, $\sum m_\nu=0.06\eV$, $c_2$ fitted & $-4.7$ & $-2.0$\\
+Ordinary massless neutrinos, $c_2$ fitted & $-5.2$ & $-2.4$\\
+\textbf{Theory B}, $c_2$ at its smallest allowed value & $\mathbf{-3.8}$ & $\mathbf{+1.1}$\\
+\textbf{Theory A}, $c_2$ at its smallest allowed value & $\mathbf{-1.5}$ & $\mathbf{-1.0}$\\ \bottomrule
+\end{tabular}
+\end{center}
+Negative numbers mean a better fit. ``CMB+DESI'' is the baseline: Planck spectra, lensing from ACT DR6 and Planck, and DESI. ``P-ACT-L+DESI'' replaces part of the Planck spectra by those of ACT and uses a different analysis of the large-scale polarisation. The two share data and are not independent.
+\begin{itemize}[leftmargin=*]
+\item \emph{B is not preferred.} In the baseline it fits 9.4 better than ordinary mass, but 5.6 of this is due to massless neutrinos in general. The rest comes from $c_2$, and ordinary neutrinos gain more from $c_2$ than B does. B is behind massless neutrinos with $c_2$ in 19 of 22 likelihood combinations, level in one, and ahead by 1.1 and 1.2 in two.
+\item \emph{B is not excluded by the baseline data.} It lies 1.6 above the best model of its own family. The 95\% level is 2.7. In 7 of the 22 combinations B lies beyond that level, at worst by 5.8 (one of the seven is marginal, 2.8).
+\item \emph{A is allowed.} With $c_2$ fitted, A and ordinary massless neutrinos agree within 0.1 in $\chi^2$. The data say nothing specific in favour of A.
+\item \emph{$c_2$ is not detected.} For massless neutrinos the preference for $c_2\ne0$ is $1.8$ to $2.4\,\sigma$ with Planck-based data and DESI, and $1.3$ to $1.8\,\sigma$ with ACT included. An unphysical rescaling of the CMB lensing signal does much the same, so this is no specific evidence. Another group finds a preference of $3.3\,\sigma$ for the same kind of change with $0.06\eV$ neutrinos and additional CMB data \cite{Wen2026}.
+\item \emph{There is only an upper limit on the energy shift.} The mean of the three $m'_i$ is below 19 to $28\,$meV at 95\%, for $\delta=0.001$ to $0.03$ and depending on the data set, so $|\Sigma_{\rm shift}|\lesssim0.06$ to $0.08\eV$. In the baseline at $\delta=0.01$ the limit is $25\,$meV, that is $\mu_0^2<0.128\eV^2$. The data are consistent with no shift.
+\item \emph{Ordinary mass is less constrained if gravity has a free $c_2$.} The 95\% limit on $\sum m_\nu$ then relaxes from $0.063$ to $0.170\eV$ in the baseline, and massless neutrinos are no longer preferred.
+\end{itemize}
+The fit assumes that no $S$ particles are left over from temperatures above the weak scale. If they had once been in equilibrium they would add 0.14 to the effective number of neutrinos. Galaxy-lensing data were not fitted; their published amplitudes tend to count against B \cite{Cosmo}.
+
+\paragraph{What a standard analysis would report (estimate only).} If the theory were true and someone fitted the effective mass sum of Ref.~\cite{Elbers2024}, my calculation with the background expansion alone (\texttt{code/rev\_cosmo.py}) gives $-0.006$ to $-0.008\eV$ for A and $-0.017$ to $-0.058\eV$ for B. The range depends on which matter density the CMB peaks fix. This question was not repeated with the full code, so the numbers are indicative. The draft's sentence that B sits near the DESI central value is withdrawn.
+
+\paragraph{Published analyses.} Within the standard cosmological model the DESI collaboration finds an effective sum of $-0.101^{+0.047}_{-0.056}\eV$, a Feldman--Cousins limit $\sum m_\nu<0.053\eV$, and a $3.0\sigma$ tension with the oscillation minimum $0.059\eV$ \cite{DESI2025}. The tension weakens in other cosmologies. With free spatial curvature one analysis finds $-0.011^{+0.052}_{-0.050}\eV$ and $1.2\sigma$ \cite{Pulido2026}. With evolving dark energy one analysis prefers $+0.098^{+0.016}_{-0.037}\eV$ at $2.7\sigma$ \cite{Du2025}. The present theory has not been fitted with curvature or evolving dark energy.
+
+\begin{figure}[htb]\centering
+\includegraphics[width=\textwidth]{fig11_cosmology.png}
+\caption{Left: energy shift per relic neutrino, summed over species, against redshift. Right: best fits of the companion paper \cite{Cosmo}, relative to massless neutrinos in general relativity. Benchmarks A and B are at their smallest allowed $c_2$; in the models marked ``$+\,c_2$'' it is fitted.}\label{fig:cosmo}
+\end{figure}
+
+\paragraph{A relation between the two probes.} Equations~\eqref{eq:mbeta} and \eqref{eq:sum} depend on the same three numbers $m_i'$. When $\mu_0^2\gg\Delta m^2$ the $m_i'$ are equal and
+\begin{equation}
+\boxed{\;m_\beta^2(1+\delta)=-\tfrac29\,\Sigma_{\rm shift}^2,\qquad\text{instead of }+\tfrac19\Big(\sum m_\nu\Big)^2\text{ for real mass.}\;}\label{eq:rel}
+\end{equation}
+The published $\sum m_{\nu,\rm eff}$ must not be inserted here. The direct fit gives only an upper limit on $m'$. Through Eq.~\eqref{eq:mbeta} it implies $|m_\beta^2|\lesssim0.8$ to $1.5\times10^{-3}\eV^2$ for $\delta=0.001$ to $0.03$, if the cosmological model of the fit is correct. A test of the relation needs a measured value of both quantities, which does not exist.
+
+\subsection{Is the preferred frame stable?}\label{sec:tilt}
+This problem was found by a referee. I derived it independently and confirm it. The companion paper \cite{Cosmo} extends it to all wavelengths and to transverse motion of $u^\mu$.
+
+\paragraph{Energy of a relic neutrino in a tilted frame.} Let the aether move with spatial component $v$ of its four-velocity relative to the cosmic rest frame, $u^\mu=(\sqrt{1+v^2},v\,\hat{\mathbf z})$. In a homogeneous background the canonical momentum $\mathbf p$ is conserved, so I need $E(\mathbf p,v)$ at fixed $\mathbf p$. In the aether frame the branch is $\omega=e(q)$ with $e(q)=E_-(q)$ from Eq.~\eqref{eq:exact}, and
+\begin{equation}
+\omega=u\!\cdot\!p=E\sqrt{1+v^2}-vp\mu,\qquad q^2=\omega^2-E^2+p^2,\qquad \mu=\hat{\mathbf p}\!\cdot\!\hat{\mathbf z}.
+\end{equation}
+Expand $E=E_0+E_1v+E_2v^2$, with $E_0=e(p)$. The first order gives $q_1=-E_0\mu$ and $E_1=(p-e'E_0)\mu$, which averages to zero over directions. The second order gives
+\begin{align}
+E_2&=e'q_2+\tfrac12e''E_0^2\mu^2-\tfrac12E_0,\qquad
+q_2=\frac{E_0^2(1-\mu^2)+p^2\mu^2-2p\mu E_1}{2p}.
+\end{align}
+For $\delta\to0$, $e(q)=q-m'$, and the angular average is
+\begin{equation}
+\Big\langle\frac{d^2E}{dv^2}\Big\rangle=2\langle E_2\rangle=-m'\Big(1-\frac{2m'}{3p}\Big). \label{eq:tilt}
+\end{equation}
+It is \emph{negative} for $p>\tfrac23m'$: the neutrinos lower their energy by pushing the aether out of the cosmic rest frame. For finite $\delta$ the effect fades above $p_*$, because the $1/E$ term is then a Lorentz scalar (Section~\ref{sec:cov}). A brute-force solution of the tilted $4\times4$ problem agrees with the closed form: at $\delta=0.01$, $\langle d^2E/dv^2\rangle/m'=-0.757,-0.824,-0.648,-0.218,-0.011$ at $p/m'=3,10,30,100,300$.
+
+\paragraph{Equation of motion.} Write $F^2K=M^2(c_1,\dots,c_4)$ in the usual aether notation, $c_{ij}=c_i+c_j$, and set $c_{13}=0$ \cite{Oost2018}. For $u_i=-a\,v$ the $c_1,c_3,c_4$ terms reduce to $\tfrac{M^2}{2}c_{14}(\dot v+Hv)^2$. In the $c_2$ term, $\nabla\!\cdot u=3H(1+\tfrac{v^2}2)+v\dot v$. Squaring and integrating by parts with the volume factor $a^3$ leaves $\tfrac{M^2}2\,3c_2\dot H\,v^2$. Adding the neutrino energy,
+\begin{equation}
+c_{14}\big[\ddot v+3H\dot v+(2H^2+\dot H)v\big]=\Big[3c_2\dot H+\frac{W}{M^2}\Big]v,\qquad
+W=-\sum_i\int\!\frac{2\,d^3p}{(2\pi)^3}f\,\Big\langle\frac{d^2E_i}{dv^2}\Big\rangle . \label{eq:tilteom}
+\end{equation}
+$\dot H<0$, so $c_2>0$ stabilises the frame and $W>0$ destabilises it. Here $M^2(1+\tfrac32c_2)\,|\dot H|=\tfrac12(\rho+P)$, with $\rho+P$ the total energy density plus pressure. Because $c_{14}$ is small, stability at every redshift requires
+\begin{equation}
+\boxed{\;c_2>\max_z\frac{W}{3M^2|\dot H|}\;} \label{eq:c2}
+\end{equation}
+\begin{center}\small
+\begin{tabular}{lccccc}
+\toprule
+ & unstable without & worst & required $c_2$ & scale & required $c_2$,\\
+ & $c_2$ for & $z$ & (khronon) & $\sqrt{c_2}\,M$ & vector, $c_1\to0$\\ \midrule
+A & $z>5.5$ & 53 & $2.80\times10^{-4}$ & $4\times10^{16}\GeV$ & $3.58\times10^{-4}$\\
+B & $z>40$ & 260 & $2.47\times10^{-3}$ & $1.2\times10^{17}\GeV$ & $3.49\times10^{-3}$\\
+$\delta=5\times10^{-6}$, $\mu_0^2=0$ & all $z$ & 17 & $7.9\times10^{-6}$ & $7\times10^{15}\GeV$ & $8.0\times10^{-6}$\\
+$\delta=0.05$, $\mu_0^2=0$ & $z>13$ & 60 & $4.7\times10^{-4}$ & $5\times10^{16}\GeV$ & $8.0\times10^{-4}$\\ \bottomrule
+\end{tabular}
+\end{center}
+The numbers use the best-fit densities of Ref.~\cite{Cosmo} (\texttt{code/rev3\_bounds.py}). The khronon values are 1 to 3\% larger than in version 2, which used rounded densities and left out the factor $1+\tfrac32c_2$.
+
+\paragraph{All wavelengths.} The table treats a homogeneous tilt. Finite-wavelength scalar perturbations, with freely streaming neutrinos, are now computed \cite{Cosmo}. They are stable above the same bound, because the homogeneous limit is the worst case. For a khronon that settles the matter at linear order.
+
+\paragraph{A general vector needs more.} A general unit vector can also move transversely to its wave vector, and $c_2$ does not stiffen that motion. If $c_1$ is negligible, the bound on $c_2$ rises to the last column. If $c_2$ sits at the khronon bound, stability needs $c_1\gtrsim2.9\times10^{-5}$ (A) or $3.5\times10^{-4}$ (B) \cite{Cosmo}. The choice $c_1=c_{14}\le2\times10^{-7}$, for which the transverse wave moves at the speed of light, is not enough: it lets a disturbance grow by $e^{13}$ (A) or $e^{46}$ (B). I found no published limit that forbids the larger $c_1$. With $c_1\to0$, B must take $c_2\ge3.49\times10^{-3}$ and then lies outside the 95\% range of its family in both main data combinations.
+
+\paragraph{Allowed regions.} The draft's aether scale of $10^5$--$10^8\GeV$ gives a growth rate of about $10^{9}$--$10^{12}$ times the Hubble rate. \textbf{That version of the theory is excluded.} Observation allows two regions \cite{Oost2018}: (i) $0<c_{14}\le2\times10^{-7}$ with $c_{14}\lesssim c_2\lesssim0.095$, and (ii) $2\times10^{-6}\lesssim c_{14}\lesssim2.5\times10^{-5}$ with $c_2\simeq c_{14}$. In region (ii) a tilt grows by about $10^{10}$ (A) or $10^{35}$ (B) in linear theory, so it is unusable. Region (i) with $c_2=3\times10^{-3}$ is stable for both benchmarks if $u^\mu$ is a khronon: the tilt only decays. (For a general vector B needs in addition $c_1\gtrsim4\times10^{-6}$ at this $c_2$.) The repaired theory therefore needs
+\begin{equation}
+c_{13}\simeq0,\qquad 0<c_{14}\le2\times10^{-7},\qquad c_2>2.80\times10^{-4}\ (\text{A})\ \text{or}\ 2.47\times10^{-3}\ (\text{B}),
+\end{equation}
+
+\noindent for a khronon, or for a general vector with $c_1$ above the values just given.
+
+\paragraph{Stricter limits on the couplings.} At $c_{13}=0$ the khronon theory is low-energy Ho\v rava gravity with $c_2=\lambda-1$. A published fit to CMB, lensing, weak-lensing and supernova data gives $c_2<6.3\times10^{-4}$ (95\%) with massless neutrinos, or $<1.6\times10^{-3}$ with free neutrino mass \cite{Frusciante2021}. Benchmark B lies above both, and version 2 of this paper called that a mild tension. That statement is withdrawn. The companion paper does \emph{not} reproduce the limit: with nearly the same data and the same prior it finds $c_2<5.6\times10^{-3}$. The origin of the difference is unknown. I therefore do not use the published limit against B, and I do not claim that it is wrong. In addition, solitary pulsars give $c_{14}\lesssim3\times10^{-9}$ \cite{Shao2013} if strong-field corrections are ignored, which for neutron stars is not justified. Even that small value would cause no problem here: the aether would become strongly coupled only above about $4\times10^{12}\GeV$, far above $\Lambda=10^{10}\GeV$.
+
+\begin{figure}[htb]\centering
+\includegraphics[width=0.68\textwidth]{fig10_tilt.png}
+\caption{Smallest $c_2$ that prevents the relic neutrinos from tilting the preferred frame, against redshift. The bound is the maximum of each curve. Solid: khronon. Dashed: transverse motion of a general vector with negligible $c_1$.}\label{fig:tilt}
+\end{figure}
+
+\paragraph{What this repair costs.} The hierarchy $c_{13}\ll c_{14}\ll c_2$ is chosen, not explained. A large $c_2$ also strengthens the leakage through gravity in the reference case (Section~\ref{sec:gravity}). For a general vector $c_1\gg c_{14}$ is one more unexplained hierarchy. The perturbations are treated at linear order; what happens after an instability has grown is not computed. Background work on aether alignment without matter couplings is in Ref.~\cite{Carruthers2011}, a related instability from a coupling to the inflaton in Ref.~\cite{Solomon2014}, and aether perturbations sourced by neutrino anisotropic stress in Ref.~\cite{LiMota2008}. I found no earlier treatment of the instability derived here.
+
+\subsection{Relic capture on tritium}
+Neutrinos with $p\ll p_*$ are half active and half $S$. The capture factor relative to massless active neutrinos is $\sum_i|U_{ei}|^2w_i$, with $w_i=\tfrac12$ for $m_i'\ne0$ and $w_i=1$ for $m_i'=0$. This gives 0.51 (normal) or 0.65 (inverted) when $\mu_0^2=0$, and 0.5 when $\mu_0^2\neq0$. Relativistic left-handed neutrinos capture like the Majorana case of Ref.~\cite{Long2014} ($\approx8$ events/yr in 100~g). The prediction is thus $\approx4$--5 events/yr, close to their Dirac value ($\approx4$), so the rate does not discriminate. The line position does: a mass moves it to $K_0+m_\nu$, separated from the beta endpoint. Here it is at $K_0-m'$, \emph{inside} the continuum. There is no gap.
+
+\subsection{Neutrinoless double beta decay}
+The amplitude needs $\langle\nu\nu\rangle$, which has $\Delta L=2$ and vanishes. The rate from light neutrinos is zero for both orderings.
+
+\section{Sign and size of \texorpdfstring{$\delta$}{delta}}\label{sec:constraints}
+\paragraph{Sign.} If $S$ were slower than light ($\delta<0$), then $\nu\to S\nu\bar\nu$ would be allowed. Its rate can be estimated from the Cohen--Glashow pair-emission rate $\Gamma=\frac1{14}\frac{G_F^2E^5}{192\pi^3}\delta_v^3$ \cite{Cohen2011}, with $\delta_v=2|\delta|$ and an extra factor $\theta^2$:
+\begin{equation}
+\Gamma\sim\frac{|\Msq|}{2|\delta|E^2}\cdot\frac1{14}\cdot\frac{G_F^2E^5}{192\pi^3}(2|\delta|)^3=\frac{2}{7}\,\frac{G_F^2|\Msq|\delta^2E^3}{192\pi^3}.
+\end{equation}
+For $E=1$~PeV and $|\delta|=10^{-6}$ the decay length is $\sim10^{13}$~m. Survival over 1~Gpc at 1~PeV needs $|\delta|\lesssim6\times10^{-13}$. For $\delta<0$ and $|\delta|$ that small, the thermal potential makes $\nu\to S$ conversion resonant in the early Universe. A rough estimate (\texttt{lv\_direction/bounds.py}) gives $\Delta N_{\rm eff}\gtrsim0.1$ per channel, which is disfavoured. The negative sign is thus squeezed from both sides, although by estimates and not by a dedicated analysis. I therefore take $\delta>0$, and $S$ is slightly \emph{faster} than light. For $\delta>0$ the state $S$ has $E^2-p^2\simeq2\delta p^2>0$ and cannot be emitted by a nearly lightlike neutrino. One channel stays open on the light branch, $\nu\to\nu\nu\bar\nu$, because $M^2<0$. I estimate its rate as scattering on the negative-energy pocket, $m'^3/\pi^2\times G_F^2(2Em')/\pi$. That is $10^{-42}\eV$ (A) or $2\times10^{-39}\eV$ (B) at 1~PeV, against a Hubble rate of $1.4\times10^{-33}\eV$. High-energy neutrinos are therefore stable in practice.
+
+\paragraph{Supernova core: extra cooling (estimate).} In a core with $\rho=3\times10^{14}\,\mathrm{g\,cm^{-3}}$ and $Y_n=0.7$, $|V_{NC}|\simeq8\eV$. It is positive for $\bar\nu_{\mu,\tau}$, which can cross $V=\delta p$. The Landau--Zener exponent at such a crossing is independent of $\delta$:
+\begin{equation}
+2\pi\frac{m'^2}{|dV/dr|}=\pi\,\frac{|\Msq|\,h}{p}\simeq12\quad(p=10\MeV,\ h=3\,\mathrm{km}).
+\end{equation}
+The conversion is adiabatic, and $S$ then carries energy out of the core. No crossing exists down to 5~MeV if $\delta>1.6\times10^{-6}$. The argument also ends at small $\delta$, which the draft missed: the crossing must lie inside the neutrinosphere. At $\rho=10^{12}\,\mathrm{g\,cm^{-3}}$ it needs $\delta\simeq2\times10^{-9}$ for 15~MeV. The disfavoured band is thus about $2\times10^{-9}$ to $2\times10^{-6}$. It is an estimate, not a transport calculation.
+
+\paragraph{Supernova $\bar\nu_e$ outside the core (new estimate).} For $\delta\lesssim10^{-9}$ the $\bar\nu_e$ also start with $V=\sqrt2G_Fn_B(1-3Y_e)/2>\delta p$ and must cross it where $Y_e$ rises towards $1/3$. This is the resonance studied by Nunokawa et al.\ \cite{Nunokawa1997}. They argue that at least half of the $\bar\nu_e$ of SN1987A must have survived. I read their density and $Y_e$ profiles by eye and computed the Landau--Zener survival (Fig.~\ref{fig:sn}, $\mu_0^2=0$). In the early phase (0.15~s) almost all $\bar\nu_e$ are lost for $2\times10^{-15}\lesssim\delta\lesssim2\times10^{-10}$. In the cooling phase (6~s) most survive, except near $\delta\simeq10^{-8}$. The region is therefore disfavoured by early events only, and not excluded.
+
+\begin{figure}[htb]\centering
+\includegraphics[width=0.66\textwidth]{fig12_supernova.png}
+\caption{Estimated survival of supernova $\bar\nu_e$ against conversion to $S$ outside the core.}\label{fig:sn}
+\end{figure}
+
+\noindent\begin{minipage}{\textwidth}
+\paragraph{The full map of $\delta$ (Fig.~\ref{fig:region}).}
+\begin{center}
+\small
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{0.2\textwidth}X>{\raggedright\arraybackslash}p{0.24\textwidth}}
+\toprule
+$\delta$ & Reason & Status\\ \midrule
+$\gtrsim0.06$ & IceCube atmospheric limit, no cancellation, $\Lambda=10^{10}\GeV$ & excluded (published data)\\
+$2\times10^{-6}$ to $0.06$ & no conflict found, if the mean $m'$ respects the cosmological limit ($25\,$meV in the baseline at $\delta=0.01$) & \textbf{allowed; both benchmarks}\\
+$2\times10^{-9}$ to $2\times10^{-6}$ & extra supernova cooling & disfavoured (estimate)\\
+$2\times10^{-10}$ to $2\times10^{-9}$ & no strong argument found & open\\
+$10^{-12}$ to $2\times10^{-10}$ & early supernova $\bar\nu_e$ lost; $\Delta N_{\rm eff}\lesssim0.02$ per channel & weakly disfavoured\\
+$6\times10^{-14}$ to $10^{-12}$ & as above, with $\Delta N_{\rm eff}\simeq0.02$--$0.1$ per channel & disfavoured (estimates)\\
+$\lesssim6\times10^{-14}$ & solar data, my fit, 95\%, $\mu_0^2=0$ & excluded (data fit)\\ \bottomrule
+\end{tabularx}
+\end{center}
+\end{minipage}
+
+\medskip\noindent The oscillation limit rises with the offset: $\delta>3\times10^{-13}$, $2.5\times10^{-12}$, $2.4\times10^{-11}$ and $2.4\times10^{-10}$ for $\mu_0^2=0.01$, 0.1, 1 and $10\eV^2$. In between, the rough early-universe estimate gives $\Delta N_{\rm eff}\simeq0.1$ per channel at $\delta=10^{-13}$.
+
+\textbf{The small-$\delta$ region weakens the theory as a scientific proposal.} There $m_\beta^2$, $\Sigma_{\rm shift}$ and the TeV effect all tend to zero. The theory then predicts standard oscillations together with exactly massless kinematics, and only a \emph{positive} mass signal can exclude it.
+
+\begin{figure}[htb]\centering
+\includegraphics[width=0.72\textwidth]{fig7_allowed_region.png}
+\caption{Parameter region. Coloured areas lie outside a 90--95\% limit from data. Hatched areas rest on my supernova estimates. The orange area is outside the 95\% range of the direct cosmological fit \cite{Cosmo} (baseline data, best allowed $c_2$, khronon). It was computed for $0.001\le\delta\le0.03$; the pale parts extrapolate a constant $m'$. The dotted line is the strictest limit of the three data combinations profiled ($19.4\,$meV, computed at $\delta=0.01$). Benchmark B lies between the two lines.}\label{fig:region}
+\end{figure}
+\begin{figure}[htb]\centering
+\includegraphics[width=0.9\textwidth]{fig6_delta_scan.png}
+\caption{Change of the total $\chi^2$ with $\delta$, with all oscillation parameters refitted. Left: tree level. Right: with the loop term; the DeepCore data alone reach it only for $\delta>1$, outside the theory.}\label{fig:scan}
+\end{figure}
+
+\section{Table of tests}\label{sec:tests}
+``Pass'' means only that no conflict was found. For the oscillation rows the agreement is by construction.
+\begin{center}
+\small
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.23\textwidth}>{\raggedright\arraybackslash}p{0.49\textwidth}>{\raggedright\arraybackslash}p{0.19\textwidth}}
+\toprule
+Test & Result & Verdict\\ \midrule\endhead
+\multicolumn{3}{l}{\emph{Real data, fitted here or in the companion paper}}\\
+JUNO, 207 days & $\chi^2=177.8$, same as mass & pass\\
+Daya Bay, 3158 days & $\chi^2=214.2$, same as mass & pass\\
+KamLAND, 4th result & $\chi^2=92.0$ for 76 bins, same as mass (approximate model) & pass\\
+DeepCore, 5.6--56 GeV & $\chi^2=119.2$ for 128 bins; loop term adds at most 0.01 & pass\\
+Solar, upturn region & $\chi^2=1.4$ for 6 numbers & pass\\
+$L/E$ exponent & $n=-1.004\pm0.006$, predicted $-1$ & pass\\
+CMB + DESI, full fit \cite{Cosmo} & $\chi^2$ minus massless neutrinos: $-1.5$ (A), $-3.8$ (B); ordinary mass $+5.6$; ordinary massless neutrinos with $c_2$ fitted $-5.2$ & A allowed; B allowed, not preferred\\
+Same, 22 likelihood combinations & B outside the 95\% range of its own family in 7 of 22 & \textbf{B depends on the data choice}\\ \midrule
+\multicolumn{3}{l}{\emph{Published limits, applied}}\\
+T2K, NOvA & Probabilities at the published best fits agree to $5\times10^{-6}$; no event fit & inconclusive\\
+Active-only exclusions \cite{Barger2011,Barger2007} & The $E$-linear term sits on singlets, and $\Msq$ is a general matrix & does not apply\\
+IceCube TeV atmospheric \cite{IceCube2018} & $\delta\lesssim0.06$ & pass (A, B)\\
+IceCube flavour \cite{IceCube2022} & No shift if aligned; needs the hypothesis of Section~\ref{sec:theory}. The gravity-induced misaligned term exceeds the published limit at face value (Section~\ref{sec:icecube}) & conditional\\
+KATRIN \cite{KATRIN2025} & Measured $-0.14^{+0.13}_{-0.15}\eV^2$. A, B and minimal ordinary mass all lie $1.1\sigma$ away & pass, no discrimination\\
+DESI + CMB, $\Lambda$CDM \cite{DESI2025} & $\sum m_\nu<0.0642\eV$ (95\%), for ordinary mass in general relativity & does not apply; replaced by the full fit\\
+Evolving dark energy & Limit relaxes to $0.163\eV$ \cite{DESI2025}; one analysis finds $+0.098^{+0.016}_{-0.037}\eV$ \cite{Du2025}. Not fitted with this theory & \textbf{tension if confirmed}\\
+Double beta decay & Zero rate; no confirmed signal & pass\\
+Region (ii) of aether couplings & Tilt grows by $10^{10}$--$10^{35}$ & \textbf{fail}\\
+Region (i) of aether couplings & Scalar perturbations stable at all wavelengths for $c_2>2.80\times10^{-4}$ (A), $2.47\times10^{-3}$ (B) \cite{Cosmo} & pass for a khronon, or if $c_1\gtrsim2.9\times10^{-5}$ (A), $3.5\times10^{-4}$ (B)\\
+Cosmological limits on $c_2$ \cite{Frusciante2021} & $<6.3\times10^{-4}$ or $<1.6\times10^{-3}$ (95\%, standard neutrinos). Not reproduced in Ref.~\cite{Cosmo}; origin of the difference unknown & \textbf{unresolved}; not used\\ \midrule
+\multicolumn{3}{l}{\emph{My estimates}}\\
+Draft aether scale, $10^5$--$10^8\GeV$ & Growth $10^{9}$--$10^{12}$ times Hubble & \textbf{fail; withdrawn}\\
+SN1987A core cooling & No crossing for $\delta>1.6\times10^{-6}$ & pass (A, B)\\
+$N_{\rm eff}$ & $\sim10^{-7}$ per channel at $\delta=10^{-6}$ & pass\\
+PeV survival & $\nu\to3\nu$ slower than Hubble by more than $10^{5}$ & pass\\
+Gravity leakage \cite{Leakage} & Needs new physics below about $5\times10^{10}$ (A) or $2\times10^{10}\GeV$ (B) in the reference case; range $3\times10^{8}$--$10^{12}\GeV$ & \textbf{unresolved}\\
+Ultraviolet completion \cite{Adams2006} & Superluminal $S$ conflicts with standard Lorentz-invariant completions & \textbf{likely fail}\\
+Transverse aether modes, $c_1=c_{14}$ & Grow by $e^{13}$ (A) or $e^{46}$ (B) at the khronon bound on $c_2$ \cite{Cosmo} & \textbf{fail}; needs a khronon or larger $c_1$\\ \bottomrule
+\end{longtable}
+\end{center}
+
+\section{Benchmarks}\label{sec:bench}
+Both use $\delta=10^{-2}$, normal ordering, $\Lambda=10^{10}\GeV$ and the inputs of Section~\ref{sec:num}.
+\begin{center}\small
+\begin{tabular}{lcc}
+\toprule
+ & A: $\mu_0^2=0$ (two $S$) & B: $\mu_0^2=0.1\eV^2$ (three $S$)\\ \midrule
+$M_i^2$ [$10^{-3}\eV^2$] & $(-2.51,\,-2.44,\,0)$ & $(-102.5,\,-102.4,\,-100)$\\
+$m'_i$ [meV] & $(3.54,\,3.49,\,0)$ & $(22.6,\,22.6,\,22.4)$\\
+largest portal coupling $y$ & $2.0\times10^{-14}$ & $1.3\times10^{-13}$\\
+$p_*$ & $0.35\eV$ & $2.3\eV$\\
+$S$ admixture $\theta^2$ at 1 MeV & $1.3\times10^{-13}$ & $5\times10^{-12}$\\
+$m_\beta^2|_{\rm eff}$ & $-2.4\times10^{-5}\eV^2$ & $-1.0\times10^{-3}\eV^2$\\
+late-time shift $\Sigma_{\rm shift}$ & $-0.0070\eV$ & $-0.068\eV$\\
+shift at $z=1100$ & $-0.0036\eV$ & $-0.060\eV$\\
+required $c_2$, khronon & $c_2>2.80\times10^{-4}$ & $c_2>2.47\times10^{-3}$\\
+\quad general vector: additional $c_1$ & $\gtrsim2.9\times10^{-5}$ & $\gtrsim3.5\times10^{-4}$\\
+\quad general vector with $c_1\to0$ & $c_2>3.58\times10^{-4}$ & $c_2>3.49\times10^{-3}$\\
+$\chi^2$ minus massless, GR: CMB+DESI & $-1.5$ & $-3.8$\\
+\quad same, P-ACT-L+DESI & $-1.0$ & $+1.1$\\
+cosmological status \cite{Cosmo} & allowed & not preferred, not excluded by baseline\\
+$|\hat c_{\mu\tau}|$ & $4.6\times10^{-29}$ & $4.6\times10^{-29}$\\
+$E_{LV}$ & 3.6 TeV & 3.6 TeV\\ \bottomrule
+\end{tabular}
+\end{center}
+A is the minimal theory and my preferred benchmark. B shows the effect of the offset $\mu_0^2$, which oscillations cannot see. B needs nearly equal $m'_i$, i.e.\ an approximate flavour symmetry of the portal, a larger $c_2$, and more precise universality of $\delta$. It is an option, not a derived value. The cosmological fit gives no reason to choose it.
+
+\section{Falsifiable predictions, compared with massive neutrinos}\label{sec:pred}
+The numbers are for the benchmarks. They shrink with $\delta$ and vanish as $\delta\to0$; the \emph{signs} and the zeros do not change.
+\begin{center}
+\small
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{0.23\textwidth}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X}
+\toprule
+Observable & Ordinary mass & This theory\\ \midrule
+Oscillations below 100 GeV & $L/E$ & same; not distinguishable\\
+KATRIN, Project 8 (goal 40 meV \cite{Project8}) & $m_\beta\ge8.7$ meV (normal), $\ge49.5$ meV (inverted) & $m_\beta^2\le0$: $-2\times10^{-5}$ (A), $-1.0\times10^{-3}\eV^2$ (B). Goal scale is $(40\,\mathrm{meV})^2=1.6\times10^{-3}\eV^2$\\
+Relic energy shift & $\sum m_\nu\ge+0.059$ eV (normal), $\ge+0.100$ eV (inverted) & $\Sigma_{\rm shift}\le0$: $-0.007$ (A), $-0.068\eV$ (B). Present data give only an upper limit, $|\Sigma_{\rm shift}|\lesssim0.06$ to $0.08\eV$ \cite{Cosmo}\\
+Relation of the two (degenerate) & $m_\beta^2=+\Sigma^2/9$ & $m_\beta^2\simeq-2\Sigma_{\rm shift}^2/9$ (not yet testable)\\
+Neutrinoless double beta decay & zero (Dirac) or non-zero (Majorana) & zero\\
+TeV atmospheric neutrinos & $\Delta m^2$ constant & $\Delta m^2(E)=\Delta m^2[1+(E/E_{LV})^2]$ with natural scale $E_{LV}\simeq3.6\,$TeV$\,\sqrt{0.01/\delta}$; mixing angles unchanged\\
+Relic neutrinos & at least two states non-relativistic; capture line above endpoint by $m_\nu$ & always relativistic, unclustered; line inside the continuum\\
+Time, density, season & none & none (unlike dark-matter refraction); sidereal effect $\lesssim10^{-12}$\\
+Low-energy solar & standard & standard; extra loss $<10^{-7}$ at 0.1 MeV\\
+Supernova time of flight, 10 kpc, 10 MeV & late by $1.3\times10^{-5}$ s for 50 meV & early by $\sim10^{-5}$ s (A); not measurable\\ \bottomrule
+\end{tabularx}
+\end{center}
+
+\paragraph{What would exclude the theory.}
+(1) A robust $\sum m_\nu>0$ that does not depend on the dark-energy or curvature model, or on $c_2$. (2) A positive $m_\beta^2$. (3) Any $0\nu\beta\beta$ signal from light-neutrino exchange. (4) A relic-capture line above the endpoint. (5) Discovery of right-handed neutrinos that couple to $\nu_L$ and $H$. Each of these also excludes the small-$\delta$ region. A null result excludes nothing. For the benchmarks alone there is a further test: a reliable upper limit on $c_2$ below $2.47\times10^{-3}$ would exclude B, and one below $2.80\times10^{-4}$ would exclude A.
+
+\paragraph{What would favour it over ordinary mass.} If the ordering is inverted and Project 8 reaches 40~meV without a signal, ordinary mass is excluded and this theory is not. The present JUNO-plus-accelerator indication, however, leans towards normal ordering (at least $2.1\sigma$, one-sided \cite{JUNO2026}). In normal ordering the decisive test is cosmological. In general relativity, a bound firmly below 0.059~eV would exclude standard massive neutrinos, but decaying or refractive neutrinos could explain it too. With the gravity of this paper the argument is weaker: if $c_2$ is free, the present limit relaxes from $0.063$ to $0.170\eV$, and the data no longer prefer massless neutrinos \cite{Cosmo}. \emph{Null results alone never prove this theory.}
+
+\section{Limitations}\label{sec:problems}
+In order of seriousness.
+\begin{enumerate}[leftmargin=*]
+\item \textbf{No ultraviolet completion.} A superluminal $S$ conflicts with standard positivity arguments \cite{Adams2006}. Causality survives only with respect to the time defined by $u$. Extra-dimensional ``shortcut'' models \cite{Pas2005}, in which a singlet travels faster through the bulk, suggest an origin of $\delta>0$. I have not derived it.
+\item \textbf{Leakage through gravity.} New physics must restore Lorentz invariance below about $2$--$5\times10^{10}\GeV$ in the reference case (Section~\ref{sec:gravity}). I have no model of it. The one-loop calculation \cite{Leakage} does not exclude the theory. The open point is how the unknown physics at $\Lambda$ treats Lorentz symmetry. A model would have to give $\delta\sim0.01$ and $c_2\gg c_{14}\gg c_{13}$ while breaking Lorentz symmetry in graviton loops by no more than about $c_2$.
+\item \textbf{The aether sector is tuned.} Stability needs $c_2>2.80\times10^{-4}$ (A) or $2.47\times10^{-3}$ (B) with $c_{14}\le2\times10^{-7}$ and $-6\times10^{-15}<c_{13}<1.4\times10^{-15}$. At $\Lambda=10^{10}\GeV$ loops do not spoil these small values, but nothing explains them. The most sensitive one is $c_{13}$. If $u^\mu$ is a general vector and not a khronon, $c_1$ must also be far larger than $c_{14}$, which is one more unexplained hierarchy.
+\item \textbf{Assumed absence of visible-sector Lorentz violation} (Section~\ref{sec:theory}). It is technically natural but not derived.
+\item \textbf{Economy.} The massive theory needs only mass terms. This one needs hidden fermions, a preferred frame, $\delta$, its universality, and the aether couplings. It fits no oscillation datum better, and cosmological data are fitted better by the same gravity with ordinary neutrinos.
+\item \textbf{Small numbers are not explained.} $y\sim10^{-14}$ is no better than a Dirac neutrino Yukawa coupling. It is technically natural, because $y\to0$ restores a separate $S$-number. The mixing angles, the splittings, $\delta$ and $\mu_0^2$ are inputs.
+\item \textbf{Weak falsifiability at small $\delta$} (Section~\ref{sec:constraints}).
+\item \textbf{Fermi pocket.} For $p<p_F$ the branch $E_-$ is negative, so the empty state is not the lowest state. Filling the pocket with $\nu$ and $\bar\nu$ would release
+\begin{equation}
+\rho_{\rm pocket}=-2\int_0^{p_F}\!\frac{p^2dp}{2\pi^2}\,|E_-|\simeq-\frac{m'^4}{12\pi^2}\ \text{per channel},
+\end{equation}
+which is $-3\times10^{-12}\eV^4$ (A) or $-7\times10^{-9}\eV^4$ (B) in total, compared with a dark-energy density of $2.6\times10^{-11}\eV^4$. Filling must therefore be slow. Weak filling is negligible: $G_F^2m'^{10}t_0\sim10^{-37}\eV^4$ (A). Emission of aether quanta scales as $(m'/F)^2m'^5t_0$ with $F=\sqrt{c_{14}}M$. Requiring less than 10\% of dark energy gives $F\gtrsim10^5\GeV$ (A) or $10^8\GeV$ (B). This is a \emph{necessary} condition only, an estimate without phase-space factors, and it allows $c_{14}$ down to about $10^{-27}$ (A) or $10^{-21}$ (B). Strong coupling of the aether and the speed of gravity are far more restrictive. For $\Lambda=10^{10}\GeV$ they need $c_{14}\gtrsim4\times10^{-13}$ (A) or $7\times10^{-13}$ (B) for a khronon. For an allowed vector the floor depends on $c_1$ and is at most about $3\times10^{-12}$ (A) or $1.5\times10^{-11}$ (B) \cite{Leakage}. In the draft I presented it as sufficient, which was wrong.
+\item \textbf{Not computed.} A fit to galaxy-lensing data with this theory's matter spectrum; non-linear lensing calibrated for $c_2>0$; a cosmological fit with curvature or evolving dark energy; supernova transport; mixed graviton--aether and two-loop terms (the one-loop aether terms are in Ref.~\cite{Leakage}); a fit to T2K, NOvA or IceCube TeV event data; a dedicated analysis of $\delta<0$.
+\item \textbf{Gravity and lepton number.} The caveats of Section~\ref{sec:zeromass} remain: quantum gravity may break $U(1)_L$, and the condensate argument of Ref.~\cite{Dvali2016} would generate a mass here too.
+\end{enumerate}
+
+\section{Why the other mechanisms were rejected}\label{sec:rejected}
+\begin{description}[leftmargin=0pt]
+\item[Matter interactions alone (non-standard interactions).] The phase is $VL$, independent of $E$. It cannot reproduce the $L/E$ pattern as the leading effect (Section~\ref{sec:fits}).
+\item[Different speeds or gravitational couplings \cite{Coleman1999}.] The phase grows as $LE$. The Super-Kamiokande exponent $-0.9\pm0.4$ (90\%) excluded $+1$ long ago \cite{Fogli1999}, and the fits of Section~\ref{sec:fits} now give $-1.004\pm0.006$.
+\item[Lorentz violation among the three known neutrinos] (bicycle \cite{KM2004a,KM2004b}, tandem \cite{Katori2006}, Fermi-point splitting \cite{Klinkhamer2005}). Claim~\ref{cl:trace} forbids two asymptotic $1/E$ splittings, and the explicit fits fail \cite{Barger2007,Barger2011}. A mass term or extra states must be added.
+\item[Decoherence or decay alone.] Both damp the signal monotonically. They cannot give the recovery seen in reactor $L/E$ spectra.
+\item[Field-dependent or condensate masses] (mass-varying neutrinos \cite{Fardon2004}, gravitational condensate \cite{Dvali2016}). These produce a chirality-flipping mass by another route. They relocate the mass and do not remove it.
+\item[Very special relativity \cite{Cohen2006}.] No sterile state and no lepton-number violation, but the dispersion relation is $p^2=m^2$ with $m^2\ge0$ by construction.
+\item[Refraction on ultralight dark matter \cite{Choi2019,SenSmirnov2023}.] This is the strongest competitor and has the larger literature. With $\mathcal L=g\,\phi\,\bar\nu\chi$ the phase is $L/E$ above a resonance energy. I ranked it second for four reasons.
+\begin{enumerate}[leftmargin=2em]
+\item \emph{It is a mass locally.} For a classical field $\phi=Fe^{-i\omega t}$, put $M=gF$. The effective matrix for $(\nu,\chi)$ is
+$\begin{psmallmatrix}M^2&Mm_\chi\\Mm_\chi&m_\chi^2\pm2p\omega\end{psmallmatrix}$. For $m_\chi\ll M$ the mostly-$\nu$ eigenvalue is $M^2+m_\chi^2$ even below resonance (numerically $1.04M^2$ at $M=0.05\eV$, $m_\chi=0.01\eV$, $E=0.01E_R$). The neutrino then has an ordinary Dirac mass in the background. The abstract of Ref.~\cite{SenSmirnov2023} already says that the coherent-field case has no explicit energy dependence.
+\item \emph{Time dependence.} A real scalar is strongly restricted: KamLAND disfavours it at more than $4\sigma$ well below $10^{-14}\eV$ \cite{Cheek2025}, and T2K, RENO and JUNO allow only about 9--54\% of the mass to come from it, depending on $m_\phi$ \cite{Chathirathas2026}. A complex scalar without self-coupling remains viable for $m_\phi\lesssim10^{-16}\eV$ \cite{Sahasrabuddhe2026}.
+\item \emph{Early universe.} A direct coupling strong enough to give the masses is excluded by nucleosynthesis in the mass range studied in Ref.~\cite{Bertolez2025}.
+\item \emph{Self-interaction.} A neutrino loop gives $\phi$ a potential $\sim M^4/16\pi^2$. This is 1.3\% of the local dark-matter density for $M=0.05\eV$, much larger than a cold halo tolerates without cancellation. Ref.~\cite{Aghaie2026} finds strong bounds from this effect.
+\end{enumerate}
+It is not excluded. Its smoking gun is a splitting that varies with time or dark-matter density. The theory in this paper predicts no such variation, so the two are distinguishable.
+\end{description}
+\section{What is published and what appears to be new}\label{sec:novel}
+\textbf{Published by others.}
+\begin{itemize}[leftmargin=*]
+\item The core Hamiltonian $\begin{psmallmatrix}0&A\\A^\dagger&CE\end{psmallmatrix}$ with sterile states, its $-a^2/cE$ eigenvalue, the growth of sterile mixing at low energy, and the absence of observable CPT violation: Labe 2010 \cite{Labe2010}, the ``tricycle'' model. It assumed $\theta_{13}=0$.
+\item The Lorentz-violating seesaw as such: Kosteleck\'y and Mewes \cite{KM2004a,KM2004b}.
+\item A nonlocal $\Msq\slashed n/(2n\!\cdot\!p)$ term that conserves lepton number: Cohen and Glashow \cite{Cohen2006}.
+\item Lorentz violation originating in a sterile sector: Klinkhamer \cite{Klinkhamer2012}. Superluminal sterile neutrinos mixing with active ones: Marfatia et al.\ \cite{Marfatia2011}. Neutrino couplings to a Lorentz-violating background and its Goldstone modes: Ref.~\cite{Grossman2005}.
+\item Three active and three sterile states with altered dispersion relations \cite{Doring2018}, their resonances in matter \cite{Hollenberg2009}, and nucleosynthesis with sterile neutrinos of a different speed \cite{Aeikens2016}. Barenboim et al.\ \cite{Barenboim2019} find such models incompatible with global data. That result concerns models built to explain the LSND and MiniBooNE excesses, which need a resonance at laboratory energies. Here there is no vacuum resonance for $\delta>0$, the $S$ admixture at MeV energies is below $10^{-9}$, and no short-baseline signal is predicted. The exclusion does not carry over. The theory does not explain those excesses either.
+\item Lorentz-violating dispersion as the origin of a negative fitted $m_\beta^2$ in tritium decay: Carmona and Cort\'es \cite{Carmona2000}.
+\item Negative effective neutrino mass sums in cosmology: Craig et al.\ \cite{Craig2024} and Elbers et al.\ \cite{Elbers2024}.
+\item Leakage of Lorentz violation through graviton loops: Pospelov and Shang \cite{Pospelov2010}.
+\item Neutrino masses and mixing from Lorentz violation, and separately Lorentz violation passed from gravity to matter: Leite \cite{Leite2016}. This thesis adds higher-order Lorentz-violating operators in flat space. They generate Dirac or Majorana masses dynamically, including a dynamical seesaw with right-handed neutrinos, and the masses remain when Lorentz symmetry is recovered. In a separate part it couples fermions to Ho\v rava--Lifshitz gravity and computes one-loop corrections to their dispersion relations. The mechanism is different from the one here: there Lorentz violation \emph{generates} a mass, while here no mass term exists and the $1/E$ phase comes from the preferred vector itself.
+\item Gravity with a dynamical preferred frame: Jacobson and Mattingly \cite{JM2001}; the khronon: Blas, Pujol\`as and Sibiryakov \cite{BPS2011}. This paper uses their theories and does not change them.
+\end{itemize}
+\textbf{Not found elsewhere in a limited search} (no citation-by-citation survey was made, so none of this is a firm novelty claim):
+\begin{itemize}[leftmargin=*]
+\item the gauge-invariant same-chirality Lagrangian \eqref{eq:L} with $U(1)_L\times Z_2$, and the no-gap argument;
+\item the exact one-line density of states \eqref{eq:dos}. The idea of a negative effective $m_\beta^2$ is older;
+\item the aligned loop term \eqref{eq:c}, with the flavour argument \eqref{eq:spurion};
+\item the relic energy shift \eqref{eq:sum} with its lapse-function derivation, and its fit to cosmological data \cite{Cosmo};
+\item the stability condition \eqref{eq:c2}, for which a referee deserves the credit;
+\item the map of $\delta$ in Section~\ref{sec:constraints}.
+\end{itemize}
+
+\section{Assessment}
+Oscillation data establish a $1/E$ term in the neutrino Hamiltonian. They do not by themselves establish its origin. The theory above is a low-energy example in which no mass term exists and every oscillation formula survives. The review removed the version with a low aether scale. The version that survives has $\delta\approx10^{-6}$--$0.06$, a near-Planckian and tuned aether coupling $c_2$, and new physics below a few times $10^{10}\GeV$. It costs Lorentz invariance and has no known ultraviolet completion.
+
+Cosmology does not favour it either. In the full fit \cite{Cosmo}, benchmark B is not preferred by the data and is not excluded by the baseline data. It fits better than ordinary mass in general relativity, but the same gravity with ordinary neutrinos fits better still, and in 7 of 22 likelihood combinations B is outside the 95\% range of its own family. Benchmark A cannot be told apart from ordinary massless neutrinos with the same gravity. The coupling $c_2$, which the theory needs, is not detected, and there is no sign of the relic energy shift, only an upper limit on it. The limit is consistent with zero.
+
+The honest reading for a sceptic of neutrino mass is this. The data do not \emph{prove} a Dirac or Majorana mass, and this theory is a concrete counterexample. But the data do require a $1/E$ term with two non-zero splittings, and any replacement for mass must reproduce it to better than 1\% in the exponent. Doing so without mass turned out to be harder and less natural than adding the mass. Ordinary neutrino mass remains the preferred explanation on grounds of economy. The two can be separated by the \emph{sign} of the kinematic mass-squared and of the relic energy shift, and that measurement does not depend on anyone's preference.
+
+\appendix
+\section{Response to the referee reports}
+\begin{center}
+\small
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.33\textwidth}>{\raggedright\arraybackslash}p{0.14\textwidth}>{\raggedright\arraybackslash}p{0.45\textwidth}}
+\toprule
+Objection & Outcome & Action\\ \midrule\endhead
+Aether at the quoted scale is unstable (major) & conceded, repaired & Own derivation and code, Section~\ref{sec:tilt}. Old scale withdrawn; needs $c_2>2.80\times10^{-4}$ (A) or $2.47\times10^{-3}$ (B). Finite-wavelength modes are computed since version 3 \cite{Cosmo}\\
+$c_{ab}$ is a free counterterm (major) & conceded in part & Assumption stated; alignment shown to follow from it, Eq.~\eqref{eq:spurion}; size of the TeV effect downgraded to a natural size\\
+Energy shift is not the DESI parameter (major) & conceded, repaired & Renamed, and mapped with a background estimate; since version 3 replaced by a full fit \cite{Cosmo}, Section~\ref{sec:cosmo}. Claim about B withdrawn\\
+The window for $\delta$ is not a data window (major) & conceded & Full map with status labels; new $\bar\nu_e$ estimate, Section~\ref{sec:constraints}\\
+Cut-off inconsistent, published gravity calculation missing (major) & conceded, repaired & One value of $\Lambda$ everywhere, fits rerun, \cite{Pospelov2010} cited. In version 2 the estimates are replaced by a one-loop calculation \cite{Leakage}, and $\Lambda=10^{10}\GeV$ is used\\
+The $1/E$ term does have the kinematics of a mass & conceded & Section~\ref{sec:claims}, item 3 rewritten\\
+Order of the gravity loop & conceded & Section~\ref{sec:gravity}\\
+Universality ``at $10^{-3}$'' & corrected & Misalignment computed for A and B\\
+$\nu\to3\nu$ omitted & added & Harmless\\
+$3\times10^{-8}$ claim & corrected & Tree level only; loop numbers given\\
+Missing literature; incomplete cosmology summary; old inputs & done & Sections~\ref{sec:novel}, \ref{sec:cosmo}, \ref{sec:num}\\ \bottomrule
+\end{longtable}
+\end{center}
+
+\section{Changes from version 1}
+Version 1 is dated 24 December 2026. These are the corrections listed in Ref.~\cite{Leakage}.
+\begin{itemize}[leftmargin=*]
+\item Section~\ref{sec:gravity} is rewritten. The estimate $c_2\Lambda^2/(16\pi^2M^2)$ for the known modes was wrong, and the aether's own loops were missing from the speed of gravity.
+\item The default cut-off is $10^{10}\GeV$ instead of $10^{11}\GeV$. The fits, the table of probability differences and the affected figures were rerun. The largest allowed $\delta$ changes from 0.052 to 0.059 and $E_{LV}$ from 3.4 to 3.6~TeV. No conclusion about oscillation data changes.
+\item The flavour condition is now $c_{\rm crit}(\delta)$, and the published limit at face value is stated (Section~\ref{sec:icecube}).
+\item Cosmological limits on $c_2$ and the conditional pulsar limit on $c_{14}$ are added (Section~\ref{sec:tilt}). Version 2 called this a mild tension with B; version 3 withdraws that.
+\item Version 1 said that a full calculation could exclude the theory. The one-loop calculation does not.
+\end{itemize}
+
+\section{Changes from version 2}\label{sec:v3}
+Version 2 is also dated 25 December 2026. Two results caused the changes: the full cosmological fit \cite{Cosmo}, and version 2 of the gravity paper \cite{Leakage}. No oscillation result, no loop effect on oscillations and no limit on $\delta$ has changed.
+\begin{itemize}[leftmargin=*]
+\item \textbf{Cosmology.} The fit to the background expansion and its $\chi^2$ table are replaced by the full fit (Section~\ref{sec:cosmo}). Version 2 said that the theory fits slightly better than ordinary mass, by 2 to 3.5 in $\chi^2$. The full fit gives 7.1 (A) and 9.4 (B). But ordinary massless neutrinos gain 5.6 of this, and with the same gravity they fit better than A and B. The estimate of what a standard analysis would report is kept as an estimate.
+\item \textbf{Kind of vector.} Version 2 did not say what $u^\mu$ is. It must be a khronon, or a general vector with $c_1\gtrsim2.9\times10^{-5}$ (A) or $3.5\times10^{-4}$ (B) at the smallest $c_2$. A transverse wave with the speed of light, assumed in the gravity numbers of version 2, is unstable there.
+\item \textbf{Bounds on $c_2$.} $2.76\times10^{-4}\to2.80\times10^{-4}$ (A) and $2.41\times10^{-3}\to2.47\times10^{-3}$ (B). Bounds for a vector with $c_1\to0$ are added.
+\item \textbf{Stability.} Finite-wavelength perturbations were open. The scalar ones are now computed and are stable above the same bound.
+\item \textbf{Published limit on $c_2$.} The ``mild tension'' of B with Ref.~\cite{Frusciante2021} is withdrawn, because the limit is not reproduced. It is neither used against B nor called wrong.
+\item \textbf{Gravity loops.} Aether loops in the speed of gravity are up to $10^4$ times the $S$ loop, not hundreds of times. Their limit on $\Lambda$ was $4\times10^{11}$ to $2\times10^{12}\GeV$; it is now $4\times10^{11}$ to $2.4\times10^{12}\GeV$ (khronon) or $1.1$ to $9\times10^{11}\GeV$ (vector). With a Lorentz-symmetric cut-off the largest natural $\Lambda$ was $9\times10^{11}$ (A) and $7.5\times10^{11}\GeV$ (B); it is now $9\times10^{11}$ and $1.0\times10^{12}\GeV$ (khronon) or 7--$9$ and 6--$7\times10^{11}\GeV$ (vector). The reference values $5\times10^{10}$ and $2\times10^{10}\GeV$ and the verdict ``undecided'' stay.
+\item \textbf{Smallest $c_{14}$} at $\Lambda=10^{10}\GeV$: $2\times10^{-9}$ (A) and $6\times10^{-9}$ (B) become $4\times10^{-13}$ and $7\times10^{-13}$ (khronon), or at most $3\times10^{-12}$ and $1.5\times10^{-11}$ (vector).
+\item \textbf{Figures.} Figs.~\ref{fig:region}, \ref{fig:cosmo} (right) and \ref{fig:tilt} are redrawn. The old cosmology corner of Fig.~\ref{fig:region} used a published limit that does not apply.
+\item \textbf{Other.} Author name and status note; an explanation of the word ``aether''; Refs.~\cite{JM2001,BPS2011,Jacobson2013,Leite2016,Cosmo}.
+\end{itemize}
+
+\section{Code}
+All files are in the folder of this paper. \texttt{code/core.py} (exact evolution), \texttt{data\_fits.py}, \texttt{scans.py}, \texttt{exponent\_*.py} (fits), \texttt{tests.py}, \texttt{katrin.py}, \texttt{solar\_evolution.py}. From the first revision: \texttt{rev\_tilt.py}, \texttt{rev\_cosmo.py}, \texttt{rev\_loops.py}, \texttt{rev\_fits.py}. Each writes an \texttt{.out} file with the numbers quoted here. Data sources are listed in \texttt{data/SOURCES.txt}. The fits in \texttt{scans.out} with a loop term used the old cut-off; \texttt{rev\_fits.out} replaces them. Section~2 of \texttt{rev\_loops.out} still prints the version~1 power-counting estimates, which Ref.~\cite{Leakage} supersedes. New in version 3: \texttt{rev3\_bounds.py} (bounds on $c_2$ at the best-fit densities; it replaces the $c_2$ values in \texttt{rev\_tilt.out}) and three redrawn figures in \texttt{figures.py}. The fit in \texttt{rev\_cosmo.out} is superseded by Ref.~\cite{Cosmo}. The cosmological fit is in the folder \texttt{cosmology\_fit/}; its numbers are in \texttt{final/final\_numbers.json}.
+
+\begin{thebibliography}{99}\small
+\bibitem{Labe2010} K.~Labe, \emph{A New Lorentz-Violating Model of Neutrino Oscillations}, \arx{1008.0105}. Read in full.
+\bibitem{Barger2011} V.~Barger, J.~Liao, D.~Marfatia, K.~Whisnant, \emph{Lorentz noninvariant oscillations of massless neutrinos are excluded}, \arx{1106.6023}.
+\bibitem{Barger2007} V.~Barger, D.~Marfatia, K.~Whisnant, \emph{Challenging Lorentz noninvariant neutrino oscillations without neutrino masses}, \arx{0706.1085}. Title checked.
+\bibitem{KM2004a} V.~A.~Kosteleck\'y, M.~Mewes, \emph{Lorentz and CPT Violation in the Neutrino Sector}, \arx{hep-ph/0308300}. Title checked.
+\bibitem{KM2004b} V.~A.~Kosteleck\'y, M.~Mewes, \emph{Lorentz and CPT Violation in Neutrinos}, \arx{hep-ph/0309025}. Title checked.
+\bibitem{Katori2006} T.~Katori, V.~A.~Kosteleck\'y, R.~Tayloe, \emph{Global three-parameter model for neutrino oscillations using Lorentz violation}, \arx{hep-ph/0606154}. Title checked.
+\bibitem{Klinkhamer2005} F.~R.~Klinkhamer, \emph{Lorentz and CPT violation: a simple neutrino-oscillation model}, \arx{hep-ph/0502062}. Title checked.
+\bibitem{Klinkhamer2012} F.~R.~Klinkhamer, \emph{Spontaneously broken Lorentz invariance from the dynamics of a heavy sterile neutrino}, \arx{1111.4931}. Abstract checked.
+\bibitem{Coleman1999} S.~Coleman, S.~L.~Glashow, \emph{High-Energy Tests of Lorentz Invariance}, \arx{hep-ph/9812418}. Title checked.
+\bibitem{Cohen2006} A.~G.~Cohen, S.~L.~Glashow, \emph{A Lorentz-Violating Origin of Neutrino Mass?}, \arx{hep-ph/0605036}. Text read.
+\bibitem{Cohen2011} A.~G.~Cohen, S.~L.~Glashow, \emph{New Constraints on Neutrino Velocities}, \arx{1109.6562}. Rate formula checked.
+\bibitem{Grossman2005} Y.~Grossman, C.~Kilic, J.~Thaler, D.~G.~E.~Walker, \emph{Neutrino Constraints on Spontaneous Lorentz Violation}, \arx{hep-ph/0506216}.
+\bibitem{Dvali2016} G.~Dvali, L.~Funcke, \emph{Small neutrino masses from gravitational $\theta$-term}, \arx{1602.03191}. Abstract checked.
+\bibitem{Pas2005} H.~P\"as, S.~Pakvasa, T.~J.~Weiler, \emph{Sterile-active neutrino oscillations and shortcuts in the extra dimension}, \arx{hep-ph/0504096}. Abstract checked.
+\bibitem{Adams2006} A.~Adams, N.~Arkani-Hamed, S.~Dubovsky, A.~Nicolis, R.~Rattazzi, \emph{Causality, Analyticity and an IR Obstruction to UV Completion}, \arx{hep-th/0602178}. Abstract checked.
+\bibitem{Fogli1999} G.~L.~Fogli, E.~Lisi, A.~Marrone, G.~Scioscia, \emph{Testing violations of special and general relativity through the energy dependence of $\nu_\mu\leftrightarrow\nu_\tau$ oscillations in the Super-Kamiokande atmospheric neutrino experiment}, \arx{hep-ph/9904248}. Abstract checked.
+\bibitem{IceCube2018} IceCube Collaboration, \emph{Neutrino Interferometry for High-Precision Tests of Lorentz Symmetry with IceCube}, \arx{1709.03434}. Table value checked.
+\bibitem{IceCube2022} IceCube Collaboration, \emph{Search for Quantum Gravity Using Astrophysical Neutrino Flavour with IceCube}, \arx{2111.04654}. Table I checked.
+\bibitem{KATRIN2025} KATRIN Collaboration, \emph{Direct neutrino-mass measurement based on 259 days of KATRIN data}, \arx{2406.13516}. Value checked in text.
+\bibitem{Project8} Project 8 Collaboration, \emph{The Project 8 Neutrino Mass Experiment}, \arx{2203.07349}. Abstract checked.
+\bibitem{JUNO2025} JUNO Collaboration, first measurement of reactor neutrino oscillations, \arx{2511.14593}. Abstract checked.
+\bibitem{JUNO2026} JUNO Collaboration, \emph{Measurement of Neutrino Oscillation Parameters at JUNO and Indication of the Neutrino Mass Ordering}, \arx{2609.37895}. Abstract checked.
+\bibitem{DESI2025} W.~Elbers et al.\ (DESI), \emph{Constraints on Neutrino Physics from DESI DR2 BAO and DR1 Full Shape}, \arx{2503.14744}. Values checked in text.
+\bibitem{DESIBAO2025} DESI Collaboration, \emph{DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints}, \arx{2503.14738}. Table IV and Eqs.~(A1)--(A2) used in \texttt{code/rev\_cosmo.py}.
+\bibitem{Elbers2024} W.~Elbers, C.~S.~Frenk, A.~Jenkins, B.~Li, S.~Pascoli, \emph{Negative neutrino masses as a mirage of dark energy}, \arx{2407.10965}. Definition checked in text.
+\bibitem{Craig2024} N.~Craig, D.~Green, J.~Meyers, S.~Rajendran, \emph{No $\nu$s is Good News}, \arx{2405.00836}. Title checked; content as reported by a referee.
+\bibitem{Pulido2026} H.~Pulido-Hern\'andez, J.~L.~Cervantes-Cota, \emph{Negative Masses and Spatial Curvature: Effects on the neutrino mass tension in $\Lambda$CDM and extended cosmologies}, \arx{2603.13208}. Abstract checked.
+\bibitem{Du2025} Du et al., \emph{Cosmological preference for a positive neutrino mass at 2.7$\sigma$: A joint analysis of DESI DR2, DESY5, and DESY1 data}, \arx{2507.16589}. Abstract checked.
+\bibitem{Long2014} A.~J.~Long, C.~Lunardini, E.~Sabancilar, \emph{Detecting non-relativistic cosmic neutrinos by capture on tritium: phenomenology and physics potential}, \arx{1405.7654}. Abstract checked.
+\bibitem{Oost2018} J.~Oost, S.~Mukohyama, A.~Wang, \emph{Constraints on Einstein-aether theory after GW170817}, \arx{1802.04303}. Eqs.~(3.17) and (3.23) checked.
+\bibitem{Carruthers2011} I.~Carruthers, T.~Jacobson, \emph{Cosmic alignment of the aether}, \arx{1011.6466}. Abstract and Section II read.
+\bibitem{Solomon2014} A.~R.~Solomon, J.~D.~Barrow, \emph{Inflationary Instabilities of Einstein-Aether Cosmology}, \arx{1309.4778}. Title checked; content as reported by a referee.
+\bibitem{LiMota2008} B.~Li, D.~F.~Mota, J.~D.~Barrow, \emph{Detecting a Lorentz-Violating Field in Cosmology}, \arx{0709.4581}. Search summary only.
+\bibitem{Leakage} RaindropHH, \emph{Does Lorentz violation leak through gravity? A one-loop calculation for the aether seesaw}, companion paper, version 2 (25 December 2026), file \texttt{gravity\_leakage.pdf}. Developed with AI, not peer reviewed.
+\bibitem{Cosmo} RaindropHH, \emph{Do cosmological data allow neutrinos with zero vacuum mass? A fit of benchmark B of the aether seesaw to CMB, BAO and supernova data}, companion paper (25 December 2026), file \texttt{benchmark\_b\_fit.pdf}. Developed with AI, not peer reviewed.
+\bibitem{JM2001} T.~Jacobson, D.~Mattingly, \emph{Gravity with a dynamical preferred frame}, Phys.\ Rev.\ D 64, 024028 (2001), \arx{gr-qc/0007031}. Abstract checked.
+\bibitem{BPS2011} D.~Blas, O.~Pujol\`as, S.~Sibiryakov, \emph{Models of non-relativistic quantum gravity: the good, the bad and the healthy}, JHEP 1104, 018 (2011), \arx{1007.3503}. Abstract checked.
+\bibitem{Jacobson2013} T.~Jacobson, \emph{Undoing the twist: the Ho\v rava limit of Einstein-aether}, \arx{1310.5115}. Abstract checked.
+\bibitem{Leite2016} J.~Leite, \emph{Aspects of fermion dynamics from Lorentz symmetry violation}, PhD thesis, King's College London (2016), \arx{1612.08370}. Abstract and parts of the text read.
+\bibitem{Frusciante2021} N.~Frusciante, M.~Benetti, \emph{Cosmological constraints on Ho\v rava gravity revised in light of GW170817 and GRB170817A and the degeneracy with massive neutrinos}, Phys.\ Rev.\ D 103, 104060 (2021), \arx{2005.14705}.
+\bibitem{Shao2013} L.~Shao et al., \emph{A new limit on local Lorentz invariance violation of gravity from solitary pulsars}, Class.\ Quantum Grav.\ 30, 165019 (2013), \arx{1307.2552}.
+\bibitem{Pospelov2010} M.~Pospelov, Y.~Shang, \emph{On Lorentz violation in Horava-Lifshitz type theories}, \arx{1010.5249}. Conclusions read.
+\bibitem{Nunokawa1997} H.~Nunokawa, J.~T.~Peltoniemi, A.~Rossi, J.~W.~F.~Valle, \emph{Supernova Bounds on Resonant Active-Sterile Neutrino Conversions}, \arx{hep-ph/9702372}. Text and Figs.~1--2 used.
+\bibitem{Carmona2000} J.~M.~Carmona, J.~L.~Cort\'es, \emph{Testing Lorentz invariance violations in the tritium beta-decay anomaly}, \arx{hep-ph/0007057}. Title checked.
+\bibitem{Marfatia2011} D.~Marfatia, H.~P\"as, S.~Pakvasa, T.~J.~Weiler, \emph{A model of superluminal neutrinos}, \arx{1112.0527}. Title checked.
+\bibitem{Aeikens2016} E.~Aeikens, H.~P\"as, S.~Pakvasa, T.~J.~Weiler, \emph{Big Bang Nucleosynthesis in the presence of sterile neutrinos with altered dispersion relations}, \arx{1606.06695}. Title checked.
+\bibitem{Doring2018} D.~D\"oring, H.~P\"as, P.~Sicking, T.~J.~Weiler, \emph{Sterile Neutrinos with Altered Dispersion Relations as an Explanation for Neutrino Anomalies}, \arx{1808.07460}. Title checked.
+\bibitem{Hollenberg2009} S.~Hollenberg, H.~P\"as, \emph{Resonant active-sterile neutrino mixing in the presence of matter potentials and altered dispersion relations}, \arx{0904.2167}. Title checked.
+\bibitem{Barenboim2019} G.~Barenboim, P.~Mart\'inez-Mirav\'e, C.~A.~Ternes, M.~T\'ortola, \emph{Sterile neutrinos with altered dispersion relations revisited}, \arx{1911.02329}. Text searched.
+\bibitem{DayaBay2022} Daya Bay Collaboration, \emph{Precision measurement of reactor antineutrino oscillation at kilometer-scale baselines by Daya Bay}, \arx{2211.14988}. Ancillary data used.
+\bibitem{DayaBay2016} Daya Bay Collaboration, \emph{Measurement of electron antineutrino oscillation based on 1230 days of operation of the Daya Bay experiment}, \arx{1610.04802}. Table I used.
+\bibitem{KamLAND2010} KamLAND Collaboration, \emph{Constraints on $\theta_{13}$ from A Three-Flavor Oscillation Analysis of Reactor Antineutrinos at KamLAND}, \arx{1009.4771}. Data release used.
+\bibitem{Bandyopadhyay2002} A.~Bandyopadhyay et al., \emph{Testing the solar LMA region with KamLAND data}, \arx{hep-ph/0211266}. Reactor list used.
+\bibitem{DeepCore2019} IceCube Collaboration, three-year high-statistics oscillation sample, \href{https://doi.org/10.21234/ac23-ra43}{doi:10.21234/ac23-ra43}; see also \emph{Development of an analysis to probe the neutrino mass ordering with atmospheric neutrinos using three years of IceCube DeepCore data}, \arx{1902.07771}.
+\bibitem{Honda2015} M.~Honda et al., \emph{Atmospheric neutrino flux calculation using the NRLMSISE00 atmospheric model}, \arx{1502.03916}. Flux tables used.
+\bibitem{Borexino2018} Borexino Collaboration, \emph{Nature} \textbf{562}, 505 (2018). Low-energy $P_{ee}$ values used.
+\bibitem{SK2023} Super-Kamiokande Collaboration, \emph{Solar neutrino measurements using the full data period of Super-Kamiokande-IV}, \arx{2312.12907}. Table VIII used.
+\bibitem{BSB2005} J.~N.~Bahcall, A.~M.~Serenelli, S.~Basu, \emph{New solar opacities, abundances, helioseismology, and neutrino fluxes}, \arx{astro-ph/0412440}. Model tables used.
+\bibitem{T2K2023} T2K Collaboration, \emph{Measurements of neutrino oscillation parameters from the T2K experiment using $3.6\times10^{21}$ protons on target}, \arx{2303.03222}. Best-fit values used.
+\bibitem{NOvA2021} NOvA Collaboration, \emph{An Improved Measurement of Neutrino Oscillation Parameters by the NOvA Experiment}, \arx{2108.08219}. Best-fit values used.
+\bibitem{Fardon2004} R.~Fardon, A.~E.~Nelson, N.~Weiner, \emph{Dark Energy from Mass Varying Neutrinos}, \arx{astro-ph/0309800}. Title checked.
+\bibitem{Choi2019} K.-Y.~Choi, E.~J.~Chun, J.~Kim, \emph{Neutrino Oscillations in Dark Matter}, \arx{1909.10478}. Title checked.
+\bibitem{SenSmirnov2023} M.~Sen, A.~Y.~Smirnov, \emph{Refractive neutrino masses, ultralight dark matter and cosmology}, \arx{2306.15718}. Abstract checked.
+\bibitem{Sahasrabuddhe2026} S.~Sahasrabuddhe, M.~Sen, A.~Y.~Smirnov, \emph{Refractive Neutrino Mass: Effects of Fluctuations of the Dark Matter Field}, \arx{2611.26549}. Abstract checked.
+\bibitem{Cheek2025} A.~Cheek, L.~Visinelli, H.-Y.~Zhang, \emph{Testing the dark origin of neutrino masses with oscillation experiments}, \arx{2503.08439}. Abstract checked.
+\bibitem{Chathirathas2026} K.~Chathirathas, S.~S.~Chatterjee, T.~Schwetz, \emph{Oscillating Neutrinos vs.\ Oscillating Scalars: Constraining Scalar Dark Matter-Induced Neutrino Mass}, \arx{2608.06460}. Abstract checked.
+\bibitem{Bertolez2025} T.~Bert\'olez-Mart\'inez, J.~L\'opez-Sarri\'on, J.~Salvado, \emph{BBN bounds on neutrinophilic ultralight Dark Matter}, \arx{2509.22867}. Abstract checked.
+\bibitem{Aghaie2026} M.~Aghaie, S.-P.~Li, \emph{Self-Interaction Bounds on Ultralight Dark Matter Couplings to Matter}, \arx{2605.03477}. Abstract checked.
+\bibitem{Wen2026} R.~Y.~Wen, L.~T.~Hergt, N.~Afshordi, D.~Scott, \emph{Is DESI Seeing Dynamical Dark Energy, or a Cosmic Glitch in Gravity?}, \arx{2609.40176}. Results section read.
+\end{thebibliography}
+\end{document}

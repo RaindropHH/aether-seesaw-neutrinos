@@ -1,0 +1,3 @@
+B x=0.0001 c2=2.4701e-03 chi2 10991.76 {'lowTT': 23.0, 'lowEE': 396.04, 'camspec': 10541.56, 'actlens': 20.15, 'desi': 10.61} steps [(np.float64(10991.78), np.float64(10991.75)), (np.float64(10991.76), np.float64(10991.76))] 59s
+B x=0.25 c2=3.0895e-03 chi2 10992.68 {'lowTT': 23.0, 'lowEE': 396.14, 'camspec': 10541.7, 'actlens': 20.34, 'desi': 10.91} steps [(np.float64(10993.0), np.float64(10992.68)), (np.float64(10992.68), np.float64(10992.68))] 61s
+B x=1 c2=4.9511e-03 chi2 10998.04 {'lowTT': 23.07, 'lowEE': 397.31, 'camspec': 10543.55, 'actlens': 21.0, 'desi': 12.01} steps [(np.float64(11006.15), np.float64(10998.02)), (np.float64(10998.07), np.float64(10998.04)), (np.float64(10998.04), np.float64(10998.04))] 85s

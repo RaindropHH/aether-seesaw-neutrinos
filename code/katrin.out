@@ -1,0 +1,14 @@
+== effective m_beta^2 returned by a standard fit (E0, norm, background free) to noiseless theory spectra
+   A NO             d=0.01 mu0^2=0: formula -2.409e-05  fit(pocket filled) -2.411e-05 (chi2 7.3e-14)  fit(pocket empty) -2.411e-05 (chi2 8.6e-14)  eV^2
+   B NO             d=0.01 mu0^2=0.1: formula -1.014e-03  fit(pocket filled) -1.021e-03 (chi2 6.0e-09)  fit(pocket empty) -1.021e-03 (chi2 6.2e-09)  eV^2
+   A IO             d=0.01 mu0^2=0: formula -1.047e-06  fit(pocket filled) -1.048e-06 (chi2 3.4e-18)  fit(pocket empty) -1.048e-06 (chi2 7.9e-18)  eV^2
+   large mu0^2, NO  d=0.01 mu0^2=10: formula -9.903e-02  fit(pocket filled) -1.062e-01 (chi2 4.9e-03)  fit(pocket empty) -1.062e-01 (chi2 5.0e-03)  eV^2
+   large mu0^2, NO  d=0.01 mu0^2=30: formula -2.971e-01  fit(pocket filled) -3.356e-01 (chi2 1.2e-01)  fit(pocket empty) -3.346e-01 (chi2 1.2e-01)  eV^2
+   statistical error on m^2 of this simplified set-up: 0.075 eV^2 (illustrative; the real KATRIN error is +0.13/-0.15 eV^2)
+== KATRIN (2406.13516): m^2 = -0.14 +0.13 -0.15 eV^2
+   massless / benchmark A     m_beta^2=-2.40e-05: pull +1.077 sigma
+   benchmark B                m_beta^2=-1.00e-03: pull +1.069 sigma
+   mass, NO minimum           m_beta^2=+7.57e-05: pull +1.078 sigma
+   mass, IO minimum           m_beta^2=+2.45e-03: pull +1.096 sigma
+   approximate 95% lower limit m^2>-0.43 eV^2 gives delta*(mu0^2+...) < 0.43 eV^2 (Gaussian extrapolation of the quoted error)
+   statistics needed to see benchmark B at 1 sigma: sigma(m^2)=1e-3 eV^2, i.e. 140 times smaller error than KATRIN has now

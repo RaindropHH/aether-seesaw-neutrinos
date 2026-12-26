@@ -1,0 +1,16 @@
+constraint compatible with diffeo: True
+gauge invariance residual: {0}
+block structure ok: True
+TT normalisation h12: -c1*w**2 - c3*w**2 - q**2 + w**2
+0 T det degree 2  det at known pole = 0  factors: (689*w**2 - 693)/693
+0 V1 det degree 6  det at known pole = 0  factors: -8*(w - 1)**2*(w + 1)**2*(17809272*w**2 - 3963007)/59355219
+0 S det degree 12  det at known pole = 0  factors: 3016*(w - 1)**4*(w + 1)**4*(689*w**2 - 693)*(29558444500*w**2 - 3438777573)/185768939539633527
+1 T det degree 2  det at known pole = 0  factors: 
+1 V1 det degree 6  det at known pole = 0  factors: 
+1 S det degree 12  det at known pole = 0  factors: 
+2 T det degree 2  det at known pole = 0  factors: 
+2 V1 det degree 6  det at known pole = 0  factors: 
+2 S det degree 12  det at known pole = 0  factors: 
+3 T det degree 2  det at known pole = 0  factors: 
+3 V1 det degree 6  det at known pole = 0  factors: 
+3 S det degree 12  det at known pole = 0  factors: 

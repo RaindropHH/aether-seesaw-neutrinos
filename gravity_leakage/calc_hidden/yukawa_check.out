@@ -1,0 +1,2 @@
+fermion: LI coefficient 1/2 (gives Y^2/16pi^2 ln(L/mu) pslash);  a0-as = cf/3 + 2*cs/3 => dc_psi/dlnmu = Y^2/16pi^2 [c_psi - (cf/3 + 2*cs/3)]
+scalar : LI coefficient -1/2 ; (b0-bs) = cf + cg => dc_H/dlnmu = (2 gamma_H)[c_H - (cf + cg)/2] , 2gamma_H=2 N_c y^2/16pi^2

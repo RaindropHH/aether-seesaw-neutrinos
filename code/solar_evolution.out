@@ -1,0 +1,7 @@
+E [MeV]         [ 0.3    0.862  1.44   3.     5.     8.    12.   ]
+3nu            r0=0.02 evolved-adiabatic: [ 1.6e-06 -2.6e-06 -2.4e-05 -2.0e-06 -2.1e-06 -9.0e-05  1.5e-04]
+3nu            r0=0.05 evolved-adiabatic: [ 5.1e-07 -4.2e-06 -1.9e-05  1.2e-04  8.3e-05  5.1e-05  6.0e-05]
+3nu            r0=0.10 evolved-adiabatic: [ 1.1e-06 -3.9e-06 -7.3e-06  2.7e-05 -2.1e-05  1.1e-04  6.1e-05]
+aether d=5e-6  r0=0.02 evolved-adiabatic: [-3.3e-06 -2.0e-05 -6.1e-05  5.9e-05  4.3e-04 -8.2e-05  2.5e-04]
+aether d=5e-6  r0=0.05 evolved-adiabatic: [ 4.1e-06 -1.4e-05 -2.3e-05 -2.8e-05 -2.1e-05  2.3e-06 -2.2e-04]
+aether d=5e-6  r0=0.10 evolved-adiabatic: [ 1.8e-06  2.7e-06 -2.0e-05  1.1e-04 -5.3e-04  1.1e-04  3.2e-04]

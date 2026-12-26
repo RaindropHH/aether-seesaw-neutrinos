@@ -1,0 +1,24 @@
+gauge 0 {('H', 'v2'): True, ('f', 'v2'): True, ('H', 'm2'): True, ('f', 'm2'): True, ('H', 'e2'): True, ('f', 'e2'): True}
+gauge 1 {('H', 'v2'): True, ('f', 'v2'): True, ('H', 'm2'): True, ('f', 'm2'): True, ('H', 'e2'): True, ('f', 'e2'): True}
+gauge 2 {('H', 'v2'): True, ('f', 'v2'): True, ('H', 'm2'): True, ('f', 'm2'): True, ('H', 'e2'): True, ('f', 'e2'): True}
+Traceback (most recent call last):
+  File "gravity_leakage/calc_covariant/integrand.py", line 38, in <module>
+    d=diffs({c1:0,c2:0,c3:0,c4:0,g0:1,g1:1,be:1})
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "gravity_leakage/calc_covariant/integrand.py", line 19, in diffs
+    Kq=quad(L).subs(sub).subs(q,1); W=-2*inverse(Kq)
+                                         ^^^^^^^^^^^
+  File "gravity_leakage/calc_covariant/propagator.py", line 39, in inverse
+    i=ix(b); dm=DomainMatrix.from_Matrix(K.extract(i,i)).to_field(); inv=dm.inv().to_Matrix()
+                                                                         ^^^^^^^^
+  File "site-packages/sympy/polys/matrices/domainmatrix.py", line 2570, in inv
+    inv = self.rep.inv()
+          ^^^^^^^^^^^^^^
+  File "site-packages/sympy/polys/matrices/sdm.py", line 1025, in inv
+    return A.to_dfm_or_ddm().inv().to_sdm()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "site-packages/sympy/polys/matrices/ddm.py", line 947, in inv
+    ddm_iinv(ainv, a, K)
+  File "site-packages/sympy/polys/matrices/dense.py", line 543, in ddm_iinv
+    raise DMNonInvertibleMatrixError('Matrix det == 0; not invertible.')
+sympy.polys.matrices.exceptions.DMNonInvertibleMatrixError: Matrix det == 0; not invertible.

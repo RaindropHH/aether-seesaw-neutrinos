@@ -1,0 +1,6 @@
+rtol=1e-08 a0=1e-06 nq=24: max diff 1.4e-02 at z=1623, there |W theta_u^N|/|q|max=1.9e+02; theta_u^N diff 1.8e-04, phi diff 5.9e-05
+rtol=1e-10 a0=1e-06 nq=24: max diff 4.8e-04 at z=1623, there |W theta_u^N|/|q|max=1.9e+02; theta_u^N diff 6.2e-06, phi diff 2.0e-06
+rtol=1e-08 a0=1e-07 nq=24: max diff 1.7e-01 at z=1623, there |W theta_u^N|/|q|max=1.9e+02; theta_u^N diff 2.1e-03, phi diff 7.0e-04
+rtol=1e-10 a0=1e-07 nq=30: max diff 2.3e-03 at z=1623, there |W theta_u^N|/|q|max=1.9e+02; theta_u^N diff 3.0e-05, phi diff 9.8e-06
+rtol=1e-10 a0=3e-06 nq=30: max diff 2.7e-05 at z=1623, there |W theta_u^N|/|q|max=1.9e+02; theta_u^N diff 3.5e-07, phi diff 1.1e-07
+rtol=1e-10 a0=1e-06 nq=30: max diff 1.2e-04 at z=1623, there |W theta_u^N|/|q|max=1.9e+02; theta_u^N diff 1.5e-06, phi diff 5.0e-07

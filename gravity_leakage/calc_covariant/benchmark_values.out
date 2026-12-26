@@ -1,0 +1,88 @@
+photon dim-6 integrand: -8*(45*c14*c2*w**6 + 105*c14*c2*w**4 + 43*c14*c2*w**2 - c14*c2 + 30*c14*w**6 + 60*c14*w**4 + 6*c14*w**2 - 30*c2*w**4 - 60*c2*w**2 - 6*c2)/(15*(w - 1)**4*(w + 1)**4*(3*c14*c2*w**2 + c14*c2 + 2*c14*w**2 - 2*c2))
+  gauge independent: True
+
+Lam^2/(16pi^2M^2): {'1e+09': '1.10e-21', '1e+10': '1.10e-19', '1e+11': '1.10e-17', '1e+13': '1.10e-13'}
+
+=== A: c2=0.00028 c14=2e-07 s0=37.41 speed^2=1399  sqrt(c2c14)=7.48e-06
+ O(4):    A_H=-7.169e-08 A_f=-4.999e-08 A_H-A_f=-2.170e-08   | xi=1/6: A_H=-7.036e-08  xi=1: 1.673e-06
+ spatial: B_H=6.962e-06 B_f=-6.662e-08 B_H-B_f=7.029e-06   | xi=1/6: B_H=-8.885e-08  xi=1: 1.789e-04
+ ellipsoid check z=1: -7.169e-08 -4.999e-08 ; z=s0 (|k|<Lam/s0, E<Lam): 2.280e-09 -4.758e-11 ; z=1/s0: -1.196e-05 -4.795e-06
+ strong coupling: momentum 1.75e+14 GeV, energy 6.57e+15 GeV; sqrt(c14)M=1.07e+15
+  O(4)      L=1e+09: H-gam -7.88e-29  f-gam -5.50e-29  H-f -2.39e-29  c_tautau -1.67e-34
+  O(4)      L=1e+10: H-gam -7.88e-27  f-gam -5.50e-27  H-f -2.39e-27  c_tautau -1.91e-32
+  O(4)      L=1e+11: H-gam -7.88e-25  f-gam -5.50e-25  H-f -2.39e-25  c_tautau -2.15e-30
+  O(4)      L=1e+13: H-gam -7.88e-21  f-gam -5.50e-21  H-f -2.39e-21  c_tautau -2.64e-26
+  O(4)      natural-size scale: |dv|=1e-20 at L=1.1e+13; c_tautau=1e-29 at L=2.1e+11
+  spatial   L=1e+09: H-gam +7.65e-27  f-gam -7.32e-29  H-f +7.73e-27  c_tautau +5.41e-32
+  spatial   L=1e+10: H-gam +7.65e-25  f-gam -7.32e-27  H-f +7.73e-25  c_tautau +6.19e-30
+  spatial   L=1e+11: H-gam +7.65e-23  f-gam -7.32e-25  H-f +7.73e-23  c_tautau +6.98e-28
+  spatial   L=1e+13: H-gam +7.65e-19  f-gam -7.32e-21  H-f +7.73e-19  c_tautau +8.54e-24
+  spatial   natural-size scale: |dv|=1e-20 at L=1.1e+12; c_tautau=1e-29 at L=1.3e+10
+  paper c2  L=1e+09: H-gam +3.08e-25  f-gam +0.00e+00  H-f +3.08e-25  c_tautau +2.15e-30
+  paper c2  L=1e+10: H-gam +3.08e-23  f-gam +0.00e+00  H-f +3.08e-23  c_tautau +2.47e-28
+  paper c2  L=1e+11: H-gam +3.08e-21  f-gam +0.00e+00  H-f +3.08e-21  c_tautau +2.78e-26
+  paper c2  L=1e+13: H-gam +3.08e-17  f-gam +0.00e+00  H-f +3.08e-17  c_tautau +3.40e-22
+  paper c2  natural-size scale: |dv|=1e-20 at L=1.8e+11; c_tautau=1e-29 at L=2.1e+09
+  robust log Higgs xi=0.00: L_m2=-6.066e-07  dv_H=-4.27e-40
+  robust log Higgs xi=0.17: L_m2=-1.222e-07  dv_H=-8.61e-41
+  robust log Higgs xi=1.00: L_m2=-8.168e-06  dv_H=-5.75e-39
+  fermion m2 log L=-7.174e-08 (tau) dv=-1.23e-44; (top) -9.52e-41
+  dim-6 logs: photon L_e2=-1.593e-07, H-gam -8.694e-08, f-gam -1.898e-11; dv_f-dv_gam at p=1e6 GeV,Lam=1e11: -4.80e-37; photon -4.03e-33
+
+=== B: c2=0.0024 c14=2e-07 s0=109.35 speed^2=11957  sqrt(c2c14)=2.19e-05
+ O(4):    A_H=-6.846e-08 A_f=-5.000e-08 A_H-A_f=-1.846e-08   | xi=1/6: A_H=-7.037e-08  xi=1: 1.755e-06
+ spatial: B_H=2.134e-05 B_f=-6.666e-08 B_H-B_f=2.141e-05   | xi=1/6: B_H=-8.888e-08  xi=1: 5.383e-04
+ ellipsoid check z=1: -6.846e-08 -5.000e-08 ; z=s0 (|k|<Lam/s0, E<Lam): 8.622e-10 -5.575e-12 ; z=1/s0: -3.592e-05 -1.438e-05
+ strong coupling: momentum 1.03e+14 GeV, energy 1.12e+16 GeV; sqrt(c14)M=1.07e+15
+  O(4)      L=1e+09: H-gam -7.53e-29  f-gam -5.50e-29  H-f -2.03e-29  c_tautau -1.42e-34
+  O(4)      L=1e+10: H-gam -7.53e-27  f-gam -5.50e-27  H-f -2.03e-27  c_tautau -1.63e-32
+  O(4)      L=1e+11: H-gam -7.53e-25  f-gam -5.50e-25  H-f -2.03e-25  c_tautau -1.83e-30
+  O(4)      L=1e+13: H-gam -7.53e-21  f-gam -5.50e-21  H-f -2.03e-21  c_tautau -2.24e-26
+  O(4)      natural-size scale: |dv|=1e-20 at L=1.2e+13; c_tautau=1e-29 at L=2.3e+11
+  spatial   L=1e+09: H-gam +2.35e-26  f-gam -7.33e-29  H-f +2.35e-26  c_tautau +1.65e-31
+  spatial   L=1e+10: H-gam +2.35e-24  f-gam -7.33e-27  H-f +2.35e-24  c_tautau +1.89e-29
+  spatial   L=1e+11: H-gam +2.35e-22  f-gam -7.33e-25  H-f +2.35e-22  c_tautau +2.12e-27
+  spatial   L=1e+13: H-gam +2.35e-18  f-gam -7.33e-21  H-f +2.35e-18  c_tautau +2.60e-23
+  spatial   natural-size scale: |dv|=1e-20 at L=6.5e+11; c_tautau=1e-29 at L=7.3e+09
+  paper c2  L=1e+09: H-gam +2.64e-24  f-gam +0.00e+00  H-f +2.64e-24  c_tautau +1.85e-29
+  paper c2  L=1e+10: H-gam +2.64e-22  f-gam +0.00e+00  H-f +2.64e-22  c_tautau +2.11e-27
+  paper c2  L=1e+11: H-gam +2.64e-20  f-gam +0.00e+00  H-f +2.64e-20  c_tautau +2.38e-25
+  paper c2  L=1e+13: H-gam +2.64e-16  f-gam +0.00e+00  H-f +2.64e-16  c_tautau +2.92e-21
+  paper c2  natural-size scale: |dv|=1e-20 at L=6.2e+10; c_tautau=1e-29 at L=7.4e+08
+  robust log Higgs xi=0.00: L_m2=-6.452e-07  dv_H=-4.54e-40
+  robust log Higgs xi=0.17: L_m2=-1.222e-07  dv_H=-8.61e-41
+  robust log Higgs xi=1.00: L_m2=-8.745e-06  dv_H=-6.16e-39
+  fermion m2 log L=-6.846e-08 (tau) dv=-1.18e-44; (top) -9.09e-41
+  dim-6 logs: photon L_e2=-1.593e-07, H-gam -9.955e-08, f-gam -2.229e-12; dv_f-dv_gam at p=1e6 GeV,Lam=1e11: -5.64e-38; photon -4.03e-33
+
+=== c2=3e-3: c2=0.003 c14=2e-07 s0=122.20 speed^2=14933  sqrt(c2c14)=2.45e-05
+ O(4):    A_H=-6.827e-08 A_f=-5.000e-08 A_H-A_f=-1.827e-08   | xi=1/6: A_H=-7.037e-08  xi=1: 1.760e-06
+ spatial: B_H=2.391e-05 B_f=-6.666e-08 B_H-B_f=2.398e-05   | xi=1/6: B_H=-8.888e-08  xi=1: 6.026e-04
+ ellipsoid check z=1: -6.827e-08 -5.000e-08 ; z=s0 (|k|<Lam/s0, E<Lam): 7.688e-10 -4.464e-12 ; z=1/s0: -4.021e-05 -1.610e-05
+ strong coupling: momentum 9.70e+13 GeV, energy 1.19e+16 GeV; sqrt(c14)M=1.07e+15
+  O(4)      L=1e+09: H-gam -7.51e-29  f-gam -5.50e-29  H-f -2.01e-29  c_tautau -1.41e-34
+  O(4)      L=1e+10: H-gam -7.51e-27  f-gam -5.50e-27  H-f -2.01e-27  c_tautau -1.61e-32
+  O(4)      L=1e+11: H-gam -7.51e-25  f-gam -5.50e-25  H-f -2.01e-25  c_tautau -1.81e-30
+  O(4)      L=1e+13: H-gam -7.51e-21  f-gam -5.50e-21  H-f -2.01e-21  c_tautau -2.22e-26
+  O(4)      natural-size scale: |dv|=1e-20 at L=1.2e+13; c_tautau=1e-29 at L=2.3e+11
+  spatial   L=1e+09: H-gam +2.63e-26  f-gam -7.33e-29  H-f +2.64e-26  c_tautau +1.84e-31
+  spatial   L=1e+10: H-gam +2.63e-24  f-gam -7.33e-27  H-f +2.64e-24  c_tautau +2.11e-29
+  spatial   L=1e+11: H-gam +2.63e-22  f-gam -7.33e-25  H-f +2.64e-22  c_tautau +2.38e-27
+  spatial   L=1e+13: H-gam +2.63e-18  f-gam -7.33e-21  H-f +2.64e-18  c_tautau +2.91e-23
+  spatial   natural-size scale: |dv|=1e-20 at L=6.2e+11; c_tautau=1e-29 at L=7.0e+09
+  paper c2  L=1e+09: H-gam +3.30e-24  f-gam +0.00e+00  H-f +3.30e-24  c_tautau +2.31e-29
+  paper c2  L=1e+10: H-gam +3.30e-22  f-gam +0.00e+00  H-f +3.30e-22  c_tautau +2.64e-27
+  paper c2  L=1e+11: H-gam +3.30e-20  f-gam +0.00e+00  H-f +3.30e-20  c_tautau +2.98e-25
+  paper c2  L=1e+13: H-gam +3.30e-16  f-gam +0.00e+00  H-f +3.30e-16  c_tautau +3.65e-21
+  paper c2  natural-size scale: |dv|=1e-20 at L=5.5e+10; c_tautau=1e-29 at L=6.7e+08
+  robust log Higgs xi=0.00: L_m2=-6.474e-07  dv_H=-4.56e-40
+  robust log Higgs xi=0.17: L_m2=-1.222e-07  dv_H=-8.61e-41
+  robust log Higgs xi=1.00: L_m2=-8.778e-06  dv_H=-6.18e-39
+  fermion m2 log L=-6.828e-08 (tau) dv=-1.17e-44; (top) -9.07e-41
+  dim-6 logs: photon L_e2=-1.593e-07, H-gam -1.003e-07, f-gam -1.785e-12; dv_f-dv_gam at p=1e6 GeV,Lam=1e11: -4.52e-38; photon -4.03e-33
+
+GR part under a spatial (Lorentz-violating) cut-off on everything: {"('H', 0, 'Bgr')": '-4/3', "('H', 1, 'Bgr')": '8/3', "('H', 2, 'Bgr')": '-8', "('f', 0, 'Bgr')": '-5/3'}
+f-gam |dv|=1e-20 at L=2.3e+09
+H-f |dv|=1e-20 at L=5.2e+09
+H-f c_tautau=1e-29 at L=6.8e+07
+smallest c14 with strong-coupling momentum >= Lam: {'A,1e+09': '2.0e-14', 'A,1e+10': '4.4e-13', 'A,1e+11': '9.5e-12', 'A,1e+13': '4.4e-09', 'B,1e+09': '4.2e-14', 'B,1e+10': '9.0e-13', 'B,1e+11': '1.9e-11', 'B,1e+13': '9.0e-09'}

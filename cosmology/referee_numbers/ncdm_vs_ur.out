@@ -1,0 +1,12 @@
+Loading ACT DR6 lensing likelihood v1.2...
+massless best fit ur c2=1e-08                  10995.5597 zre 7.85 {'lowTT': 22.967, 'lowEE': np.float64(396.345), 'camspec': np.float64(10543.949), 'actlens': np.float64(20.269), 'desi': 11.302}
+massless best fit relic m'=1e-9 c2=1e-08       10995.5189 zre 7.85 {'lowTT': 22.967, 'lowEE': np.float64(396.345), 'camspec': np.float64(10543.914), 'actlens': np.float64(20.263), 'desi': 11.302}
+massless best fit ur c2=0.0025                 10999.5998 zre 7.83 {'lowTT': 22.944, 'lowEE': np.float64(396.325), 'camspec': np.float64(10547.3), 'actlens': np.float64(20.95), 'desi': 11.355}
+massless best fit relic m'=1e-9 c2=0.0025      10999.6849 zre 7.83 {'lowTT': 22.944, 'lowEE': np.float64(396.325), 'camspec': np.float64(10547.383), 'actlens': np.float64(20.952), 'desi': 11.355}
+B best fit point ur c2=1e-08                   11009.0893 zre 6.79 {'lowTT': 23.26, 'lowEE': np.float64(396.02), 'camspec': np.float64(10550.771), 'actlens': np.float64(28.003), 'desi': 10.598}
+B best fit point relic m'=1e-9 c2=1e-08        11009.0104 zre 6.79 {'lowTT': 23.26, 'lowEE': np.float64(396.02), 'camspec': np.float64(10550.703), 'actlens': np.float64(27.992), 'desi': 10.598}
+B best fit point ur c2=0.0025                  10993.3302 zre 6.78 {'lowTT': 23.225, 'lowEE': np.float64(395.987), 'camspec': np.float64(10542.026), 'actlens': np.float64(21.027), 'desi': 10.627}
+B best fit point relic m'=1e-9 c2=0.0025       10993.3397 zre 6.78 {'lowTT': 23.225, 'lowEE': np.float64(395.987), 'camspec': np.float64(10542.041), 'actlens': np.float64(21.022), 'desi': 10.627}
+B fit settings                                 10991.7558 zre 6.77 {'lowTT': 22.997, 'lowEE': np.float64(396.006), 'camspec': np.float64(10541.554), 'actlens': np.float64(20.152), 'desi': 10.61}
+B l_max_ncdm=40                                10991.7536 zre 6.77 {'lowTT': 22.997, 'lowEE': np.float64(396.006), 'camspec': np.float64(10541.552), 'actlens': np.float64(20.152), 'desi': 10.61}
+B ncdm_fluid_approximation=3                   10991.8216 zre 6.77 {'lowTT': 22.996, 'lowEE': np.float64(396.005), 'camspec': np.float64(10541.611), 'actlens': np.float64(20.162), 'desi': 10.61}

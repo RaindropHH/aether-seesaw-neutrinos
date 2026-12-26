@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+env/
+# LaTeX
+*.aux
+*.log
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+# downloaded data (see data/SOURCES.txt)
+data/*
+!data/SOURCES.txt
+!data/README.md
+# software and data for the cosmological fits (see cosmology/README.md)
+cosmology/class_ref
+cosmology/class_aether
+cosmology/eftcamb
+cosmology/packages
+cosmology/extlik
+cosmology/fit_external/ext/
+# large or intermediate results
+*.pkl
+*.so
+*.npy
+cosmology/fit_posteriors/chains/*.npz
+cosmology/fit_posteriors/design/
+cosmology/fit_posteriors/rw/
+cosmology/fit_posteriors/eft/*.npz
+cosmology/fit_posteriors/eft/*.svg
+cosmology/fit_posteriors/eft/fbpost.json
+cosmology/fit_posteriors/eft/pairs/
+cosmology/setup/eftcamb_out/
+cosmology/setup/mcmc_*.npz
+cosmology/class_tests/eft_on/
+cosmology/class_tests/results.npz
+cosmology/independent_solver/out/class_ref.npz
+cosmology/independent_solver/out/model_*.npz
+cosmology/independent_solver/out/nearcrit_B.npz
+cosmology/independent_solver/out/eftcamb/
+cosmology/fit_external/out/b2_jobs
+cosmology/fit_external/out/b2.err
+cosmology/**/logs/*
+!cosmology/**/logs/*.out
+!cosmology/**/logs/.gitkeep

@@ -1,0 +1,7 @@
+tau0 here 14175.518  CAMB 14175.489 Mpc
+k=0.0003 S: delta_c/CAMB z=0 -1.00000, range over a>1e-4 [-1.00000,-0.99992]; max|Weyl-CAMB|/max = 2.44e-04  (4s)
+k=0.001 S: delta_c/CAMB z=0 -0.99999, range over a>1e-4 [-0.99999,-0.99991]; max|Weyl-CAMB|/max = 2.08e-04  (5s)
+k=0.003 S: delta_c/CAMB z=0 -0.99997, range over a>1e-4 [-0.99997,-0.99990]; max|Weyl-CAMB|/max = 1.96e-04  (9s)
+k=0.01 S: delta_c/CAMB z=0 -0.99986, range over a>1e-4 [-0.99994,-0.99986]; max|Weyl-CAMB|/max = 1.93e-04  (19s)
+k=0.03 S: delta_c/CAMB z=0 -0.99957, range over a>1e-4 [-0.99992,-0.99957]; max|Weyl-CAMB|/max = 2.04e-04  (46s)
+k=0.1 S: delta_c/CAMB z=0 -0.99911, range over a>1e-4 [-0.99983,-0.99911]; max|Weyl-CAMB|/max = 1.60e-04  (123s)
