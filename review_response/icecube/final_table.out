@@ -1,0 +1,59 @@
+own HESE limit without aligned term, weakest over x: {('NO', '+'): '6.0e-31', ('NO', '-'): '5.9e-31', ('IO', '+'): '5.9e-31', ('IO', '-'): '5.5e-31'} published 2e-31
+
+1. delta=0.01, uniform reduction r. c_crit from BF>10 (HESE-7.5), range over ordering and sign
+   r     weakest x (own)      x=1/3               x=0                 x=1               | dilution=c(r)/c(0)  2e-31 x dilution
+     1   4.2e-28-4.5e-28     4.0e-28-4.3e-28     8.6e-29-1.0e-28     3.5e-30-1.2e-29  | 736-762   1.5e-28-1.5e-28
+   0.3   1.3e-28-1.4e-28     1.2e-28-1.3e-28     2.6e-29-3.1e-29     1.1e-30-3.5e-30  | 222-229   4.4e-29-4.6e-29
+   0.1   4.2e-29-4.5e-29     4.0e-29-4.3e-29     8.6e-30-1.0e-29     3.6e-31-1.2e-30  | 74-77   1.5e-29-1.5e-29
+  0.03   1.3e-29-1.4e-29     1.2e-29-1.3e-29     2.6e-30-3.2e-30     1.1e-31-3.6e-31  | 23-24   4.6e-30-4.8e-30
+     0   5.5e-31-6.0e-31     5.1e-31-5.6e-31     4.2e-32-5.4e-32     1.3e-33-6.9e-33  | 1-1   2.0e-31-2.0e-31
+
+2. other criteria at r=1 (weakest over x / x=1/3 / x=0), NO, sign -
+   BF3     1.5e-28 / 1.5e-28 / 5.2e-29 ; x without any limit: []
+   BF10    4.4e-28 / 4.2e-28 / 8.8e-29 ; x without any limit: []
+   BF31.6  inf / inf / 1.3e-28 ; x without any limit: [0.25, 0.33, 0.42, 0.5, 0.6]
+   M95     inf / 2.3e-28 / 2.6e-29 ; x without any limit: [0.42, 0.5, 0.6]
+   M95s    1.6e-28 / 1.4e-28 / 2.7e-29 ; x without any limit: []
+
+3. constant counterterm tuned at 100 TeV: weakest x, BF>10, dilution
+   r100=0.10: own 4.1e-29/4.1e-29  dilution 68/69
+   r100=-0.00: own 2.8e-29/2.9e-29  dilution 47/49
+   r100=-0.10: own 6.9e-29/7.0e-29  dilution 116/119
+   r100=-1.00: own 4.9e-28/5.0e-28  dilution 817/841
+   r100=0.02: own 2.4e-29/2.5e-29  dilution 40/42
+   r100=0.04: own 2.5e-29/2.5e-29  dilution 41/43
+   r100=0.06: own 3.0e-29/3.0e-29  dilution 49/50
+   smallest dilution reached: 42 -> c_crit cannot fall below about 8.3e-30 (published limit x dilution)
+
+4. delta dependence, r=1, NO, sign -: dilution x 2e-31 (weakest x)  | paper c_crit
+   2e-06  2.3e-31 | 2.3e-31
+   1e-04  1.9e-30 | 1.7e-30
+   1e-03  1.6e-29 | 1.6e-29
+   5e-02  6.8e-28 | 7.7e-28
+
+5. theta23 in 0.43-0.59, delta_CP free: weakest x ['NO+ 4.4e-28', 'NO- 4.5e-28', 'IO+ 4.5e-28', 'IO- 4.4e-28']
+
+6. largest natural Lambda [GeV], case (iii) eta=c2, xi=0; predicted c_tautau at 1e10 GeV: {'A': '-6.4e-30', 'B': '-5.6e-29'}
+   r=1                              c_crit=1.5e-28  A 4.7e+10  B 1.6e+10
+   r=0.3                            c_crit=4.5e-29  A 2.6e+10  B 9.0e+09
+   r=0.1                            c_crit=1.5e-29  A 1.5e+10  B 5.2e+09
+   r=0.03                           c_crit=4.6e-30  A 8.6e+09  B 2.9e+09
+   r=0                              c_crit=2.0e-31  A 1.8e+09  B 6.3e+08
+   best cancellation by a constant  c_crit=8.3e-30  A 1.1e+10  B 3.9e+09
+   own BF>10, r=1, weakest x        c_crit=4.4e-28  A 8.0e+10  B 2.8e+10
+   own BF>10, r=1, (0:1:0)          c_crit=8.8e-29  A 3.6e+10  B 1.2e+10
+   own BF>10, r=1, (1:0:0)          c_crit=3.5e-30  A 7.5e+09  B 2.6e+09
+   MESE SPL 95%, r=1, (1:2:0)       c_crit=1.4e-28  A 4.5e+10  B 1.6e+10
+   MESE BPL 95%, r=1, (1:2:0)       c_crit=2.3e-28  A 5.8e+10  B 2.0e+10
+   MESE SPL 95%, r=1, (0:1:0)       c_crit=2.7e-29  A 2.0e+10  B 6.9e+09
+   other cases at r=1, c_crit=1.5e-28: {'A i': '9.2e+11', 'A ii': '5.6e+10', 'A iii': '4.7e+10', 'A iii eta=delta': '8.1e+09', 'A iv': '3.1e+08', 'B i': '9.9e+11', 'B ii': '3.2e+10', 'B iii': '1.6e+10', 'B iii eta=delta': '8.1e+09', 'B iv': '3.1e+08'}
+
+7. tuning. Smallest |r| for which Lambda=1e10 GeV passes (c_crit = 2e-31 x dilution, linear in r):
+   A Lambda=1e+10: |r|>0.04 ;  passes even at the best constant cancellation
+   A Lambda=2e+10: |r|>0.17 ;  fails only if a counterterm cancels 83-117% of the loop
+   B Lambda=1e+10: |r|>0.38 ;  fails only if a counterterm cancels 62-138% of the loop
+   B Lambda=2e+10: |r|>1.54 ;  fails only if a counterterm cancels -54-254% of the loop
+   counterterm of non-logarithmic natural size y^2/8pi^2: 1/ell = 7% of the loop at 100 TeV (ell=14.6) -> r=0.93-1.07
+   r=0.3 needs a tuning of 1/r = 3 ; Lambda falls by sqrt(r) = 0.55
+   r=0.1 needs a tuning of 1/r = 10 ; Lambda falls by sqrt(r) = 0.32
+   r=0.03 needs a tuning of 1/r = 33 ; Lambda falls by sqrt(r) = 0.17

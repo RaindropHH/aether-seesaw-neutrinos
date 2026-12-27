@@ -1,0 +1,10 @@
+# downloaded code and data, large intermediate results
+public_code/
+data/
+design/
+desruns/
+sim/
+logs/
+post/*.npz
+/*.npz
+*.npy

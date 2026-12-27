@@ -1,0 +1,5 @@
+E=1e+03 GeV: delta < 0.062
+E=3e+03 GeV: delta < 0.065
+E=1e+04 GeV: delta < 0.071
+E=2e+04 GeV: delta < 0.073
+E_LV(delta=0.01) = 3.68 TeV  ratio aligned/mass at 100 TeV: 611

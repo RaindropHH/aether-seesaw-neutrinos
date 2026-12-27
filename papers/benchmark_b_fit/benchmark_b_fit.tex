@@ -25,7 +25,7 @@
 \normalsize Companion to ``Neutrino oscillation with zero vacuum mass: the aether seesaw''\\
 and ``Does Lorentz violation leak through gravity?''}
 \author{RaindropHH}
-\date{25 December 2026 (condition $x<\frac23$ added to Eq.~\eqref{eq:crit} on 26 December 2026)}
+\date{Version 2, 27 December 2026}
 \begin{document}
 \maketitle
 
@@ -78,7 +78,7 @@ Each of the three channels $i$ has a mixing energy $m'_i$ and the dispersion rel
 E_-(p)=p+\frac{\delta p}{2}-\sqrt{\Big(\frac{\delta p}{2}\Big)^2+m_i'^2},\qquad
 m_i'^2=\frac{\delta}{2}\Big(\mu_0^2+\Delta m^2_{31}-\{0,\,\Delta m^2_{21},\,\Delta m^2_{31}\}\Big). \label{eq:disp}
 \end{equation}
-Here $1+\delta$ is the speed of the hidden fermions, and $\mu_0^2$ is a common offset that oscillations cannot see. The splittings are $\Delta m^2_{21}=7.388\times10^{-5}\eV^2$ and $\Delta m^2_{31}=2.509\times10^{-3}\eV^2$. The benchmarks are
+Here $1+\delta$ is the speed of the hidden fermions, and $\mu_0^2$ is a common offset that oscillations cannot see. The splittings are $\Delta m^2_{21}=7.388\times10^{-5}\eV^2$ and $\Delta m^2_{31}=2.509\times10^{-3}\eV^2$ (JUNO \cite{JUNO2026}, normal ordering). The benchmarks are
 \begin{center}
 \begin{tabular}{lcccc}
 \toprule
@@ -103,7 +103,7 @@ S=-\frac{M^2}{2}\int\!d^4x\sqrt{-g}\,\Big[R+c_1(\nabla_\mu u_\nu)^2+c_2(\nabla_\
 For the khronon, $u_\mu\propto\partial_\mu T$ with $T$ a scalar field. Write $c_{13}=c_1+c_3$ and $c_{14}=c_1+c_4$. The fit uses:
 \begin{itemize}[nosep,leftmargin=*]
 \item $c_{13}=0$. Gravitational waves then travel at the speed of light, as GW170817 requires \cite{GW170817}.
-\item $c_{14}$ non-zero, but small enough not to change the CMB. At this size of $c_2$, local tests need $c_{14}\le2\times10^{-7}$ \cite{Oost2018}. The equations below are the limit $c_{14}\to0$. A separate solver finds that $c_{14}=2\times10^{-7}$ changes the CMB spectra by less than $4\times10^{-6}$ (relative). Setting $c_{14}=0$ \emph{exactly} is not meant: the theory then has an ill-behaved extra mode \cite{JP2025}.
+\item $c_{14}$ non-zero, but small enough not to change the CMB. At this size of $c_2$, local tests need $c_{14}\le2\times10^{-7}$ \cite{Oost2018}, if $|\alpha_2|\le10^{-7}$ is taken as the limit. The weaker limit in Section~\ref{sec:other} would allow $4.8\times10^{-7}$. The equations below are the limit $c_{14}\to0$. A separate solver finds that $c_{14}=2\times10^{-7}$ changes the CMB spectra by less than $4\times10^{-6}$ (relative). Setting $c_{14}=0$ \emph{exactly} is not meant: the theory then has an ill-behaved extra mode \cite{JP2025}.
 \item $c_2>0$ free. This is the only gravitational parameter that matters here.
 \end{itemize}
 In a homogeneous universe $c_2$ only rescales the gravitational constant that enters the expansion rate,
@@ -114,8 +114,8 @@ Bodies in the laboratory and in the Solar System still attract with $G$. For B t
 
 \subsection{Premises that are not derived}\label{sec:premises}
 \begin{itemize}[nosep,leftmargin=*]
-\item \emph{No relic $S$ particles.} Production below the weak scale is negligible. If the $S$ fields were once in equilibrium at higher temperature, they add 0.14 to the effective number of neutrinos and 10\% of the energy shift is lost (Section~\ref{sec:limits}).
-\item \emph{No level crossing.} The relics stay on the branch $E_-$. The Hubble rate is many orders of magnitude smaller than the gap between the branches.
+\item \emph{No relic $S$ particles.} The known couplings make a negligible number: about $2\times10^{-7}$ (B) or $5\times10^{-9}$ (A) of the equilibrium number, from mixing below the weak scale. Unknown physics at the cut-off energy of the theory could make more. The premise therefore requires a reheating temperature below about the cut-off, and no strong direct coupling of $S$ to ordinary matter \cite{Theory}. This is an extra condition, which version 1 did not state. If the $S$ fields were once in equilibrium, they add 0.14 (B) or 0.09 (A, which has two $S$ fields) to the effective number of neutrinos, and 10\% of the energy shift is lost (Section~\ref{sec:limits}).
+\item \emph{No level crossing.} The relics stay on the branch $E_-$. The gap to the other branch is at least $2m'_i$. For $q\ge0.01\,T_\nu$ the expansion moves a relic from $E_-$ to the other branch with a probability below $10^{-41}$. The point where $E_-$ itself passes through zero, at $p_F=m'/\sqrt{1+\delta}$, is not a level crossing. Nothing mixes there, and in a homogeneous universe the occupation $f_0(q)$ of a mode does not change.
 \item Space is flat, and dark energy is a cosmological constant.
 \end{itemize}
 
@@ -160,6 +160,12 @@ In a Lorentz-invariant theory the last two are equal. Here they differ, and thei
 \begin{equation}
 \mathcal S=3a^2(\text{energy flux}-\text{momentum density})=-\frac{3k}{a^2}\avg{q\,w\,\Psi_1}. \label{eq:S}
 \end{equation}
+
+\paragraph{Negative energies.} For $p<p_F=m'/\sqrt{1+\delta}$ a relic has $\epsilon<0$. Its energy flux is then opposite to its momentum, as Eq.~\eqref{eq:mom} says. No equation divides by $\epsilon$. The factor $w$ equals 1 at $\epsilon=0$ and grows as $1/p$ for $p\to0$, but it enters only through $Dw$, $q^2D\epsilon w$, $q^3w$ and, in Section~\ref{sec:vector}, $q^3Dw^2/v$. All of these stay finite. The ratio $P_\nu/\rho_\nu$ diverges where $\rho_\nu=0$ ($z\simeq41$ for B, $3.4$ for A). Ratios with $\rho_\nu+P_\nu$ in the denominator, such as the mean velocity, diverge where that sum is zero ($z\simeq31$ and $2.3$). The code forms such ratios only for output, and the factor cancels again in the matter spectrum.
+
+The relics alone thus violate the weak and null energy conditions at late times. The homogeneous total does not: the relics lower $\rho+P$ by at most 0.5\% (B) or 0.05\% (A).
+
+As a test, the relic equation was also solved as a line-of-sight integral with its own momentum grid, with the metric and $\theta_u$ taken from CLASS. For B, with 60 multipoles (130 at $k=0.05\,{\rm Mpc}^{-1}$), the two agree on $\delta\rho_\nu$ between $z=42$ and $20$ to about $1.3\times10^{-3}$ of the typical size of the integrand or better, for $k=0.001$ to $0.05\,{\rm Mpc}^{-1}$. With only 20 multipoles $\delta\rho_\nu$ is off by several per cent at late times. This hardly matters for the spectra: other values of $l_{\max}$, momentum grids and tolerances change the CMB and matter spectra by less than $5\times10^{-4}$, apart from a deliberately coarse grid of 6 momenta ($8\times10^{-4}$).
 
 \subsection{Metric and preferred frame}
 $\delta\rho$, $(\rho+P)\theta$, $\delta P$ and $(\rho+P)\sigma$ are sums over all species, and the relic momentum density enters $(\rho+P)\theta$.
@@ -229,6 +235,8 @@ Supernovae & Pantheon+ \cite{Pantheon} or the recalibrated DES sample, ``DES-Dov
 The two main combinations share data. They are not independent tests.
 
 \paragraph{Fits.} Every model has the six \LCDM\ parameters: densities of baryons and of cold dark matter, the angular size of the sound horizon $\theta_s$, the amplitude $A_s$ and tilt $n_s$ of the primordial spectrum, and $\tau$. Calibration and foreground parameters are fitted too. B and A at the bound have no further \emph{fitted} parameter, but $\delta$, $\mu_0^2$ and $c_2$ were chosen by hand. Models with free $c_2$ have one more. The quantity quoted is $\chi^2=-2\ln\mathcal L$ plus the calibration priors, where $\mathcal L$ is the likelihood. It always comes from a real CLASS run at the final point. The 2018 EE likelihood is a coarse table; it is interpolated. Non-linear lensing uses HMcode 2015 \cite{HMcode}. The likelihoods are those of the Cobaya package \cite{Cobaya}. Fits repeated from other starting points agree within 0.04.
+
+\paragraph{Check of the inputs.} Data sets were fitted alone and compared with their publications. The optical depths from the two EE tables, the DESI and supernova values of $\Omega_m$ and the lensing amplitudes agree within $0.7\,\sigma$. For $0.06\eV$ in P-ACT-L+DESI the $\chi^2$ of low-$\ell$ TT, the Planck spectra, lensing and DESI each agree with the table of Ref.~\cite{ACTDR6} within 0.5. The released DESI covariance is about 6\% wider than the errors printed in Ref.~\cite{DESIBAO} in one bin ($z=0.934$) and 1 to 2\% in the others. With the printed errors the differences in $\chi^2$ change by at most 0.3, without refitting.
 
 \paragraph{Reading the numbers.} For one extra parameter, $\sqrt{|\dchi|}$ is the significance in $\sigma$. It is quoted one-sided, because $c_2$ cannot be negative. An upper limit at 95\% means $\dchi=2.71$ above the minimum of the family. ``Bayes factor'' is the ratio $\mathcal B$ of the probabilities of the data in two models, averaged over their priors. $\ln\mathcal B=1$ means odds of 2.7 to 1. It depends on the prior given to $c_2$.
 
@@ -367,22 +375,33 @@ The unphysical factor $A_L$ does much the same as $c_2$. It gains 3.72 in the ba
 In P-ACT-L+DESI the loss of B against massless GR ($+1.14$) comes from lensing ($+1.25$), calibration ($+0.94$), the Planck spectra ($+0.44$) and DESI ($+0.38$). The ACT spectra themselves prefer B ($-1.69$), but they prefer massless $+\,c_2$ almost as much ($-1.4$).
 
 \section{Published limits on \texorpdfstring{$c_2$}{c2}}\label{sec:pub}
-Version 2 of the theory paper reported a mild tension between B and a published limit; version 3 withdraws it. Frusciante and Benetti \cite{Frusciante2021} fitted low-energy Ho\v rava gravity, where $c_2=\lambda-1$, to Planck 2018, BICEP2/Keck, CMB lensing, weak-lensing and supernova data. They find $c_2<6.3\times10^{-4}$ (with Pantheon supernovae) or $7.9\times10^{-4}$ (with JLA) for massless neutrinos, and $<1.6\times10^{-3}$ with free neutrino mass, at 95\%. This limit is \emph{not reproduced} here (Fig.~\ref{fig:pub}).
+Version 2 of the theory paper reported a mild tension between B and a published limit; version 3 withdraws it. Frusciante and Benetti \cite{Frusciante2021} fitted low-energy Ho\v rava gravity, where $c_2=\lambda-1$, to Planck 2018, BICEP2/Keck, CMB lensing, weak-lensing and supernova data. They find $c_2<6.3\times10^{-4}$ (with Pantheon supernovae) or $7.9\times10^{-4}$ (with JLA) for massless neutrinos, and $<1.6\times10^{-3}$ with free neutrino mass, at 95\%. The present calculation gives a limit about nine times weaker (Fig.~\ref{fig:pub}). A likely reason, not confirmed, is the time at which the modified perturbations are switched on.
 \begin{itemize}[nosep,leftmargin=*]
 \item With nearly the same data (BICEP2/Keck left out, DES Y1 reduced to a Gaussian on two numbers) and the same prior on $c_2$, flat in $\log_{10}c_2$ from $10^{-13}$, the present calculation gives $c_2<5.6\times10^{-3}$. With a prior flat in $c_2$ the mean is $(4.5\pm2.0)\times10^{-3}$.
-\item If the gravitational perturbations are switched on only at $a=0.01$, the limit becomes $5.5\times10^{-4}$, close to the published one. But the spectra shown in the published paper agree with an \emph{early} switch-on. So this is not established as the cause.
+\item If the code of this paper switches the modified perturbations on only at $a=0.01$, this limit falls to $5.5\times10^{-4}$.
+\item EFTCAMB \cite{EFTCAMB}, the code behind the published fit, uses the perturbations of GR until a chosen scale factor. The default is $a=0.01$. The parameter file of the stand-alone code sets $10^{-8}$, but no file of the public EFTCosmoMC package sets it. The fit was repeated with the public 2019 code, the published priors on $\lambda-1$ and on the second parameter $\eta$ of Ho\v rava gravity (not the metric potential $\eta$ of Section~\ref{sec:eq}), BICEP2/Keck and the full DES Y1 likelihood. With Pantheon (JLA) and massless neutrinos the results are
+\begin{center}\small
+\begin{tabular}{lcccc}
+\toprule
+ & $c_2$, 95\% & $1-G_{\rm cosmo}/G$, 95\% & $H_0$ [km/s/Mpc] & $\sigma_8$\\ \midrule
+switched on at $a=10^{-8}$ & $5.9\,(6.2)\times10^{-3}$ & $9.0\times10^{-3}$ & $69.1\pm0.6$ & $0.825\pm0.010$\\
+switched on at $a=0.01$ & $8.5\,(8.1)\times10^{-4}$ & $1.9\times10^{-3}$ & $68.75\pm0.45$ & $0.818\pm0.006$\\
+published & $6.3\,(7.9)\times10^{-4}$ & $1.9\times10^{-3}$ & $68.74\pm0.47$ & $0.819\pm0.006$\\ \bottomrule
+\end{tabular}
+\end{center}
+The last three columns are for Pantheon. The limits on $c_2$ are rounded to two decimals in $\log_{10}c_2$. The first row comes from an emulator; direct runs of the code lower $5.9$ to about $5.0\times10^{-3}$. Free $\eta$, BICEP2/Keck, the full DES likelihood, the code version and the neutrino mass each change the limit by less than a factor 1.6. The largest of these changes comes from the code: the 2019 module has a wrong factor in the time derivative of the expansion rate, and with it corrected the two Pantheon limits become $3.9\times10^{-3}$ and $7.7\times10^{-4}$ (emulator only). A separate calculation without the emulator and without BICEP2/Keck gives $5.9\times10^{-3}$ and $1.1\times10^{-3}$. The late limit depends mainly on the lower end of the logarithmic prior: in the separate calculation it is $1.2$, $1.7$ or $2.2\times10^{-3}$ for a prior that starts at $10^{-13}$, $10^{-8}$ or $10^{-5}$.
+\item This is a likely cause, not an established one. The spectra shown in the published paper need an early switch-on ($a\le10^{-5}$), so the figure and the chains would have been made with different settings. The run files are not public. The published chains are flat in $\log_{10}$ of the parameters, which the public package does not offer, so the authors probably used a modified version. A switch-on at $a=10^{-3}$ or $0.03$ gives nearly the same limit. The agreement in $H_0$ and $\sigma_8$ is weak evidence, because any cause that keeps $c_2$ small gives the same values. The published results for Planck and BICEP2/Keck alone fit neither switch-on time (mean of $\log_{10}c_2$; with free neutrino mass also the errors). The differences in the information criterion (3.7 to 6.1, against 0.5 to 1.0 here) are not explained either.
 \item In our CMB+DESI fits with massless neutrinos, $\chi^2$ is 3.3 above the minimum at $c_2=6.3\times10^{-4}$ and 1.3 above it at $1.6\times10^{-3}$.
 \end{itemize}
-The origin of the difference is unknown. The published limit should not be used against B, and this paper does not claim that it is wrong.
+With a switch-on at $a=0.01$ the expansion rate is modified at all times, but the perturbations follow GR before that. The result is then not a limit on the theory solved at all times, which is what is fitted here. If the published chains were run in this way, which only their authors can confirm, the published limit does not count against B. Even with this switch-on, $\chi^2$ at the $c_2$ of B is only about 0.3 above $c_2=0$ and 1.1 above the minimum (separate calculation, massless neutrinos). The published limit is therefore neither used against B nor called wrong.
 
 \begin{figure}[tb]\centering
 \includegraphics[width=\textwidth]{fig6_published_limit.pdf}
-\caption{$c_2$ with massless neutrinos for several data sets. Left: median, 68\% and 95\% ranges with a prior flat in $c_2$. Right: 95\% upper limits with a prior flat in $\log_{10}c_2$. The dashed line is the published limit for the data of the fourth row. $^*$DES Y1 enters here only as a Gaussian on two numbers.}\label{fig:pub}
+\caption{$c_2$ with massless neutrinos for several data sets. Left: median, 68\% and 95\% ranges with a prior flat in $c_2$. Right: 95\% upper limits with a prior flat in $\log_{10}c_2$. Open diamonds: limits from the public EFTCAMB code with the data of the published fit, computed only with the logarithmic prior. The dashed line is the published limit for these data (fifth row). $^*$In the fourth row DES Y1 enters only as a Gaussian on two numbers.}\label{fig:pub}
 \end{figure}
 
-Wen et al.\ \cite{Wen2026} studied the same change of the expansion rate, with $0.06\eV$ neutrinos and a simplified fluid in place of the khronon. Their main result, from Planck, ACT and SPT spectra with DESI, is a preference of $3.3\,\sigma$ for weaker gravity on cosmological scales, equivalent to $c_2=(5.4\pm1.7)\times10^{-3}$. SPT data are not used in this paper, so that number is not tested here. Their result for the data closest to ours (Planck PR4 and DESI) corresponds to $c_2=(4.1\pm2.1)\times10^{-3}$, or $2.0\,\sigma$. Ours for $0.06\eV+c_2$ is $(4.4\pm1.4)\times10^{-3}$. The two agree, but they use largely the same data. With massless neutrinos ours is $(3.1\pm1.3)\times10^{-3}$, and for P-ACT-L+DESI $(2.3\pm1.3)\times10^{-3}$.
+Wen et al.\ \cite{Wen2026} studied the same change of the expansion rate, with $0.06\eV$ neutrinos and a simplified fluid in place of the khronon. Their main result, from Planck, ACT and SPT spectra with DESI, is a preference of $3.3\,\sigma$ for weaker gravity on cosmological scales, equivalent to $c_2=(5.4\pm1.7)\times10^{-3}$. Sound waves in that fluid travel at the speed of light. Their run with a fast fluid, which they say is the one that applies to a khronon, gives $(3.9\pm1.3)\times10^{-3}$, or $2.9\,\sigma$. SPT data are not used in this paper, so these numbers are not tested here. Their result for the data closest to ours (Planck PR4 and DESI) corresponds to $c_2=(4.1\pm2.1)\times10^{-3}$, or $2.0\,\sigma$. Ours for $0.06\eV+c_2$ is $(4.4\pm1.4)\times10^{-3}$. The two agree, but they use largely the same data. Theirs has other likelihood codes for the high-$\ell$ and low-$\ell$ EE Planck spectra and no lensing data. With massless neutrinos ours is $(3.1\pm1.3)\times10^{-3}$, and for P-ACT-L+DESI $(2.3\pm1.3)\times10^{-3}$.
 
-\clearpage
 \section{Other tests}\label{sec:other}
 \subsection{Vector modes: what \texorpdfstring{$u^\mu$}{u} is matters}\label{sec:vector}
 A khronon has no transverse modes. A general aether vector has them. For its transverse part $V$ the equation of motion, with $c_{13}=0$, has the stiffness
@@ -417,7 +436,9 @@ DES Y6 3$\times$2pt \cite{DESY63x2} & $+8.2$ & $+6.1$ & $+3.4$ & $-1.25$\\ \bott
 \end{center}
 $Z$ is the likelihood averaged over the CMB+DESI posterior. ``3$\times$2pt'' combines galaxy shapes and positions. The surveys overlap, so the rows are alternatives and must not be added. The size of the penalty depends strongly on the survey. It also needs DESI: for CMB data alone and DES Y6 3$\times$2pt the first three numbers are $-1.4$, $-1.4$ and $0.0$. For P-ACT-L+DESI they are larger than in the table, up to $+9.5$, $+7.2$ and $+5.0$.
 
-This is a one-number test with published values that assume GR. It is not a fit to the lensing data. Measurements of galaxy motions (redshift-space distortions) from SDSS \cite{SDSS} and DESI \cite{DESIFS} do not discriminate between the models.
+This is a one-number test with published values that assume GR. It is not a fit to the lensing data. The conventions of the surveys also differ. KiDS and HSC fix the neutrino mass sum at $0.06\eV$, while the DES values are averaged over $0.06$ to $0.6\eV$. For cosmic shear with NLA, DES also gives $S_8=0.803\pm0.014$ at fixed $0.06\eV$. With it the DES shear (NLA) row becomes $+3.9$, $+3.1$, $+1.6$ and $+0.27$. No such value was found for 3$\times$2pt.
+
+Measurements of galaxy motions (redshift-space distortions) from SDSS \cite{SDSS} and DESI \cite{DESIFS} do not discriminate between the models.
 
 \begin{figure}[tb]\centering
 \includegraphics[width=0.92\textwidth]{fig8_S8.pdf}
@@ -458,11 +479,11 @@ A smaller $c_{14}$ avoids the pulsar problem and changes nothing in cosmology. T
 
 \section{Limitations}\label{sec:limits}
 \begin{enumerate}[leftmargin=*,itemsep=2pt]
-\item \textbf{One code for all fits.} The fits themselves do not test the theory code. Its checks are in Section~\ref{sec:code}. No absolute goodness of fit is given. For the ACT likelihood $\chi^2$ is 9.8 higher than in the ACT paper, for unknown reasons. This offset should cancel in differences.
+\item \textbf{One code for all fits.} The fits themselves do not test the theory code. Its checks are in Section~\ref{sec:code}. No absolute goodness of fit is given. For the compressed ACT likelihood and $0.06\eV$ the fits here give $\chi^2=151.99$ (ACT with SRoll2 EE) and $157.52$ (P-ACT). The ACT collaboration's own fits with this likelihood, released with the data, give $151.96$ and $157.38$. The text of Ref.~\cite{ACTDR6} quotes $142.2$ and $147.7$. So the difference of 9.8 noted in version 1 lies between that text and the released fits, not in this work.
 \item \textbf{Non-linear lensing is not calibrated for $c_2>0$.} HMcode assumes the growth of GR. Three different non-linear models change the differences by at most 0.3, but they all share this assumption, so 0.3 is not the error.
 \item \textbf{No fit to galaxy lensing data.} Only published $S_8$ values were used.
 \item \textbf{Chosen parameters.} $\delta$ and $\mu_0^2$ of B were chosen before the fit, not derived. No Bayes factor includes a penalty for them. The dependence on $\delta$ was mapped only for CMB+DESI, and the profile over $m'$ was computed for three data combinations.
-\item \textbf{The hidden fermions are assumed absent.} If they were once in equilibrium, an approximate version of the model gives a $\chi^2$ for B that is 0.3 higher in CMB+DESI and 5.4 higher in P-ACT-L+DESI.
+\item \textbf{The hidden fermions are assumed absent.} If they were once in equilibrium, an approximate version of the model gives a $\chi^2$ for B that is 0.3 higher in CMB+DESI and 5.4 higher in P-ACT-L+DESI. In the second case B is then 8.9 above massless $+\,c_2$ without $S$. Most of this is the price of extra radiation and is not special to B: ordinary massless neutrinos with $c_2$ fitted lose 5.1 when 0.14 is added to their number, and B is 3.8 above that model. For A the change is $-0.2$ in CMB+DESI. In P-ACT-L+DESI, ordinary neutrinos with $c_2$ and the extra radiation of A (0.09), used as a stand-in for A, lose 3.2. A would then probably lie outside the 95\% range of the family, as B does now. I have not fitted this case directly.
 \item \textbf{Starting points.} Most fits of the 22 combinations have one starting point. The key cases have two or more.
 \item \textbf{Vector modes} were treated separately. Their effect on the CMB was not computed.
 \item \textbf{The theory's older problems remain.} It has no known high-energy completion, the pattern $c_{13}\ll c_{14}\ll c_2$ is not explained, and leakage of Lorentz violation through gravity is undecided \cite{Theory,Leakage}. A good fit would not have solved them.
@@ -480,7 +501,7 @@ No forecast was made. The fits point to these measurements.
 On present data the cosmological part of the theory reduces to one statement: $m'\lesssim19$ to $28\meV$ at 95\% for $\delta=0.001$ to $0.03$, depending on $\delta$ and on which of the three profiled data sets is used. The limit is consistent with $m'\to0$, that is, with no seesaw effect in cosmology.
 
 \section{Relation to the companion papers}\label{sec:corr}
-This work showed that several statements in earlier versions of the companion papers had to be corrected. The corrections were applied in version 3 of the theory paper \cite{Theory} and in version 2 of the gravity paper \cite{Leakage}. Those are the versions cited here.
+This work showed that several statements in earlier versions of the companion papers had to be corrected. The corrections were applied in version 3 of the theory paper \cite{Theory} and in version 2 of the gravity paper \cite{Leakage}. The versions cited here are version 3.2 of the theory paper and version 3 of the gravity paper, both of 27 December 2026. They keep these corrections and were revised together with this paper.
 \begin{itemize}[nosep,leftmargin=*]
 \item \emph{Theory paper, version 3}: it states which kind of $u^\mu$ is needed (a khronon, or a general vector with large enough $c_1$), withdraws the ``mild tension'' of B with Ref.~\cite{Frusciante2021}, and uses the fits of this paper in place of its earlier estimates.
 \item \emph{Gravity paper, version 2}: its tables no longer assume a transverse mode with the speed of light, a choice that is unstable at the smallest allowed $c_2$ for A and for B.
@@ -504,21 +525,36 @@ In Eq.~\eqref{eq:hier} the source of $\Psi_0'$ becomes $D(-\phi'+w\theta_u/3)$, 
 
 \paragraph{Approximations.} The photon--baryon tight coupling and the photon and massless-neutrino streaming approximations of CLASS follow from particle motion and are unchanged. Two second-order variants that use the GR equation for $h''$ are switched off. For $\mu_0^2\ge0.003\eV^2$ the three nearly equal channels are replaced by one with the mean $m'$, which is accurate to $2\times10^{-5}$. The relics are not counted as matter: the matter spectrum and $\sigma_8$ refer to baryons and cold dark matter.
 
+\section{Changes from version 1}\label{sec:v2}
+Version 1 is dated 25 December 2026. The changes follow an external review, that is, comments sent to the author. The comments were worked through by the AI system, and no human expert has checked the result. No $\chi^2$, limit or Bayes factor of version 1 has changed, and neither has the conclusion about B.
+\begin{itemize}[nosep,leftmargin=*]
+\item \textbf{Eq.~\eqref{eq:crit}.} The condition $x<\frac23$ was added on 26 December 2026.
+\item \textbf{Premises} (Section~\ref{sec:premises}). The absence of relic $S$ particles is now stated as a condition on the reheating temperature and on the couplings of $S$. The extra radiation of A is 0.09, not 0.14. The statement on level crossing has a computed probability.
+\item \textbf{Negative energies} (Section~\ref{sec:eq}). New paragraph: the equations are regular at zero energy, the relics alone violate energy conditions, and the relic equation has a further test.
+\item \textbf{Inputs} (Sections~\ref{sec:model}, \ref{sec:data}). The source of the mass splittings, the assumption behind $c_{14}\le2\times10^{-7}$ and a check of the data sets against their publications are given.
+\item \textbf{Published limit on $c_2$} (Section~\ref{sec:pub}). Version 1 called the origin of the difference unknown. A likely reason is now given, with new fits and one new row in Fig.~\ref{fig:pub}. It is not confirmed.
+\item \textbf{Ref.~\cite{Wen2026}} (Section~\ref{sec:pub}). Their result for a fast fluid, the case that applies to a khronon, is added.
+\item \textbf{Weak lensing} (Section~\ref{sec:growth}). The DES shear value at fixed neutrino mass is added. It lowers the penalty for B.
+\item \textbf{Limitations} (Section~\ref{sec:limits}). The offset of the ACT $\chi^2$ is located. Comparison fits for the case of thermal $S$ particles are added, and the consequence for A.
+\item \textbf{References.} Journal data and notes on what was checked are updated. The companion papers are cited in their new versions.
+\end{itemize}
+
 \section{Files}
-Folder \file{cosmology_fit/}. Numbers of Sections~\ref{sec:results}--\ref{sec:other}: \file{final/final_numbers.json} (each entry names its fit file) and \file{final/resolution.md}. Equations: \file{equations.md}. Validation: \file{validation/report.md}. Code: \file{class_aether/}, git tag \file{aether-validated}. Figures: \file{paper/figs.py}. The redshifts and percentages in Section~\ref{sec:model} that refer to Fig.~\ref{fig:relics}a were computed by \file{paper/figs.py}.
+Folder \file{cosmology_fit/}. Numbers of Sections~\ref{sec:results}--\ref{sec:other}: \file{final/final_numbers.json} (each entry names its fit file) and \file{final/resolution.md}. Equations: \file{equations.md}. Validation: \file{validation/report.md}. Code: \file{class_aether/}, git tag \file{aether-validated}. Figures: \file{paper/figs.py}. The redshifts and percentages in Section~\ref{sec:model} that refer to Fig.~\ref{fig:relics}a were computed by \file{paper/figs.py}. Checks added in version 2: folder \file{review_response/}, with subfolders \file{published_limit}, \file{verify_published_limit}, \file{inputs_fit}, \file{negative_energy}, \file{verify_negative_energy} and \file{reheating}.
 
 \begin{thebibliography}{99}\footnotesize\setlength{\itemsep}{1pt}\setlength{\parsep}{0pt}\setlength{\parskip}{0pt}
 \item[] \emph{Notes in brackets say how far a reference was checked. ``Data'' or ``code'' means that the product was used here, and that title and authors were checked on arXiv, but that the paper was not read in full.}
-\bibitem{Theory} RaindropHH, \emph{Neutrino oscillation with zero vacuum mass: the aether seesaw}, version 3 (25 December 2026), companion paper, file \file{theory_final.pdf}. Developed with AI, not peer reviewed.
-\bibitem{Leakage} RaindropHH, \emph{Does Lorentz violation leak through gravity? A one-loop calculation for the aether seesaw}, version 2 (25 December 2026), companion paper, file \file{gravity_leakage.pdf}. Developed with AI, not peer reviewed.
+\bibitem{Theory} RaindropHH, \emph{Neutrino oscillation with zero vacuum mass: the aether seesaw}, version 3.2 (27 December 2026), companion paper, file \file{theory_final.pdf}. Developed with AI, not peer reviewed.
+\bibitem{Leakage} RaindropHH, \emph{Does Lorentz violation leak through gravity? A one-loop calculation for the aether seesaw}, version 3 (27 December 2026), companion paper, file \file{gravity_leakage.pdf}. Developed with AI, not peer reviewed.
 \bibitem{BPS2011} D.~Blas, O.~Pujol\`as, S.~Sibiryakov, \emph{Models of non-relativistic quantum gravity: the good, the bad and the healthy}, JHEP 1104, 018 (2011), \arx{1007.3503}. [parts read]
-\bibitem{Jacobson2013} T.~Jacobson, \emph{Undoing the twist: the Ho\v rava limit of Einstein-aether}, \arx{1310.5115}. [parts read]
+\bibitem{Jacobson2013} T.~Jacobson, \emph{Undoing the twist: the Ho\v rava limit of Einstein-aether}, Phys.\ Rev.\ D 89, 081501 (2014), \arx{1310.5115}. [parts read]
 \bibitem{JP2025} T.~Jacobson, P.~Pulakkat, \emph{On the viability of minimal Ho\v rava gravity}, J.\ Phys.\ A 58, 315404 (2025), \arx{2508.03106}. [abstract, introduction, Section 4.1 read]
+\bibitem{JUNO2026} JUNO Collaboration, \emph{Measurement of Neutrino Oscillation Parameters at JUNO and Indication of the Neutrino Mass Ordering}, \arx{2609.37895}. [values checked; with a Daya Bay constraint]
 \bibitem{Oost2018} J.~Oost, S.~Mukohyama, A.~Wang, \emph{Constraints on Einstein-aether theory after GW170817}, Phys.\ Rev.\ D 97, 124023 (2018), \arx{1802.04303}. [parts read]
 \bibitem{GW170817} LIGO, Virgo, Fermi GBM, INTEGRAL, \emph{Gravitational Waves and Gamma-rays from a Binary Neutron Star Merger: GW170817 and GRB 170817A}, Astrophys.\ J.\ Lett.\ 848, L13 (2017), \arx{1710.05834}. [limit checked]
 \bibitem{Frusciante2021} N.~Frusciante, M.~Benetti, \emph{Cosmological constraints on Ho\v rava gravity revised in light of GW170817 and GRB170817A and the degeneracy with massive neutrinos}, Phys.\ Rev.\ D 103, 104060 (2021), \arx{2005.14705}. [read, figures digitised]
 \bibitem{Frusciante2016} N.~Frusciante, M.~Raveri, D.~Vernieri, B.~Hu, A.~Silvestri, \emph{Ho\v rava Gravity in the Effective Field Theory formalism: from cosmology to observational constraints}, Phys.\ Dark Univ.\ 13, 7 (2016), \arx{1508.01787}. [parts read]
-\bibitem{Wen2026} R.~Y.~Wen, L.~T.~Hergt, N.~Afshordi, D.~Scott, \emph{Is DESI Seeing Dynamical Dark Energy, or a Cosmic Glitch in Gravity?}, \arx{2609.40176}. [read; value from its summary table, converted with $c_2=-\frac23\Omega_g$]
+\bibitem{Wen2026} R.~Y.~Wen, L.~T.~Hergt, N.~Afshordi, D.~Scott, \emph{Is DESI Seeing Dynamical Dark Energy, or a Cosmic Glitch in Gravity?}, \arx{2609.40176}. [read; values from its summary table, converted with $c_2=-\frac23\Omega_g$, its own relation]
 \bibitem{BlasSanctuary} D.~Blas, H.~Sanctuary, \emph{Gravitational Radiation in Ho\v rava Gravity}, Phys.\ Rev.\ D 84, 064004 (2011), \arx{1105.5149}. [equation compared]
 \bibitem{Elliott2005} J.~W.~Elliott, G.~D.~Moore, H.~Stoica, \emph{Constraining the New Aether: Gravitational Cherenkov Radiation}, JHEP 0508, 066 (2005), \arx{hep-ph/0505211}. [parts read]
 \bibitem{Shao2013} L.~Shao et al., \emph{A new limit on local Lorentz invariance violation of gravity from solitary pulsars}, Class.\ Quantum Grav.\ 30, 165019 (2013), \arx{1307.2552}. [parts read]
@@ -528,22 +564,22 @@ Folder \file{cosmology_fit/}. Numbers of Sections~\ref{sec:results}--\ref{sec:ot
 \bibitem{EFTCAMB} B.~Hu, M.~Raveri, N.~Frusciante, A.~Silvestri, \emph{Effective Field Theory of Cosmic Acceleration: an implementation in CAMB}, Phys.\ Rev.\ D 89, 103530 (2014), \arx{1312.5742}. [code]
 \bibitem{HMcode} A.~Mead, J.~Peacock, C.~Heymans, S.~Joudaki, A.~Heavens, \emph{An accurate halo model for fitting non-linear cosmological power spectra and baryonic feedback models}, MNRAS 454, 1958 (2015), \arx{1505.07833}. [code]
 \bibitem{Cobaya} J.~Torrado, A.~Lewis, \emph{Cobaya: Code for Bayesian Analysis of hierarchical physical models}, JCAP 05 (2021) 057, \arx{2005.05290}. [code]
-\bibitem{PRyMordial} A.-K.~Burns, T.~M.~P.~Tait, M.~Valli, \emph{PRyMordial: The First Three Minutes, Within and Beyond the Standard Model}, \arx{2307.07061}. [code]
+\bibitem{PRyMordial} A.-K.~Burns, T.~M.~P.~Tait, M.~Valli, \emph{PRyMordial: The First Three Minutes, Within and Beyond the Standard Model}, Eur.\ Phys.\ J.\ C 84, 86 (2024), \arx{2307.07061}. [code]
 \bibitem{PlanckLike} Planck Collaboration, \emph{Planck 2018 results. V. CMB power spectra and likelihoods}, A\&A 641, A5 (2020), \arx{1907.12875}. [data]
 \bibitem{PR3lens} Planck Collaboration, \emph{Planck 2018 results. VIII. Gravitational lensing}, A\&A 641, A8 (2020), \arx{1807.06210}. [data]
 \bibitem{SRoll2} L.~Pagano et al., \emph{Reionization optical depth determination from Planck HFI data with ten percent accuracy}, A\&A 635, A99 (2020), \arx{1908.09856}. [data]
 \bibitem{CamSpec} E.~Rosenberg, S.~Gratton, G.~Efstathiou, \emph{CMB power spectra and cosmological parameters from Planck PR4 with CamSpec}, MNRAS 517, 4620 (2022), \arx{2205.10869}. [data]
-\bibitem{PR4lens} J.~Carron, M.~Mirmelstein, A.~Lewis, \emph{CMB lensing from Planck PR4 maps}, \arx{2206.07773}. [data]
-\bibitem{ACTlensQ} F.~J.~Qu et al., \emph{The Atacama Cosmology Telescope: A Measurement of the DR6 CMB Lensing Power Spectrum and its Implications for Structure Growth}, \arx{2304.05202}. [data]
+\bibitem{PR4lens} J.~Carron, M.~Mirmelstein, A.~Lewis, \emph{CMB lensing from Planck PR4 maps}, JCAP 09 (2022) 039, \arx{2206.07773}. [data; lensing amplitude compared]
+\bibitem{ACTlensQ} F.~J.~Qu et al., \emph{The Atacama Cosmology Telescope: A Measurement of the DR6 CMB Lensing Power Spectrum and its Implications for Structure Growth}, Astrophys.\ J.\ 962, 112 (2024), \arx{2304.05202}. [data; lensing amplitude compared]
 \bibitem{ACTlensM} M.~S.~Madhavacheril et al., \emph{The Atacama Cosmology Telescope: DR6 Gravitational Lensing Map and Cosmological Parameters}, Astrophys.\ J.\ 962, 113 (2024), \arx{2304.05203}. [data]
-\bibitem{ACTDR6} T.~Louis et al., \emph{The Atacama Cosmology Telescope: DR6 Power Spectra, Likelihoods and $\Lambda$CDM Parameters}, \arx{2503.14452}. [data]
-\bibitem{DESIBAO} DESI Collaboration, \emph{DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints}, Phys.\ Rev.\ D 112, 083515 (2025), \arx{2503.14738}. [data]
+\bibitem{ACTDR6} T.~Louis et al., \emph{The Atacama Cosmology Telescope: DR6 Power Spectra, Likelihoods and $\Lambda$CDM Parameters}, JCAP 11 (2025) 062, \arx{2503.14452}. [data; priors, cuts and $\chi^2$ table compared, also with the released chains]
+\bibitem{DESIBAO} DESI Collaboration, \emph{DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints}, Phys.\ Rev.\ D 112, 083515 (2025), \arx{2503.14738}. [data; table of distances compared]
 \bibitem{Pantheon} D.~Brout et al., \emph{The Pantheon+ Analysis: Cosmological Constraints}, Astrophys.\ J.\ 938, 110 (2022), \arx{2202.04077}. [data]
 \bibitem{Dovekie} B.~Popovic et al., \emph{The Dark Energy Survey Supernova Program: A Reanalysis Of Cosmology Results And Evidence For Evolving Dark Energy With An Updated Type Ia Supernova Calibration}, MNRAS (2026), \arx{2511.07517}. [data]
 \bibitem{KiDS} A.~H.~Wright et al., \emph{KiDS-Legacy: Cosmological constraints from cosmic shear with the complete Kilo-Degree Survey}, A\&A 703, A158 (2025), \arx{2503.19441}. [value checked]
 \bibitem{HSC} J.~Choppin de Janvry et al., \emph{Cosmic Shear constraints from HSC Year 3 with clustering calibration of the tomographic redshift distributions from DESI}, \arx{2511.18134}. [value checked, version 5]
-\bibitem{DESY6shear} DES Collaboration, \emph{Dark Energy Survey Year 6 Results: Cosmological Constraints from Cosmic Shear}, \arx{2602.10065}. [value checked]
-\bibitem{DESY63x2} DES Collaboration, \emph{Dark Energy Survey Year 6 Results: Cosmological Constraints from Galaxy Clustering and Weak Lensing}, \arx{2601.14559}. [value checked]
+\bibitem{DESY6shear} DES Collaboration, \emph{Dark Energy Survey Year 6 Results: Cosmological Constraints from Cosmic Shear}, \arx{2602.10065}. [value checked; neutrino mass free from 0.06 to 0.6\,eV]
+\bibitem{DESY63x2} DES Collaboration, \emph{Dark Energy Survey Year 6 Results: Cosmological Constraints from Galaxy Clustering and Weak Lensing}, \arx{2601.14559}. [value checked; neutrino mass free from 0.06 to 0.6\,eV]
 \bibitem{SDSS} eBOSS Collaboration, \emph{The Completed SDSS-IV extended Baryon Oscillation Spectroscopic Survey: Cosmological Implications from two Decades of Spectroscopic Surveys at the Apache Point observatory}, Phys.\ Rev.\ D 103, 083533 (2021), \arx{2007.08991}. [table used]
 \bibitem{DESIFS} DESI Collaboration, \emph{DESI 2024 V: Full-Shape Galaxy Clustering from Galaxies and Quasars}, JCAP 09 (2025) 008, \arx{2411.12021}. [table used]
 \bibitem{LBT} T.-H.~Yeh et al., \emph{The LBT $Y_{\rm p}$ Project V: Cosmological Implications of a New Determination of Primordial $^4$He}, \arx{2601.22239}. [values checked]

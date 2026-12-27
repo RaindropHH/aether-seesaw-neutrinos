@@ -1,0 +1,43 @@
+T_nu=1.68250e-04 eV; one massless species rho today 4.6136e-16 eV^4
+B: rho_nu=0 z=41.31, rho+P=0 z=30.73; min (rho+P)_nu/(rho+P)_rest -0.00518, min rho_nu/rho_rest -0.00452; today -0.00501
+   pocket occupation by relics today 2.25e-06
+   filled pocket, all channels -6.447e-09 eV^4; -sum m'^4/12pi^2 = -6.544e-09
+   weak filling G_F^2 m'^9 t0 = 1.41e-28 eV^4 (m'^10: 3.18e-30)
+   pocket filled at 160 GeV: 3 channels / 3 relic flavours today = 5.2e-41
+   q/T=0.001: largest thetadot/2R=1.1e-19 -> P<4.9e-38 ; H/m' at p=p_F 1.1e-23
+   q/T=0.01: largest thetadot/2R=1.1e-21 -> P<4.9e-42 ; H/m' at p=p_F 1.2e-25
+   q/T=3.15: largest thetadot/2R=1.1e-26 -> P<5.0e-52 ; H/m' at p=p_F 9.8e-30
+   pairs by inhomogeneity k=1/kpc       u=0.01: 2pi V^2/(2 p_F v H0): V=uk 3.9e-22 ; V=u k delta/4 2.4e-27
+   pairs by inhomogeneity k=1/kpc       u=0.003: 2pi V^2/(2 p_F v H0): V=uk 3.5e-23 ; V=u k delta/4 2.2e-28
+   pairs by inhomogeneity lambda=1 kpc  u=0.01: 2pi V^2/(2 p_F v H0): V=uk 1.5e-20 ; V=u k delta/4 9.5e-26
+   pairs by inhomogeneity lambda=1 kpc  u=0.003: 2pi V^2/(2 p_F v H0): V=uk 1.4e-21 ; V=u k delta/4 8.6e-27
+   pairs by inhomogeneity lambda=1 Mpc  u=0.01: 2pi V^2/(2 p_F v H0): V=uk 1.5e-26 ; V=u k delta/4 9.5e-32
+   pairs by inhomogeneity lambda=1 Mpc  u=0.003: 2pi V^2/(2 p_F v H0): V=uk 1.4e-27 ; V=u k delta/4 8.6e-33
+A: rho_nu=0 z=3.41, rho+P=0 z=2.30; min (rho+P)_nu/(rho+P)_rest -0.00054, min rho_nu/rho_rest -0.00023; today -0.00037
+   pocket occupation by relics today 5.89e-04
+   filled pocket, all channels -2.542e-12 eV^4; -sum m'^4/12pi^2 = -2.581e-12
+   weak filling G_F^2 m'^9 t0 = 7.90e-36 eV^4 (m'^10: 2.80e-38)
+   pocket filled at 160 GeV: 3 channels / 3 relic flavours today = 2.0e-43
+   q/T=0.001: largest thetadot/2R=1.7e-20 -> P<1.2e-39 ; H/m' at p=p_F 1.8e-24
+   q/T=0.01: largest thetadot/2R=1.7e-22 -> P<1.2e-43 ; H/m' at p=p_F 2.8e-26
+   q/T=3.15: largest thetadot/2R=2.0e-27 -> P<1.6e-53 ; H/m' at p=p_F 3.9e-30
+   pairs by inhomogeneity k=1/kpc       u=0.01: 2pi V^2/(2 p_F v H0): V=uk 2.5e-21 ; V=u k delta/4 1.6e-26
+   pairs by inhomogeneity k=1/kpc       u=0.003: 2pi V^2/(2 p_F v H0): V=uk 2.2e-22 ; V=u k delta/4 1.4e-27
+   pairs by inhomogeneity lambda=1 kpc  u=0.01: 2pi V^2/(2 p_F v H0): V=uk 9.8e-20 ; V=u k delta/4 6.1e-25
+   pairs by inhomogeneity lambda=1 kpc  u=0.003: 2pi V^2/(2 p_F v H0): V=uk 8.8e-21 ; V=u k delta/4 5.5e-26
+   pairs by inhomogeneity lambda=1 Mpc  u=0.01: 2pi V^2/(2 p_F v H0): V=uk 9.8e-26 ; V=u k delta/4 6.1e-31
+   pairs by inhomogeneity lambda=1 Mpc  u=0.003: 2pi V^2/(2 p_F v H0): V=uk 8.8e-27 ; V=u k delta/4 5.5e-32
+
+neutrality of the crossing: two-level problem, own integration of i psi'=H psi with H=[[p,m],[m,(1+d)p]], p=K0/t^.5 ; phase of the trace removed
+  K=1 P(E+)=6.250e-02 ; (1/16K^2)=6.250e-02
+  K=4 P(E+)=4.333e-03 ; (1/16K^2)=3.906e-03
+  K=10 P(E+)=6.331e-04 ; (1/16K^2)=6.250e-04
+
+limits p->0 of every combination in Eqs (W0),(hier),(S),(vec),(Newtonian): D=-q/(1+e^-q) in units of T
+  D w              -> -a*m*(delta + 2)/4
+  q^2 D eps w      -> 0
+  q^3 w            -> 0
+  q^3 D w^2/v      -> 0
+  D eps/q          -> a*m/2
+  w^2 D (no q^3)   -> -oo
+  identity w-(1-v eps/q): 0 | numeric [-8.881784197001252e-16, 0.0, -1.942890293094024e-16]

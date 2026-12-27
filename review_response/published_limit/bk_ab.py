@@ -1,0 +1,2 @@
+"""ln L_BK15(AB) (r, foregrounds marginalised) as a cubic fit to the chain histogram -> bk15_AB.npz"""
+import numpy as np; c=np.concatenate([np.load('logs/bk15_%d.npy'%i)[:,1] for i in (1,2)]); h,e=np.histogram(c,np.linspace(.7,1.8,45)); x=(e[1:]+e[:-1])/2; k=h>30; p=np.polyfit(x[k]-1.2,np.log(h[k]),3,w=np.sqrt(h[k])); g=np.linspace(.5,2.2,300); y=np.polyval(p,np.clip(g,.7,1.8)-1.2); print('poly',p,'AB mean sd',c.mean(),c.std(),'lnL(1)-max',np.polyval(p,-.2)-y.max()); np.savez('bk15_AB.npz',AB=g,lnL=y-y.max())

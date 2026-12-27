@@ -1,0 +1,5 @@
+massless early fitted points 1770 columns 280 held out 35
+chi2 0-1025: n=2 mean 0.93 rms 1.81 by part [0.   0.05 1.88 0.03]
+chi2 1025-1050: n=8 mean -3.48 rms 6.98 by part [0.01 0.69 6.89 0.73]
+chi2 1050-1100: n=12 mean 12.80 rms 36.46 by part [2.000e-02 4.000e-01 3.687e+01 1.020e+00]
+chi2 1100-1e+09: n=13 mean -13.71 rms 45.86 by part [1.000e-02 2.000e-01 4.635e+01 7.900e-01]

@@ -1,0 +1,25 @@
+A mprime [meV] [3.54 3.49 0.  ]
+   z=     0: shift per nu, summed -0.00703 eV ; S part/|nu part| = 0.101
+   z=    10: shift per nu, summed -0.00697 eV ; S part/|nu part| = 0.101
+   z=   100: shift per nu, summed -0.00652 eV ; S part/|nu part| = 0.105
+   z=  1100: shift per nu, summed -0.00359 eV ; S part/|nu part| = 0.138
+   z=  3000: shift per nu, summed -0.00186 eV ; S part/|nu part| = 0.171
+   z= 10000: shift per nu, summed -0.00065 eV ; S part/|nu part| = 0.202
+   smallest c2: no S 2.765e-04 (aefit 2.765e-04) ; with thermal S 2.305e-04 ; approximation mprime->.9 mprime 2.493e-04
+B mprime [meV] [22.64 22.63 22.36]
+   z=     0: shift per nu, summed -0.06762 eV ; S part/|nu part| = 0.101
+   z=    10: shift per nu, summed -0.06754 eV ; S part/|nu part| = 0.101
+   z=   100: shift per nu, summed -0.06683 eV ; S part/|nu part| = 0.101
+   z=  1100: shift per nu, summed -0.05960 eV ; S part/|nu part| = 0.108
+   z=  3000: shift per nu, summed -0.04884 eV ; S part/|nu part| = 0.119
+   z= 10000: shift per nu, summed -0.02832 eV ; S part/|nu part| = 0.149
+   smallest c2: no S 2.438e-03 (aefit 2.438e-03) ; with thermal S 2.006e-03 ; approximation mprime->.9 mprime 2.214e-03
+
+chi2 differences
+  CMB+DESI B thermal S minus: B 0.29, 0.06 eV -9.11, massless -3.51, massless+c2 1.72, 0.06eV+c2 1.15
+     CMB+desi__A_thermal_bound.json           chi2 10993.86 (c2=2.50e-04): minus massless -1.70, minus massless+c2 3.53, minus A bound -0.18, minus 0.06eV -7.30 ; B thermal minus this -1.81
+     CMB+desi__c2free_N=.094.json             chi2 10990.21 (c2=3.19e-03): minus massless -5.35, minus massless+c2 -0.12, minus A bound -3.83, minus 0.06eV -10.95 ; B thermal minus this 1.84
+     CMB+desi__c2free_N=.141.json             chi2 10990.35 (c2=3.16e-03): minus massless -5.21, minus massless+c2 0.02, minus A bound -3.69, minus 0.06eV -10.81 ; B thermal minus this 1.70
+  P-ACT-L+DESI B thermal S minus: B 5.35, 0.06 eV 2.33, massless 6.49, massless+c2 8.91, 0.06eV+c2 8.47
+     P-ACT-L+desi__c2free_N=.094.json         chi2 822.87 (c2=2.05e-03): minus massless 0.74, minus massless+c2 3.16, minus A bound 1.75, minus 0.06eV -3.42 ; B thermal minus this 5.75
+     P-ACT-L+desi__c2free_N=.141.json         chi2 824.85 (c2=1.92e-03): minus massless 2.72, minus massless+c2 5.14, minus A bound 3.72, minus 0.06eV -1.44 ; B thermal minus this 3.77

@@ -1,0 +1,8 @@
+massless_early_BKP+lens+DES+Pth_hor_desfull random n 14 emulated-direct: mean 0.052 sd 0.099 max|.| 0.21 mean weight exp(D/2) 1.028
+massless_early_BKP+lens+DES+Pth_hor_desfull near limit n 14 emulated-direct: mean -0.957 sd 0.710 max|.| 1.83 mean weight exp(D/2) 0.662
+   largest: near limit log c2 -2.20 log eta -9.82 diff -1.83
+   largest: near limit log c2 -2.35 log eta -10.06 diff -1.80
+   largest: near limit log c2 -2.18 log eta -6.00 diff -1.73
+   largest: near limit log c2 -2.30 log eta -9.40 diff -1.65
+   largest: near limit log c2 -2.21 log eta -8.82 diff -1.43
+   largest: near limit log c2 -2.22 log eta -9.47 diff -1.28

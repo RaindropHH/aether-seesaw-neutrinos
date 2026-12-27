@@ -119,11 +119,15 @@ def fig_mprime():
     for ax in axs: ax.axhline(2.71,color=G,lw=1,ls=DASH); ax.axvline(22.54,color=G,lw=1); ax.set_xlim(0,33); ax.set_ylim(-.3,8.5); ax.set_xlabel(r"mean $m'$ of the three channels [meV]"); ax.legend(loc='upper left',bbox_to_anchor=(0,1.02)); ax.text(22.9,8.3,'B',va='top'); ax.text(.6,2.8,'95%, one-sided',color=G,va='bottom')
     axs[0].set_ylabel(r'$\chi^2-\chi^2_{\rm min}$ of the family'); axs[0].set_title(r'(a) $\delta=0.01$, three data sets'); axs[1].set_title(r'(b) CMB+DESI, four values of $\delta$'); f.tight_layout(); save(f,'fig5_mprime_profiles')
 
-# 6 published limit (intervals from fit_posteriors/results.json, the source of the final file)
+# 6 published limit (intervals from fit_posteriors/results.json, the source of the final file; row None: ../review_response/published_limit/post, public EFTCAMB code, logarithmic prior only)
 def fig_published():
-    Q=json.load(open(R+'/fit_posteriors/results.json'))['posteriors']; rows=[('P18','Planck 2018'),('P18+pr3lens','+ PR3 lensing'),('P18+pr3lens+oldbao','+ PR3 lensing + older BAO'),('P18+pr3lens+pantheon+desy1','+ PR3 lensing + DES Y1$^*$\n+ Pantheon'),('P18+pr3lens+desi','+ PR3 lensing + DESI'),('CMB+desi','CMB+DESI (this paper)')]
-    f,ax=plt.subplots(1,2,figsize=(6.5,2.8),sharey=True,gridspec_kw=dict(width_ratios=[1.1,1]))
+    Q=json.load(open(R+'/fit_posteriors/results.json'))['posteriors']; E=[10**json.load(open(R+'/../review_response/published_limit/post/massless_%s_BKP+lens+DES+Pth_hor_desfull.json'%w))['lc2_95'] for w in ('early','late')]
+    rows=[('P18','Planck 2018'),('P18+pr3lens','+ PR3 lensing'),('P18+pr3lens+oldbao','+ PR3 lensing + older BAO'),('P18+pr3lens+pantheon+desy1','+ PR3 lensing + DES Y1$^*$\n+ Pantheon'),(None,'same + BICEP2/Keck, full DES Y1\n(EFTCAMB)'),('P18+pr3lens+desi','+ PR3 lensing + DESI'),('CMB+desi','CMB+DESI (this paper)')]
+    f,ax=plt.subplots(1,2,figsize=(6.5,3.6),sharey=True,gridspec_kw=dict(width_ratios=[1.1,1])); print('EFTCAMB early, late',E)
     for i,(k,l) in enumerate(rows):
+        if k is None:
+            for x,c,dy in zip(E,(BL,OR),(.15,-.15)): ax[1].plot(1e3*x,-i+dy,'D',ms=5,color=c,mfc='w',mew=1.4)
+            ax[0].text(5,-i,'logarithmic prior only',ha='center',va='center',color=G,fontsize=8); ax[1].text(2.25,-i,'EFTCAMB',ha='center',va='center',color=G,fontsize=8); continue
         for s,c,dy in (('',BL,.15),('|late',OR,-.15)):
             q=Q[k+'|massless'+s]; w=q['flat']['c2']; ax[0].plot([1e3*w['lo95'],1e3*w['hi95']],[-i+dy]*2,color=c,lw=1); ax[0].plot([1e3*w['lo68'],1e3*w['hi68']],[-i+dy]*2,color=c,lw=3,solid_capstyle='round'); ax[0].plot(1e3*w['med'],-i+dy,'o',ms=4.6,color=c,mec='w',mew=.7); ax[1].plot(1e3*q['log']['1e-13']['up95'],-i+dy,'<',ms=6,color=c)
     ax[1].axvline(.63,color=INK,lw=1,ls=DASH); ax[1].text(.6,1.25,'published',ha='right',va='center',color=G,fontsize=8); ax[0].set_yticks([-i for i in range(len(rows))]); ax[0].set_yticklabels([l for _,l in rows],color=INK,fontsize=8); ax[0].set_ylim(-len(rows)+.5,1.5); ax[0].set_xlabel(r'$c_2\ [10^{-3}]$, prior flat in $c_2$'); ax[1].set_xscale('log'); ax[1].set_xlim(.2,10); ax[1].set_xticks([.3,1,3,10]); ax[1].set_xticklabels(['0.3','1','3','10']); ax[1].xaxis.set_minor_formatter(plt.NullFormatter()); ax[1].set_xlabel(r'95% upper limit on $c_2\ [10^{-3}]$,'+'\n'+r'prior flat in $\log_{10}c_2$ from $10^{-13}$')

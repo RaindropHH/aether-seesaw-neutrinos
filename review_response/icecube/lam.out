@@ -1,0 +1,13 @@
+own quadrature of 2 int x(1-x) dx = 0.3333334999999995 -> dv_L = (2/3) y^2 ln/(16pi^2) (v_H-v_e)
+A i              c_tautau(1e10 GeV)=+1.48e-32 plain leading log without running of the inputs +1.8e-32  L(1.54e-28)=9.34e+11 L(2e-31)=3.58e+10  local exponent dln c/dln L=2.04
+A ii             c_tautau(1e10 GeV)=-4.49e-30 plain leading log without running of the inputs -5.9e-30  L(1.54e-28)=5.65e+10 L(2e-31)=2.19e+09  local exponent dln c/dln L=2.04
+A iii            c_tautau(1e10 GeV)=-6.38e-30 plain leading log without running of the inputs -9.8e-30  L(1.54e-28)=4.78e+10 L(2e-31)=1.83e+09  local exponent dln c/dln L=2.04
+A iii eta=delta  c_tautau(1e10 GeV)=-2.28e-28 plain leading log without running of the inputs -3.5e-28  L(1.54e-28)=8.24e+09 L(2e-31)=3.19e+08  local exponent dln c/dln L=2.04
+A iv             c_tautau(1e10 GeV)=-1.83e-25 plain leading log without running of the inputs -2.8e-25  L(1.54e-28)=3.13e+08 L(2e-31)=1.24e+07  local exponent dln c/dln L=2.04
+  sign for xi=1/6, 1 in case iii: ['-1.1e-29', '+1.1e-28']
+B i              c_tautau(1e10 GeV)=+1.27e-32 plain leading log without running of the inputs +1.6e-32  L(1.54e-28)=1.01e+12 L(2e-31)=3.86e+10  local exponent dln c/dln L=2.04
+B ii             c_tautau(1e10 GeV)=-1.39e-29 plain leading log without running of the inputs -1.8e-29  L(1.54e-28)=3.25e+10 L(2e-31)=1.26e+09  local exponent dln c/dln L=2.04
+B iii            c_tautau(1e10 GeV)=-5.64e-29 plain leading log without running of the inputs -8.7e-29  L(1.54e-28)=1.64e+10 L(2e-31)=6.31e+08  local exponent dln c/dln L=2.04
+B iii eta=delta  c_tautau(1e10 GeV)=-2.28e-28 plain leading log without running of the inputs -3.5e-28  L(1.54e-28)=8.24e+09 L(2e-31)=3.19e+08  local exponent dln c/dln L=2.04
+B iv             c_tautau(1e10 GeV)=-1.83e-25 plain leading log without running of the inputs -2.8e-25  L(1.54e-28)=3.13e+08 L(2e-31)=1.24e+07  local exponent dln c/dln L=2.04
+  sign for xi=1/6, 1 in case iii: ['-1.0e-28', '+9.9e-28']

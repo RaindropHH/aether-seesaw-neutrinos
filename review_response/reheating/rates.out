@@ -1,0 +1,8 @@
+angle-averaged |M|^2 / s^2 (dim 6, C=L=1): {'fermion': np.float64(1.3333333333333333), 'scalar': np.float64(0.6666666666666661)}  analytic 4/3, 2/3
+angle-averaged |M|^2 / s^4 (T.T contact): {'fermion': np.float64(0.012500000000000004), 'vector': np.float64(0.09999999999999985), 'scalar': np.float64(0.00833333333333333)}  expected from the spin-2 widths m^3/(320 pi, 80 pi, 480 pi)L^2 of a Weyl pair, vector pair, complex scalar: .0125, .1, .00833
+event rate R / T^8 , energy rate Q / T^9, one S species, summed over the SM:
+ dim 6 {'fermion': ('2.638e-01', '2.166e+00'), 'scalar': ('7.656e-03', '5.868e-02')}
+ graviton (1/M^4) {'fermion': ('2.473e-03', '2.031e-02'), 'vector': ('3.445e-03', '2.641e-02'), 'scalar': ('9.570e-05', '7.335e-04')}
+ dim 8 (R/T^12) {'fermion': ('1.028e+01', '1.243e+02'), 'vector': ('1.169e+01', '1.390e+02'), 'scalar': ('3.247e-01', '3.862e+00')}
+CHECK against arXiv:1803.01866 App. (scalar final state, spin-2 with T.T/(L^2 m^2)): R/T^12 mine (complex scalar) 77.64 , theirs 205511 pi^7/57153600=10.86, ratio 0.140
+  light mediator, R/T^8: mine 0.02251, theirs 11351 pi^3/124416000=0.002829, ratio 0.126 . Same powers of T; their coefficients are 7-8 times smaller (conventions for state sums not traced; it would raise the dim-8 T_RH by 8^(1/7)=1.35). My normalisation rests on the width check above; ratio of ratios 1.113

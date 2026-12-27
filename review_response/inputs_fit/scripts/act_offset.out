@@ -1,0 +1,19 @@
+Warning: The FITS format without the 'sacc_ordering' column is deprecated
+Assuming data rows are in the correct order as it was before version 1.0.
+ours ACT {'lowTT': 23.153, 'lowEEsroll2': 390.058, 'planckcut': 255.99, 'actlite': 151.985} 100theta_s 1.04149 stored {'actlite': 151.98500493497855, 'lowEEsroll2': 390.0576861609372}
+ours P-ACT {'lowTT': 22.527, 'lowEEsroll2': 390.322, 'planckcut': 221.229, 'actlite': 157.516} 100theta_s 1.04163 stored {'lowTT': 22.52749499776877, 'lowEEsroll2': 390.3220690519207, 'planckcut': 221.22861956605956, 'actlite': 157.51584862722157}
+ACT released min {'lowTT': 23.417, 'lowEEsroll2': 389.997, 'planckcut': 254.232, 'actlite': 152.07} 100theta_s 1.04151 stored None
+P-ACT released min {'lowTT': 22.417, 'lowEEsroll2': 390.539, 'planckcut': 221.391, 'actlite': 157.271} 100theta_s 1.04166 stored None
+all        n=135 {'ours ACT': 151.99, 'ours P-ACT': 157.52, 'ACT released min': 152.07, 'P-ACT released min': 157.27}
+only TT    n=45 {'ours ACT': 59.66, 'ours P-ACT': 59.61, 'ACT released min': 59.42, 'P-ACT released min': 59.55}
+only TE    n=45 {'ours ACT': 45.77, 'ours P-ACT': 47.29, 'ACT released min': 46.03, 'P-ACT released min': 47.43}
+only EE    n=45 {'ours ACT': 50.13, 'ours P-ACT': 55.54, 'ACT released min': 50.04, 'P-ACT released min': 55.08}
+l<4000     n=117 {'ours ACT': 115.03, 'ours P-ACT': 120.69, 'ACT released min': 115.18, 'P-ACT released min': 120.35}
+l<5000     n=126 {'ours ACT': 132.89, 'ours P-ACT': 139.36, 'ACT released min': 132.99, 'P-ACT released min': 139.01}
+l<6000     n=132 {'ours ACT': 149.21, 'ours P-ACT': 155.01, 'ACT released min': 149.3, 'P-ACT released min': 154.75}
+l>650      n=132 {'ours ACT': 147.28, 'ours P-ACT': 154.08, 'ACT released min': 147.43, 'P-ACT released min': 153.79}
+l>700      n=129 {'ours ACT': 146.56, 'ours P-ACT': 152.88, 'ACT released min': 146.7, 'P-ACT released min': 152.66}
+l>800      n=123 {'ours ACT': 138.88, 'ours P-ACT': 146.36, 'ACT released min': 139.08, 'P-ACT released min': 146.05}
+diagonal only 144.06505831727208 143.8856713638162
+ratios 0.9356186161972714 0.9376834222538972  Hartlap factor (n-137)/(n-1)=.936..938 -> n = [2112.8012422360243, 2183.9855537720696]
+largest single-bin contributions (ACT, P-ACT, spec, l) [(np.float64(6.969878364741902), np.float64(6.008834375888881), 'TT', np.float64(3725.5)), (np.float64(6.713886639275728), np.float64(6.604412856087464), 'TE', np.float64(5325.500000000001)), (np.float64(6.553545589485481), np.float64(5.177028384011749), 'EE', np.float64(1150.5)), (np.float64(6.206015531108164), np.float64(7.620485216991511), 'EE', np.float64(2075.5)), (np.float64(5.968984119300615), np.float64(5.715606921010931), 'TT', np.float64(2375.5)), (np.float64(5.820879073685717), np.float64(6.2313470100780535), 'TT', np.float64(1850.5))]

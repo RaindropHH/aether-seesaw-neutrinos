@@ -1,0 +1,15 @@
+(1) one-loop started from HZ at 173.1 GeV, ratio to HZ table: g1 g2 g3 yt yb ytau
+   1e+05 0.9994 0.9986 1.0051 1.0239 1.0272 0.9989
+   1e+08 0.9988 0.9978 1.0056 1.0357 1.0378 1.0011
+   1e+12 0.9981 0.9972 1.0052 1.0457 1.0458 1.0046
+(2)
+   paper                    v=174.00 |c_mutau|/delta 4.573e-27  delta_max(2.7e-28) 0.0590  (3.9e-28) 0.0853
+   paper                    v=174.10 |c_mutau|/delta 4.568e-27  delta_max(2.7e-28) 0.0591  (3.9e-28) 0.0854
+   NuFIT6 with SK           v=174.00 |c_mutau|/delta 4.572e-27  delta_max(2.7e-28) 0.0591  (3.9e-28) 0.0853
+   NuFIT6 no SK             v=174.00 |c_mutau|/delta 4.582e-27  delta_max(2.7e-28) 0.0589  (3.9e-28) 0.0851
+   paper, NuFIT angles SK   v=174.00 |c_mutau|/delta 4.565e-27  delta_max(2.7e-28) 0.0591  (3.9e-28) 0.0854
+(3) columns: shift at |c|=2e-31, delta=0, for c>0 , c<0 ; c_crit(delta=0.01) either sign, c>0 only, c<0 only (same calibration, either sign)
+   paper                    0.251 0.245 | 1.53e-28 1.53e-28 1.60e-28 | calibrated on c>0 only: c<0 crit 1.60e-28
+   NuFIT6 with SK           0.238 0.243 | 1.53e-28 1.60e-28 1.53e-28 | calibrated on c>0 only: c<0 crit 1.46e-28
+   NuFIT6 no SK             0.263 0.239 | 1.53e-28 1.53e-28 1.80e-28 | calibrated on c>0 only: c<0 crit 1.80e-28
+   paper, NuFIT angles SK   0.238 0.244 | 1.53e-28 1.60e-28 1.53e-28 | calibrated on c>0 only: c<0 crit 1.46e-28

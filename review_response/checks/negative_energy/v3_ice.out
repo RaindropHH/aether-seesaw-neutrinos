@@ -1,0 +1,26 @@
+ell(E), delta=.01: 1e+03 18.20, 6e+04 15.10, 1e+05 14.60, 1e+06 12.31, 2e+06 11.63 ; plain log 18.20
+aligned/mass at 100 TeV: plain 761, with S speed 611 ; sqrt(2 delta)E=14.1 TeV, mu_eff=4.6 TeV
+atmospheric limit: delta with delta*ell(E)=.059*18.2: 4e+02: 0.062, 1e+03: 0.063, 3e+03: 0.066, 2e+04: 0.074
+E_LV(.01)=3.62 TeV -> 3.68
+shift at 2e-31, 100 TeV, delta=0: c>0 0.251, c<0 0.245
+paper's own definition (shift .25 at 100 TeV): plain log (paper)  c_crit=1.52e-28 (+), 1.61e-28 (-)
+paper's own definition (shift .25 at 100 TeV): corrected log      c_crit=1.22e-28 (+), 1.29e-28 (-)
+dilution 1+s(E) at delta=.01: 60 TeV 228, 80 TeV 398, 100 TeV 612, 110 TeV 735, 112 TeV 761, 126 TeV 955, 160 TeV 1514, 200 TeV 2329
+  749 (middle of 736-762) corresponds to E=111 TeV
+  other delta at that energy, 2e-31(1+s): 2e-06: 2.4e-31, 1e-05: 3.8e-31, 0.0001: 1.9e-30, 0.001: 1.6e-29, 0.01: 1.5e-28, 0.05: 6.8e-28 ; r=.3,.1,.03: 4.5e-29, 1.5e-29, 4.7e-30
+published limits as kappa*(d31/2)*E^(2-d): (2e-26,2e-31,2e-37,3e-42,3e-47,2e-52)
+  E from neighbouring dimensions c_d/c_(d+1): published 100, 1000, 67, 100, 150 TeV ; HESE recast 110, 82, 96, 68, 95 TeV
+  rounding of 2e-26 and 2e-31 to one digit: E between 60 and 167 TeV -> c_crit(.01) between 3.4e-29 and 4.1e-28
+running: c_L3-c_L2 for a deficit 1 of the Higgs | of all gauge bosons ; ratio to Int Y_tau^2/16pi^2
+  old        1e+10  5.8320e-06 | -1.6590e-07 ; 0.4933
+  old        1e+11  6.3943e-06 | -1.9580e-07 ; 0.4800
+  HuangZhou  1e+10  5.8200e-06 | -1.6651e-07 ; 0.4940
+  HuangZhou  1e+11  6.3804e-06 | -1.9649e-07 ; 0.4807
+  old        M=2.4000e+18  A: c(1e10)=-6.40e-30, L(1.54e-28)=4.77e+10 L(1.23e-28)=4.27e+10 L(3e-29)=2.1e+10 L(8.3e-30)=1.1e+10
+                                       B: c(1e10)=-5.66e-29, L(1.54e-28)=1.64e+10 L(1.23e-28)=1.46e+10 L(3e-29)=7.3e+09 L(8.3e-30)=3.9e+09
+  old        M=2.4353e+18  A: c(1e10)=-6.22e-30, L(1.54e-28)=4.84e+10 L(1.23e-28)=4.34e+10 L(3e-29)=2.2e+10 L(8.3e-30)=1.2e+10
+                                       B: c(1e10)=-5.50e-29, L(1.54e-28)=1.66e+10 L(1.23e-28)=1.49e+10 L(3e-29)=7.4e+09 L(8.3e-30)=3.9e+09
+  HuangZhou  M=2.4000e+18  A: c(1e10)=-6.39e-30, L(1.54e-28)=4.78e+10 L(1.23e-28)=4.28e+10 L(3e-29)=2.1e+10 L(8.3e-30)=1.1e+10
+                                       B: c(1e10)=-5.64e-29, L(1.54e-28)=1.64e+10 L(1.23e-28)=1.47e+10 L(3e-29)=7.3e+09 L(8.3e-30)=3.9e+09
+  HuangZhou  M=2.4353e+18  A: c(1e10)=-6.20e-30, L(1.54e-28)=4.85e+10 L(1.23e-28)=4.34e+10 L(3e-29)=2.2e+10 L(8.3e-30)=1.2e+10
+                                       B: c(1e10)=-5.48e-29, L(1.54e-28)=1.66e+10 L(1.23e-28)=1.49e+10 L(3e-29)=7.4e+09 L(8.3e-30)=4.0e+09

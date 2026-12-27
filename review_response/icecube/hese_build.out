@@ -1,0 +1,6 @@
+energy bins 21 analysis bins 840 data events 60 cascades/tracks/double cascades 41 17 2
+neutrino events 736781 muon events 33 outside true-energy grid 1 true energy range 2.91e+04 1.00e+07
+conv events 9.89
+prompt events 1.88
+muon events 0.80
+gamma=2.7, norm 6, 1:1:1: astrophysical events 53.2, by flavour [26.34244008 10.49543568 16.32502614] by morphology [np.float64(41.2), np.float64(9.4), np.float64(2.6)]

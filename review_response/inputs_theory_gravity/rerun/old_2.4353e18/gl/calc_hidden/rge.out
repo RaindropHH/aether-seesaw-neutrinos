@@ -1,0 +1,46 @@
+LI limit: max|Gamma.1| = 1.3877787807814457e-17
+Transfer: c(low)= X*[ kS*a + kF*b + kV*c ], a+b+c=0 for every difference
+
+Lambda=1e+09  Int Y_tau^2 dlnmu/16pi^2 = 1.031e-05 ; Y_tau(173)^2 ln(L/125)/16pi^2 = 1.007e-05
+  numt_nm  S:+5.2142e-06 F:-5.0784e-06 V:-1.3581e-07  sum -2.4e-16
+  num_ne   S:+1.8502e-08 F:-1.8021e-08 V:-4.8192e-10  sum +6.2e-16
+  e_gam    S:-4.5765e-03 F:+6.9960e-01 V:-6.9502e-01  sum +3.7e-16
+  mu_gam   S:-4.5765e-03 F:+6.9960e-01 V:-6.9502e-01  sum +4.9e-16
+  mu_e     S:+2.8327e-08 F:-2.9207e-08 V:+8.7983e-10  sum +1.2e-16
+  nue_e    S:+2.3061e-04 F:-2.4058e-02 V:+2.3828e-02  sum -3.0e-16
+  eL_eR    S:+5.9188e-04 F:-6.8369e-02 V:+6.7777e-02  sum -3.4e-16
+  u_gam    S:-3.8736e-03 F:+3.5855e-01 V:-3.5468e-01  sum +1.2e-16
+   leading log (2/3)(F-S) for numt_nm: +6.8716e-06
+
+Lambda=1e+10  Int Y_tau^2 dlnmu/16pi^2 = 1.182e-05 ; Y_tau(173)^2 ln(L/125)/16pi^2 = 1.152e-05
+  numt_nm  S:+5.8114e-06 F:-5.6461e-06 V:-1.6532e-07  sum +3.0e-16
+  num_ne   S:+2.0622e-08 F:-2.0035e-08 V:-5.8663e-10  sum +8.9e-17
+  e_gam    S:-5.0711e-03 F:+6.6970e-01 V:-6.6463e-01  sum -4.4e-16
+  mu_gam   S:-5.0710e-03 F:+6.6970e-01 V:-6.6463e-01  sum -5.2e-16
+  mu_e     S:+3.1712e-08 F:-3.2785e-08 V:+1.0726e-09  sum -8.2e-17
+  nue_e    S:+2.9023e-04 F:-2.6966e-02 V:+2.6676e-02  sum +8.2e-17
+  eL_eR    S:+7.2425e-04 F:-7.3198e-02 V:+7.2473e-02  sum +5.6e-17
+  u_gam    S:-4.2938e-03 F:+3.3128e-01 V:-3.2699e-01  sum -7.4e-16
+   leading log (2/3)(F-S) for numt_nm: +7.8819e-06
+
+Lambda=1e+11  Int Y_tau^2 dlnmu/16pi^2 = 1.332e-05 ; Y_tau(173)^2 ln(L/125)/16pi^2 = 1.298e-05
+  numt_nm  S:+6.3717e-06 F:-6.1766e-06 V:-1.9511e-07  sum +5.3e-16
+  num_ne   S:+2.2610e-08 F:-2.1918e-08 V:-6.9235e-10  sum +2.0e-16
+  e_gam    S:-5.5342e-03 F:+6.4082e-01 V:-6.3529e-01  sum -4.5e-16
+  mu_gam   S:-5.5341e-03 F:+6.4082e-01 V:-6.3529e-01  sum -2.7e-16
+  mu_e     S:+3.4917e-08 F:-3.6175e-08 V:+1.2586e-09  sum +1.2e-16
+  nue_e    S:+3.5088e-04 F:-2.9400e-02 V:+2.9049e-02  sum +6.6e-17
+  eL_eR    S:+8.5769e-04 F:-7.7123e-02 V:+7.6265e-02  sum -3.3e-16
+  u_gam    S:-4.6966e-03 F:+3.0575e-01 V:-3.0105e-01  sum -1.2e-17
+   leading log (2/3)(F-S) for numt_nm: +8.8807e-06
+
+Lambda=1e+13  Int Y_tau^2 dlnmu/16pi^2 = 1.625e-05 ; Y_tau(173)^2 ln(L/125)/16pi^2 = 1.590e-05
+  numt_nm  S:+7.3882e-06 F:-7.1347e-06 V:-2.5348e-07  sum +1.0e-16
+  num_ne   S:+2.6217e-08 F:-2.5318e-08 V:-8.9950e-10  sum +8.3e-17
+  e_gam    S:-6.3786e-03 F:+5.8579e-01 V:-5.7941e-01  sum -6.2e-17
+  mu_gam   S:-6.3786e-03 F:+5.8579e-01 V:-5.7941e-01  sum -1.5e-16
+  mu_e     S:+4.0802e-08 F:-4.2392e-08 V:+1.5899e-09  sum -1.2e-16
+  nue_e    S:+4.7059e-04 F:-3.3056e-02 V:+3.2585e-02  sum -1.7e-16
+  eL_eR    S:+1.1190e-03 F:-8.2671e-02 V:+8.1552e-02  sum -3.8e-16
+  u_gam    S:-5.4613e-03 F:+2.5875e-01 V:-2.5329e-01  sum +2.3e-16
+   leading log (2/3)(F-S) for numt_nm: +1.0837e-05

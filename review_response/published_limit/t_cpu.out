@@ -1,0 +1,6 @@
+log10 rho 0.0 eta 3e-04 CPU 8 s  0.8242
+log10 rho 1.0 eta 3e-05 CPU 11 s  0.8241
+log10 rho 2.0 eta 3e-06 CPU 24 s  0.8241
+log10 rho 3.0 eta 3e-07 CPU 73 s  0.8241
+log10 rho 4.0 eta 3e-08 CPU 205 s  0.8241
+log10 rho 5.0 eta 3e-09 CPU 661 s  0.8241

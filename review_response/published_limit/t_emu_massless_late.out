@@ -1,0 +1,5 @@
+massless late fitted points 1770 columns 280 held out 35
+chi2 0-1025: n=0  by part 
+chi2 1025-1050: n=8 mean 0.63 rms 2.06 by part [0.01 0.06 1.98 0.11]
+chi2 1050-1100: n=8 mean -0.31 rms 2.60 by part [0.01 0.17 2.72 0.09]
+chi2 1100-1e+09: n=19 mean -0.30 rms 13.42 by part [1.000e-02 3.600e-01 1.288e+01 5.600e-01]

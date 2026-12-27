@@ -1,0 +1,8 @@
+ton 1e-08 profile only  log c2 95% -2.23 = 5.92e-03  P(c2>1e-3) 0.386 | flat prior mean 4.50e-03 sd 1.74e-03 | dchi2: [ 0.   -0.61 -1.84 -2.8  -3.69 -4.88 -5.17 -3.53  9.16]
+ton 1e-08 with volume   log c2 95% -2.22 = 6.01e-03  P(c2>1e-3) 0.399 | flat prior mean 4.55e-03 sd 1.74e-03 | dchi2: [ 0.   -0.63 -1.86 -2.84 -3.75 -4.97 -5.33 -3.76  8.79]
+ton 1e-02 profile only  log c2 95% -2.95 = 1.13e-03  P(c2>1e-3) 0.057 | flat prior mean 1.55e-03 sd 9.69e-04 | dchi2: [ 0.   -0.36 -0.6  -0.77 -0.79 -0.37  1.41  4.44 10.76]
+ton 1e-02 with volume   log c2 95% -2.94 = 1.16e-03  P(c2>1e-3) 0.059 | flat prior mean 1.56e-03 sd 9.75e-04 | dchi2: [ 0.   -0.36 -0.62 -0.8  -0.83 -0.43  1.3   4.3  10.51]
+ton 1e-03 profile only  log c2 95% -2.83 = 1.47e-03  P(c2>1e-3) 0.078 | flat prior mean 1.74e-03 sd 1.01e-03 | dchi2: [ 0.   -0.79 -1.33 -0.96  0.01  4.65]
+ton 1e-03 with volume   log c2 95% -2.82 = 1.52e-03  P(c2>1e-3) 0.082 | flat prior mean 1.78e-03 sd 1.02e-03 | dchi2: [ 0.   -0.82 -1.38 -1.06 -0.16  4.34]
+ton 3e-02 profile only  log c2 95% -2.99 = 1.02e-03  P(c2>1e-3) 0.051 | flat prior mean 1.57e-03 sd 9.90e-04 | dchi2: [ 0.   -0.47 -0.53  0.14  0.84  9.  ]
+ton 3e-02 with volume   log c2 95% -2.98 = 1.04e-03  P(c2>1e-3) 0.052 | flat prior mean 1.58e-03 sd 9.92e-04 | dchi2: [ 0.   -0.49 -0.55  0.09  0.76  8.87]

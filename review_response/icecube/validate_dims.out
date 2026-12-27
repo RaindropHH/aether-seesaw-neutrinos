@@ -1,0 +1,12 @@
+local composition      dim 3: mine/published at x=(0.33, 0.42, 0.5):  2.60 2.78 2.46   weakest 2.8
+local composition      dim 4: mine/published at x=(0.33, 0.42, 0.5):  2.31 2.53 2.17   weakest 2.5
+local composition      dim 5: mine/published at x=(0.33, 0.42, 0.5):  27.75 30.81 26.41   weakest 30.8
+local composition      dim 6: mine/published at x=(0.33, 0.42, 0.5):  18.55 21.44 17.41   weakest 21.4
+local composition      dim 7: mine/published at x=(0.33, 0.42, 0.5):  26.81 31.43 25.51   weakest 31.4
+local composition      dim 8: mine/published at x=(0.33, 0.42, 0.5):  40.83 49.45 39.24   weakest 49.5
+averaged composition   dim 3: mine/published at x=(0.33, 0.42, 0.5):  4.01 4.26 3.66   weakest 4.3
+averaged composition   dim 4: mine/published at x=(0.33, 0.42, 0.5):  4.87 5.14 4.48   weakest 5.1
+averaged composition   dim 5: mine/published at x=(0.33, 0.42, 0.5):  76.66 81.08 70.27   weakest 81.1
+averaged composition   dim 6: mine/published at x=(0.33, 0.42, 0.5):  68.11 72.92 61.20   weakest 72.9
+averaged composition   dim 7: mine/published at x=(0.33, 0.42, 0.5):  112.40 120.36 100.90   weakest 120.4
+averaged composition   dim 8: mine/published at x=(0.33, 0.42, 0.5):  229.05 244.92 206.24   weakest 244.9

@@ -1,0 +1,11 @@
+double-cascade term: published event densities
+1:1:1  lnL=-114.562 lnZ=-119.366 norm 6.17 index 2.87 conv 0.94 prompt 0.00 muon 1.19 (published 1:1:1 fit, arXiv:2011.03545: norm 6.37, index 2.87)  0.8s
+best composition [0.2 0.4 0.4] (published 0.20:0.39:0.42) flux [7.08 2.88 0.9  0.   1.16]
+  [0.35 0.65 0.  ] TS=6.90  ln(evidence/evidence(1:1:1))=-2.86
+  [0.5 0.5 0. ] TS=6.44  ln(evidence/evidence(1:1:1))=-3.12
+  [0.65 0.35 0.  ] TS=7.66  ln(evidence/evidence(1:1:1))=-3.99
+  [0.33 0.67 0.  ] TS=7.11  ln(evidence/evidence(1:1:1))=-2.89
+  [0.  0.4 0.6] TS=1.19  ln(evidence/evidence(1:1:1))=0.42
+  [0.  0.6 0.4] TS=3.42  ln(evidence/evidence(1:1:1))=-0.27
+smallest TS on the edge f_tau=0: 6.37 at [0.44 0.56 0.  ] (published, arXiv:2011.03561: f_tau=0 has TS=6.5, 2.8 sigma one-sided)
+smallest TS on the edge f_e=0: 1.04

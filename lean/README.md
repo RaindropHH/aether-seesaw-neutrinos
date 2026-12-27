@@ -1,6 +1,6 @@
 # Machine-checked parts of the theory paper
 
-This folder contains proofs, written in the language [Lean 4](https://lean-lang.org) with its library [Mathlib](https://github.com/leanprover-community/mathlib4), of core mathematical steps in [`papers/theory_final`](../papers/theory_final/theory_final.pdf) (version 3.1) and of the stability bound also used in [`papers/benchmark_b_fit`](../papers/benchmark_b_fit/benchmark_b_fit.pdf). A program checks every step.
+This folder contains proofs, written in the language [Lean 4](https://lean-lang.org) with its library [Mathlib](https://github.com/leanprover-community/mathlib4), of core mathematical steps in [`papers/theory_final`](../papers/theory_final/theory_final.pdf) (version 3.2; the statements proved here are unchanged since version 3.1) and of the stability bound also used in [`papers/benchmark_b_fit`](../papers/benchmark_b_fit/benchmark_b_fit.pdf). A program checks every step.
 
 **This does not show that the theory is true.** It shows that certain conclusions follow from certain assumptions. The assumptions are physics and could be wrong. The statements and the proofs were written by an AI (Claude). That each Lean statement says the same as the paper was checked only by the AI, in separate runs. No human expert has checked it.
 

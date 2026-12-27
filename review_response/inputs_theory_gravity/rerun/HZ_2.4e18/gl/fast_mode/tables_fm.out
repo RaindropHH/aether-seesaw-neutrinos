@@ -1,0 +1,113 @@
+X0(1e11)=1.099e-17 c_crit=1.540e-28
+A c2=0.0002803 s0=37.43 s1 at c1min=12.0, at c1=c2 37.4
+B c2=0.00247 s0=110.93 s1 at c1min=41.8, at c1=c2 111.1
+== k13 (units X0) for the three regulators
+  A khronon       energy +0.0044 sphere -0.99 wave number -12.49 | Dc13 at 1e10: +4.9e-22 -1.1e-19 -1.4e-18 ; 1e11: +4.9e-20 -1.1e-17 -1.4e-16 | Lambda max 1.69e+13 2.35e+12 6.61e+11 | k_sc 6.22e+14, /3 2.07e+14
+  A vector c1min  energy -0.0516 sphere +1.50 wave number +3.40 | Dc13 at 1e10: -5.7e-21 +1.6e-19 +3.7e-19 ; 1e11: -5.7e-19 +1.6e-17 +3.7e-17 | Lambda max 1.03e+13 9.22e+11 6.12e+11 | k_sc 1.31e+14, /3 4.37e+13
+  A vector c1=c2  energy -0.0134 sphere +2.95 wave number +37.38 | Dc13 at 1e10: -1.5e-21 +3.2e-19 +4.1e-18 ; 1e11: -1.5e-19 +3.2e-17 +4.1e-16 | Lambda max 2.02e+13 6.57e+11 1.85e+11 | k_sc 4.30e+14, /3 1.43e+14
+  A v1: c1=c14    energy -1.8617 sphere -2.18 wave number -13.52 | Dc13 at 1e10: -2.0e-19 -2.4e-19 -1.5e-18 ; 1e11: -2.0e-17 -2.4e-17 -1.5e-16 | Lambda max 1.71e+12 1.58e+12 6.35e+11 | k_sc 1.07e+13, /3 3.55e+12
+  B khronon       energy +0.0015 sphere -1.34 wave number -36.98 | Dc13 at 1e10: +1.7e-22 -1.5e-19 -4.1e-18 ; 1e11: +1.7e-20 -1.5e-17 -4.1e-16 | Lambda max 2.91e+13 2.02e+12 3.84e+11 | k_sc 3.61e+14, /3 1.20e+14
+  B vector c1min  energy -0.0144 sphere +2.74 wave number +18.75 | Dc13 at 1e10: -1.6e-21 +3.0e-19 +2.1e-18 ; 1e11: -1.6e-19 +3.0e-17 +2.1e-16 | Lambda max 1.94e+13 6.81e+11 2.61e+11 | k_sc 8.99e+13, /3 3.00e+13
+  B vector c1=c2  energy -0.0045 sphere +4.03 wave number +111.18 | Dc13 at 1e10: -4.9e-22 +4.4e-19 +1.2e-17 ; 1e11: -4.9e-20 +4.4e-17 +1.2e-15 | Lambda max 3.48e+13 5.62e+11 1.07e+11 | k_sc 2.49e+14, /3 8.31e+13
+  B v1: c1=c14    energy -1.8651 sphere -2.53 wave number -38.03 | Dc13 at 1e10: -2.1e-19 -2.8e-19 -4.2e-18 ; 1e11: -2.1e-17 -2.8e-17 -4.2e-16 | Lambda max 1.71e+12 1.47e+12 3.79e+11 | k_sc 2.08e+12, /3 6.95e+11
+== limits [GeV], xi=0,1/6,1
+  A (i)       xi=0.00 flav 9.35e+11 face 3.58e+10 egam 1.38e+13 nue 2.24e+13 | c13  2.36e+12 9.20e+11 6.56e+11 | ksc/3 2.07e+14 4.37e+13 1.43e+14 | ALL 9.35e+11 9.20e+11 6.56e+11 | PUBL 2.36e+12 9.20e+11 6.56e+11
+  A (i)       xi=0.17 flav 9.62e+11 face 3.69e+10 egam 1.38e+13 nue 2.24e+13 | c13  2.36e+12 9.20e+11 6.56e+11 | ksc/3 2.07e+14 4.37e+13 1.43e+14 | ALL 9.62e+11 9.20e+11 6.56e+11 | PUBL 2.36e+12 9.20e+11 6.56e+11
+  A (i)       xi=1.00 flav 1.13e+11 face 4.35e+09 egam 1.17e+13 nue 1.82e+13 | c13  2.36e+12 9.20e+11 6.56e+11 | ksc/3 2.07e+14 4.37e+13 1.43e+14 | ALL 1.13e+11 1.13e+11 1.13e+11 | PUBL 2.36e+12 9.20e+11 6.56e+11
+  A (ii)      xi=0.00 flav 5.66e+10 face 2.19e+09 egam 8.09e+12 nue 1.22e+13 | c13  6.61e+11 6.12e+11 1.85e+11 | ksc/3 2.07e+14 4.37e+13 1.43e+14 | ALL 5.66e+10 5.66e+10 5.66e+10 | PUBL 6.61e+11 6.12e+11 1.85e+11
+  A (ii)      xi=0.17 flav 9.15e+11 face 3.51e+10 egam 1.19e+13 nue 1.94e+13 | c13  6.61e+11 6.12e+11 1.85e+11 | ksc/3 2.07e+14 4.37e+13 1.43e+14 | ALL 6.61e+11 6.12e+11 1.85e+11 | PUBL 6.61e+11 6.12e+11 1.85e+11
+  A (ii)      xi=1.00 flav 1.16e+10 face 4.51e+08 egam 2.19e+12 nue 3.18e+12 | c13  6.61e+11 6.12e+11 1.85e+11 | ksc/3 2.07e+14 4.37e+13 1.43e+14 | ALL 1.16e+10 1.16e+10 1.16e+10 | PUBL 6.61e+11 6.12e+11 1.85e+11
+  A (iii) c2  xi=0.00 flav 4.78e+10 face 1.83e+09 egam 3.88e+11 nue 6.75e+11 | c13  6.61e+11 6.12e+11 1.85e+11 | ksc/3 2.07e+14 4.37e+13 1.43e+14 | ALL 4.78e+10 4.78e+10 4.78e+10 | PUBL 3.88e+11 3.88e+11 1.85e+11
+  A (iii) c2  xi=0.17 flav 3.60e+10 face 1.39e+09 egam 3.88e+11 nue 6.75e+11 | c13  6.61e+11 6.12e+11 1.85e+11 | ksc/3 2.07e+14 4.37e+13 1.43e+14 | ALL 3.60e+10 3.60e+10 3.60e+10 | PUBL 3.88e+11 3.88e+11 1.85e+11
+  A (iii) c2  xi=1.00 flav 1.17e+10 face 4.56e+08 egam 3.94e+11 nue 6.90e+11 | c13  6.61e+11 6.12e+11 1.85e+11 | ksc/3 2.07e+14 4.37e+13 1.43e+14 | ALL 1.17e+10 1.17e+10 1.17e+10 | PUBL 3.94e+11 3.94e+11 1.85e+11
+  A (iii) d   xi=0.00 flav 8.25e+09 face 3.19e+08 egam 6.39e+10 nue 1.16e+11 | c13  6.61e+11 6.12e+11 1.85e+11 | ksc/3 2.07e+14 4.37e+13 1.43e+14 | ALL 8.25e+09 8.25e+09 8.25e+09 | PUBL 6.39e+10 6.39e+10 6.39e+10
+  A (iii) d   xi=0.17 flav 6.23e+09 face 2.42e+08 egam 6.39e+10 nue 1.16e+11 | c13  6.61e+11 6.12e+11 1.85e+11 | ksc/3 2.07e+14 4.37e+13 1.43e+14 | ALL 6.23e+09 6.23e+09 6.23e+09 | PUBL 6.39e+10 6.39e+10 6.39e+10
+  A (iii) d   xi=1.00 flav 2.03e+09 face 8.01e+07 egam 6.48e+10 nue 1.18e+11 | c13  6.61e+11 6.12e+11 1.85e+11 | ksc/3 2.07e+14 4.37e+13 1.43e+14 | ALL 2.03e+09 2.03e+09 2.03e+09 | PUBL 6.48e+10 6.48e+10 6.48e+10
+  A (iv)      xi=0.00 flav 3.13e+08 face 1.24e+07 egam 2.19e+09 nue 4.37e+09 | c13  6.61e+11 6.12e+11 1.85e+11 | ksc/3 2.07e+14 4.37e+13 1.43e+14 | ALL 3.13e+08 3.13e+08 3.13e+08 | PUBL 2.19e+09 2.19e+09 2.19e+09
+  A (iv)      xi=0.17 flav 2.38e+08 face 9.49e+06 egam 2.18e+09 nue 4.37e+09 | c13  6.61e+11 6.12e+11 1.85e+11 | ksc/3 2.07e+14 4.37e+13 1.43e+14 | ALL 2.38e+08 2.38e+08 2.38e+08 | PUBL 2.18e+09 2.18e+09 2.18e+09
+  A (iv)      xi=1.00 flav 7.86e+07 face 3.19e+06 egam 2.21e+09 nue 4.44e+09 | c13  6.61e+11 6.12e+11 1.85e+11 | ksc/3 2.07e+14 4.37e+13 1.43e+14 | ALL 7.86e+07 7.86e+07 7.86e+07 | PUBL 2.21e+09 2.21e+09 2.21e+09
+  B (i)       xi=0.00 flav 1.01e+12 face 3.86e+10 egam 1.38e+13 nue 2.23e+13 | c13  2.02e+12 6.80e+11 5.62e+11 | ksc/3 1.20e+14 3.00e+13 8.31e+13 | ALL 1.01e+12 6.80e+11 5.62e+11 | PUBL 2.02e+12 6.80e+11 5.62e+11
+  B (i)       xi=0.17 flav 9.62e+11 face 3.69e+10 egam 1.38e+13 nue 2.23e+13 | c13  2.02e+12 6.80e+11 5.62e+11 | ksc/3 1.20e+14 3.00e+13 8.31e+13 | ALL 9.62e+11 6.80e+11 5.62e+11 | PUBL 2.02e+12 6.80e+11 5.62e+11
+  B (i)       xi=1.00 flav 1.10e+11 face 4.25e+09 egam 1.16e+13 nue 1.80e+13 | c13  2.02e+12 6.80e+11 5.62e+11 | ksc/3 1.20e+14 3.00e+13 8.31e+13 | ALL 1.10e+11 1.10e+11 1.10e+11 | PUBL 2.02e+12 6.80e+11 5.62e+11
+  B (ii)      xi=0.00 flav 3.25e+10 face 1.26e+09 egam 5.58e+12 nue 8.17e+12 | c13  3.84e+11 2.61e+11 1.07e+11 | ksc/3 1.20e+14 3.00e+13 8.31e+13 | ALL 3.25e+10 3.25e+10 3.25e+10 | PUBL 3.84e+11 2.61e+11 1.07e+11
+  B (ii)      xi=0.17 flav 9.15e+11 face 3.51e+10 egam 1.19e+13 nue 1.94e+13 | c13  3.84e+11 2.61e+11 1.07e+11 | ksc/3 1.20e+14 3.00e+13 8.31e+13 | ALL 3.84e+11 2.61e+11 1.07e+11 | PUBL 3.84e+11 2.61e+11 1.07e+11
+  B (ii)      xi=1.00 flav 6.71e+09 face 2.62e+08 egam 1.28e+12 nue 1.87e+12 | c13  3.84e+11 2.61e+11 1.07e+11 | ksc/3 1.20e+14 3.00e+13 8.31e+13 | ALL 6.71e+09 6.71e+09 6.71e+09 | PUBL 3.84e+11 2.61e+11 1.07e+11
+  B (iii) c2  xi=0.00 flav 1.64e+10 face 6.32e+08 egam 1.29e+11 nue 2.31e+11 | c13  3.84e+11 2.61e+11 1.07e+11 | ksc/3 1.20e+14 3.00e+13 8.31e+13 | ALL 1.64e+10 1.64e+10 1.64e+10 | PUBL 1.29e+11 1.29e+11 1.07e+11
+  B (iii) c2  xi=0.17 flav 1.24e+10 face 4.79e+08 egam 1.29e+11 nue 2.31e+11 | c13  3.84e+11 2.61e+11 1.07e+11 | ksc/3 1.20e+14 3.00e+13 8.31e+13 | ALL 1.24e+10 1.24e+10 1.24e+10 | PUBL 1.29e+11 1.29e+11 1.07e+11
+  B (iii) c2  xi=1.00 flav 4.02e+09 face 1.58e+08 egam 1.31e+11 nue 2.36e+11 | c13  3.84e+11 2.61e+11 1.07e+11 | ksc/3 1.20e+14 3.00e+13 8.31e+13 | ALL 4.02e+09 4.02e+09 4.02e+09 | PUBL 1.31e+11 1.31e+11 1.07e+11
+  B (iii) d   xi=0.00 flav 8.25e+09 face 3.19e+08 egam 6.39e+10 nue 1.16e+11 | c13  3.84e+11 2.61e+11 1.07e+11 | ksc/3 1.20e+14 3.00e+13 8.31e+13 | ALL 8.25e+09 8.25e+09 8.25e+09 | PUBL 6.39e+10 6.39e+10 6.39e+10
+  B (iii) d   xi=0.17 flav 6.23e+09 face 2.42e+08 egam 6.39e+10 nue 1.16e+11 | c13  3.84e+11 2.61e+11 1.07e+11 | ksc/3 1.20e+14 3.00e+13 8.31e+13 | ALL 6.23e+09 6.23e+09 6.23e+09 | PUBL 6.39e+10 6.39e+10 6.39e+10
+  B (iii) d   xi=1.00 flav 2.03e+09 face 8.01e+07 egam 6.48e+10 nue 1.18e+11 | c13  3.84e+11 2.61e+11 1.07e+11 | ksc/3 1.20e+14 3.00e+13 8.31e+13 | ALL 2.03e+09 2.03e+09 2.03e+09 | PUBL 6.48e+10 6.48e+10 6.48e+10
+  B (iv)      xi=0.00 flav 3.13e+08 face 1.24e+07 egam 2.19e+09 nue 4.37e+09 | c13  3.84e+11 2.61e+11 1.07e+11 | ksc/3 1.20e+14 3.00e+13 8.31e+13 | ALL 3.13e+08 3.13e+08 3.13e+08 | PUBL 2.19e+09 2.19e+09 2.19e+09
+  B (iv)      xi=0.17 flav 2.38e+08 face 9.49e+06 egam 2.18e+09 nue 4.37e+09 | c13  3.84e+11 2.61e+11 1.07e+11 | ksc/3 1.20e+14 3.00e+13 8.31e+13 | ALL 2.38e+08 2.38e+08 2.38e+08 | PUBL 2.18e+09 2.18e+09 2.18e+09
+  B (iv)      xi=1.00 flav 7.86e+07 face 3.19e+06 egam 2.21e+09 nue 4.44e+09 | c13  3.84e+11 2.61e+11 1.07e+11 | ksc/3 1.20e+14 3.00e+13 8.31e+13 | ALL 7.86e+07 7.86e+07 7.86e+07 | PUBL 2.21e+09 2.21e+09 2.21e+09
+== sizes at 1e11 (and 1e10): v_g-v_e, v_numu-v_nutau
+   A (i) +3.48e-25 +3.64e-27 +1.62e-30 +1.47e-32  ratio flavour/crit 0.011 9.6e-05, face value 8.1 0.074 ; egam/limit 5.8e-05
+   A (ii) +8.93e-25 +8.79e-27 -4.91e-28 -4.48e-30  ratio flavour/crit 3.2 0.029, face value 2.5e+03 22 ; egam/limit 0.00015
+   A (iii) c2 +4.09e-22 +4.28e-24 -6.89e-28 -6.37e-30  ratio flavour/crit 4.5 0.041, face value 3.4e+03 32 ; egam/limit 0.068
+   A (iii) d +1.46e-20 +1.52e-22 -2.46e-26 -2.28e-28  ratio flavour/crit 1.6e+02 1.5, face value 1.2e+05 1.1e+03 ; egam/limit 2.4
+   A (iv) +1.17e-17 +1.22e-19 -1.97e-23 -1.82e-25  ratio flavour/crit 1.3e+05 1.2e+03, face value 9.9e+07 9.1e+05 ; egam/limit 1.9e+03
+   B (i) +3.48e-25 +3.64e-27 +1.40e-30 +1.27e-32  ratio flavour/crit 0.0091 8.2e-05, face value 7 0.063 ; egam/limit 5.8e-05
+   B (ii) +1.79e-24 +1.70e-26 -1.52e-27 -1.38e-29  ratio flavour/crit 9.9 0.09, face value 7.6e+03 69 ; egam/limit 0.0003
+   B (iii) c2 +3.60e-21 +3.76e-23 -6.08e-27 -5.62e-29  ratio flavour/crit 40 0.37, face value 3e+04 2.8e+02 ; egam/limit 0.6
+   B (iii) d +1.46e-20 +1.52e-22 -2.46e-26 -2.28e-28  ratio flavour/crit 1.6e+02 1.5, face value 1.2e+05 1.1e+03 ; egam/limit 2.4
+   B (iv) +1.17e-17 +1.22e-19 -1.97e-23 -1.82e-25  ratio flavour/crit 1.3e+05 1.2e+03, face value 9.9e+07 9.1e+05 ; egam/limit 1.9e+03
+== dependence on c14, reference case and (i)
+  A c14=2.0e-07 khronon       ksc 6.22e+14 /3 2.07e+14 | c13 (k) 6.61e+11 | natural ref 4.78e+10, (i) 9.35e+11
+  A c14=2.0e-07 vector c1min  ksc 1.31e+14 /3 4.37e+13 | c13 (k) 6.12e+11 | natural ref 4.78e+10, (i) 9.20e+11
+  A c14=2.0e-07 vector c1=c2  ksc 4.30e+14 /3 1.43e+14 | c13 (k) 1.85e+11 | natural ref 4.78e+10, (i) 6.56e+11
+  A c14=2.0e-08 khronon       ksc 1.11e+14 /3 3.69e+13 | c13 (k) 3.72e+11 | natural ref 4.78e+10, (i) 2.01e+12
+  A c14=2.0e-08 vector c1min  ksc 2.33e+13 /3 7.78e+12 | c13 (k) 3.36e+11 | natural ref 4.78e+10, (i) 6.99e+11
+  A c14=2.0e-08 vector c1=c2  ksc 7.64e+13 /3 2.55e+13 | c13 (k) 1.04e+11 | natural ref 4.78e+10, (i) 5.58e+11
+  A c14=3.2e-09 khronon       ksc 2.80e+13 /3 9.33e+12 | c13 (k) 2.35e+11 | natural ref 4.78e+10, (i) 1.81e+12
+  A c14=3.2e-09 vector c1min  ksc 5.90e+12 /3 1.97e+12 | c13 (k) 2.12e+11 | natural ref 4.78e+10, (i) 6.03e+11
+  A c14=3.2e-09 vector c1=c2  ksc 1.93e+13 /3 6.44e+12 | c13 (k) 6.56e+10 | natural ref 4.78e+10, (i) 5.04e+11
+  A c14=1.0e-10 khronon       ksc 2.08e+12 /3 6.93e+11 | c13 (k) 9.89e+10 | natural ref 4.78e+10, (i) 6.93e+11
+  A c14=1.0e-10 vector c1min  ksc 4.39e+11 /3 1.46e+11 | c13 (k) 8.92e+10 | natural ref 4.78e+10, (i) 1.46e+11
+  A c14=1.0e-10 vector c1=c2  ksc 1.44e+12 /3 4.79e+11 | c13 (k) 2.76e+10 | natural ref 2.76e+10, (i) 4.35e+11
+  A c14=1.0e-11 khronon       ksc 3.70e+11 /3 1.23e+11 | c13 (k) 5.56e+10 | natural ref 4.78e+10, (i) 1.23e+11
+  A c14=1.0e-11 vector c1min  ksc 7.80e+10 /3 2.60e+10 | c13 (k) 5.02e+10 | natural ref 2.60e+10, (i) 2.60e+10
+  A c14=1.0e-11 vector c1=c2  ksc 2.56e+11 /3 8.52e+10 | c13 (k) 1.55e+10 | natural ref 1.55e+10, (i) 8.52e+10
+  A c14=1.0e-12 khronon       ksc 6.58e+10 /3 2.19e+10 | c13 (k) 3.13e+10 | natural ref 2.19e+10, (i) 2.19e+10
+  A c14=1.0e-12 vector c1min  ksc 1.39e+10 /3 4.62e+09 | c13 (k) 2.82e+10 | natural ref 4.62e+09, (i) 4.62e+09
+  A c14=1.0e-12 vector c1=c2  ksc 4.54e+10 /3 1.51e+10 | c13 (k) 8.72e+09 | natural ref 8.72e+09, (i) 1.51e+10
+  B c14=2.0e-07 khronon       ksc 3.61e+14 /3 1.20e+14 | c13 (k) 3.84e+11 | natural ref 1.64e+10, (i) 1.01e+12
+  B c14=2.0e-07 vector c1min  ksc 8.99e+13 /3 3.00e+13 | c13 (k) 2.61e+11 | natural ref 1.64e+10, (i) 6.80e+11
+  B c14=2.0e-07 vector c1=c2  ksc 2.49e+14 /3 8.31e+13 | c13 (k) 1.07e+11 | natural ref 1.64e+10, (i) 5.62e+11
+  B c14=2.0e-08 khronon       ksc 6.42e+13 /3 2.14e+13 | c13 (k) 2.16e+11 | natural ref 1.64e+10, (i) 1.78e+12
+  B c14=2.0e-08 vector c1min  ksc 1.60e+13 /3 5.33e+12 | c13 (k) 1.46e+11 | natural ref 1.64e+10, (i) 5.72e+11
+  B c14=2.0e-08 vector c1=c2  ksc 4.44e+13 /3 1.48e+13 | c13 (k) 6.02e+10 | natural ref 1.64e+10, (i) 4.96e+11
+  B c14=3.2e-09 khronon       ksc 1.62e+13 /3 5.41e+12 | c13 (k) 1.37e+11 | natural ref 1.64e+10, (i) 1.64e+12
+  B c14=3.2e-09 vector c1min  ksc 4.04e+12 /3 1.35e+12 | c13 (k) 9.26e+10 | natural ref 1.64e+10, (i) 5.15e+11
+  B c14=3.2e-09 vector c1=c2  ksc 1.12e+13 /3 3.74e+12 | c13 (k) 3.81e+10 | natural ref 1.64e+10, (i) 4.57e+11
+  B c14=1.0e-10 khronon       ksc 1.21e+12 /3 4.02e+11 | c13 (k) 5.74e+10 | natural ref 1.64e+10, (i) 4.02e+11
+  B c14=1.0e-10 vector c1min  ksc 3.00e+11 /3 1.00e+11 | c13 (k) 3.89e+10 | natural ref 1.64e+10, (i) 1.00e+11
+  B c14=1.0e-10 vector c1=c2  ksc 8.34e+11 /3 2.78e+11 | c13 (k) 1.60e+10 | natural ref 1.60e+10, (i) 2.78e+11
+  B c14=1.0e-11 khronon       ksc 2.15e+11 /3 7.15e+10 | c13 (k) 3.23e+10 | natural ref 1.64e+10, (i) 7.15e+10
+  B c14=1.0e-11 vector c1min  ksc 5.34e+10 /3 1.78e+10 | c13 (k) 2.19e+10 | natural ref 1.64e+10, (i) 1.78e+10
+  B c14=1.0e-11 vector c1=c2  ksc 1.48e+11 /3 4.94e+10 | c13 (k) 9.00e+09 | natural ref 9.00e+09, (i) 4.94e+10
+  B c14=1.0e-12 khronon       ksc 3.82e+10 /3 1.27e+10 | c13 (k) 1.82e+10 | natural ref 1.27e+10, (i) 1.27e+10
+  B c14=1.0e-12 vector c1min  ksc 9.50e+09 /3 3.17e+09 | c13 (k) 1.23e+10 | natural ref 3.17e+09, (i) 3.17e+09
+  B c14=1.0e-12 vector c1=c2  ksc 2.64e+10 /3 8.79e+09 | c13 (k) 5.06e+09 | natural ref 5.06e+09, (i) 8.79e+09
+== c14 floor: smallest c14 with Lambda<ksc/3 ; smallest with the wave-number c13 natural
+  L=1e+09 A khronon 1.6e-14 / 1.0e-18; vector c1min 1.3e-13 / 1.6e-18; vector c1=c2 2.7e-14 / 1.7e-16 ; v1 formula c1=c14 2.8e-10
+  L=1e+09 B khronon 3.4e-14 / 9.2e-18; vector c1min 2.1e-13 / 4.4e-17; vector c1=c2 5.5e-14 / 1.5e-15 ; v1 formula c1=c14 1.0e-09
+  L=1e+10 A khronon 3.5e-13 / 1.0e-14; vector c1min 2.8e-12 / 1.6e-14; vector c1=c2 5.7e-13 / 1.7e-12 ; v1 formula c1=c14 1.8e-09
+  L=1e+10 B khronon 7.3e-13 / 9.2e-14; vector c1min 4.6e-12 / 4.4e-13; vector c1=c2 1.2e-12 / 1.5e-11 ; v1 formula c1=c14 6.5e-09
+  L=2e+10 A khronon 8.9e-13 / 1.7e-13; vector c1min 7.0e-12 / 2.5e-13; vector c1=c2 1.4e-12 / 2.8e-11 ; v1 formula c1=c14 3.1e-09
+  L=2e+10 B khronon 1.8e-12 / 1.5e-12; vector c1min 1.2e-11 / 7.0e-12; vector c1=c2 3.0e-12 / 2.4e-10 ; v1 formula c1=c14 1.1e-08
+  L=5e+10 A khronon 3.0e-12 / 6.5e-12; vector c1min 2.4e-11 / 9.9e-12; vector c1=c2 4.9e-12 / 1.1e-09 ; v1 formula c1=c14 6.4e-09
+  L=5e+10 B khronon 6.2e-12 / 5.7e-11; vector c1min 4.0e-11 / 2.7e-10; vector c1=c2 1.0e-11 / 9.5e-09 ; v1 formula c1=c14 2.3e-08
+  L=1e+11 A khronon 7.6e-12 / 1.0e-10; vector c1min 6.0e-11 / 1.6e-10; vector c1=c2 1.2e-11 / 1.7e-08 ; v1 formula c1=c14 1.1e-08
+  L=1e+11 B khronon 1.6e-11 / 9.2e-10; vector c1min 1.0e-10 / 4.4e-09; vector c1=c2 2.6e-11 / 1.5e-07 ; v1 formula c1=c14 4.1e-08
+== single-proton limits: Gagnon-Moore {'A(i)': '5.0e+11', 'A(ii)': '4.4e+11', 'A(iii) c2': '1.5e+10', 'A(iii) d': '2.5e+09', 'A(iv)': '8.7e+07', 'B(i)': '5.0e+11', 'B(ii)': '4.4e+11', 'B(iii) c2': '5.0e+09', 'B(iii) d': '2.5e+09', 'B(iv)': '8.7e+07'}
+   Moore-Nelson c13>-4e-15 (graviton slower than light, sign convention of v1): khronon wave number {'A': '5.4e+11', 'B': '3.1e+11'}
+== loops for c14, c2, energy cut-off (calc_hidden formulas): Delta c14/c14 and Delta c2/c2 at 1e11
+   A khronon beta14 0.0623 beta2 0.0223 -> 3.4e-12 8.7e-16 ; power counting for the wave-number cut-off max(s0,s1)*X0/c14 = 2.1e-09
+   A vector c1min beta14 -0.394 beta2 1.68 -> -2.2e-11 6.6e-14 ; power counting for the wave-number cut-off max(s0,s1)*X0/c14 = 2.1e-09
+   A vector c1=c2 beta14 -0.0533 beta2 0.0935 -> -2.9e-12 3.7e-15 ; power counting for the wave-number cut-off max(s0,s1)*X0/c14 = 2.1e-09
+   A v1 beta14 -1.82 beta2 2.8e+03 -> -1.0e-10 1.1e-10 ; power counting for the wave-number cut-off max(s0,s1)*X0/c14 = 2.1e-09
+   B khronon beta14 0.021 beta2 0.00751 -> 1.2e-12 3.3e-17 ; power counting for the wave-number cut-off max(s0,s1)*X0/c14 = 6.1e-09
+   B vector c1min beta14 -0.108 beta2 0.36 -> -5.9e-12 1.6e-15 ; power counting for the wave-number cut-off max(s0,s1)*X0/c14 = 6.1e-09
+   B vector c1=c2 beta14 -0.0179 beta2 0.0314 -> -9.9e-13 1.4e-16 ; power counting for the wave-number cut-off max(s0,s1)*X0/c14 = 6.1e-09
+   B v1 beta14 -1.94 beta2 2.46e+04 -> -1.1e-10 1.1e-10 ; power counting for the wave-number cut-off max(s0,s1)*X0/c14 = 6.1e-09

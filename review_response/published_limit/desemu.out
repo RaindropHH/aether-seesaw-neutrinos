@@ -1,0 +1,6 @@
+n 96 rms residual of the fit 0.30357194792234077 {np.str_('gr'): np.float64(0.114), np.str_('late'): np.float64(0.324), np.str_('early'): np.float64(0.289)}
+leave-one-out rms 0.39442451310336846
+full - Gaussian: mean, sd 654.9714282556838 1.874154007024472
+gr full-Gauss mean -0.11 sd 1.93
+early full-Gauss mean 0.40 sd 1.92
+late full-Gauss mean -0.37 sd 1.66

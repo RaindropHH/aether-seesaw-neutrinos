@@ -1,0 +1,30 @@
+CMB+desi {'m06__c2=0': '0.8121+-0.0074', 'massless__c2=0': '0.8198+-0.0074', 'massless__c2free': '0.8287+-0.0082', 'B__c2crit': '0.8354+-0.0073'}
+  KiDS-Legacy mode+HPDI .815+16-21 (paper)     B-.06 +1.4  B-massless +1.3  B-(massless+c2) +0.7  lnB(B/massless) +1.16
+  KiDS-Legacy mean+-std .813+-.018             B-.06 +1.3  B-massless +1.2  B-(massless+c2) +0.7  lnB(B/massless) +1.20
+  HSC+DESI mode .804+19-18 (paper)             B-.06 +2.2  B-massless +1.8  B-(massless+c2) +0.9  lnB(B/massless) +0.92
+  DES Y6 NLA, free mnu .798+14-15 (paper)      B-.06 +4.8  B-massless +3.7  B-(massless+c2) +2.0  lnB(B/massless) -0.05
+  DES Y6 NLA, mnu=.06 .803+-.014               B-.06 +3.9  B-massless +3.1  B-(massless+c2) +1.6  lnB(B/massless) +0.27
+  DES Y6 TATT, free mnu .783+19-15             B-.06 +4.6  B-massless +3.4  B-(massless+c2) +1.7  lnB(B/massless) +0.12
+  DES Y6 TATT, mnu=.06 .789+20-14              B-.06 +3.6  B-massless +2.7  B-(massless+c2) +1.3  lnB(B/massless) +0.47
+  DES Y6 3x2pt, free mnu .789+-.012 (paper)    B-.06 +8.2  B-massless +6.1  B-(massless+c2) +3.4  lnB(B/massless) -1.25
+  DES Y6 3x2pt shifted +.005 (ILLUSTRATION)    B-.06 +7.0  B-massless +5.3  B-(massless+c2) +2.9  lnB(B/massless) -0.85
+P-ACT-L+desi {'m06__c2=0': '0.8122+-0.0072', 'massless__c2=0': '0.8204+-0.0072', 'massless__c2free': '0.8277+-0.0081', 'B__c2crit': '0.8378+-0.0071'}
+  KiDS-Legacy mode+HPDI .815+16-21 (paper)     B-.06 +1.7  B-massless +1.6  B-(massless+c2) +1.1 
+  KiDS-Legacy mean+-std .813+-.018             B-.06 +1.6  B-massless +1.5  B-(massless+c2) +1.0 
+  HSC+DESI mode .804+19-18 (paper)             B-.06 +2.6  B-massless +2.1  B-(massless+c2) +1.4 
+  DES Y6 NLA, free mnu .798+14-15 (paper)      B-.06 +5.6  B-massless +4.4  B-(massless+c2) +3.0 
+  DES Y6 NLA, mnu=.06 .803+-.014               B-.06 +4.6  B-massless +3.7  B-(massless+c2) +2.5 
+  DES Y6 TATT, free mnu .783+19-15             B-.06 +5.2  B-massless +3.9  B-(massless+c2) +2.6 
+  DES Y6 TATT, mnu=.06 .789+20-14              B-.06 +4.1  B-massless +3.1  B-(massless+c2) +2.0 
+  DES Y6 3x2pt, free mnu .789+-.012 (paper)    B-.06 +9.5  B-massless +7.2  B-(massless+c2) +5.0 
+  DES Y6 3x2pt shifted +.005 (ILLUSTRATION)    B-.06 +8.2  B-massless +6.3  B-(massless+c2) +4.4 
+CMB {'m06__c2=0': '0.8326+-0.0106', 'massless__c2=0': '0.8324+-0.0105', 'massless__c2free': '0.8283+-0.0105', 'B__c2crit': '0.8279+-0.0103'}
+  KiDS-Legacy mode+HPDI .815+16-21 (paper)     B-.06 -0.4  B-massless -0.4  B-(massless+c2) -0.0 
+  KiDS-Legacy mean+-std .813+-.018             B-.06 -0.4  B-massless -0.4  B-(massless+c2) -0.0 
+  HSC+DESI mode .804+19-18 (paper)             B-.06 -0.5  B-massless -0.5  B-(massless+c2) -0.0 
+  DES Y6 NLA, free mnu .798+14-15 (paper)      B-.06 -1.0  B-massless -0.9  B-(massless+c2) -0.1 
+  DES Y6 NLA, mnu=.06 .803+-.014               B-.06 -0.8  B-massless -0.8  B-(massless+c2) -0.1 
+  DES Y6 TATT, free mnu .783+19-15             B-.06 -0.9  B-massless -0.9  B-(massless+c2) -0.0 
+  DES Y6 TATT, mnu=.06 .789+20-14              B-.06 -0.7  B-massless -0.7  B-(massless+c2) -0.0 
+  DES Y6 3x2pt, free mnu .789+-.012 (paper)    B-.06 -1.4  B-massless -1.4  B-(massless+c2) -0.0 
+  DES Y6 3x2pt shifted +.005 (ILLUSTRATION)    B-.06 -1.3  B-massless -1.2  B-(massless+c2) -0.0 

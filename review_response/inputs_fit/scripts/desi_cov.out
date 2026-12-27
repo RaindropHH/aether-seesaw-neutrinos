@@ -1,0 +1,16 @@
+file DESI-only best fit Omega_m 0.2971 h r_d 101.55 chi2 10.28
+table DESI-only best fit Omega_m 0.2970 h r_d 101.56 chi2 10.54
+CMB+desi massless__   stored 11.30  file cov 11.30  table cov 11.69
+CMB+desi m06__        stored 12.96  file cov 12.94  table cov 13.50
+CMB+desi c2__free     stored 10.29  file cov 10.29  table cov 10.55
+CMB+desi B__x=0.0001  stored 10.61  file cov 10.61  table cov 10.88
+   m06__ - massless: file 1.64 table 1.81  change +0.17
+   c2__free - massless: file -1.01 table -1.14  change -0.13
+   B__x=0.0001 - massless: file -0.69 table -0.81  change -0.12
+P-ACT-L+desi massless__   stored 10.79  file cov 10.79  table cov 11.11
+P-ACT-L+desi m06__        stored 11.88  file cov 11.86  table cov 12.31
+P-ACT-L+desi c2__free     stored 10.33  file cov 10.33  table cov 10.59
+P-ACT-L+desi B__x=0.0001  stored 11.17  file cov 11.17  table cov 11.46
+   m06__ - massless: file 1.08 table 1.20  change +0.12
+   c2__free - massless: file -0.46 table -0.52  change -0.07
+   B__x=0.0001 - massless: file 0.38 table 0.35  change -0.03

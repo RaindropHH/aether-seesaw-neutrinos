@@ -1,0 +1,30 @@
+logarithm at 100 TeV, delta=.01: old 18.2, corrected 14.6 ; aligned/(1/E term): old 761, corrected 611
+dilution 736-762 <-> E = 110-112 TeV, middle 111 TeV
+delta              2e-06     1e-05    0.0001     0.001      0.01      0.05
+new c_crit row   2.4e-31   3.8e-31   1.9e-30   1.6e-29   1.5e-28   6.8e-28
+event likelihood (final_table.out, sec. 4): 2e-06:2.3e-31 0.0001:1.9e-30 0.001:1.6e-29 0.05:6.8e-28
+shift at 2e-31, delta=0: 100 TeV c>0 0.251 c<0 0.245 ; 60 TeV 0.10 ; 1 PeV 0.34
+one-energy definition, old log      : 2e-06:2.28e-31/2.40e-31 1e-05:3.48e-31/3.67e-31 0.0001:1.70e-30/1.79e-30 0.001:1.53e-29/1.61e-29 0.01:1.51e-28/1.59e-28 0.05:7.53e-28/7.93e-28
+one-energy definition, corrected log: 2e-06:2.28e-31/2.40e-31 1e-05:3.46e-31/3.65e-31 0.0001:1.60e-30/1.69e-30 0.001:1.33e-29/1.40e-29 0.01:1.21e-28/1.27e-28 0.05:5.53e-28/5.83e-28
+cut-offs, case (iii) eta=c2, scaled from 4.78e10 (A), 1.64e10 (B) at 1.54e-28 (fast_mode/tables_fm.out)
+  r=1                          c_crit 1.5e-28  A 4.7e+10  B 1.6e+10 GeV
+  r=0.3                        c_crit 4.5e-29  A 2.6e+10  B 9.0e+09 GeV
+  r=0.1                        c_crit 1.5e-29  A 1.5e+10  B 5.3e+09 GeV
+  r=0.03                       c_crit 4.7e-30  A 8.6e+09  B 3.0e+09 GeV
+  (0:1:0), 5 times stricter    c_crit 3.0e-29  A 2.1e+10  B 7.4e+09 GeV
+  own likelihood 4.4e-28       c_crit 4.4e-28  A 8.0e+10  B 2.7e+10 GeV
+  one-energy 1.2e-28           c_crit 1.2e-28  A 4.3e+10  B 1.5e+10 GeV
+  c_crit/3                     c_crit 5.0e-29  A 2.8e+10  B 9.4e+09 GeV
+  3 c_crit                     c_crit 4.5e-28  A 8.1e+10  B 2.8e+10 GeV
+  few 1e-30: 2.2e-30           c_crit 2.2e-30  A 6.0e+09  B 2.0e+09 GeV
+  few 1e-30: 8.3e-30           c_crit 8.3e-30  A 1.1e+10  B 3.9e+09 GeV
+predicted |c_tautau| at 1e10 GeV: A 6.4e-30, B 5.6e-29 ; ratio to 1.5e-28: 0.04 0.38 ; to 3e-29: 0.21 1.88
+map: Lambda(flavour) new/old between 0.944 and 1.061 ; 2e-06:1.015 1e-05:1.040 0.0001:1.059 0.001:1.019 0.01:0.987 0.05:0.944
+  khr_sym   old 2.79e+10-2.18e+12  new 2.83e+10-2.09e+12  flavour limits 0.982 of the map ; case at 1e11: largest delta that fails anywhere 1.0e-04
+  khr_k     old 2.07e+09-1.10e+11  new 2.10e+09-1.03e+11  flavour limits 1.000 of the map ; case at 1e11: largest delta that fails anywhere 5.0e-02
+  khr_eta   old 1.36e+09-8.22e+10  new 1.41e+09-7.76e+10  flavour limits 1.000 of the map ; case at 1e11: largest delta that fails anywhere 5.0e-02
+  khr_full  old 1.33e+07-6.88e+08  new 1.35e+07-6.49e+08  flavour limits 1.000 of the map ; case at 1e11: largest delta that fails anywhere 5.0e-02
+  vec_sym   old 2.79e+10-6.67e+11  new 2.83e+10-6.67e+11  flavour limits 0.735 of the map ; case at 1e11: largest delta that fails anywhere 1.0e-04
+  vec_k     old 2.07e+09-1.10e+11  new 2.10e+09-1.03e+11  flavour limits 1.000 of the map ; case at 1e11: largest delta that fails anywhere 5.0e-02
+  vec_eta   old 1.36e+09-8.22e+10  new 1.41e+09-7.76e+10  flavour limits 1.000 of the map ; case at 1e11: largest delta that fails anywhere 5.0e-02
+  vec_full  old 1.33e+07-6.88e+08  new 1.35e+07-6.49e+08  flavour limits 1.000 of the map ; case at 1e11: largest delta that fails anywhere 5.0e-02

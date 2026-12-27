@@ -1,0 +1,4 @@
+source 0.33 sign +1: weight E^-2.4 dE gives dilution 704; smallest with a constant counterterm 14 at r(100 TeV)=-0.03 -> c_crit 2.8e-30
+source 0.33 sign -1: weight E^-2.2 dE gives dilution 786; smallest with a constant counterterm 15 at r(100 TeV)=-0.03 -> c_crit 3.0e-30
+source 0.42 sign +1: weight E^-2.4 dE gives dilution 747; smallest with a constant counterterm 14 at r(100 TeV)=-0.03 -> c_crit 2.8e-30
+source 0.42 sign -1: weight E^-2.4 dE gives dilution 717; smallest with a constant counterterm 11 at r(100 TeV)=-0.03 -> c_crit 2.2e-30

@@ -1,0 +1,6 @@
+lowEE tau mean 0.0493 sd 0.0083  median and 68%: [0.0495 0.0415 0.0571]  mode 0.0499
+lowEEsroll2 tau mean 0.0565 sd 0.0059  median and 68%: [0.0562 0.0508 0.0623]  mode 0.0557
+Loading ACT DR6 lensing likelihood v1.2...
+actlens A_lens = 1.003 +- 0.017  chi2(A=1) 19.73
+pr4lens A_lens = 0.989 +- 0.021  chi2(A=1) 8.77
+pr3lens A_lens = 0.995 +- 0.024  chi2(A=1) 8.91

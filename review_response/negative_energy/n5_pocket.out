@@ -1,0 +1,45 @@
+1. PRESSURE OF THE FILLED POCKET. rho_dark energy=2.52e-11 eV^4, t0=6.62e+32/eV
+   B: filled pocket, one channel (2 helicities) rho=-2.18523e-09, P=2.18523e-09 eV^4, (rho+P)/|rho|=0e+00; -m'^4/12pi^2=-2.21811e-09; sum over channels -6.447e-09 = -256 x dark energy
+   A: filled pocket, one channel (2 helicities) rho=-1.30911e-12, P=1.30911e-12 eV^4, (rho+P)/|rho|=-2e-16; -m'^4/12pi^2=-1.32880e-12; sum over channels -2.542e-12 = -0.101 x dark energy
+   in general rho+P=int d^3p(E+p E'/3) up to p_F = [p^3E/3]/pi^2 = 0 because E(p_F)=0. With a cut at another momentum it is not zero:
+   cut at 0.7 m': rho+P=-9.02e-10 rho_abs 1.44e-09
+2. OCCUPATION OF THE POCKET BY THE RELICS, B and A, heaviest channel: n(p<p_F)/capacity, capacity=2 p_F^3/(6 pi^2)
+   B: p_F/T_nu today=133.9;  z=10000: 4.97e-01 z=1100: 4.77e-01 z=100: 2.73e-01 z=41: 9.72e-02 z=10: 3.00e-03 z=3: 1.44e-04 z=0: 2.25e-06
+      Pauli blocking of a filling process today: fraction of blocked final states 2.3e-06
+   A: p_F/T_nu today=20.9;  z=10000: 5.00e-01 z=1100: 4.96e-01 z=100: 4.61e-01 z=41: 4.08e-01 z=10: 2.00e-01 z=3: 3.32e-02 z=0: 5.89e-04
+      Pauli blocking of a filling process today: fraction of blocked final states 5.9e-04
+3. FILLING RATE ESTIMATES (no phase-space factors), energy density after t0 [eV^4], heaviest channel
+   B: weak G_F^2 m'^9 t0=1.4e-28 (the paper writes m'^10, which has dimension eV^5: number 3.2e-30); graviton (m'/M)^2 m'^5 t0=3.4e-34; aether F=sqrt(c14)M: c14=2e-7 1.7e-27, c14=4e-13 8.5e-22 ; dark energy/10=2.5e-12
+      relics as extra targets, n_nu G_F^2 m'^5 x m' t0=1.1e-35; F for 10% of dark energy: 4.9e+07 GeV
+   A: weak G_F^2 m'^9 t0=7.9e-36 (the paper writes m'^10, which has dimension eV^5: number 2.8e-38); graviton (m'/M)^2 m'^5 t0=7.8e-40; aether F=sqrt(c14)M: c14=2e-7 3.9e-33, c14=4e-13 2.0e-27 ; dark energy/10=2.5e-12
+      relics as extra targets, n_nu G_F^2 m'^5 x m' t0=1.5e-40; F for 10% of dark energy: 7.4e+04 GeV
+   khronon speed sqrt(c2/c14): c2=2.47e-3,c14=2e-7: 111; A 2.8e-4: 37, against v<=1+d/2 -> no Cherenkov emission of khronons by the relics
+4. ELECTROWEAK TURN-ON. v(T): 246 GeV sqrt(1-(T/Tc)^2), Tc=159.5 GeV; H=1.66 sqrt(106.75)T^2/M_Pl
+   H(160 GeV)=3.57e-05 eV, 1/H=1.8e-11 s
+   B: final m'/H(Tc)=634. v(T) grows on the time (1-T/Tc)/(H) ; m'(t) t=1 at 1-T/Tc=1.1e-02, m'(T)/m'=0.15 there. Free-field modes with d p<~1/t=3.3e-03 eV are not adiabatic: q/T=p/T<2e-12, share of the relics 8e-37
+      pocket then: p<m'=0.0226 eV, at most 3 m'^3/(3 pi^2)=1.2e-06 eV^3; today p<1.1e-17 eV=6.6e-14 T_nu, n<=1.4e-52 eV^3=1.8e-38 cm^-3, m' n=3.1e-54 eV^4; relative to the relics n_nu: 5e-41
+   A: final m'/H(Tc)=99. v(T) grows on the time (1-T/Tc)/(H) ; m'(t) t=1 at 1-T/Tc=3.7e-02, m'(T)/m'=0.27 there. Free-field modes with d p<~1/t=9.6e-04 eV are not adiabatic: q/T=p/T<6e-13, share of the relics 2e-38
+      pocket then: p<m'=0.0035 eV, at most 3 m'^3/(3 pi^2)=4.5e-09 eV^3; today p<1.7e-18 eV=1.0e-14 T_nu, n<=5.3e-55 eV^3=6.9e-41 cm^-3, m' n=1.9e-57 eV^4; relative to the relics n_nu: 2e-43
+   thermal one-loop potential of an on-shell neutrino, W and Z loops, massive bosons (Feynman gauge): V=dE(p,T)
+   checks: T=1 GeV,p=3 GeV: -3.314e-08, low-T formula (W+Z) -3.314e-08;  T=1 TeV p=3 TeV: V=1.4458e-02 T, (3g^2+g'^2)T^2/(32p)=1.4458e-02 T
+   B: nu->S through V=d p, per neutrino
+      p/T=0.5  V/(d p) at 100, 158 GeV: 12.36, 16.62 ; T_res=43 GeV P=4.8e-07 ; with width .02T, 20-159 GeV: 1.9e-06
+      p/T=1    V/(d p) at 100, 158 GeV: 3.15, 4.15 ; T_res=39 GeV P=1.2e-06 ; with width .02T, 20-159 GeV: 1.7e-06
+      p/T=2    V/(d p) at 100, 158 GeV: 0.78, 1.04 ; T_res=154 GeV P=1.8e-09 ; with width .02T, 20-159 GeV: 9.4e-07
+      p/T=3.15 V/(d p) at 100, 158 GeV: 0.31, 0.42 ; no resonance ; with width .02T, 20-159 GeV: 3.7e-07
+      p/T=6    V/(d p) at 100, 158 GeV: 0.09, 0.12 ; no resonance ; with width .02T, 20-159 GeV: 9.5e-08
+   A: nu->S through V=d p, per neutrino
+      p/T=0.5  V/(d p) at 100, 158 GeV: 12.36, 16.62 ; T_res=43 GeV P=1.2e-08 ; with width .02T, 20-159 GeV: 4.7e-08
+      p/T=1    V/(d p) at 100, 158 GeV: 3.15, 4.15 ; T_res=39 GeV P=2.8e-08 ; with width .02T, 20-159 GeV: 4.1e-08
+      p/T=2    V/(d p) at 100, 158 GeV: 0.78, 1.04 ; T_res=154 GeV P=4.3e-11 ; with width .02T, 20-159 GeV: 2.3e-08
+      p/T=3.15 V/(d p) at 100, 158 GeV: 0.31, 0.42 ; no resonance ; with width .02T, 20-159 GeV: 9.0e-09
+      p/T=6    V/(d p) at 100, 158 GeV: 0.09, 0.12 ; no resonance ; with width .02T, 20-159 GeV: 2.3e-09
+5. INHOMOGENEITIES
+   pair element nu(p)+nubar(p'), total momentum k, p near p_F, both energies about 0 (m'=1). angle(k,p)=60 deg
+     k=0.200: |lapse|=2.17e-05 (/k^2 0.001)  |frame along k|=1.07e-06 (/k 0.000)  |frame across k|=4.96e-04 (/k 0.002)  energies 0.054 -0.046
+     k=0.100: |lapse|=5.44e-06 (/k^2 0.001)  |frame along k|=5.36e-07 (/k 0.000)  |frame across k|=2.49e-04 (/k 0.002)  energies 0.026 -0.024
+     k=0.050: |lapse|=1.36e-06 (/k^2 0.001)  |frame along k|=2.68e-07 (/k 0.000)  |frame across k|=1.25e-04 (/k 0.002)  energies 0.013 -0.012
+     k=0.025: |lapse|=3.40e-07 (/k^2 0.001)  |frame along k|=1.34e-07 (/k 0.000)  |frame across k|=6.23e-05 (/k 0.002)  energies 0.006 -0.006
+   crossing probability per mode (Landau-Zener, small): 2 pi V^2/|d(E+E')/dt|, d/dt=2 p_F H. B, today
+     k=1/Mpc: k/m'=3e-28 ; phi=1e-5: 3e-89 ; frame velocity 1e-2 (upper bound V=u k): 4e-28
+     k=1/kpc: k/m'=3e-25 ; phi=1e-5: 3e-77 ; frame velocity 1e-2 (upper bound V=u k): 4e-22

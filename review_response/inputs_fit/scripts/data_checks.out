@@ -1,0 +1,17 @@
+DESI file:
+  z=0.295 DV_over_rs 7.942 +- 0.076  r=[]
+  z=0.510 DM_over_rs 13.588 +- 0.168  r=[-0.452]
+  z=0.510 DH_over_rs 21.863 +- 0.429  r=[-0.452]
+  z=0.706 DM_over_rs 17.351 +- 0.180  r=[-0.395]
+  z=0.706 DH_over_rs 19.455 +- 0.334  r=[-0.395]
+  z=0.934 DM_over_rs 21.576 +- 0.162  r=[-0.347]
+  z=0.934 DH_over_rs 17.641 +- 0.201  r=[-0.347]
+  z=1.321 DM_over_rs 27.601 +- 0.325  r=[-0.398]
+  z=1.321 DH_over_rs 14.176 +- 0.225  r=[-0.398]
+  z=1.484 DM_over_rs 30.512 +- 0.764  r=[-0.494]
+  z=1.484 DH_over_rs 12.817 +- 0.518  r=[-0.494]
+  z=2.330 DH_over_rs 8.632 +- 0.101  r=[-0.431]
+  z=2.330 DM_over_rs 38.989 +- 0.532  r=[-0.431]
+DESI only: Omega_m 0.2971 h r_d 101.55 chi2 10.28 errors [0.00861134 0.73556373]
+pantheonplus N=1590 Omega_m min 0.3314 mean 0.3321 +- 0.0182  chi2min 1402.92 z min 0.0102
+desdovekie N=1820 Omega_m min 0.3301 mean 0.3307 +- 0.0153  chi2min 1631.42 z min 0.0251

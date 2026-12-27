@@ -1,0 +1,9 @@
+paper inputs, x=1/3: c_crit for +c / -c: paper log 1.51e-28 / 1.60e-28 ; log with IR cut-off 1.22e-28 / 1.29e-28 ; no aligned term 2.00e-31 / 2.09e-31
+NO x=0.00 c_crit(+/-) with aligned term 6.9e-29 / 5.8e-29 ; without 1.1e-31 / 9.3e-32  largest shift reached +/-: 0.52 / 0.52
+NO x=0.33 c_crit(+/-) with aligned term 1.3e-28 / 1.3e-28 ; without 2.2e-31 / 2.1e-31  largest shift reached +/-: 0.33 / 0.33
+NO x=0.50 c_crit(+/-) with aligned term 1.4e-28 / 1.4e-28 ; without 2.3e-31 / 2.2e-31  largest shift reached +/-: 0.31 / 0.31
+NO x=1.00 c_crit(+/-) with aligned term 1.3e-29 / 3.4e-30 ; without 2.1e-32 / 5.6e-33  largest shift reached +/-: 0.38 / 0.40
+IO x=0.00 c_crit(+/-) with aligned term 7.4e-29 / 5.6e-29 ; without 1.2e-31 / 9.1e-32  largest shift reached +/-: 0.51 / 0.51
+IO x=0.33 c_crit(+/-) with aligned term 1.3e-28 / 1.2e-28 ; without 2.2e-31 / 1.9e-31  largest shift reached +/-: 0.34 / 0.34
+IO x=0.50 c_crit(+/-) with aligned term 1.4e-28 / 1.2e-28 ; without 2.3e-31 / 2.0e-31  largest shift reached +/-: 0.31 / 0.31
+IO x=1.00 c_crit(+/-) with aligned term 8.2e-30 / 4.3e-30 ; without 1.3e-32 / 7.0e-33  largest shift reached +/-: 0.37 / 0.37

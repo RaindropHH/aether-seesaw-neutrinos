@@ -1,0 +1,5 @@
+c2 0.0e+00-2.0e-03 n 7 weight 1.02 +- 0.01
+c2 2.0e-03-3.5e-03 n 7 weight 0.99 +- 0.10
+c2 3.5e-03-5.0e-03 n 10 weight 0.70 +- 0.14
+c2 5.0e-03-1.0e-02 n 13 weight 0.36 +- 0.10
+early reweighted: log c2 95% -2.30, log eta 95% -2.40, 1-Gc/GN 95% 7.96e-03 H0 69.04+-0.59 Om 0.2935+-0.0076 s8 0.8235+-0.0090 log c2 mean -5.75+-3.45 unweighted log c2 95% -2.23

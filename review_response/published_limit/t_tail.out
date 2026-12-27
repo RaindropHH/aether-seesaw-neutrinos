@@ -1,0 +1,8 @@
+late BKP_hor P(c2>6.3e-4) 0.092 P(c2>1e-3) 0.063 P(c2>1.6e-3) 0.032 | only c2<1.3e-3: 95% of log c2 -3.23, mean chi2 1011.30, all 1011.29
+late BKP+lens+DES+Pth_hor_desfull P(c2>6.3e-4) 0.066 P(c2>1e-3) 0.042 P(c2>1.6e-3) 0.019 | only c2<1.3e-3: 95% of log c2 -3.32, mean chi2 2716.78, all 2716.81
+mid BKP_hor P(c2>6.3e-4) 0.058 P(c2>1e-3) 0.031 P(c2>1.6e-3) 0.012 | only c2<1.3e-3: 95% of log c2 -3.28, mean chi2 1011.24, all 1011.20
+mid BKP+lens+DES+Pth_hor_desfull P(c2>6.3e-4) 0.059 P(c2>1e-3) 0.029 P(c2>1.6e-3) 0.010 | only c2<1.3e-3: 95% of log c2 -3.25, mean chi2 2716.62, all 2716.60
+early BKP_hor P(c2>6.3e-4) 0.259 P(c2>1e-3) 0.232 P(c2>1.6e-3) 0.198 | only c2<1.3e-3: 95% of log c2 -3.16, mean chi2 1011.04, all 1010.41
+early BKP+lens+DES+Pth_hor_desfull P(c2>6.3e-4) 0.464 P(c2>1e-3) 0.439 P(c2>1.6e-3) 0.398 | only c2<1.3e-3: 95% of log c2 -3.09, mean chi2 2716.58, all 2714.46
+earlyfix BKP_hor P(c2>6.3e-4) 0.317 P(c2>1e-3) 0.280 P(c2>1.6e-3) 0.229 | only c2<1.3e-3: 95% of log c2 -3.07, mean chi2 1010.82, all 1009.77
+earlyfix BKP+lens+DES+Pth_hor_desfull P(c2>6.3e-4) 0.284 P(c2>1e-3) 0.253 P(c2>1.6e-3) 0.207 | only c2<1.3e-3: 95% of log c2 -3.11, mean chi2 2716.56, all 2715.68

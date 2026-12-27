@@ -1,0 +1,20 @@
+gauge: |K_EH G| 5.6e-17  |K_tot G| 5.6e-17 ; source S with delta: 4.0e-17 (size 0.17), matter: 1.8e-16
+   xi= [1. 0. 0. 0.] 3.13e-18;   xi= [0. 1. 0. 0.] 0.00e+00;   xi= [0. 0. 1. 0.] 1.26e-17;   xi= [0. 0. 0. 1.] 2.27e-17;
+GR: |J K^+ J| = 0.08583 , |T1.T2|/s = 0.08583 , ratio 1.00000
+
+SM SM -> S Sbar: sum over angles of |A|^2 with khronon and delta, divided by GR with delta=0
+  A              s0=    37 fermion  k/w=.01,.1,.3,.6,.9: 1.000 1.000 0.997 0.982 0.884
+  A              s0=    37 scalar   k/w=.01,.1,.3,.6,.9: 1.000 1.000 0.997 0.983 0.894
+  B              s0=   111 fermion  k/w=.01,.1,.3,.6,.9: 1.000 1.000 0.997 0.982 0.884
+  B              s0=   111 scalar   k/w=.01,.1,.3,.6,.9: 1.012 1.000 0.997 0.983 0.894
+  B, c14=3.2e-9  s0=   877 fermion  k/w=.01,.1,.3,.6,.9: 1.000 1.000 0.997 0.982 0.884
+  B, c14=3.2e-9  s0=   877 scalar   k/w=.01,.1,.3,.6,.9: 1.000 1.000 0.997 0.983 0.894
+
+on-shell khronon (energy w=1, k=w/s0): Gamma = <|A|^2>/(16 pi w), A from the residue of K^+; units w^3/M^2
+  A              to S Sbar (one species) 9.59e-04 = 2.68 delta^2/c2 x 1e-3 ; one Weyl matter pair < 1.8e-07 (limited by the finite step) ; one complex scalar (xi=0) 1.39e-06 = 4.98e-03 c2
+  B              to S Sbar (one species) 1.09e-04 = 2.69 delta^2/c2 x 1e-3 ; one Weyl matter pair < 1.8e-07 (limited by the finite step) ; one complex scalar (xi=0) 1.23e-05 = 4.96e-03 c2
+  B, c14=3.2e-9  to S Sbar (one species) 1.09e-04 = 2.69 delta^2/c2 x 1e-3 ; one Weyl matter pair < 1.8e-07 (limited by the finite step) ; one complex scalar (xi=0) 1.23e-05 = 4.96e-03 c2
+
+khronon rates against H=3.42 T^2/M at w=3T (inverse decays; no Bose factors): HH* (2 complex scalars) 7.85e-02 c2 T/M ; S Sbar (3 species) 6.35e-02 (delta^2/c2) T/M
+  A: at T=1e10 GeV 9.0e-14 and 9.3e-11 ; scales sqrt(c2)M=4.07e+16, sqrt(c14)M=1.09e+15 GeV (c14=2e-7), sqrt(c2)M/delta=4.1e+18 ; Delta N_eff of a khronon in equilibrium at g*=106.75: 5.1e-07
+  B: at T=1e10 GeV 8.0e-13 and 1.1e-11 ; scales sqrt(c2)M=1.21e+17, sqrt(c14)M=1.09e+15 GeV (c14=2e-7), sqrt(c2)M/delta=1.2e+19 ; Delta N_eff of a khronon in equilibrium at g*=106.75: 2.0e-08

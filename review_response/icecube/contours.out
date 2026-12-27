@@ -1,0 +1,16 @@
+BPL68 points 96 f_e 0.14-0.50 f_mu 0.22-0.52 f_tau 0.07-0.57
+BPL95 points 123 f_e 0.05-0.63 f_mu 0.10-0.59 f_tau 0.00-0.73
+HESE68 points 35 f_e -0.00-0.52 f_mu 0.10-0.64 f_tau 0.09-0.87
+HESE95 points 33 f_e 0.00-0.74 f_mu -0.00-0.77 f_tau 0.00-0.34
+ISV68 points 75 f_e 0.00-0.47 f_mu 0.24-0.50 f_tau 0.11-0.73
+ISV95 points 36 f_e 0.01-0.59 f_mu 0.17-0.41 f_tau 0.00-0.81
+SPL68 points 116 f_e 0.13-0.44 f_mu 0.20-0.49 f_tau 0.19-0.60
+SPL95 points 117 f_e 0.05-0.55 f_mu 0.08-0.56 f_tau 0.07-0.75
+polynomial surface, largest error on the contours: BPL 0.45, SPL 0.23
+BPL: smallest TS at f_tau=0: 4.59 (published 91.9% -> 5.03); f_e=0: 9.49 (98.7% -> 8.69); neutron decay (.55,.17): 6.29 (95.3% -> 6.12)
+SPL: smallest TS at f_tau=0: 10.20; f_e=0: 9.22
+   f_tau=0, (0.35:0.65:0) TS BPL 10.66 SPL 16.62
+   (0.5:0.5:0) TS BPL 4.61 SPL 10.23
+   (0.6:0.4:0) TS BPL 5.76 SPL 11.10
+my HESE likelihood on the published HESE68 contour: TS median 2.23, 16-84% 2.12-2.38, range 2.06-2.68
+my HESE likelihood on the published HESE95 contour: TS median 6.17, 16-84% 5.84-6.67, range 5.68-6.88

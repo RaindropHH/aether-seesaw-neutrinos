@@ -1,0 +1,142 @@
+
+===== scan_r.npz  source x = 0.00 0.15 0.25 0.33 0.42 0.50 0.60 0.75 0.90 1.00
+NO std delta=1e-02 r=1 sign c +
+    BF10     1.0e-28  2.2e-28  3.4e-28  4.3e-28  4.5e-28  3.9e-28  2.6e-28  1.0e-28  1.8e-29  1.2e-29   weakest 4.5e-28
+    BF3      6.5e-29  1.2e-28  1.5e-28  1.6e-28  1.5e-28  1.2e-28  5.2e-29  1.0e-29  7.3e-30  6.6e-30   weakest 1.6e-28
+    BF31.6   1.4e-28  4.6e-28      inf      inf      inf      inf      inf  5.3e-28  1.1e-28  2.5e-29   weakest inf
+    M95      2.6e-29  8.0e-29  1.3e-28  2.3e-28      inf      inf      inf  1.3e-29  8.7e-30  7.1e-30   weakest inf
+    M95s     2.7e-29  7.9e-29  1.1e-28  1.5e-28  1.7e-28  1.5e-28  4.5e-29  1.0e-29  7.0e-30  5.7e-30   weakest 1.7e-28
+    maximum ln BF per x: 7.2 4.1 3.2 2.9 2.8 2.8 3.1 3.6 4.4 5.0
+NO std delta=1e-02 r=0.3 sign c +
+    BF10     3.0e-29  6.5e-29  1.0e-28  1.3e-28  1.4e-28  1.2e-28  7.8e-29  3.1e-29  5.4e-30  3.5e-30   weakest 1.4e-28
+    BF3      1.9e-29  3.5e-29  4.5e-29  4.8e-29  4.4e-29  3.5e-29  1.6e-29  3.1e-30  2.2e-30  2.0e-30   weakest 4.8e-29
+    BF31.6   4.3e-29  1.4e-28      inf      inf      inf      inf      inf  1.6e-28  3.2e-29  7.5e-30   weakest inf
+    M95      9.6e-30  2.7e-29  5.0e-29  9.3e-29      inf      inf      inf  5.1e-30  3.1e-30  2.5e-30   weakest inf
+    M95s     9.9e-30  2.7e-29  4.2e-29  5.5e-29  6.4e-29  5.6e-29  1.7e-29  3.7e-30  2.5e-30  2.0e-30   weakest 6.4e-29
+    maximum ln BF per x: 7.2 4.1 3.2 2.9 2.8 2.8 3.1 3.6 4.4 5.0
+NO std delta=1e-02 r=0.1 sign c +
+    BF10     1.0e-29  2.2e-29  3.5e-29  4.3e-29  4.5e-29  3.9e-29  2.6e-29  1.0e-29  1.8e-30  1.2e-30   weakest 4.5e-29
+    BF3      6.5e-30  1.2e-29  1.5e-29  1.6e-29  1.5e-29  1.2e-29  5.3e-30  1.0e-30  7.4e-31  6.6e-31   weakest 1.6e-29
+    BF31.6   1.4e-29  4.7e-29      inf      inf      inf      inf      inf  5.4e-29  1.1e-29  2.5e-30   weakest inf
+    M95      4.6e-30  1.2e-29  2.4e-29  5.2e-29      inf      inf      inf  2.5e-30  1.3e-30  1.0e-30   weakest inf
+    M95s     4.7e-30  1.2e-29  1.9e-29  2.8e-29  3.3e-29  2.9e-29  8.9e-30  1.7e-30  9.9e-31  8.0e-31   weakest 3.3e-29
+    maximum ln BF per x: 7.2 4.1 3.2 2.9 2.8 2.8 3.1 3.6 4.4 5.0
+NO std delta=1e-02 r=0.03 sign c +
+    BF10     3.1e-30  6.6e-30  1.1e-29  1.3e-29  1.4e-29  1.2e-29  8.0e-30  3.2e-30  5.6e-31  3.6e-31   weakest 1.4e-29
+    BF3      2.0e-30  3.6e-30  4.6e-30  4.9e-30  4.6e-30  3.6e-30  1.6e-30  3.2e-31  2.3e-31  2.0e-31   weakest 4.9e-30
+    BF31.6   4.4e-30  1.4e-29      inf      inf      inf      inf      inf  1.7e-29  3.3e-30  7.7e-31   weakest inf
+    M95      2.4e-30  6.2e-30  1.5e-29  3.8e-29      inf      inf      inf  1.6e-30  6.1e-31  4.2e-31   weakest inf
+    M95s     2.5e-30  5.9e-30  1.1e-29  1.7e-29  2.2e-29  1.8e-29  5.4e-30  9.1e-31  4.2e-31  2.9e-31   weakest 2.2e-29
+    maximum ln BF per x: 7.2 4.1 3.2 2.9 2.8 2.8 3.1 3.6 4.4 5.0
+NO std delta=1e-02 r=0 sign c +
+    BF10     5.0e-32  2.0e-31  4.0e-31  5.6e-31  6.0e-31  5.1e-31  3.3e-31  1.2e-31  2.5e-32  6.9e-33   weakest 6.0e-31
+    BF3      1.3e-33  7.4e-32  1.2e-31  1.5e-31  1.5e-31  1.2e-31  7.3e-32  2.1e-33  1.6e-33  1.4e-33   weakest 1.5e-31
+    BF31.6   9.9e-32  5.8e-31      inf      inf      inf      inf      inf  7.0e-31  1.2e-31  3.2e-32   weakest inf
+    M95      8.6e-31  3.3e-30  1.1e-29      inf      inf      inf      inf  1.3e-30  2.3e-31  8.8e-32   weakest inf
+    M95s     8.9e-31  3.0e-30  7.3e-30      inf      inf      inf  3.7e-30  5.0e-31  1.1e-31  3.2e-32   weakest inf
+    maximum ln BF per x: 7.2 4.2 3.2 2.9 2.8 2.8 3.1 3.6 4.4 5.0
+NO std delta=1e-02 r=1 sign c -
+    BF10     8.8e-29  2.0e-28  3.4e-28  4.2e-28  4.4e-28  3.8e-28  2.5e-28  8.8e-29  5.2e-30  3.5e-30   weakest 4.4e-28
+    BF3      5.2e-29  1.1e-28  1.4e-28  1.5e-28  1.4e-28  1.1e-28  1.2e-29  3.0e-30  1.9e-30  1.5e-30   weakest 1.5e-28
+    BF31.6   1.3e-28  4.4e-28      inf      inf      inf      inf      inf  5.0e-28  7.9e-29  7.2e-30   weakest inf
+    M95      2.6e-29  7.8e-29  1.3e-28  2.3e-28      inf      inf      inf  6.8e-30  2.6e-30  1.5e-30   weakest inf
+    M95s     2.7e-29  7.5e-29  1.1e-28  1.4e-28  1.6e-28  1.5e-28  4.2e-29  3.8e-30  1.3e-30  7.7e-31   weakest 1.6e-28
+    maximum ln BF per x: 7.2 4.2 3.2 2.9 2.8 2.8 3.1 3.6 4.4 5.0
+NO std delta=1e-02 r=0.3 sign c -
+    BF10     2.7e-29  6.2e-29  1.0e-28  1.3e-28  1.3e-28  1.1e-28  7.5e-29  2.6e-29  1.6e-30  1.1e-30   weakest 1.3e-28
+    BF3      1.6e-29  3.2e-29  4.3e-29  4.7e-29  4.3e-29  3.3e-29  3.5e-30  9.1e-31  5.7e-31  4.6e-31   weakest 4.7e-29
+    BF31.6   3.9e-29  1.3e-28      inf      inf      inf      inf      inf  1.5e-28  2.4e-29  2.2e-30   weakest inf
+    M95      8.9e-30  2.7e-29  4.9e-29  9.1e-29      inf      inf      inf  2.5e-30  9.2e-31  5.2e-31   weakest inf
+    M95s     9.3e-30  2.6e-29  4.0e-29  5.2e-29  6.2e-29  5.4e-29  1.5e-29  1.4e-30  4.6e-31  2.3e-31   weakest 6.2e-29
+    maximum ln BF per x: 7.2 4.2 3.2 2.9 2.8 2.8 3.1 3.6 4.4 5.0
+NO std delta=1e-02 r=0.1 sign c -
+    BF10     8.9e-30  2.1e-29  3.4e-29  4.3e-29  4.5e-29  3.9e-29  2.5e-29  8.9e-30  5.2e-31  3.6e-31   weakest 4.5e-29
+    BF3      5.3e-30  1.1e-29  1.4e-29  1.6e-29  1.4e-29  1.1e-29  1.2e-30  3.1e-31  1.9e-31  1.6e-31   weakest 1.6e-29
+    BF31.6   1.3e-29  4.4e-29      inf      inf      inf      inf      inf  5.1e-29  8.0e-30  7.2e-31   weakest inf
+    M95      4.1e-30  1.2e-29  2.4e-29  5.0e-29      inf      inf      inf  1.2e-30  4.0e-31  2.2e-31   weakest inf
+    M95s     4.3e-30  1.1e-29  1.8e-29  2.6e-29  3.2e-29  2.7e-29  7.3e-30  6.0e-31  1.9e-31  7.8e-32   weakest 3.2e-29
+    maximum ln BF per x: 7.2 4.2 3.2 2.9 2.8 2.8 3.1 3.6 4.4 5.0
+NO std delta=1e-02 r=0.03 sign c -
+    BF10     2.7e-30  6.3e-30  1.0e-29  1.3e-29  1.4e-29  1.2e-29  7.7e-30  2.7e-30  1.6e-31  1.1e-31   weakest 1.4e-29
+    BF3      1.6e-30  3.3e-30  4.4e-30  4.8e-30  4.4e-30  3.4e-30  3.7e-31  9.4e-32  5.9e-32  4.8e-32   weakest 4.8e-30
+    BF31.6   3.9e-30  1.4e-29      inf      inf      inf      inf      inf  1.6e-29  2.5e-30  2.2e-31   weakest inf
+    M95      1.9e-30  6.2e-30  1.5e-29  3.6e-29      inf      inf      inf  6.5e-31  1.9e-31  9.7e-32   weakest inf
+    M95s     2.0e-30  5.7e-30  1.1e-29  1.6e-29  2.1e-29  1.7e-29  4.0e-30  3.0e-31  8.5e-32  3.0e-32   weakest 2.1e-29
+    maximum ln BF per x: 7.2 4.2 3.2 2.9 2.8 2.8 3.1 3.6 4.4 5.0
+NO std delta=1e-02 r=0 sign c -
+    BF10     4.3e-32  1.9e-31  3.9e-31  5.5e-31  5.9e-31  4.9e-31  3.1e-31  1.0e-31  3.1e-33  1.3e-33   weakest 5.9e-31
+    BF3      1.3e-33  7.2e-32  1.2e-31  1.5e-31  1.4e-31  1.1e-31  5.7e-32  1.3e-33  1.3e-33  1.3e-33   weakest 1.5e-31
+    BF31.6   8.7e-32  5.6e-31      inf      inf      inf      inf      inf  6.7e-31  8.9e-32  9.3e-33   weakest inf
+    M95      7.1e-31  3.3e-30  1.1e-29      inf      inf      inf      inf  4.7e-31  6.2e-32  2.2e-32   weakest inf
+    M95s     7.3e-31  2.9e-30  7.1e-30  1.2e-29      inf      inf  2.3e-30  1.3e-31  1.7e-32  3.0e-33   weakest inf
+    maximum ln BF per x: 7.2 4.2 3.2 2.9 2.8 2.8 3.1 3.6 4.4 5.0
+IO std delta=1e-02 r=1 sign c +
+    BF10     1.0e-28  2.1e-28  3.4e-28  4.2e-28  4.3e-28  3.8e-28  2.6e-28  1.0e-28  1.1e-29  8.0e-30   weakest 4.3e-28
+    BF3      6.8e-29  1.2e-28  1.5e-28  1.6e-28  1.5e-28  1.2e-28  3.4e-29  6.9e-30  5.5e-30  5.0e-30   weakest 1.6e-28
+    BF31.6   1.5e-28  4.5e-28      inf      inf      inf      inf      inf  5.3e-28  1.0e-28  1.6e-29   weakest inf
+    M95      2.9e-29  8.3e-29  1.4e-28  2.3e-28      inf      inf      inf  1.2e-29  7.4e-30  6.0e-30   weakest inf
+    M95s     3.0e-29  8.2e-29  1.2e-28  1.5e-28  1.8e-28  1.6e-28  4.2e-29  9.0e-30  5.9e-30  5.0e-30   weakest 1.8e-28
+    maximum ln BF per x: 7.2 4.2 3.3 2.9 2.8 2.9 3.1 3.6 4.4 5.0
+IO std delta=1e-02 r=0.3 sign c +
+    BF10     3.1e-29  6.5e-29  1.0e-28  1.2e-28  1.3e-28  1.1e-28  7.7e-29  3.1e-29  3.5e-30  2.4e-30   weakest 1.3e-28
+    BF3      2.0e-29  3.6e-29  4.5e-29  4.8e-29  4.5e-29  3.5e-29  1.0e-29  2.1e-30  1.6e-30  1.5e-30   weakest 4.8e-29
+    BF31.6   4.4e-29  1.3e-28      inf      inf      inf      inf      inf  1.6e-28  3.1e-29  4.7e-30   weakest inf
+    M95      1.0e-29  2.9e-29  5.1e-29  9.3e-29      inf      inf      inf  4.4e-30  2.6e-30  2.1e-30   weakest inf
+    M95s     1.1e-29  2.8e-29  4.4e-29  5.7e-29  6.7e-29  5.9e-29  1.6e-29  3.3e-30  2.1e-30  1.7e-30   weakest 6.7e-29
+    maximum ln BF per x: 7.2 4.2 3.3 2.9 2.8 2.9 3.1 3.6 4.4 5.0
+IO std delta=1e-02 r=0.1 sign c +
+    BF10     1.0e-29  2.2e-29  3.4e-29  4.2e-29  4.4e-29  3.8e-29  2.6e-29  1.0e-29  1.2e-30  8.1e-31   weakest 4.4e-29
+    BF3      6.8e-30  1.2e-29  1.5e-29  1.6e-29  1.5e-29  1.2e-29  3.6e-30  7.0e-31  5.5e-31  5.0e-31   weakest 1.6e-29
+    BF31.6   1.5e-29  4.5e-29      inf      inf      inf      inf      inf  5.3e-29  1.0e-29  1.6e-30   weakest inf
+    M95      4.8e-30  1.3e-29  2.6e-29  5.2e-29      inf      inf      inf  2.2e-30  1.1e-30  8.5e-31   weakest inf
+    M95s     4.9e-30  1.3e-29  2.0e-29  2.9e-29  3.5e-29  3.0e-29  8.3e-30  1.5e-30  8.7e-31  6.5e-31   weakest 3.5e-29
+    maximum ln BF per x: 7.2 4.2 3.3 2.9 2.8 2.9 3.1 3.6 4.4 5.0
+IO std delta=1e-02 r=0.03 sign c +
+    BF10     3.2e-30  6.6e-30  1.0e-29  1.3e-29  1.3e-29  1.2e-29  7.9e-30  3.2e-30  3.6e-31  2.5e-31   weakest 1.3e-29
+    BF3      2.1e-30  3.6e-30  4.7e-30  5.0e-30  4.6e-30  3.6e-30  1.2e-30  2.2e-31  1.7e-31  1.5e-31   weakest 5.0e-30
+    BF31.6   4.4e-30  1.4e-29      inf      inf      inf      inf      inf  1.6e-29  3.2e-30  4.8e-31   weakest inf
+    M95      2.4e-30  6.7e-30  1.6e-29  3.8e-29      inf      inf      inf  1.4e-30  5.1e-31  3.3e-31   weakest inf
+    M95s     2.5e-30  6.3e-30  1.2e-29  1.9e-29  2.4e-29  2.0e-29  5.0e-30  8.2e-31  3.6e-31  2.5e-31   weakest 2.4e-29
+    maximum ln BF per x: 7.2 4.2 3.3 2.9 2.8 2.9 3.1 3.6 4.4 5.0
+IO std delta=1e-02 r=0 sign c +
+    BF10     5.4e-32  2.0e-31  3.9e-31  5.5e-31  5.9e-31  5.0e-31  3.3e-31  1.2e-31  1.9e-32  4.5e-33   weakest 5.9e-31
+    BF3      1.3e-33  7.9e-32  1.3e-31  1.5e-31  1.5e-31  1.2e-31  7.2e-32  1.4e-33  1.3e-33  1.3e-33   weakest 1.5e-31
+    BF31.6   1.0e-31  5.7e-31      inf      inf      inf      inf      inf  7.0e-31  1.2e-31  2.4e-32   weakest inf
+    M95      8.2e-31  3.6e-30  1.2e-29      inf      inf      inf      inf  1.2e-30  1.8e-31  4.8e-32   weakest inf
+    M95s     8.5e-31  3.3e-30  7.8e-30      inf      inf      inf  3.4e-30  4.7e-31  8.4e-32  1.6e-32   weakest inf
+    maximum ln BF per x: 7.2 4.2 3.3 2.9 2.8 2.9 3.1 3.6 4.4 5.0
+IO std delta=1e-02 r=1 sign c -
+    BF10     8.6e-29  2.0e-28  3.2e-28  4.0e-28  4.2e-28  3.6e-28  2.4e-28  8.6e-29  6.6e-30  4.1e-30   weakest 4.2e-28
+    BF3      5.0e-29  1.0e-28  1.3e-28  1.4e-28  1.3e-28  1.0e-28  2.5e-29  3.4e-30  2.1e-30  1.6e-30   weakest 1.4e-28
+    BF31.6   1.3e-28  4.3e-28      inf      inf      inf      inf      inf  5.0e-28  8.4e-29  1.0e-29   weakest inf
+    M95      1.1e-29  5.8e-29  1.2e-28  2.1e-28      inf      inf      inf  5.0e-30  1.8e-30  9.3e-31   weakest inf
+    M95s     1.2e-29  5.7e-29  9.7e-29  1.3e-28  1.5e-28  1.3e-28  2.4e-29  3.1e-30  1.1e-30  7.7e-31   weakest 1.5e-28
+    maximum ln BF per x: 7.2 4.2 3.3 2.9 2.8 2.9 3.1 3.6 4.4 5.0
+IO std delta=1e-02 r=0.3 sign c -
+    BF10     2.6e-29  5.9e-29  9.6e-29  1.2e-28  1.3e-28  1.1e-28  7.1e-29  2.6e-29  2.0e-30  1.2e-30   weakest 1.3e-28
+    BF3      1.5e-29  3.1e-29  4.0e-29  4.3e-29  4.0e-29  3.0e-29  7.7e-30  1.0e-30  6.2e-31  4.9e-31   weakest 4.3e-29
+    BF31.6   3.8e-29  1.3e-28      inf      inf      inf      inf      inf  1.5e-28  2.5e-29  3.0e-30   weakest inf
+    M95      4.0e-30  2.1e-29  4.3e-29  8.3e-29      inf      inf      inf  1.8e-30  6.5e-31  3.2e-31   weakest inf
+    M95s     4.2e-30  2.1e-29  3.5e-29  4.9e-29  5.7e-29  5.0e-29  9.4e-30  1.1e-30  3.8e-31  2.3e-31   weakest 5.7e-29
+    maximum ln BF per x: 7.2 4.2 3.3 2.9 2.8 2.9 3.1 3.6 4.4 5.0
+IO std delta=1e-02 r=0.1 sign c -
+    BF10     8.6e-30  2.0e-29  3.2e-29  4.0e-29  4.2e-29  3.7e-29  2.4e-29  8.7e-30  6.7e-31  4.2e-31   weakest 4.2e-29
+    BF3      5.1e-30  1.0e-29  1.3e-29  1.4e-29  1.3e-29  1.0e-29  2.6e-30  3.4e-31  2.1e-31  1.7e-31   weakest 1.4e-29
+    BF31.6   1.3e-29  4.3e-29      inf      inf      inf      inf      inf  5.1e-29  8.5e-30  1.0e-30   weakest inf
+    M95      1.8e-30  8.8e-30  2.1e-29  4.5e-29      inf      inf      inf  8.3e-31  2.8e-31  1.4e-31   weakest inf
+    M95s     1.9e-30  8.7e-30  1.7e-29  2.4e-29  3.0e-29  2.5e-29  4.9e-30  4.9e-31  1.6e-31  7.8e-32   weakest 3.0e-29
+    maximum ln BF per x: 7.2 4.2 3.3 2.9 2.8 2.9 3.1 3.6 4.4 5.0
+IO std delta=1e-02 r=0.03 sign c -
+    BF10     2.6e-30  6.1e-30  9.9e-30  1.2e-29  1.3e-29  1.1e-29  7.4e-30  2.7e-30  2.1e-31  1.3e-31   weakest 1.3e-29
+    BF3      1.6e-30  3.1e-30  4.1e-30  4.4e-30  4.1e-30  3.1e-30  8.3e-31  1.1e-31  6.4e-32  5.1e-32   weakest 4.4e-30
+    BF31.6   3.9e-30  1.3e-29      inf      inf      inf      inf      inf  1.6e-29  2.6e-30  3.1e-31   weakest inf
+    M95      9.4e-31  4.2e-30  1.2e-29  3.2e-29      inf      inf      inf  4.4e-31  1.3e-31  5.8e-32   weakest inf
+    M95s     9.9e-31  4.1e-30  9.1e-30  1.5e-29  1.9e-29  1.5e-29  3.0e-30  2.4e-31  6.9e-32  2.4e-32   weakest 1.9e-29
+    maximum ln BF per x: 7.2 4.2 3.3 2.9 2.8 2.9 3.1 3.6 4.4 5.0
+IO std delta=1e-02 r=0 sign c -
+    BF10     4.2e-32  1.8e-31  3.6e-31  5.1e-31  5.5e-31  4.6e-31  2.9e-31  9.7e-32  6.2e-33  1.9e-33   weakest 5.5e-31
+    BF3      1.3e-33  6.4e-32  1.1e-31  1.3e-31  1.3e-31  1.0e-31  5.2e-32  1.3e-33  1.3e-33  1.3e-33   weakest 1.3e-31
+    BF31.6   8.4e-32  5.3e-31      inf      inf      inf      inf      inf  6.7e-31  9.3e-32  1.2e-32   weakest inf
+    M95      2.9e-31  1.9e-30  8.3e-30      inf      inf      inf      inf  2.8e-31  3.5e-32  9.5e-33   weakest inf
+    M95s     3.1e-31  1.7e-30  5.6e-30  1.1e-29      inf  1.1e-29  1.8e-30  1.0e-31  1.4e-32  2.1e-33   weakest inf
+    maximum ln BF per x: 7.2 4.2 3.3 2.9 2.8 2.9 3.1 3.6 4.4 5.0

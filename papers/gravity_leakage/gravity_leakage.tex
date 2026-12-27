@@ -14,7 +14,7 @@
 \sloppy
 \title{Does Lorentz violation leak through gravity?\\ A one-loop calculation for the aether seesaw}
 \author{RaindropHH}
-\date{Version 2, 25 December 2026}
+\date{Version 3, 27 December 2026}
 \begin{document}
 \maketitle
 
@@ -28,10 +28,12 @@ The aether seesaw explains neutrino oscillation without a neutrino mass by break
 
 \textbf{Verdict: undecided, as in version 1. The theory is not excluded by this effect, and it is not shown to survive it.}
 (i) What the low-energy theory itself produces is much smaller than estimated. The photon--fermion splitting is $\simeq c_{14}\Lambda^2/(64\pi^2M^2)$ with $c_{14}\le2\times10^{-7}$, and it vanishes if $c_2$ or $c_{14}$ vanishes. The parts that do not depend on the cut-off are far below every limit.
-(ii) The part that does depend on the cut-off is only a natural-size estimate. It is controlled by a number the low-energy theory cannot supply: the amount $\eta$ by which the new physics at $\Lambda$ itself breaks Lorentz symmetry in graviton loops. I take $\eta\sim c_2$ as the reference case. No fine cancellation is then needed if $\Lambda\lesssim5\times10^{10}\GeV$ (A) or $2\times10^{10}\GeV$ (B). If graviton loops stay Lorentz symmetric to better than about $10^{-6}$ this rises to $0.6$--$1.0\times10^{12}\GeV$. If they do not stay symmetric at all, it falls to $3\times10^{8}\GeV$.
+(ii) The part that does depend on the cut-off is only a natural-size estimate. It is controlled by a number the low-energy theory cannot supply: the amount $\eta$ by which the new physics at $\Lambda$ itself breaks Lorentz symmetry in graviton loops. I take $\eta\sim c_2$ as the reference case. No fine cancellation is then needed if $\Lambda\lesssim5\times10^{10}\GeV$ (A) or $2\times10^{10}\GeV$ (B). These two values hold to within about a factor of two, because the neutrino flavour limit behind them is uncertain by a factor of about three. They also assume that the loop term that weakens this limit is not itself cancelled; if it is reduced by a factor $r$, they fall as $\sqrt r$. If graviton loops stay Lorentz symmetric to better than about $10^{-6}$, the largest natural $\Lambda$ rises to $0.6$--$1.0\times10^{12}\GeV$. If they do not stay symmetric at all, it falls to $3\times10^{8}\GeV$.
 (iii) No model of the required new physics is known. The pattern $c_{13}\ll c_{14}\ll c_2$ is chosen, not explained.
 
-\textbf{What is new in version 2.} Version 1 assumed that the spin-1 wave of $u^\mu$ moves at the speed of light. The cosmology paper \cite{Cosmo} shows that this choice is violently unstable at the smallest allowed $c_2$. Everything that depends on it is recomputed for the two allowed cases: $u^\mu$ is the gradient of a time function (a \emph{khronon}, which has no spin-1 wave), or it is a general vector with $c_1\ge2.9\times10^{-5}$ (A) or $3.5\times10^{-4}$ (B). The loops that split the speeds of matter particles do not change. Loops that change the speed of gravity do change, but they do not set the limit in the reference case. The energy at which the aether becomes strongly coupled rises by a factor of roughly 10 to 160, so it no longer limits $\Lambda$, and the conflict with pulsar data found in version 1 disappears.
+\textbf{What is new in version 3.} The flavour limit was recast again, with a corrected loop logarithm and a likelihood built from public IceCube data. Its value does not change, but its uncertainty and its assumptions are now stated. No cut-off above and no part of the verdict changes (Sec.~\ref{sec:v3}).
+
+\textbf{What was new in version 2.} Version 1 assumed that the spin-1 wave of $u^\mu$ moves at the speed of light. The cosmology paper \cite{Cosmo} shows that this choice is violently unstable at the smallest allowed $c_2$. Everything that depends on it is recomputed for the two allowed cases: $u^\mu$ is the gradient of a time function (a \emph{khronon}, which has no spin-1 wave), or it is a general vector with $c_1\ge2.9\times10^{-5}$ (A) or $3.5\times10^{-4}$ (B). The loops that split the speeds of matter particles do not change. Loops that change the speed of gravity do change, but they do not set the limit in the reference case. The energy at which the aether becomes strongly coupled rises by a factor of roughly 10 to 160, so it no longer limits $\Lambda$, and the conflict with pulsar data found in version 1 disappears.
 \end{abstract}
 
 \tableofcontents
@@ -47,7 +49,7 @@ Three points organise everything below.
 \end{enumerate}
 
 \section{Setting and conventions}
-Units are $\hbar=c=1$, the signature is $(+,-,-,-)$ and $M=(8\pi G)^{-1/2}=2.4\times10^{18}\GeV$. The gravitational action is Einstein--aether theory \cite{JM2001,EJM2004},
+Units are $\hbar=c=1$, the signature is $(+,-,-,-)$ and $M=(8\pi G)^{-1/2}=2.4\times10^{18}\GeV$. The more precise value is $2.435\times10^{18}\GeV$. It would raise every $\Lambda$ and $k_{\rm sc}$ below by 1.5\% and lower every loop effect by 2.9\%, which I neglect. The gravitational action is Einstein--aether theory \cite{JM2001,EJM2004},
 \begin{equation}
 S=-\frac{M^2}{2}\int\! d^4x\sqrt{-g}\,\Big[R+c_1(\nabla_au_m)^2+c_2(\nabla\!\cdot\!u)^2+c_3\nabla_au^m\nabla_mu^a+c_4(u\!\cdot\!\nabla u)^2\Big],\qquad u^2=1, \label{eq:S}
 \end{equation}
@@ -209,6 +211,8 @@ Paper's estimate & $c_2$ & $c_2$\\ \bottomrule
 \paragraph{Reading Table~\ref{tab:coef}.} The paper's scaling with $c_2$ does not come from the known low-energy modes. In case (i) the coefficient is $10^3$--$10^4$ times smaller. In case (ii) the slow fall of \eqref{eq:scalar} produces the factor $c_{14}s_0=\sqrt{c_2c_{14}}$, for the Higgs only. The scaling with $c_2$ returns in case (iii) if $\eta\sim c_2$.
 
 \paragraph{Why $\eta\sim c_2$ is the reference case.} A referee pointed out that cases (i) and (ii) need strong protection, and I agree. Setting $\eta/24$ equal to the calculable $|\kSF|$ shows that case (i) holds only if graviton loops at $\Lambda$ are Lorentz symmetric to about $5\times10^{-7}$. Case (ii) holds only for $\eta\lesssim2\times10^{-4}$ (A) or $5\times10^{-4}$ (B). Since the theory already breaks Lorentz symmetry in gravity at the level $c_2$, the default expectation is $\eta\sim c_2$. The completion must also generate $\delta=0.01$, so $\eta\sim\delta$ is possible too. I quote both.
+
+Physics that generates $\delta$ must couple to $S$, but it must not couple $S$ strongly to ordinary matter. By power counting, a contact term $C/\Lambda^2$ between them would change matter speeds by about $C^2\delta/(16\pi^2)^2$, and the photon--electron limit of Sec.~\ref{sec:limits} then needs $C\lesssim10^{-7}$. Such a term could also produce $S$ particles in the early universe, which leads to a condition on the reheating temperature \cite{Theory}. This is an extra premise that versions 1 and 2 did not state.
 
 \section{Two automated methods, and how they agree}\label{sec:two}
 \begin{description}[leftmargin=1.2em]
@@ -402,7 +406,7 @@ $v_\nu-v_e$ & $<5.2\times10^{-21}$, no C.L. & IceCube PeV spectrum \cite{Stecker
 $c_{13}$ & $-6\times10^{-15}<c_{13}<1.4\times10^{-15}$ & GW170817 \cite{GW170817}; emission delay 0--10~s assumed, not a C.L.\\
 $|c_{\mu\tau}|$ & $<2.7\times10^{-28}$, 90\% C.L. & atmospheric neutrinos \cite{IceCube2018}; diagonal elements zero\\
 $c_{\tau\tau}$ & $<2\times10^{-31}$, Bayes factor $>10$ & astrophysical flavour ratios, 60 TeV--2 PeV \cite{IceCube2022}; see text\\
-$c_{14}$ & $\le2\times10^{-7}$ & solar-system preferred-frame tests \cite{Oost2018}\\ \midrule
+$c_{14}$ & $\le2\times10^{-7}$ & solar-system preferred-frame tests \cite{Oost2018}, using $|\alpha_2|\le10^{-7}$; the measured limit is $2.4\times10^{-7}$ (quoted in \cite{Shao2013}), so this is cautious\\ \midrule
 \multicolumn{3}{l}{\emph{Conditional: only if the highest-energy cosmic rays are single protons}}\\
 $v_{\rm gauge}-v_{\rm fermion}$ & $<1.4\times10^{-23}$ & $3\times10^{11}\GeV$ proton \cite{Gagnon2004}; about $4\times10^{-20}$ for iron (my scaling)\\
 $c_{13}$ (graviton slower) & $>-4\times10^{-15}$ & same proton, 10 kpc \cite{Moore2001}\\ \bottomrule
@@ -412,21 +416,35 @@ $c_{13}$ (graviton slower) & $>-4\times10^{-15}$ & same proton, 10 kpc \cite{Moo
 
 \paragraph{Path length in the KM3NeT limit.} I use the cautious choice, a source inside our Galaxy. For a path of 1~Mpc, which the authors consider more likely, the limit is $2.1\times10^{-22}$. The neutrino--electron values of $\Lambda$ in Table~\ref{tab:main} would then fall by a factor of $2.1$, in the reference case to $3\times10^{11}$ (A) and $1.1\times10^{11}\GeV$ (B). That is slightly below the photon--electron values. Flavour stays the strictest condition there.
 
-\paragraph{The IceCube flavour limit does not apply directly.} The published $c_{\tau\tau}<2\times10^{-31}$ assumes that a new operator competes with the ordinary mass term. In the aether seesaw a different loop, of the portal coupling, already gives a term $\propto\delta$ that is \emph{aligned} with the oscillation matrix. At $\delta=0.01$ and 100~TeV it is several hundred times larger than the $1/E$ term. A small misaligned $c_{\tau\tau}$ is then diluted. I recast the limit as follows.
-\begin{enumerate}[leftmargin=*]
-\item For averaged oscillations of a $(1{:}2{:}0)$ source, the flavour fractions are $f_\beta=\sum_i|V_{\beta i}|^2\sum_\alpha|V_{\alpha i}|^2f^0_\alpha$, with $V$ the eigenvectors of the full Hamiltonian.
-\item With $\delta=0$, the published value $2\times10^{-31}$ shifts a fraction by at most 0.25 at 100~TeV (0.10 at 60~TeV, 0.34 at 1~PeV).
-\item I define $c_{\rm crit}(\delta)$ as the smallest pure $c_{\tau\tau}$, of either sign, that gives the same shift of 0.25 at 100~TeV when the aligned term is present.
-\end{enumerate}
+\paragraph{The IceCube flavour limit does not apply directly.} The published $c_{\tau\tau}<2\times10^{-31}$ assumes that a new operator competes with the ordinary mass term. In the aether seesaw a different loop, of the portal coupling, already gives a term $\propto\delta$ that is \emph{aligned} with the oscillation matrix. At $\delta=0.01$ and 100~TeV it is about 600 times larger than the $1/E$ term. (Versions 1 and 2 used 760. At high energy the lower end of the loop logarithm is set by $\sqrt{2\delta}\,E$ and not by $m_H$, because $S$ and the leptons differ in speed \cite{Theory}. At 100~TeV the logarithm is 14.6 instead of 18.2.) A small misaligned $c_{\tau\tau}$ is then diluted: at a given energy the flavour ratios depend only on $c_{\tau\tau}/(1+s)$, where $s$ is the size of the aligned term divided by that of the $1/E$ term.
+
+I define $c_{\rm crit}(\delta)$ as the published limit times the dilution factor. At $\delta=0.01$ a likelihood built from public IceCube data, described below, gives a factor of 740--760. This equals $1+s$ at an effective energy of 111~TeV, and I use $1+s$ at this energy for the other values of $\delta$:
 \begin{center}\small
 \begin{tabular}{lcccccc}
 \toprule
 $\delta$ & $2\times10^{-6}$ & $10^{-5}$ & $10^{-4}$ & $10^{-3}$ & $\mathbf{10^{-2}}$ & $0.05$\\ \midrule
-$c_{\rm crit}$ & $2.3\times10^{-31}$ & $3.6\times10^{-31}$ & $1.7\times10^{-30}$ & $1.6\times10^{-29}$ & $\mathbf{1.5\times10^{-28}}$ & $7.7\times10^{-28}$\\
-for a shift of 0.05 & $4.5\times10^{-32}$ & $6.9\times10^{-32}$ & $3.4\times10^{-31}$ & $3.0\times10^{-30}$ & $3.0\times10^{-29}$ & $1.5\times10^{-28}$\\ \bottomrule
+$c_{\rm crit}$ & $2.4\times10^{-31}$ & $3.8\times10^{-31}$ & $1.9\times10^{-30}$ & $1.6\times10^{-29}$ & $\mathbf{1.5\times10^{-28}}$ & $6.8\times10^{-28}$\\ \bottomrule
 \end{tabular}
 \end{center}
-The second row is a goal for future data, not a present limit. \textbf{This recast is mine and is not a published limit.} It assumes that the aligned term has its full leading-logarithm size. A counterterm could reduce it. At $\delta=0.01$, $c_{\rm crit}$ falls to $1.6\times10^{-29}$ if the aligned term is ten times smaller, and to $2\times10^{-31}$ if it is absent.
+\textbf{This recast is mine and is not a published limit.} Versions 1 and 2 defined $c_{\rm crit}$ differently, as the value that shifts a flavour fraction of a $(1{:}2{:}0)$ source by 0.25 at 100~TeV, which is what $2\times10^{-31}$ does at $\delta=0$. With the corrected logarithm that definition gives $1.2\times10^{-28}$ at $\delta=0.01$. IceCube searched only for $c_{\tau\tau}\ge0$, while cases (ii)--(iv) with $\xi=0$ give $c_{\tau\tau}=v_{\nu_\mu}-v_{\nu_\tau}<0$; the dilution is the same for both signs, so I use the recast for both.
+
+\paragraph{The likelihood.} It uses the public simulation and data of the 7.5-year sample of high-energy starting events \cite{HESE2021}, with the two double-cascade events weighted as described in Ref.~\cite{HESEflavour}. It reproduces the published flavour fit: the best fit is $0.20:0.40:0.40$ (published $0.20:0.39:0.42$), and the published contours are recovered. Without the aligned term it gives $c_{\tau\tau}<5$ to $6\times10^{-31}$, which is 2.5 to 3 times weaker than the published limit. With the aligned term at $\delta=0.01$ it gives about $4\times10^{-28}$. I use only the ratio of the two, which is 740--760 for both mass orderings and both signs. \textbf{I take the recast as uncertain by a factor of about three}, and every $\Lambda$ derived from it by a factor of about two.
+
+As in Ref.~\cite{IceCube2022}, the limit is the weakest one over all sources $(x:1-x:0)$. The source $(1{:}2{:}0)$ is close to it. The data are weak: a Bayes factor above 31.6 is not reached for $x$ between about 0.25 and 0.6. With the 95\% contour of the published MESE analysis \cite{MESE2025} (broken power law) no $c_{\tau\tau}$ is excluded for $x$ between about 0.4 and 0.6. A newer preliminary result \cite{Chen2026} is not used.
+
+If all sources were known to be muon-damped, $(0{:}1{:}0)$, the limit would be about five times stronger. In the reference case B would then need $\Lambda\lesssim7\times10^{9}\GeV$ and would fail at $10^{10}\GeV$. A would need $\Lambda\lesssim2\times10^{10}\GeV$.
+
+\paragraph{If a counterterm reduces the aligned term.} The recast assumes that the aligned term has its full leading-logarithm size. Let $r$ be the factor by which a counterterm reduces it, taken to be the same at all energies. Then $c_{\rm crit}\propto r$, and the largest $\Lambda$ scales as $\sqrt r$:
+\begin{center}\small
+\begin{tabular}{lcccc}
+\toprule
+$r$ (at $\delta=0.01$) & 1 & 0.3 & 0.1 & 0.03\\ \midrule
+$c_{\rm crit}$ & $1.5\times10^{-28}$ & $4.5\times10^{-29}$ & $1.5\times10^{-29}$ & $4.7\times10^{-30}$\\
+largest $\Lambda$ [GeV], A, $\eta=c_2$ & $5\times10^{10}$ & $3\times10^{10}$ & $1.5\times10^{10}$ & $9\times10^{9}$\\
+largest $\Lambda$ [GeV], B, $\eta=c_2$ & $2\times10^{10}$ & $9\times10^{9}$ & $5\times10^{9}$ & $3\times10^{9}$\\ \bottomrule
+\end{tabular}
+\end{center}
+A value $r=0.1$ needs a cancellation of one part in ten between the loop and an unrelated parameter. A counterterm of natural size, without a large logarithm, changes $r$ by only about 7\%. A constant counterterm cannot cancel the loop at all energies. For the best cancellation $c_{\rm crit}$ falls to a few $10^{-30}$, comparable to the value of A at $10^{10}\GeV$, so A would then be at the limit. B would exceed it.
 
 \section{Results}\label{sec:results}
 \begin{table}[htb]\centering\small
@@ -468,14 +486,16 @@ B & (i) & $2.0\times10^{12}$ & $6.8\times10^{11}$ & $5.6\times10^{11}$ & $1.0\ti
 \caption{Condition from the speed of gravitational waves, and all conditions together, in GeV. Vector ranges run over $c_1^{\min}\le c_1\le c_2$. ``Largest natural $\Lambda$'' includes the recast flavour limit; ``published only'' leaves out both flavour columns of Table~\ref{tab:main}. The requirement $\Lambda<k_{\rm sc}/3$ is included and never sets a value: $k_{\rm sc}/3$ is at least $4.4\times10^{13}\GeV$ (A) and $3.0\times10^{13}\GeV$ (B), or about 40\% less if angles down to $0.1^\circ$ are kept (Sec.~\ref{sec:strong}).}\label{tab:all}
 \end{table}
 
-\begin{figure}[!htbp]\centering
+\begin{figure}[!tb]\centering
 \includegraphics[width=\textwidth]{fig2_limits.png}
 \caption{The entries of Tables~\ref{tab:main} and \ref{tab:all}. Each marker is the cut-off at which a loop effect of natural size reaches the limit. Open circles: one third of the strong-coupling scale. The three upper rows hold for the khronon and for any $c_1$.}\label{fig:lim}
 \end{figure}
 
 \paragraph{What limits $\Lambda$ now.} In the reference case and in cases (ii) and (iv) the strictest condition is flavour, as in version 1, and it does not depend on $c_1$. Only case (i) changes. For the khronon it is limited by flavour for both benchmarks; in version 1 strong coupling set $7.5\times10^{11}\GeV$ for B. For an allowed vector it is limited by the speed of gravitational waves.
 
-\paragraph{The value $\Lambda=10^{11}\GeV$ of theory paper version 1.} At the benchmarks with $\xi=0$, the loop effects at $10^{11}\GeV$ stay below the published photon--electron, neutrino--electron and gravitational-wave limits in cases (i), (ii) and (iii) with $\eta=c_2$, for the khronon and for the allowed vectors. The margin for B with $c_1=c_2$ is only 15\% in $\Delta c_{13}$. The published $c_{\tau\tau}$ limit \emph{at face value} is exceeded in every case, by a factor of 7--8 in case (i) and $3\times10^3$--$3\times10^4$ in case (iii). With the recast limit, case (i) passes. Case (iii) exceeds it by 4.5 (A) and 40 (B). So $10^{11}\GeV$ is not natural in the reference case. $\Lambda=10^{10}\GeV$, the value used in the theory paper since its version 2, is (ratios 0.04 and 0.37).
+\paragraph{How precise the reference values are.} The values $5\times10^{10}$ (A) and $2\times10^{10}\GeV$ (B) hold to within about a factor of two, because the recast flavour limit is uncertain by a factor of about three. They assume that the aligned loop term is not cancelled (Sec.~\ref{sec:limits}). The unrounded value for B is $1.6\times10^{10}\GeV$, or $1.7\times10^{10}\GeV$ with the more precise Planck mass.
+
+\paragraph{The value $\Lambda=10^{11}\GeV$ of theory paper version 1.} At the benchmarks with $\xi=0$, the loop effects at $10^{11}\GeV$ stay below the published photon--electron, neutrino--electron and gravitational-wave limits in cases (i), (ii) and (iii) with $\eta=c_2$, for the khronon and for the allowed vectors. The margin for B with $c_1=c_2$ is only 15\% in $\Delta c_{13}$. The published $c_{\tau\tau}$ limit \emph{at face value} is exceeded in every case, by a factor of 7--8 in case (i) and $3\times10^3$--$3\times10^4$ in case (iii). With the recast limit, case (i) passes. Case (iii) exceeds it by 4.5 (A) and 40 (B). So $10^{11}\GeV$ is not natural in the reference case. $\Lambda=10^{10}\GeV$, the value used in the theory paper since its version 2, is natural (ratios 0.04 and 0.37), if the source composition is unknown and the aligned term is not cancelled.
 
 \subsection{What the answer depends on}
 \begin{figure}[!htbp]\centering
@@ -485,14 +505,14 @@ B & (i) & $2.0\times10^{12}$ & $6.8\times10^{11}$ & $5.6\times10^{11}$ & $1.0\ti
 \begin{itemize}[leftmargin=*]
 \item \textbf{The tilt $\eta$} is the dominant unknown (Fig.~\ref{fig:tilt}). For $\Lambda=10^{11}\GeV$ the recast flavour limit needs $\eta<6\times10^{-5}$ and the published photon--electron limit needs $\eta<4\times10^{-3}$. For $\Lambda=10^{10}\GeV$ the flavour limit allows $\eta<7\times10^{-3}$.
 \item \textbf{The Higgs coupling $\xi$.} In the reference case the flavour value is $4.8\times10^{10}$, $3.6\times10^{10}$ and $1.2\times10^{10}\GeV$ (A), or $1.6\times10^{10}$, $1.2\times10^{10}$ and $4.0\times10^{9}\GeV$ (B), for $\xi=0,\tfrac16,1$. In case (i) it drops to $1.1\times10^{11}\GeV$ at $\xi=1$.
-\item \textbf{The parameters $\delta$ and $\mu_0^2$} (Fig.~\ref{fig:map}). At smaller $\delta$ the aligned term is weaker, so the flavour limit is tighter. Over $2\times10^{-6}<\delta<0.05$ and $\mu_0^2<10\eV^2$ the natural $\Lambda$ lies between $1.4\times10^{9}$ and $8\times10^{10}\GeV$ in the reference case. It lies between $3\times10^{10}$ and $2.2\times10^{12}\GeV$ in case (i) for the khronon ($7\times10^{11}\GeV$ at most for a vector with $c_1=c_2$), $2\times10^9$ and $1.1\times10^{11}\GeV$ in case (ii), and $1.3\times10^{7}$ and $7\times10^{8}\GeV$ in case (iv). Even in case (i), $10^{11}\GeV$ fails for $\delta\lesssim10^{-4}$. In case (i) the limiting condition is the speed of gravitational waves, not flavour, in 2.5\% of the khronon map and in 26\% of the map for $c_1=c_2$. In all other cases it is flavour everywhere. Strong coupling never limits.
+\item \textbf{The parameters $\delta$ and $\mu_0^2$} (Fig.~\ref{fig:map}). At smaller $\delta$ the aligned term is weaker, so the flavour limit is tighter. Over $2\times10^{-6}<\delta<0.05$ and $\mu_0^2<10\eV^2$ the natural $\Lambda$ lies between $1.4\times10^{9}$ and $8\times10^{10}\GeV$ in the reference case. It lies between $3\times10^{10}$ and $2.2\times10^{12}\GeV$ in case (i) for the khronon ($7\times10^{11}\GeV$ at most for a vector with $c_1=c_2$), $2\times10^9$ and $1.1\times10^{11}\GeV$ in case (ii), and $1.3\times10^{7}$ and $7\times10^{8}\GeV$ in case (iv). Even in case (i), $10^{11}\GeV$ fails for $\delta\lesssim10^{-4}$. In case (i) the limiting condition is the speed of gravitational waves, not flavour, in 2.5\% of the khronon map and in 26\% of the map for $c_1=c_2$. In all other cases it is flavour everywhere. Strong coupling never limits. These numbers and Fig.~\ref{fig:map} were computed with the $c_{\rm crit}(\delta)$ of version 2. The corrected values change the flavour condition on $\Lambda$ by at most 6\%.
 \item \textbf{The coupling $c_{14}$} (Fig.~\ref{fig:c14}). In the reference case the flavour limit does not depend on it, but strong coupling and the speed of gravitational waves do. Section~\ref{sec:floor} gives the smallest acceptable values.
 \item \textbf{If the highest-energy cosmic rays were single protons,} the limit $1.4\times10^{-23}$ would give $\Lambda\lesssim5\times10^{11}$ (i), $1.5\times10^{10}$ / $5\times10^{9}$ (iii, A / B) and $9\times10^{7}\GeV$ (iv).
 \end{itemize}
 
 \begin{figure}[!htbp]\centering
 \includegraphics[width=\textwidth]{fig4_map.png}
-\caption{Largest natural $\Lambda$ over the parameter space, with $c_2$ set at each point to the value that keeps the preferred frame stable. All conditions with the recast flavour limit are included, for the khronon. $c_{14}=2\times10^{-7}$, $\xi=0$. The map uses the $c_2$ of the theory paper's code, which at B is 2\% below the value of the cosmology paper. For a vector the left panel is the same.}\label{fig:map}
+\caption{Largest natural $\Lambda$ over the parameter space, with $c_2$ set at each point to the value that keeps the preferred frame stable. All conditions with the recast flavour limit are included, for the khronon. $c_{14}=2\times10^{-7}$, $\xi=0$. The map uses the $c_2$ of the theory paper's code, which at B is 2\% below the value of the cosmology paper. For a vector the left panel is the same. Computed with the $c_{\rm crit}(\delta)$ of version 2; the corrected values change $\Lambda$ by at most 6\%.}\label{fig:map}
 \end{figure}
 \begin{figure}[!htbp]\centering
 \includegraphics[width=\textwidth]{fig5_c14.png}
@@ -522,7 +542,7 @@ At $\Lambda=10^{10}\GeV$ the floor is thus about $4\times10^{-13}$ (A) or $7\tim
 \begin{itemize}[leftmargin=*]
 \item Benchmark B is not preferred by the data, and it is not excluded by the baseline data (Planck, ACT lensing and DESI). In 7 of 22 likelihood combinations it lies outside the 95\% range of its own family of models. Benchmark A is allowed.
 \item The same gravity with ordinary neutrinos fits better than B. A non-zero $c_2$ is not detected.
-\item The published limit of Ref.~\cite{Frusciante2021} is not reproduced, and the reason is not known. I therefore do not use it against B, and I do not claim that it is wrong.
+\item The published limit of Ref.~\cite{Frusciante2021} is about nine times stronger than the one found in Ref.~\cite{Cosmo}. A likely reason is a default setting of the public code, which keeps the perturbations of GR until the scale factor is $a=0.01$. This is not confirmed. I therefore do not use the published limit against B, and I do not claim that it is wrong.
 \end{itemize}
 Refs.~\cite{Frusciante2021,Frusciante2016} also quote a tighter solar-system limit, $\lambda-1<10^{-4.1}$. If it applied it would hit benchmark A as well. It does not apply here. Their formula for the preferred-frame parameter becomes, at $\xi_{\rm Ho\check rava}=1$,
 \begin{equation}
@@ -543,25 +563,25 @@ Aether exchange $\propto c_2c_{14}/(c_2k^2+c_{14}\omega_E^2)$; no $1/c_{14}$ enh
 Spin-1 mode and $c_1$ drop out of matter loops at $c_{13}=0$; khronon and vector give the same matter loops & The value of $\eta$; the choice $\eta=c_2$\\
 Einstein part cancels for a Lorentz-symmetric cut-off & Size of $\Delta c_{13}$ from aether loops, and its sign for a given kind of vector\\
 Logarithms: $\lesssim10^{-39}$ (Higgs) & The Higgs coupling $\xi$\\
-Transfer factors in \eqref{eq:low}, up to $\sim5\%$ threshold effects & The recast flavour limit\\
+Transfer factors in \eqref{eq:low}, up to $\sim5\%$ threshold effects & The recast flavour limit (factor of about three), without a counterterm to the aligned term\\
 Ratios $\Delta c_{13}:\Delta c_2:\Delta c_{14}=1:-1:0$ from $S$ loops & Metric not quantised in aether loops\\
 Scaling of $k_{\rm sc}$; its limit $c_1\to\infty$ & $O(1)$ factor in $k_{\rm sc}$; size of two-loop terms\\ \bottomrule
 \end{tabularx}
 \end{center}
-\paragraph{Published calculations show the same ambiguity.} In non-projectable Ho\v rava gravity, Pospelov and Shang \cite{Pospelov2010} find a quadratic term $-\Lambda^2/(24\pi^2M_{\rm Pl}^2)$ for $v_\gamma^2-v_{\rm scalar}^2$, besides logarithmic terms. In projectable Ho\v rava gravity, Coates et al.\ \cite{Coates2019} find $+\Lambda^2/(4\pi^2M_p^2)$. The signs are opposite and the coefficients differ by a factor of 6. Each paper uses its own normalisation of $M$, which I did not reconcile, and the theories differ too. Withers \cite{Withers2009} studied Einstein--aether theory as an effective theory in dimensional regularisation, and finds no correction to two-derivative couplings for massless matter. That fits Sec.~\ref{sec:logs}.
+\paragraph{Published calculations show the same ambiguity.} In non-projectable Ho\v rava gravity, Pospelov and Shang \cite{Pospelov2010} find a quadratic term $-\Lambda^2/(24\pi^2M_{\rm Pl}^2)$ for $v_\gamma^2-v_{\rm scalar}^2$, besides logarithmic terms. In projectable Ho\v rava gravity, Coates et al.\ \cite{Coates2019} find $+\Lambda^2/(4\pi^2M_p^2)$. The signs are opposite. $M_p$ in Ref.~\cite{Coates2019} is my $M$. Ref.~\cite{Pospelov2010} defines $G_N=1/(8\pi M_{\rm Pl}^2)$, which also gives my $M$, but its Einstein--Hilbert term is written with twice the usual factor. The coefficients therefore differ by a factor of 6, or 3 if that term is taken literally. The theories differ too. Withers \cite{Withers2009} studied Einstein--aether theory as an effective theory in dimensional regularisation, and finds no correction to two-derivative couplings for massless matter. That fits Sec.~\ref{sec:logs}.
 
 \section{Verdict}
 The conclusion of version 1, ``undecided'', does not change.
 \begin{enumerate}[leftmargin=*]
 \item \textbf{Gravity leakage does not exclude the aether seesaw.} The calculable part is negligible, and the rest is a naturalness estimate.
-\item \textbf{It does not certify the theory either.} The theory needs new physics that (a) enters below a few times $10^{10}\GeV$ in the reference case, (b) generates $\delta\sim0.01$ and $c_2\gg c_{14}\gg c_{13}$, and (c) breaks Lorentz symmetry in graviton loops by no more than about $c_2$. I know of no such model, and I did not make an exhaustive search. The two mechanisms I looked at do not supply one. In the supersymmetric aether \cite{Pujolas2012}, $c_{13}=0$ would force $c_2=c_{14}$, which contradicts the stability condition. The Pospelov--Shang mechanism softens gravity loops above a low scale, but does not explain $\delta$ or $c_2$.
+\item \textbf{It does not certify the theory either.} The theory needs new physics that (a) enters below a few times $10^{10}\GeV$ in the reference case, (b) generates $\delta\sim0.01$ and $c_2\gg c_{14}\gg c_{13}$, (c) breaks Lorentz symmetry in graviton loops by no more than about $c_2$, and (d) does not couple $S$ strongly to ordinary matter. I know of no such model, and I did not make an exhaustive search. The two mechanisms I looked at do not supply one. In the supersymmetric aether \cite{Pujolas2012}, $c_{13}=0$ would force $c_2=c_{14}$, which contradicts the stability condition. The Pospelov--Shang mechanism softens gravity loops above a low scale, but does not explain $\delta$ or $c_2$.
 \item \textbf{A clean decision would need} a specific high-energy model, in which $\eta$ and the threshold terms can be computed. More loops within the low-energy theory will not decide it.
 \item \textbf{The khronon and the fast vector both remain possible.} The khronon is slightly safer: it has the largest natural $\Lambda$ in case (i), the smallest floor on $c_{14}$ and one parameter less.
 \item \textbf{A cheaper test} is a computation of neutron-star sensitivities at $c_{14}\sim10^{-9}$--$10^{-7}$. The cosmological fit that version 1 asked for has been done \cite{Cosmo}. It does not decide the question of this paper.
 \end{enumerate}
 
 \section{Changes from version 1}\label{sec:changes}
-Version 1 of this paper is also dated 25 December 2026.
+Versions 1 and 2 are both dated 25 December 2026. This list describes version 2.
 \begin{itemize}[leftmargin=*]
 \item \textbf{Reason.} The tables, Fig.~\ref{fig:c14} and the cut-offs of version 1 assumed $c_1=c_{14}\le2\times10^{-7}$ (spin-1 speed 1). The cosmology paper \cite{Cosmo} shows that this is unstable at the smallest allowed $c_2$. All such numbers are replaced by those for a khronon and for a vector with $c_1^{\min}\le c_1\le c_2$.
 \item \textbf{Unchanged.} Matter loops, the reference values $5\times10^{10}$ (A) and $2\times10^{10}\GeV$ (B), the low end $3\times10^{8}\GeV$, and the verdict.
@@ -571,6 +591,16 @@ Version 1 of this paper is also dated 25 December 2026.
 \item \textbf{Small $c_{14}$.} The floor at $\Lambda=10^{10}\GeV$ falls from $10^{-9}$--$10^{-8}$ to $10^{-13}$--$10^{-11}$ (Sec.~\ref{sec:floor}). The pulsar limit no longer conflicts with $\Lambda=10^{10}\GeV$ or with the reference values.
 \item \textbf{Benchmarks.} $c_2$ is now $2.80\times10^{-4}$ and $2.47\times10^{-3}$ (before: $2.76\times10^{-4}$ and $2.41\times10^{-3}$).
 \item \textbf{Cosmology.} Sec.~\ref{sec:other} now quotes the companion fit. The statement that B lies above a published limit on $c_2$ is withdrawn as an argument against B.
+\end{itemize}
+
+\section{Changes from version 2}\label{sec:v3}
+Version 3 is dated 27 December 2026. The changes follow an external review (comments sent to the author). The comments were worked through by the AI, and no human expert has checked the result. No loop coefficient of this paper, no headline cut-off and no part of the verdict has changed.
+\begin{itemize}[leftmargin=*]
+\item \textbf{Flavour limit.} The aligned term at 100~TeV is about 600 times the $1/E$ term, not 760. $c_{\rm crit}$ is now defined through a likelihood built from public IceCube data. At $\delta=0.01$ it stays at $1.5\times10^{-28}$; at other $\delta$ it changes by up to 12\%. Its uncertainty, a factor of about three, is stated. The row for a flavour shift of 0.05 is dropped, because it used the old definition.
+\item \textbf{Assumptions behind the cut-offs.} Version 2 said that $c_{\rm crit}$ falls to $2\times10^{-31}$ if the aligned term is absent. A constant counterterm cannot remove that term at all energies. The best cancellation gives a few $10^{-30}$, and A is then at the limit for $\Lambda=10^{10}\GeV$. For muon-damped sources B fails at $10^{10}\GeV$ without any cancellation.
+\item \textbf{An extra premise.} The physics at $\Lambda$ must not couple $S$ strongly to ordinary matter (Sec.~\ref{sec:cut}).
+\item \textbf{Inputs.} The Standard Model couplings, quoted from memory before, are now compared with published values. The effect of the rounded Planck mass is stated. Neither matters at the precision used.
+\item \textbf{Literature.} Added: the limit on $\alpha_2$ behind $c_{14}\le2\times10^{-7}$, the normalisations of $M$ in Refs.~\cite{Pospelov2010,Coates2019}, and a published formula that confirms the Yukawa part of the running \cite{Anber2011}. For the published limit on $c_2$ a likely reason for the disagreement is given, which is not confirmed.
 \end{itemize}
 
 \section{Corrections to version 1 of the theory paper}\label{sec:corr}
@@ -586,7 +616,7 @@ Same, items 2 and ``Limitations'' 3 & $|c_{13}|\lesssim10^{-15}$ & $-6\times10^{
 Same, item 3 & Speeds split by $c_2\Lambda^2/16\pi^2M^2$ & Known modes give $c_{14}\Lambda^2/64\pi^2M^2$ (photon--fermion). A $c_2$ term, with coefficient $5/24$ or $1/24$, appears only if physics at $\Lambda$ breaks Lorentz symmetry at that level\\
 Same, item 3 & Limits stronger than $10^{-20}$; $\Lambda\lesssim2\times10^{11}$ (A), $6\times10^{10}\GeV$ (B) & Limits are one-sided: $6\times10^{-21}$ and $3\times10^{-20}$. Reference case: $4\times10^{11}$ (A), $1.3\times10^{11}\GeV$ (B)\\
 Same, item 4 & $c_{\tau\tau}=4\times10^{-26}$ at $10^{11}\GeV$; $\Lambda\lesssim2\times10^{9}$ (A), $6\times10^{8}\GeV$ (B) & $7\times10^{-28}$ (A), $6\times10^{-27}$ (B). Running gives $0.48$ of the old factor, the source has a factor $1/24$, and the criterion becomes $1.5\times10^{-28}$. $\Lambda\lesssim5\times10^{10}$ and $2\times10^{10}\GeV$\\
-Same, conclusion and all numbers & $\Lambda=10^{11}\GeV$ everywhere & $10^{10}\GeV$ is the safer default. By the paper's own table this changes the largest $\delta$ from 0.052 to 0.059 and $E_{LV}$ from 3.4 to 3.6~TeV\\
+Same, conclusion and all numbers & $\Lambda=10^{11}\GeV$ everywhere & $10^{10}\GeV$ is the safer default. By the paper's own table this changes the largest $\delta$ from 0.052 to 0.059 and $E_{LV}$ from 3.4 to 3.6~TeV. With the corrected loop logarithm $E_{LV}$ is 3.7~TeV, and the largest $\delta$ lies between 0.062 and 0.074\\
 ``Limits from IceCube'', flavour & $10^{-29}$ as the scale where flavour ratios change & Use $c_{\rm crit}(\delta)$ of Sec.~\ref{sec:limits}. State that $c_{\tau\tau}<2\times10^{-31}$ is exceeded at face value and evaded only through the aligned term\\
 ``Is the preferred frame stable?'' & $c_2$ up to 0.095 allowed; $c_2=3\times10^{-3}$ stable for both & State that $u^\mu$ is a khronon or that $c_1\ge c_1^{\min}$. Quote the cosmological fit \cite{Cosmo} instead of the published limit. Add the conditional pulsar limit on $c_{14}$\\
 ``Limitations'', item 2 & Estimates are power counting; a full calculation could exclude the theory & The calculation does not exclude it. The open point is the behaviour of the unknown physics at $\Lambda$\\
@@ -609,7 +639,7 @@ Objection & Outcome & Action\\ \midrule\endhead
 ``Passes all published limits'' ignores the published $c_{\tau\tau}$ limit (major) & conceded & Face-value column in Table~\ref{tab:main}; wording corrected\\
 Extragalactic Cherenkov limit $-4\times10^{-19}$ is a misreading (major) & conceded & Removed. The text of Ref.~\cite{Moore2001} derives that number for $3\times10^{11}\GeV$ neutrinos in a ``Z-burst'' scenario, although its abstract speaks of extragalactic cosmic rays. GW170817 alone is now used\\
 $c_2$ cosmology limit over-interpreted (major) & conceded & Sec.~\ref{sec:other} rewritten, and again in version 2\\
-Flavour criterion of 0.05 is stricter than the data (major) & conceded, recomputed & Calibrated to the published limit (0.25); 0.05 kept as a future goal; dependence on the aligned term stated\\
+Flavour criterion of 0.05 is stricter than the data (major) & conceded, recomputed & Calibrated to the published limit. In version 3 the criterion is replaced by the published limit times a dilution factor (Sec.~\ref{sec:limits})\\
 Case (iv) ``closes'' the window (major) & conceded & It gives $3\times10^{8}\GeV$ with the calibrated criterion. No window is said to close\\
 Headline true only at $\delta=0.01$, $\xi=0$ (major) & conceded & Dependence given in Sec.~\ref{sec:results} and Fig.~\ref{fig:map}\\
 Smallest tolerable $\Lambda$ is not a derived bound (major) & conceded & Reworded as a preference\\
@@ -626,18 +656,18 @@ Tilt of size $\delta$; restriction of case (ii); KM3NeT wording; rounding of ran
 \item No high-energy completion was built or found.
 \item The metric is not quantised in the aether loops. Two-loop terms are only estimated.
 \item Loop corrections to $c_{14}$ and $c_2$ come from a single calculation with one cut-off. For the khronon they are inferred from a limit, and with a wave-number cut-off they are not calculated.
-\item The recast flavour limit uses one energy, one source type and normal ordering. It is not a fit to IceCube data.
+\item The recast flavour limit rests on my own likelihood built from public IceCube data, for all sources $(x:1-x:0)$, both mass orderings and both signs. That likelihood keeps the detector parameters fixed. It gives the published dimension-4 limit only to a factor of 2.5 to 3. For operators of dimension 5 to 8 it is about 20 to 50 times weaker than the published limits, which I do not understand. I know of no IceCube fit that includes the aligned term.
 \item The strong-coupling analysis uses flat space, $c_{13}=0$, tree level, the centre-of-mass frame and total spin 0. States with one spin-0 and one spin-1 wave, which have total spin 1 or more, are not included. For a general vector the result depends on the smallest scattering angle kept.
 \item $c_1^{\min}$ is known only for the two benchmarks. The parameter map for vectors was made with $c_1=c_2$.
-\item Two-loop running, CKM mixing and heavy-quark thresholds are neglected. Standard Model inputs at the top mass are from memory.
+\item Two-loop running, CKM mixing and heavy-quark thresholds are neglected. The Standard Model inputs of versions 1 and 2 were quoted from memory and are kept. They agree with published values \cite{Buttazzo2013,HuangZhou2021} to 0.7\% or better. With the published values the factor 0.48 is unchanged, and every $\Lambda$ changes by less than 0.3\%. The one-loop $Y_\tau$ agrees with the full running of Ref.~\cite{HuangZhou2021} to 0.5\% up to $10^{12}\GeV$.
 \end{itemize}
 
 \section{Files}
-All paths are relative to \texttt{gravity\_leakage/}. New in version 2: \texttt{fast\_mode/} with \texttt{matter\_c1.py} (independence of $c_1$), \texttt{c13\_khronon.py}, \texttt{c13\_sphere.py}, \texttt{strong\_fast.py}, \texttt{strong\_angle.py} (independent check of strong coupling, with the dependence on the smallest angle), \texttt{common\_fm.py}, \texttt{tables\_fm.py}, \texttt{grid\_fm.py} and \texttt{figs\_fm.py} (Figs.~\ref{fig:lim}--\ref{fig:c14}). Hand derivation, checked symbolically: \texttt{final/derivation\_check.py}. Limits, tables and figures of version 1: \texttt{final/}. Method 1: \texttt{calc\_covariant/}. Method 2 and strong coupling: \texttt{calc\_physical/}. Comparison and aether loops: \texttt{combined/}. $S$ loops and running: \texttt{calc\_hidden/}. Limits: \texttt{limits/}. Referees' scripts: \texttt{referee\_*/}. Numerical output is in the \texttt{.out} files next to the scripts.
+All paths are relative to \texttt{gravity\_leakage/}. New in version 2: \texttt{fast\_mode/} with \texttt{matter\_c1.py} (independence of $c_1$), \texttt{c13\_khronon.py}, \texttt{c13\_sphere.py}, \texttt{strong\_fast.py}, \texttt{strong\_angle.py} (independent check of strong coupling, with the dependence on the smallest angle), \texttt{common\_fm.py}, \texttt{tables\_fm.py}, \texttt{grid\_fm.py} and \texttt{figs\_fm.py} (Figs.~\ref{fig:lim}--\ref{fig:c14}). Hand derivation, checked symbolically: \texttt{final/derivation\_check.py}. Limits, tables and figures of version 1: \texttt{final/}. Method 1: \texttt{calc\_covariant/}. Method 2 and strong coupling: \texttt{calc\_physical/}. Comparison and aether loops: \texttt{combined/}. $S$ loops and running: \texttt{calc\_hidden/}. Limits: \texttt{limits/}. Referees' scripts: \texttt{referee\_*/}. Numerical output is in the \texttt{.out} files next to the scripts. New in version 3, in the folder \texttt{review\_response/} beside \texttt{gravity\_leakage/}: \texttt{icecube/} (event likelihood, loop logarithm, counterterm), \texttt{inputs\_theory\_gravity/} (inputs), \texttt{verify\_negative\_energy/} (second check) and \texttt{edit\_gravity/ccrit\_table.py} (table of $c_{\rm crit}$).
 
 \begin{thebibliography}{99}\small
-\bibitem{Theory} RaindropHH, \emph{Neutrino oscillation with zero vacuum mass: the aether seesaw}, companion paper, file \texttt{theory\_final.pdf}. Developed with AI, not peer reviewed.
-\bibitem{Cosmo} RaindropHH, \emph{Do cosmological data allow neutrinos with zero vacuum mass? A fit of benchmark B of the aether seesaw to CMB, BAO and supernova data}, companion paper, file \texttt{benchmark\_b\_fit.pdf}. Developed with AI, not peer reviewed.
+\bibitem{Theory} RaindropHH, \emph{Neutrino oscillation with zero vacuum mass: the aether seesaw}, companion paper, version 3.2 (27 December 2026), file \texttt{theory\_final.pdf}. Developed with AI, not peer reviewed.
+\bibitem{Cosmo} RaindropHH, \emph{Do cosmological data allow neutrinos with zero vacuum mass? A fit of benchmark B of the aether seesaw to CMB, BAO and supernova data}, companion paper, version 2 (27 December 2026), file \texttt{benchmark\_b\_fit.pdf}. Developed with AI, not peer reviewed.
 \bibitem{Jacobson2013} T.~Jacobson, \emph{Undoing the twist: the Ho\v rava limit of Einstein-aether}, \arx{1310.5115}.
 \bibitem{JM2001} T.~Jacobson, D.~Mattingly, \emph{Gravity with a dynamical preferred frame}, Phys.\ Rev.\ D 64, 024028 (2001), \arx{gr-qc/0007031}.
 \bibitem{EJM2004} C.~Eling, T.~Jacobson, D.~Mattingly, \emph{Einstein-Aether Theory}, \arx{gr-qc/0410001}.
@@ -650,7 +680,10 @@ All paths are relative to \texttt{gravity\_leakage/}. New in version 2: \texttt{
 \bibitem{Kimpton2013} I.~Kimpton, A.~Padilla, \emph{Matter in Horava-Lifshitz gravity}, \arx{1301.6950}.
 \bibitem{BPS2011} D.~Blas, O.~Pujol\`as, S.~Sibiryakov, \emph{Models of non-relativistic quantum gravity: the good, the bad and the healthy}, JHEP 1104, 018 (2011), \arx{1007.3503}.
 \bibitem{Pujolas2012} O.~Pujol\`as, S.~Sibiryakov, \emph{Supersymmetric Aether}, \arx{1109.4495}.
-\bibitem{Giudice2010} G.~F.~Giudice, M.~Raidal, A.~Strumia, \emph{Lorentz Violation from the Higgs Portal}, Phys.\ Lett.\ B 690, 272 (2010), \arx{1003.2364}. Gauge part used; the Yukawa part was derived separately.
+\bibitem{Giudice2010} G.~F.~Giudice, M.~Raidal, A.~Strumia, \emph{Lorentz Violation from the Higgs Portal}, Phys.\ Lett.\ B 690, 272 (2010), \arx{1003.2364}. Gauge part used. The Yukawa part was derived separately and agrees with the general formula of Ref.~\cite{Anber2011}.
+\bibitem{Anber2011} M.~M.~Anber, J.~F.~Donoghue, \emph{The emergence of a universal limiting speed}, Phys.\ Rev.\ D 83, 105027 (2011), \arx{1102.0789}. General Yukawa formula used.
+\bibitem{Buttazzo2013} D.~Buttazzo et al., \emph{Investigating the near-criticality of the Higgs boson}, JHEP 12 (2013) 089, \arx{1307.3536}. Section 3 used.
+\bibitem{HuangZhou2021} G.-y.~Huang, S.~Zhou, \emph{Precise Values of Running Quark and Lepton Masses in the Standard Model}, Phys.\ Rev.\ D 103, 016010 (2021), \arx{2009.04851}. Tables of running masses and gauge couplings used.
 \bibitem{Duenkel2021} F.~Duenkel, M.~Niechciol, M.~Risse, \emph{Photon decay in UHE air showers: stringent bound on Lorentz violation}, Phys.\ Rev.\ D 104, 015010 (2021), \arx{2106.01012}.
 \bibitem{Duenkel2023} F.~Duenkel, M.~Niechciol, M.~Risse, \emph{A new bound on Lorentz violation based on the absence of vacuum Cherenkov radiation in ultra-high energy air showers}, Phys.\ Rev.\ D 107, 083004 (2023), \arx{2303.05849}.
 \bibitem{KM3NeT2025} KM3NeT Collaboration, \emph{KM3NeT Constraint on Lorentz-Violating Superluminal Neutrino Velocity}, \arx{2502.12070}.
@@ -658,6 +691,10 @@ All paths are relative to \texttt{gravity\_leakage/}. New in version 2: \texttt{
 \bibitem{GW170817} LIGO Scientific Collaboration, Virgo Collaboration, Fermi GBM, INTEGRAL, \emph{Gravitational Waves and Gamma-rays from a Binary Neutron Star Merger: GW170817 and GRB 170817A}, Astrophys.\ J.\ Lett.\ 848, L13 (2017), \arx{1710.05834}.
 \bibitem{IceCube2018} IceCube Collaboration, \emph{Neutrino Interferometry for High-Precision Tests of Lorentz Symmetry with IceCube}, \arx{1709.03434}.
 \bibitem{IceCube2022} IceCube Collaboration, \emph{Search for Quantum Gravity Using Astrophysical Neutrino Flavour with IceCube}, Nature Physics (2022), \arx{2111.04654}.
+\bibitem{HESE2021} IceCube Collaboration, \emph{The IceCube high-energy starting event sample: Description and flux characterization with 7.5 years of data}, Phys.\ Rev.\ D 104, 022002 (2021), \arx{2011.03545}. Public data release used.
+\bibitem{HESEflavour} IceCube Collaboration, \emph{Detection of astrophysical tau neutrino candidates in IceCube}, Eur.\ Phys.\ J.\ C 82, 1031 (2022), \arx{2011.03561}.
+\bibitem{MESE2025} IceCube Collaboration, \emph{Characterization of the Three-Flavor Composition of Cosmic Neutrinos with IceCube}, \arx{2510.24957}.
+\bibitem{Chen2026} Z.~Chen, Z.~Zhang, J.~Kiryluk, for the IceCube Collaboration, \emph{Identification of Astrophysical Tau Neutrinos and Neutrino Flavor Measurement with 13 Years of IceCube Cascade Data}, \arx{2612.41336}. Preliminary; not used.
 \bibitem{Gagnon2004} O.~Gagnon, G.~D.~Moore, \emph{Limits on Lorentz Violation from the Highest Energy Cosmic Rays}, Phys.\ Rev.\ D 70, 065002 (2004), \arx{hep-ph/0404196}.
 \bibitem{Moore2001} G.~D.~Moore, A.~E.~Nelson, \emph{Lower Bound on the Propagation Speed of Gravity from Gravitational Cherenkov Radiation}, JHEP 0109, 023 (2001), \arx{hep-ph/0106220}.
 \bibitem{Shao2013} L.~Shao, R.~N.~Caballero, M.~Kramer, N.~Wex, D.~J.~Champion, A.~Jessner, \emph{A new limit on local Lorentz invariance violation of gravity from solitary pulsars}, Class.\ Quantum Grav.\ 30, 165019 (2013), \arx{1307.2552}.

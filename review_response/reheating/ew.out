@@ -1,0 +1,35 @@
+check, T=2 GeV, p=3.15T: V/low-T formula = 1.0009 ; T=160 (v=0): 2pV/T^2 = 0.0867, HTL (3g^2+gp^2)/16 = 0.0867
+
+ T[GeV]  v(T)   V/(delta p) at p/T=1, 2, 3, 5, 8   (resonance where it equals 1; delta=+.01)
+      1  174.1   -1.08e-06 -1.08e-06 -1.08e-06 -1.08e-06 -1.08e-06
+      5  174.0   -6.75e-04 -6.81e-04 -6.91e-04 -7.30e-04 -8.45e-04
+     10  173.8   -1.15e-02 -1.39e-02 -1.45e-02 -8.56e-03 -1.10e-03
+     15  173.3   -8.09e-02 -5.26e-02 -1.45e-02 +8.97e-03 +1.02e-02
+     20  172.7   -2.24e-01 +5.84e-04 +4.11e-02 +3.28e-02 +1.76e-02
+     25  172.0   -1.64e-01 +1.26e-01 +9.93e-02 +4.89e-02 +2.20e-02
+     30  171.0   +1.71e-01 +2.48e-01 +1.43e-01 +5.99e-02 +2.50e-02
+     40  168.6   +1.06e+00 +4.19e-01 +2.00e-01 +7.49e-02 +2.98e-02
+     60  161.4   +2.23e+00 +5.95e-01 +2.65e-01 +9.50e-02 +3.71e-02
+     80  150.8   +2.79e+00 +6.97e-01 +3.07e-01 +1.10e-01 +4.30e-02
+    100  135.9   +3.14e+00 +7.75e-01 +3.42e-01 +1.23e-01 +4.79e-02
+    120  115.2   +3.42e+00 +8.45e-01 +3.74e-01 +1.34e-01 +5.25e-02
+    140   84.3   +3.70e+00 +9.19e-01 +4.08e-01 +1.47e-01 +5.73e-02
+    150   60.6   +3.88e+00 +9.67e-01 +4.29e-01 +1.55e-01 +6.03e-02
+    158   27.4   +4.12e+00 +1.03e+00 +4.58e-01 +1.65e-01 +6.43e-02
+
+(b) Higgs phase, T=1 MeV to 160 GeV: n_S/n_S(eq) for one species with mprime of A and B; Gamma_nu=1.27 G_F^2 p T^4 going over to c T
+    c      A          B       with V=0 (B)   from T>10 GeV only (B)
+  0.003  4.6e-09  1.9e-07  1.7e-08  1.9e-07
+   0.01  4.7e-09  1.9e-07  2.1e-08  1.9e-07
+   0.03  4.7e-09  1.9e-07  2.4e-08  1.9e-07
+    0.1  4.7e-09  1.9e-07  2.6e-08  1.9e-07
+    0.3  4.7e-09  1.9e-07  2.6e-08  1.9e-07
+      1  4.7e-09  1.9e-07  2.7e-08  1.9e-07
+    upper bound for ANY Gamma_nu at a given detuning is mprime^2/|detuning| (Gamma=2|detuning|); at exact resonance 4mprime^2/Gamma
+
+(a) T>160 GeV: m_H/T=0.610, m_L/T(asymptotic)=0.295
+   H -> L S, rate density / y^2 T^4: aether vertex, delta=.01: 3.82e-03 ; delta=0: 5.87e-03 ; ordinary Dirac Yukawa: 3.21e-04
+   A: y=2.0e-14, n_S/n_eq from T>160 GeV: 1->2 7.7e-14 ; generous bound with a rate y^2 T/8 per S: 2.3e-13 ; for equilibrium y would have to be > 4.2e-08
+   B: y=1.3e-13, n_S/n_eq from T>160 GeV: 1->2 3.1e-12 ; generous bound with a rate y^2 T/8 per S: 9.4e-12 ; for equilibrium y would have to be > 4.2e-08
+   independent of T_RH: the yield comes from the lowest temperatures (rate/H ~ 1/T).
+   literature: ordinary Dirac neutrinos, Delta N_eff=7.5e-12 (m/.1 eV)^2 [2011.13059]; with m -> mprime: A 9.4e-15, B 3.8e-13

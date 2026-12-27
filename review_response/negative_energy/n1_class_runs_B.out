@@ -1,0 +1,21 @@
+B, c2=0.0026, 1 species; max relative change. columns: l=2-29, l=30-2500 (lensed TT, TE, EE, lensing), P_lin and P_nonlin at z=0, P_lin at z=30
+reference                                  8s  tt 0.0e+00 0.0e+00 | te 0.0e+00 0.0e+00 | ee 0.0e+00 0.0e+00 | pp 0.0e+00 0.0e+00 | Plin 0.0e+00 | Pnl 0.0e+00 | Plin(z=30) 0.0e+00
+Laguerre 6 nodes                           8s  tt 5.4e-05 9.8e-05 | te 5.4e-05 7.4e-05 | ee 9.4e-05 1.5e-04 | pp 7.0e-05 6.7e-04 | Plin 7.5e-04 | Pnl 5.7e-04 | Plin(z=30) 7.6e-04
+Laguerre 10 nodes                          8s  tt 4.0e-06 2.9e-06 | te 5.2e-06 4.3e-06 | ee 2.5e-06 6.3e-06 | pp 1.1e-06 1.7e-05 | Plin 1.1e-05 | Pnl 8.7e-06 | Plin(z=30) 1.1e-05
+Laguerre 11 nodes                          8s  tt 8.3e-06 3.8e-06 | te 8.4e-06 3.9e-06 | ee 4.7e-06 7.5e-06 | pp 1.2e-06 7.8e-06 | Plin 1.8e-05 | Pnl 1.2e-05 | Plin(z=30) 1.7e-05
+Laguerre 13 nodes                          8s  tt 2.1e-06 8.3e-07 | te 2.3e-06 1.5e-06 | ee 1.7e-06 3.8e-06 | pp 4.1e-07 2.7e-06 | Plin 8.9e-06 | Pnl 4.4e-06 | Plin(z=30) 5.7e-06
+Laguerre 20 nodes                          9s  tt 2.6e-06 3.9e-07 | te 4.3e-06 8.3e-07 | ee 4.1e-06 3.5e-06 | pp 2.9e-07 1.3e-05 | Plin 3.9e-06 | Pnl 2.8e-06 | Plin(z=30) 2.0e-06
+Laguerre 30 nodes                         10s  tt 1.8e-06 4.3e-07 | te 3.5e-06 9.6e-07 | ee 3.6e-06 2.4e-06 | pp 2.7e-07 1.1e-05 | Plin 3.6e-06 | Pnl 2.9e-06 | Plin(z=30) 2.3e-06
+Laguerre 40 nodes                         11s  tt 1.1e-06 4.6e-07 | te 2.4e-06 1.1e-06 | ee 2.5e-06 2.9e-06 | pp 2.6e-07 8.7e-06 | Plin 3.6e-06 | Pnl 2.7e-06 | Plin(z=30) 2.1e-06
+trapezoid 60 nodes, q<=18                 15s  tt 4.8e-05 2.6e-05 | te 3.4e-05 2.4e-05 | ee 2.9e-05 4.4e-05 | pp 2.5e-05 2.2e-04 | Plin 2.7e-04 | Pnl 2.0e-04 | Plin(z=30) 2.7e-04
+trapezoid 120 nodes, q<=20                31s  tt 9.8e-06 5.5e-06 | te 6.8e-06 5.0e-06 | ee 6.4e-06 9.5e-06 | pp 5.1e-06 4.4e-05 | Plin 5.2e-05 | Pnl 4.1e-05 | Plin(z=30) 5.5e-05
+trapezoid on infinite range, 60 nodes     20s  tt 1.9e-06 9.2e-07 | te 2.7e-06 1.3e-06 | ee 2.4e-06 3.1e-06 | pp 2.2e-07 8.2e-06 | Plin 2.6e-06 | Pnl 2.2e-06 | Plin(z=30) 1.8e-06
+l_max_ncdm=30                             13s  tt 4.1e-07 2.3e-05 | te 9.1e-08 1.0e-05 | ee 4.6e-07 2.3e-05 | pp 3.9e-07 9.4e-05 | Plin 3.0e-04 | Pnl 7.8e-05 | Plin(z=30) 3.0e-04
+l_max_ncdm=45                             35s  tt 4.1e-07 2.3e-05 | te 9.1e-08 1.0e-05 | ee 4.9e-07 2.3e-05 | pp 3.8e-07 9.4e-05 | Plin 3.0e-04 | Pnl 7.8e-05 | Plin(z=30) 3.0e-04
+streaming off, fluid on                   46s  tt 5.8e-08 1.7e-07 | te 4.8e-10 2.3e-07 | ee 2.9e-08 4.6e-07 | pp 2.7e-06 3.7e-06 | Plin 8.9e-06 | Pnl 8.5e-06 | Plin(z=30) 5.2e-06
+fluid trigger k tau>60, l_max 45          38s  tt 1.3e-04 8.4e-05 | te 1.7e-05 2.9e-05 | ee 2.7e-06 7.8e-05 | pp 1.6e-04 8.3e-05 | Plin 1.5e-04 | Pnl 1.5e-04 | Plin(z=30) 7.2e-05
+tolerance 1e-6                            35s  tt 2.3e-06 1.0e-06 | te 2.0e-06 4.1e-06 | ee 5.3e-06 1.1e-05 | pp 2.5e-08 2.7e-06 | Plin 2.1e-06 | Pnl 1.4e-06 | Plin(z=30) 3.2e-06
+tolerance 1e-7                            38s  tt 2.3e-06 1.0e-06 | te 2.6e-06 5.6e-06 | ee 7.8e-06 1.5e-05 | pp 2.6e-08 2.7e-06 | Plin 2.1e-06 | Pnl 1.4e-06 | Plin(z=30) 3.2e-06
+integrator ndf15                          32s  tt 3.7e-06 1.3e-04 | te 2.1e-06 5.5e-05 | ee 9.8e-06 1.2e-04 | pp 9.2e-06 2.3e-05 | Plin 3.8e-04 | Pnl 3.3e-04 | Plin(z=30) 1.4e-04
+full hierarchy at all times, l_max 45    144s  tt 1.5e-04 8.5e-05 | te 1.8e-05 3.1e-05 | ee 2.8e-06 7.9e-05 | pp 2.1e-04 1.4e-04 | Plin 1.6e-04 | Pnl 1.5e-04 | Plin(z=30) 1.7e-04
+full hierarchy, l_max 45, 30 nodes       440s  tt 1.5e-04 8.5e-05 | te 1.7e-05 3.1e-05 | ee 4.0e-06 7.8e-05 | pp 2.1e-04 1.4e-04 | Plin 1.6e-04 | Pnl 1.5e-04 | Plin(z=30) 1.6e-04

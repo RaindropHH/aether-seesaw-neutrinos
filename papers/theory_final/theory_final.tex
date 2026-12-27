@@ -14,7 +14,7 @@
 \sloppy
 \title{\vspace{-3.5em}Neutrino oscillation with zero vacuum mass:\\ the aether seesaw}
 \author{RaindropHH}
-\date{Version 3.1, 26 December 2026}
+\date{Version 3.2, 27 December 2026}
 \begin{document}
 \maketitle
 \vspace{-1.5em}
@@ -31,14 +31,14 @@ I construct a theory of neutrino oscillation in which the vacuum neutrino mass i
 
 \textbf{What cosmology says.} Relic neutrinos in this theory carry a small negative energy shift, and the preferred vector changes gravity through a coupling $c_2$. A full fit to the cosmic microwave background (CMB) and to DESI galaxy data is reported in a companion paper \cite{Cosmo}. Two benchmarks are used, both with $\delta=0.01$: A has the smallest possible shift, and B has a larger one. \emph{Benchmark B is not preferred by the data, and it is not excluded by the baseline data.} Its $\chi^2$ is 9.4 lower than that of ordinary neutrinos with a mass sum of $0.06\eV$. But 5.6 of this comes from having massless neutrinos at all, and the same gravity with ordinary neutrinos fits better than B. In 7 of the 22 likelihood combinations tried, B lies outside the 95\% range of its own family of models. A non-zero $c_2$ is not detected. Benchmark A is allowed; the data cannot tell it apart from ordinary massless neutrinos with the same gravity.
 
-\textbf{Conditions and open problems.} (i) The relic neutrinos make the preferred frame unstable unless $c_2>2.80\times10^{-4}$ (A) or $2.47\times10^{-3}$ (B). These bounds hold if $u^\mu$ is the gradient of a time function (a \emph{khronon}). A general vector needs in addition a second coupling $c_1\gtrsim2.9\times10^{-5}$ (A) or $3.5\times10^{-4}$ (B), or a larger $c_2$. The required pattern $c_{13},c_{14}\ll c_2$ is chosen, not explained. (ii) A second, nearly untestable region at very small $\delta$ is open. (iii) Gravity transmits the Lorentz violation to ordinary matter. A one-loop calculation \cite{Leakage} neither excludes nor certifies the theory. If the unknown physics at the cut-off $\Lambda$ breaks Lorentz symmetry at the level of $c_2$, naturalness needs $\Lambda\lesssim5\times10^{10}\GeV$ (A) or $2\times10^{10}\GeV$ (B). Depending on that physics the value ranges from $3\times10^{8}$ to $10^{12}\GeV$. All loop numbers here use $\Lambda=10^{10}\GeV$.
+\textbf{Conditions and open problems.} (i) The relic neutrinos make the preferred frame unstable unless $c_2>2.80\times10^{-4}$ (A) or $2.47\times10^{-3}$ (B). These bounds hold if $u^\mu$ is the gradient of a time function (a \emph{khronon}). A general vector needs in addition a second coupling $c_1\gtrsim2.9\times10^{-5}$ (A) or $3.5\times10^{-4}$ (B), or a larger $c_2$. The required pattern $c_{13},c_{14}\ll c_2$ is chosen, not explained. (ii) A second, nearly untestable region at very small $\delta$ is open. (iii) Gravity transmits the Lorentz violation to ordinary matter. A one-loop calculation \cite{Leakage} neither excludes nor certifies the theory. If the unknown physics at the cut-off $\Lambda$ breaks Lorentz symmetry at the level of $c_2$, naturalness needs $\Lambda\lesssim5\times10^{10}\GeV$ (A) or $2\times10^{10}\GeV$ (B). These values hold to within about a factor of two, and only if no counterterm cancels the aligned loop term of Section~\ref{sec:loop}. Depending on that physics the value ranges from $3\times10^{8}$ to $10^{12}\GeV$. All loop numbers here use $\Lambda=10^{10}\GeV$. (iv) The fields $S$ must stay cold in the early universe, which limits the reheating temperature and the direct coupling of $S$ to matter.
 
 The theory predicts $m_\beta^2\le0$, no neutrinoless double beta decay, and a relic energy shift $\le0$. It has no known ultraviolet completion, and ordinary neutrino mass remains the simpler explanation.
 \end{abstract}
 
 \clearpage
-\enlargethispage{3\baselineskip}
-{\footnotesize\setlength{\parskip}{0pt}\tableofcontents}
+{\footnotesize\setlength{\parskip}{0pt}\let\oldaddvspace\addvspace\renewcommand{\addvspace}[1]{\oldaddvspace{0.75em}}\tableofcontents}
+\clearpage
 
 \section{What is and is not being claimed}\label{sec:claims}
 \begin{enumerate}[leftmargin=*]
@@ -291,7 +291,7 @@ is the standard MSW equation, for neutrinos ($+$) and antineutrinos ($-$, with $
 \subsection{Solver and inputs}
 The code (\texttt{code/core.py}) solves the full $6\times6$ problem \eqref{eq:H6}. It uses an exact block diagonalisation, without expansion in $1/E$, because direct diagonalisation in double precision loses the oscillation phase (errors up to 0.17 at 1~GeV). It agrees with a long-double brute-force diagonalisation to $2\times10^{-11}$ at 3~MeV and 180~km, and to $2\times10^{-14}$ at 1~GeV and 295~km. A direct time integration of the wave equation agrees to $10^{-8}$.
 
-Inputs: $\Delta m^2_{21}=7.388\times10^{-5}\eV^2$ and $\sin^2\theta_{12}=0.3036$ (JUNO \cite{JUNO2026}, which replaces the older values \cite{JUNO2025} used in the draft); $\Delta m^2_{31}=2.509\times10^{-3}\eV^2$ \cite{JUNO2026}; $\sin^2\theta_{13}=0.0217$, $\sin^2\theta_{23}=0.51$, $\delta_{CP}=1.2\pi$ (representative values; the first two are close to the fit below).
+Inputs: $\Delta m^2_{21}=7.388\times10^{-5}\eV^2$ and $\sin^2\theta_{12}=0.3036$ (JUNO \cite{JUNO2026}, which replaces the older values \cite{JUNO2025} used in the draft); $\Delta m^2_{31}=2.509\times10^{-3}\eV^2$ \cite{JUNO2026}; $\sin^2\theta_{13}=0.0217$, $\sin^2\theta_{23}=0.51$, $\delta_{CP}=1.2\pi$ (representative values; the first two are close to the fit below). With the NuFIT~6.0 values \cite{NuFIT6} instead, $|\hat c_{\mu\tau}|/\delta$ (Section~\ref{sec:loop}) changes by at most 0.2\%.
 
 \subsection{Difference from the massive formula}
 \begin{center}
@@ -307,7 +307,7 @@ Atmospheric, 12\,742 km, 1--100 GeV & $<10^{-12}$ & $<10^{-12}$ & $2.2\times10^{
 Atmospheric, 12\,742 km, 0.1--30 TeV & $<10^{-12}$ & $<10^{-12}$ & $8.6\times10^{-3}$ & $0.27$\\ \bottomrule
 \end{tabular}
 \end{center}
-The solar adiabatic $P_{ee}$ differs by at most $3\times10^{-8}$ at $\delta=5\times10^{-6}$. For $\mu_0^2=0.1\eV^2$ and $\delta=0.01$ the tree-level differences stay below $10^{-9}$. Figure~\ref{fig:diff} shows the energy dependence. The draft's statement ``below $3\times10^{-8}$ in every channel'' was wrong, because it left out the loop term.
+The solar adiabatic $P_{ee}$ differs by at most $3\times10^{-8}$ at $\delta=5\times10^{-6}$. For $\mu_0^2=0.1\eV^2$ and $\delta=0.01$ the tree-level differences stay below $10^{-9}$. Figure~\ref{fig:diff} shows the energy dependence. The draft's statement ``below $3\times10^{-8}$ in every channel'' was wrong, because it left out the loop term. The loop columns use the constant logarithm 18.2, which is slightly too large at TeV energies (Section~\ref{sec:loop}).
 
 \begin{figure}[htb]\centering
 \includegraphics[width=\textwidth]{fig5_probability_difference.png}
@@ -389,14 +389,16 @@ The electron-type partner in $L_a$ receives the same shift. The active fields be
 The key structural fact is that $\hat c\propto\Msq$ as a matrix. It commutes with the leading term, so the mixing matrix is unchanged and all splittings are rescaled together:
 \begin{equation}
 \boxed{\;\Delta m^2_{ij}(E)=\Delta m^2_{ij}\Big[1+\Big(\frac{E}{E_{LV}}\Big)^2\Big],\qquad
-E_{LV}=v\sqrt{\frac{8\pi^2}{\delta\ln(\Lambda/\mu)}}\simeq3.6\,\mathrm{TeV}\sqrt{\frac{10^{-2}}{\delta}}\;}\label{eq:ELV}
+E_{LV}=v\sqrt{\frac{8\pi^2}{\delta\ln(\Lambda/\mu)}}\simeq3.7\,\mathrm{TeV}\sqrt{\frac{10^{-2}}{\delta}}\;}\label{eq:ELV}
 \end{equation}
-for $\Lambda=10^{10}\GeV$ and $\mu=125\GeV$, i.e.\ $\ln=18.2$. To verify, $-\hat cE-|\Msq|/2E=-(|\Msq|/2E)[1+2E^2\hat c/|\Msq|]$ with $2\hat c/|\Msq|=\delta\ln(\Lambda/\mu)/8\pi^2v^2$. The effect is the same for $\nu$ and $\bar\nu$. An independent calculation with time-ordered Hamiltonian perturbation theory reproduces the sign and the coefficient to one part in $10^5$ (\texttt{code/tests.py}).
+for $\Lambda=10^{10}\GeV$. The simple choice $\mu=m_H=125\GeV$, i.e.\ $\ln=18.2$, gives 3.6~TeV; the lower end of the logarithm at high energy, given below, makes it 3.7~TeV. To verify, $-\hat cE-|\Msq|/2E=-(|\Msq|/2E)[1+2E^2\hat c/|\Msq|]$ with $2\hat c/|\Msq|=\delta\ln(\Lambda/\mu)/8\pi^2v^2$. The effect is the same for $\nu$ and $\bar\nu$. An independent calculation with time-ordered Hamiltonian perturbation theory reproduces the sign and the coefficient to one part in $10^5$ (\texttt{code/tests.py}).
 
 \paragraph{Status of Eq.~\eqref{eq:ELV}.} The \emph{alignment}, i.e.\ unchanged mixing angles, follows from the assumption of Section~\ref{sec:theory} and Eq.~\eqref{eq:spurion}. The \emph{size} is the leading logarithm only. A counterterm of the same form can change it. Equation~\eqref{eq:ELV} is therefore the natural size, not a sharp prediction, and the limits on $\delta$ below hold only if there is no cancellation.
 
+\paragraph{Lower end of the logarithm.} The logarithm ends at about $m_H$ only at low energy. For $E\gg m_H/\sqrt{2\delta}\simeq0.9$~TeV (at $\delta=0.01$) it ends near $\sqrt{2\delta}\,E$, because $S$ and $L$ then differ in speed by more than the Higgs mass allows. This lowers $\ln(\Lambda/\mu)$ from 18.2 to 14.6 at 100~TeV. At TeV energies the change is small: $E_{LV}$ rises from 3.6 to 3.7~TeV, and the atmospheric limit on $\delta$ moves from 0.059 to between 0.062 and 0.074, depending on which energy between 0.4 and 18~TeV dominates. Earlier versions used the constant value 18.2. The fits, the table of probability differences, the two tables that follow (dependence on $\Lambda$, and misalignment of $\delta_i$) and the right panels of Figs.~\ref{fig:diff}, \ref{fig:atm}, \ref{fig:law} and \ref{fig:scan} still use it and were not redone. At $\delta=0.01$ it overestimates the loop term by 25\% at 100~TeV and by less at lower energies.
+
 \subsection{Which cut-off? Leakage through gravity}\label{sec:gravity}
-The first draft used $\Lambda=M_{\rm Pl}$ here and, elsewhere, required $\Lambda\lesssim10^{11}\GeV$, which was inconsistent. Version 1 then used power-counting estimates. A one-loop calculation now exists \cite{Leakage}, and this section gives its results. $M=2.4\times10^{18}\GeV$ is the reduced Planck mass. Speeds are compared as $v_X-v_Y$. ``Khronon'' and ``allowed vector'' are the two cases of Section~\ref{sec:theory}; the vector range is $c_1^{\min}\le c_1\le c_2$, with $c_1^{\min}=2.9\times10^{-5}$ (A) or $3.5\times10^{-4}$ (B). Effects on matter are the same in all these cases.
+The first draft used $\Lambda=M_{\rm Pl}$ here and, elsewhere, required $\Lambda\lesssim10^{11}\GeV$, which was inconsistent. Version 1 then used power-counting estimates. A one-loop calculation now exists \cite{Leakage}, and this section gives its results. $M=2.4\times10^{18}\GeV$ is the reduced Planck mass; the more precise $2.435\times10^{18}\GeV$ would raise every $\Lambda$ below by 1.5\%, which I neglect. Speeds are compared as $v_X-v_Y$. ``Khronon'' and ``allowed vector'' are the two cases of Section~\ref{sec:theory}; the vector range is $c_1^{\min}\le c_1\le c_2$, with $c_1^{\min}=2.9\times10^{-5}$ (A) or $3.5\times10^{-4}$ (B). Effects on matter are the same in all these cases.
 \begin{enumerate}[leftmargin=*]
 \item \emph{$\delta$ reaches matter only at two loops.} $S$ couples to ordinary fields only through $y$ or gravity, so a matter self-energy feels $\delta$ only if its graviton line contains an $S$ loop. The size is $\delta[\Lambda^2/16\pi^2M^2]^2\sim10^{-40}$ at $10^{10}\GeV$.
 \item \emph{The speed of gravity changes at one loop.} The observed range is $-6\times10^{-15}<c_{13}<1.4\times10^{-15}$. The $S$ loop gives $\Delta c_{13}=+2\delta N_S\Lambda^2/(96\pi^2M^2)$, so gravitons become faster. Loops of the aether itself, which version 1 missed, are up to $10^4$ times larger. Their size and even their sign depend on how the momentum integral is cut off and on the kind of $u^\mu$. With a cut-off on the wave number a khronon makes gravitons slower and an allowed vector makes them faster. The observed range then needs $\Lambda\lesssim4\times10^{11}$ to $2.4\times10^{12}\GeV$ (khronon) or $1.1\times10^{11}$ to $9\times10^{11}\GeV$ (allowed vector), depending on the cut-off. At $\Lambda=10^{10}\GeV$ the largest value is $|\Delta c_{13}|=1.2\times10^{-17}$, about 100 times below the limit.
@@ -410,7 +412,7 @@ with $c_{14}\le2\times10^{-7}$. Version 1 had $c_2\Lambda^2/(16\pi^2M^2)$, which
 v_\gamma-v_f\sim\frac{5\eta}{24}\,\frac{\Lambda^2}{16\pi^2M^2},\qquad |v_H-v_f|\sim\frac{\eta}{24}\,\frac{\Lambda^2}{16\pi^2M^2}.
 \end{equation}
 The low-energy theory cannot predict $\eta$. I use $\eta=c_2$ as the reference case. Published photon--electron limits are one-sided, $v_\gamma-v_e<6\times10^{-21}$ and $v_e-v_\gamma<3\times10^{-20}$. They then need $\Lambda\lesssim4\times10^{11}\GeV$ (A) or $1.3\times10^{11}\GeV$ (B). For a vector with $c_1=c_2$ the speed of gravity is slightly stricter: $1.9\times10^{11}$ (A) or $1.1\times10^{11}\GeV$ (B).
-\item \emph{The strictest condition is flavour.} The $\tau$ Yukawa loop turns the flavour-blind difference between the Higgs and the leptons into a flavour-dependent one, which is \emph{not} aligned with $\Msq$. At $\Lambda=10^{10}\GeV$ it is $6\times10^{-30}$ (A) or $6\times10^{-29}$ (B) between $\nu_\mu$ and $\nu_\tau$. The condition is that it stays below $1.5\times10^{-28}$ at $\delta=0.01$. That number is a recast of the IceCube flavour limit made for this theory, not a published limit (Section~\ref{sec:icecube}). It needs $\Lambda\lesssim5\times10^{10}\GeV$ (A) or $2\times10^{10}\GeV$ (B).
+\item \emph{The strictest condition is flavour.} The $\tau$ Yukawa loop turns the flavour-blind difference between the Higgs and the leptons into a flavour-dependent one, which is \emph{not} aligned with $\Msq$. At $\Lambda=10^{10}\GeV$ it is $6\times10^{-30}$ (A) or $6\times10^{-29}$ (B) between $\nu_\mu$ and $\nu_\tau$. The condition is that it stays below $1.5\times10^{-28}$ at $\delta=0.01$. That number is a recast of the IceCube flavour limit made for this theory, not a published limit (Section~\ref{sec:icecube}). It needs $\Lambda\lesssim5\times10^{10}\GeV$ (A) or $2\times10^{10}\GeV$ (B). These values hold to within about a factor of two, because the recast is uncertain by a factor of about three. They also assume that the aligned loop term is not cancelled by a counterterm: if it is reduced by a factor $r$, they fall as $\sqrt r$. At $\Lambda=10^{10}\GeV$ benchmark B fails if a counterterm cancels more than about 60\% of the aligned term.
 \end{enumerate}
 \begin{center}
 \small
@@ -432,15 +434,15 @@ The last two rows hold for a khronon and for any allowed vector. The scale at wh
 \toprule
 $\Lambda$ [GeV] & $10^{9}$ & $\mathbf{10^{10}}$ & $10^{11}$ (version 1) & $10^{13}$ & $M_{\rm Pl}$ (draft)\\ \midrule
 $|\hat c_{\mu\tau}|/\delta$ [$10^{-27}$] & 4.0 & \textbf{4.6} & 5.2 & 6.3 & 9.8\\
-largest $\delta$ (90\%) & 0.068 & \textbf{0.059} & 0.052 & 0.043 & 0.027\\
-$E_{LV}$ at $\delta=0.01$ [TeV] & 3.9 & \textbf{3.6} & 3.4 & 3.1 & 2.5\\ \bottomrule
+largest $\delta$ (90\%), constant logarithm & 0.068 & \textbf{0.059} & 0.052 & 0.043 & 0.027\\
+$E_{LV}$ at $\delta=0.01$ [TeV], same & 3.9 & \textbf{3.6} & 3.4 & 3.1 & 2.5\\ \bottomrule
 \end{tabular}
 \end{center}
 
 \subsection{Limits from IceCube}\label{sec:icecube}
-\paragraph{Atmospheric limit.} IceCube finds $|\mathrm{Re}\,\hat c^{(4)}_{\mu\tau}|<2.7\times10^{-28}$ at 90\% C.L.\ and $3.9\times10^{-28}$ at 99\% \cite{IceCube2018}. With $|\hat c_{\mu\tau}|=4.6\times10^{-27}\,\delta$ this gives $\delta\lesssim0.06$, barring cancellation against a counterterm. I used the published limit and did not fit the TeV event data.
+\paragraph{Atmospheric limit.} IceCube finds $|\mathrm{Re}\,\hat c^{(4)}_{\mu\tau}|<2.7\times10^{-28}$ at 90\% C.L.\ and $3.9\times10^{-28}$ at 99\% \cite{IceCube2018}. With $|\hat c_{\mu\tau}|=4.6\times10^{-27}\,\delta$ this gives $\delta\lesssim0.06$, barring cancellation against a counterterm. The corrected logarithm would relax it to 0.062--0.074; I keep 0.06. I used the published limit and did not fit the TeV event data.
 
-\paragraph{Astrophysical flavour ratios.} IceCube quotes $\hat c^{(4)}_{\tau\tau}<2\times10^{-31}$ (Bayes factor $>10$) from flavour ratios \cite{IceCube2022}. That limit describes a new operator that competes with the mass term. Here the aligned term already exceeds $\Msq/2E$ by a factor of about 760 at 100~TeV ($\delta=0.01$), and averaged flavour ratios do not change if everything is aligned. What matters is the \emph{relative misalignment}. I computed it for a $(1:2:0)$ source by setting $\delta_i=\delta(1+x,1,1-x)$, keeping $\Msq$ fixed, and drawing 300 random rotations of the $S$ basis (\texttt{code/rev\_loops.py}):
+\paragraph{Astrophysical flavour ratios.} IceCube quotes $\hat c^{(4)}_{\tau\tau}<2\times10^{-31}$ (Bayes factor $>10$) from flavour ratios \cite{IceCube2022}. That limit describes a new operator that competes with the mass term. Here the aligned term already exceeds $\Msq/2E$ by a factor of about 600 at 100~TeV ($\delta=0.01$), and averaged flavour ratios do not change if everything is aligned. What matters is the \emph{relative misalignment}. I computed it for a $(1:2:0)$ source by setting $\delta_i=\delta(1+x,1,1-x)$, keeping $\Msq$ fixed, and drawing 300 random rotations of the $S$ basis (\texttt{code/rev\_loops.py}). The table uses the constant logarithm, for which the factor is 760 instead of 600:
 \begin{center}
 \begin{tabular}{lccccc}
 \toprule
@@ -451,7 +453,11 @@ B: $\mu_0^2=0.1\eV^2$ & 0.008 & 0.041 & 0.20 & 0.31 & 0.32\\ \bottomrule
 \end{center}
 Benchmark A needs almost no protection. Benchmark B needs $\delta_i$ equal at the per-mille to per-cent level, because its nearly degenerate portal amplifies a misalignment by about $\mu_0^2/\Delta m^2$. A bare misaligned term $c_{ab}$ of size $10^{-30}$ shifts a fraction by at most 0.03, one of size $10^{-29}$ by 0.05, and one of size $10^{-28}$ by 0.3 (benchmark A).
 
-\paragraph{Which value is the limit?} The published $\hat c_{\tau\tau}<2\times10^{-31}$ shifts a flavour fraction by 0.25 at 100~TeV when no aligned term is present. With the aligned term at $\delta=0.01$, the same shift needs $1.5\times10^{-28}$. The companion paper \cite{Leakage} uses this value, $c_{\rm crit}(\delta)$, as the condition on misaligned terms. It is a recast, not a published limit, and it falls to $1.6\times10^{-29}$ if a counterterm makes the aligned term ten times smaller. At \emph{face value} the published limit is exceeded in the reference case of Section~\ref{sec:gravity} at $\Lambda=10^{10}\GeV$, by a factor of about 30 (A) or 280 (B). The theory evades it only through the aligned term.
+\paragraph{Which value is the limit?} The aligned term dilutes the effect of a misaligned one. The companion paper \cite{Leakage} therefore uses as condition the published limit times this dilution, $c_{\rm crit}(\delta)$. A likelihood built there from the public IceCube event sample, for all sources $(x:1-x:0)$, both mass orderings and both signs, gives a dilution of 740 to 760 at $\delta=0.01$ (an effective energy of about 111~TeV), so $c_{\rm crit}=1.5\times10^{-28}$. The definition used in earlier versions, an equal shift of 0.25 in a flavour fraction at 100~TeV, gives $1.2\times10^{-28}$ with the corrected logarithm. This is a recast, not a published limit. The likelihood alone, not normalised to the published limit, gives about $4\times10^{-28}$. I take the recast as uncertain by a factor of about three. Benchmark B at $\Lambda=10^{10}\GeV$ ($6\times10^{-29}$) passes by slightly less than that factor.
+
+\emph{Conditions.} IceCube searched only for $\hat c_{\tau\tau}\ge0$, while the reference case gives a negative value, so the published limit does not formally cover it; the recast includes both signs. If the sources were known to be muon-damped $(0:1:0)$, the limit would be about five times stronger. Benchmark B would then need $\Lambda$ below about $7\times10^{9}\GeV$ and fails at $10^{10}\GeV$. If a counterterm makes the aligned term ten times smaller, a cancellation of one part in ten, $c_{\rm crit}$ falls to $1.5\times10^{-29}$. A constant counterterm cannot cancel the loop at all energies. For the best cancellation $c_{\rm crit}$ falls to a few $10^{-30}$, comparable to the value of A at $10^{10}\GeV$, so A would then be at the limit.
+
+At \emph{face value} the published limit is exceeded in the reference case of Section~\ref{sec:gravity} at $\Lambda=10^{10}\GeV$, by a factor of about 30 (A) or 280 (B). The theory evades it only through the aligned term.
 
 \section{Kinematic observables: where the theory differs from mass}\label{sec:kin}
 \subsection{Beta decay: an exact sum rule}\label{sec:beta}
@@ -486,7 +492,7 @@ Beta decay sees the oscillation scale only after multiplication by $\delta$. Equ
 \begin{equation}
 E_-\simeq(1+\tfrac\delta2)p-m' .
 \end{equation}
-They remain relativistic for ever. They never become matter and never cluster.
+They remain relativistic for ever. They never become matter and never cluster. Below $p_F$ their energy is negative. The relics alone then violate the weak energy condition (for $z<41$ in B and $z<3.4$ in A), but the total energy density and $\rho+P$ of the universe stay positive at all times. This is not a ghost: the kinetic terms have the normal sign, $E_-$ is bounded below in the preferred frame, and each state can be filled only once.
 
 \paragraph{Does the shift $-m'$ gravitate?} A constant shift would not gravitate if it came from a gauge potential, so this must be derived. Take $ds^2=N^2dt^2-a^2d\mathbf x^2$. The unit norm fixes $u_\mu=(N,\mathbf 0)$. The portal is then $\sqrt{-g}\,m'\bar S\gamma^\mu u_\mu\nu=Na^3\,m'S^\dagger\nu$, because the vierbein cancels the $N$ in $u_0$. The fermion action is $\int dt\,(\cdots-N\,\mathcal H)$ with $\mathcal H$ the \emph{full} Hamiltonian of Eq.~\eqref{eq:H6} at $p=k/a$. Varying $N$ gives the Friedmann constraint
 \begin{equation}
@@ -520,11 +526,31 @@ Negative numbers mean a better fit. ``CMB+DESI'' is the baseline: Planck spectra
 \item \emph{B is not preferred.} In the baseline it fits 9.4 better than ordinary mass, but 5.6 of this is due to massless neutrinos in general. The rest comes from $c_2$, and ordinary neutrinos gain more from $c_2$ than B does. B is behind massless neutrinos with $c_2$ in 19 of 22 likelihood combinations, level in one, and ahead by 1.1 and 1.2 in two.
 \item \emph{B is not excluded by the baseline data.} It lies 1.6 above the best model of its own family. The 95\% level is 2.7. In 7 of the 22 combinations B lies beyond that level, at worst by 5.8 (one of the seven is marginal, 2.8).
 \item \emph{A is allowed.} With $c_2$ fitted, A and ordinary massless neutrinos agree within 0.1 in $\chi^2$. The data say nothing specific in favour of A.
-\item \emph{$c_2$ is not detected.} For massless neutrinos the preference for $c_2\ne0$ is $1.8$ to $2.4\,\sigma$ with Planck-based data and DESI, and $1.3$ to $1.8\,\sigma$ with ACT included. An unphysical rescaling of the CMB lensing signal does much the same, so this is no specific evidence. Another group finds a preference of $3.3\,\sigma$ for the same kind of change with $0.06\eV$ neutrinos and additional CMB data \cite{Wen2026}.
+\item \emph{$c_2$ is not detected.} For massless neutrinos the preference for $c_2\ne0$ is $1.8$ to $2.4\,\sigma$ with Planck-based data and DESI, and $1.3$ to $1.8\,\sigma$ with ACT included. An unphysical rescaling of the CMB lensing signal does much the same, so this is no specific evidence. Another group finds a preference of $3.3\,\sigma$ for the same kind of change with $0.06\eV$ neutrinos and additional CMB data, or $2.9\,\sigma$ in the variant that applies to a khronon \cite{Wen2026}.
 \item \emph{There is only an upper limit on the energy shift.} The mean of the three $m'_i$ is below 19 to $28\,$meV at 95\%, for $\delta=0.001$ to $0.03$ and depending on the data set, so $|\Sigma_{\rm shift}|\lesssim0.06$ to $0.08\eV$. In the baseline at $\delta=0.01$ the limit is $25\,$meV, that is $\mu_0^2<0.128\eV^2$. The data are consistent with no shift.
 \item \emph{Ordinary mass is less constrained if gravity has a free $c_2$.} The 95\% limit on $\sum m_\nu$ then relaxes from $0.063$ to $0.170\eV$ in the baseline, and massless neutrinos are no longer preferred.
 \end{itemize}
-The fit assumes that no $S$ particles are left over from temperatures above the weak scale. If they had once been in equilibrium they would add 0.14 to the effective number of neutrinos. Galaxy-lensing data were not fitted; their published amplitudes tend to count against B \cite{Cosmo}.
+The fit assumes that no $S$ particles are left over from the early universe. Galaxy-lensing data were not fitted; their published amplitudes tend to count against B \cite{Cosmo}.
+
+\paragraph{No relic $S$: a condition on reheating.} This is an extra premise. Earlier versions did not state what it requires. If the $S$ fields had once been in equilibrium they would add 0.09 (A, two $S$) or 0.14 (B, three $S$) to the effective number of neutrinos. An approximate fit then makes B worse by 0.3 in $\chi^2$ (CMB+DESI) or 5.4 (P-ACT-L+DESI) \cite{Cosmo}. In P-ACT-L+DESI, A would then probably lie outside the 95\% range of the family, as B does now. I have not fitted this case directly.
+
+The known couplings do not bring $S$ into equilibrium. Relative to its equilibrium number, the portal makes less than $10^{-11}$ above the weak scale, and $\nu$--$S$ mixing below it about $5\times10^{-9}$ (A) or $2\times10^{-7}$ (B). Graviton exchange adds $\Delta N_{\rm eff}\simeq8\times10^{-14}(T_{\rm RH}/10^{15}\GeV)^3$, with $T_{\rm RH}$ the reheating temperature. An estimate for the khronon is negligible too for $T_{\rm RH}\lesssim\Lambda$.
+
+The unknown physics at $\Lambda$ could do it. Suppose it couples $S$ to ordinary matter through $C/\Lambda^2$ (dimension 6) or $C/\Lambda^4$ (dimension 8). Dimension 5 is forbidden by $Z_2$ and lepton number. Dimension-6 operators with a single $S$ exist and were not computed. The largest $T_{\rm RH}$, in GeV, that keeps the extra radiation of B below 0.05 is
+\begin{center}\small
+\begin{tabular}{lccc}
+\toprule
+$\Lambda$ [GeV] & dim.\ 6, $C=1$ & dim.\ 6, $C=1/16\pi^2$ & dim.\ 8, $C=1$\\ \midrule
+$10^{9}$ & $7.5\times10^{5}$ & $2.2\times10^{7}$ & $2.6\times10^{7}$\\
+$10^{10}$ & $1.6\times10^{7}$ & $4.7\times10^{8}$ & $3.6\times10^{8}$\\
+$2\times10^{10}$ & $4.1\times10^{7}$ & $1.2\times10^{9}$ & $8.0\times10^{8}$\\
+$5\times10^{10}$ & $1.4\times10^{8}$ & $4.0\times10^{9}$ & $2.3\times10^{9}$\\
+$10^{12}$ & $7.5\times10^{9}$ & $2.2\times10^{11}$ & $7.0\times10^{10}$\\ \bottomrule
+\end{tabular}
+\end{center}
+The table assumes equal coefficients for all 45 Weyl fermions of the Standard Model, three $S$ and instantaneous reheating. Entries above $\Lambda/10$ (here only $2.2\times10^{11}$) are indicative.
+
+A large $C$ is not compatible with the hypothesis of Section~\ref{sec:theory}, however. By power counting, a dimension-6 contact term also gives matter a speed shift of order $C^2\delta/(16\pi^2)^2$, and the photon--electron limits of Section~\ref{sec:gravity} then need $C\lesssim10^{-7}$. At $\Lambda=2\times10^{10}\GeV$ the $S$ fields stay cold for every reheating temperature up to $\Lambda$ if $C<9\times10^{-5}$ (dimension 6) or $1.3\times10^{-5}$ (dimension 8). So with the hypothesis, and as far as these operators go, reheating temperatures up to about $\Lambda$ are allowed. A higher reheating temperature, or an inflaton that puts more than about 2\% of its energy into $S$, needs a separate assumption. The lower limit on $T_{\rm RH}$ from nucleosynthesis and the CMB is only about 4 to 6~MeV \cite{deSalas2015,Barbieri2025}. Thermal leptogenesis needs Majorana masses and is not available in this theory. Mechanisms that conserve total lepton number, such as the one of Ref.~\cite{Dick1999}, are not excluded, but none was worked out.
 
 \paragraph{What a standard analysis would report (estimate only).} If the theory were true and someone fitted the effective mass sum of Ref.~\cite{Elbers2024}, my calculation with the background expansion alone (\texttt{code/rev\_cosmo.py}) gives $-0.006$ to $-0.008\eV$ for A and $-0.017$ to $-0.058\eV$ for B. The range depends on which matter density the CMB peaks fix. This question was not repeated with the full code, so the numbers are indicative. The draft's sentence that B sits near the DESI central value is withdrawn.
 
@@ -593,7 +619,7 @@ c_{13}\simeq0,\qquad 0<c_{14}\le2\times10^{-7},\qquad c_2>2.80\times10^{-4}\ (\t
 
 \noindent for a khronon, or for a general vector with $c_1$ above the values just given.
 
-\paragraph{Stricter limits on the couplings.} At $c_{13}=0$ the khronon theory is low-energy Ho\v rava gravity with $c_2=\lambda-1$. A published fit to CMB, lensing, weak-lensing and supernova data gives $c_2<6.3\times10^{-4}$ (95\%) with massless neutrinos, or $<1.6\times10^{-3}$ with free neutrino mass \cite{Frusciante2021}. Benchmark B lies above both, and version 2 of this paper called that a mild tension. That statement is withdrawn. The companion paper does \emph{not} reproduce the limit: with nearly the same data and the same prior it finds $c_2<5.6\times10^{-3}$. The origin of the difference is unknown. I therefore do not use the published limit against B, and I do not claim that it is wrong. In addition, solitary pulsars give $c_{14}\lesssim3\times10^{-9}$ \cite{Shao2013} if strong-field corrections are ignored, which for neutron stars is not justified. Even that small value would cause no problem here: the aether would become strongly coupled only above about $4\times10^{12}\GeV$, far above $\Lambda=10^{10}\GeV$.
+\paragraph{Stricter limits on the couplings.} At $c_{13}=0$ the khronon theory is low-energy Ho\v rava gravity with $c_2=\lambda-1$. A published fit to CMB, lensing, weak-lensing and supernova data gives $c_2<6.3\times10^{-4}$ (95\%) with massless neutrinos, or $<1.6\times10^{-3}$ with free neutrino mass \cite{Frusciante2021}. Benchmark B lies above both, and version 2 of this paper called that a mild tension. That statement is withdrawn. With nearly the same data and the same prior the companion paper finds $c_2<5.6\times10^{-3}$. A likely reason is a setting of the public code, which by default keeps the perturbations of GR until $a=0.01$. With that setting the limit becomes $8.5\times10^{-4}$, close to the published one \cite{Cosmo}. This is not confirmed: some of the published results are not explained by it, and the run files are not public. I therefore do not use the published limit against B, and I do not claim that it is wrong. In addition, solitary pulsars give $c_{14}\lesssim3\times10^{-9}$ \cite{Shao2013} if strong-field corrections are ignored, which for neutron stars is not justified. Even that small value would cause no problem here: the aether would become strongly coupled only above about $4\times10^{12}\GeV$, far above $\Lambda=10^{10}\GeV$.
 
 \begin{figure}[htb]\centering
 \includegraphics[width=0.68\textwidth]{fig10_tilt.png}
@@ -621,7 +647,7 @@ For $E=1$~PeV and $|\delta|=10^{-6}$ the decay length is $\sim10^{13}$~m. Surviv
 \end{equation}
 The conversion is adiabatic, and $S$ then carries energy out of the core. No crossing exists down to 5~MeV if $\delta>1.6\times10^{-6}$. The argument also ends at small $\delta$, which the draft missed: the crossing must lie inside the neutrinosphere. At $\rho=10^{12}\,\mathrm{g\,cm^{-3}}$ it needs $\delta\simeq2\times10^{-9}$ for 15~MeV. The disfavoured band is thus about $2\times10^{-9}$ to $2\times10^{-6}$. It is an estimate, not a transport calculation.
 
-\paragraph{Supernova $\bar\nu_e$ outside the core (new estimate).} For $\delta\lesssim10^{-9}$ the $\bar\nu_e$ also start with $V=\sqrt2G_Fn_B(1-3Y_e)/2>\delta p$ and must cross it where $Y_e$ rises towards $1/3$. This is the resonance studied by Nunokawa et al.\ \cite{Nunokawa1997}. They argue that at least half of the $\bar\nu_e$ of SN1987A must have survived. I read their density and $Y_e$ profiles by eye and computed the Landau--Zener survival (Fig.~\ref{fig:sn}, $\mu_0^2=0$). In the early phase (0.15~s) almost all $\bar\nu_e$ are lost for $2\times10^{-15}\lesssim\delta\lesssim2\times10^{-10}$. In the cooling phase (6~s) most survive, except near $\delta\simeq10^{-8}$. The region is therefore disfavoured by early events only, and not excluded.
+\paragraph{Supernova $\bar\nu_e$ outside the core (new estimate).} For $\delta\lesssim10^{-9}$ the $\bar\nu_e$ also start with $V=\sqrt2G_Fn_B(1-3Y_e)/2>\delta p$ and must cross it where $Y_e$ rises towards $1/3$. This is the resonance studied by Nunokawa et al.\ \cite{Nunokawa1997}. They assume that at least half of the $\bar\nu_e$ of SN1987A survived. I read their density and $Y_e$ profiles by eye and computed the Landau--Zener survival (Fig.~\ref{fig:sn}, $\mu_0^2=0$). In the early phase (0.15~s) almost all $\bar\nu_e$ are lost for $2\times10^{-15}\lesssim\delta\lesssim2\times10^{-10}$. In the cooling phase (6~s) most survive, except near $\delta\simeq10^{-8}$. The region is therefore disfavoured by early events only, and not excluded.
 
 \begin{figure}[htb]\centering
 \includegraphics[width=0.66\textwidth]{fig12_supernova.png}
@@ -686,11 +712,11 @@ Evolving dark energy & Limit relaxes to $0.163\eV$ \cite{DESI2025}; one analysis
 Double beta decay & Zero rate; no confirmed signal & pass\\
 Region (ii) of aether couplings & Tilt grows by $10^{10}$--$10^{35}$ & \textbf{fail}\\
 Region (i) of aether couplings & Scalar perturbations stable at all wavelengths for $c_2>2.80\times10^{-4}$ (A), $2.47\times10^{-3}$ (B) \cite{Cosmo} & pass for a khronon, or if $c_1\gtrsim2.9\times10^{-5}$ (A), $3.5\times10^{-4}$ (B)\\
-Cosmological limits on $c_2$ \cite{Frusciante2021} & $<6.3\times10^{-4}$ or $<1.6\times10^{-3}$ (95\%, standard neutrinos). Not reproduced in Ref.~\cite{Cosmo}; origin of the difference unknown & \textbf{unresolved}; not used\\ \midrule
+Cosmological limits on $c_2$ \cite{Frusciante2021} & $<6.3\times10^{-4}$ or $<1.6\times10^{-3}$ (95\%, standard neutrinos). Ref.~\cite{Cosmo} finds $5.6\times10^{-3}$; a likely reason is a code setting (perturbations of GR until $a=0.01$) & \textbf{likely cause found, not confirmed}; not used\\ \midrule
 \multicolumn{3}{l}{\emph{My estimates}}\\
 Draft aether scale, $10^5$--$10^8\GeV$ & Growth $10^{9}$--$10^{12}$ times Hubble & \textbf{fail; withdrawn}\\
 SN1987A core cooling & No crossing for $\delta>1.6\times10^{-6}$ & pass (A, B)\\
-$N_{\rm eff}$ & $\sim10^{-7}$ per channel at $\delta=10^{-6}$ & pass\\
+$N_{\rm eff}$ & Mixing and portal give less than $10^{-7}$ at $\delta=0.01$. Needs a reheating temperature below about $\Lambda$ and no strong direct coupling of $S$ to matter at $\Lambda$ (Section~\ref{sec:cosmo}) & conditional\\
 PeV survival & $\nu\to3\nu$ slower than Hubble by more than $10^{5}$ & pass\\
 Gravity leakage \cite{Leakage} & Needs new physics below about $5\times10^{10}$ (A) or $2\times10^{10}\GeV$ (B) in the reference case; range $3\times10^{8}$--$10^{12}\GeV$ & \textbf{unresolved}\\
 Ultraviolet completion \cite{Adams2006} & Superluminal $S$ conflicts with standard Lorentz-invariant completions & \textbf{likely fail}\\
@@ -719,7 +745,7 @@ $\chi^2$ minus massless, GR: CMB+DESI & $-1.5$ & $-3.8$\\
 \quad same, P-ACT-L+DESI & $-1.0$ & $+1.1$\\
 cosmological status \cite{Cosmo} & allowed & not preferred, not excluded by baseline\\
 $|\hat c_{\mu\tau}|$ & $4.6\times10^{-29}$ & $4.6\times10^{-29}$\\
-$E_{LV}$ & 3.6 TeV & 3.6 TeV\\ \bottomrule
+$E_{LV}$ & 3.7 TeV & 3.7 TeV\\ \bottomrule
 \end{tabular}
 \end{center}
 A is the minimal theory and my preferred benchmark. B shows the effect of the offset $\mu_0^2$, which oscillations cannot see. B needs nearly equal $m'_i$, i.e.\ an approximate flavour symmetry of the portal, a larger $c_2$, and more precise universality of $\delta$. It is an option, not a derived value. The cosmological fit gives no reason to choose it.
@@ -736,7 +762,7 @@ KATRIN, Project 8 (goal 40 meV \cite{Project8}) & $m_\beta\ge8.7$ meV (normal), 
 Relic energy shift & $\sum m_\nu\ge+0.059$ eV (normal), $\ge+0.100$ eV (inverted) & $\Sigma_{\rm shift}\le0$: $-0.007$ (A), $-0.068\eV$ (B). Present data give only an upper limit, $|\Sigma_{\rm shift}|\lesssim0.06$ to $0.08\eV$ \cite{Cosmo}\\
 Relation of the two (degenerate) & $m_\beta^2=+\Sigma^2/9$ & $m_\beta^2\simeq-2\Sigma_{\rm shift}^2/9$ (not yet testable)\\
 Neutrinoless double beta decay & zero (Dirac) or non-zero (Majorana) & zero\\
-TeV atmospheric neutrinos & $\Delta m^2$ constant & $\Delta m^2(E)=\Delta m^2[1+(E/E_{LV})^2]$ with natural scale $E_{LV}\simeq3.6\,$TeV$\,\sqrt{0.01/\delta}$; mixing angles unchanged\\
+TeV atmospheric neutrinos & $\Delta m^2$ constant & $\Delta m^2(E)=\Delta m^2[1+(E/E_{LV})^2]$ with natural scale $E_{LV}\simeq3.7\,$TeV$\,\sqrt{0.01/\delta}$; mixing angles unchanged\\
 Relic neutrinos & at least two states non-relativistic; capture line above endpoint by $m_\nu$ & always relativistic, unclustered; line inside the continuum\\
 Time, density, season & none & none (unlike dark-matter refraction); sidereal effect $\lesssim10^{-12}$\\
 Low-energy solar & standard & standard; extra loss $<10^{-7}$ at 0.1 MeV\\
@@ -755,7 +781,7 @@ In order of seriousness.
 \item \textbf{No ultraviolet completion.} A superluminal $S$ conflicts with standard positivity arguments \cite{Adams2006}. Causality survives only with respect to the time defined by $u$. Extra-dimensional ``shortcut'' models \cite{Pas2005}, in which a singlet travels faster through the bulk, suggest an origin of $\delta>0$. I have not derived it.
 \item \textbf{Leakage through gravity.} New physics must restore Lorentz invariance below about $2$--$5\times10^{10}\GeV$ in the reference case (Section~\ref{sec:gravity}). I have no model of it. The one-loop calculation \cite{Leakage} does not exclude the theory. The open point is how the unknown physics at $\Lambda$ treats Lorentz symmetry. A model would have to give $\delta\sim0.01$ and $c_2\gg c_{14}\gg c_{13}$ while breaking Lorentz symmetry in graviton loops by no more than about $c_2$.
 \item \textbf{The aether sector is tuned.} Stability needs $c_2>2.80\times10^{-4}$ (A) or $2.47\times10^{-3}$ (B) with $c_{14}\le2\times10^{-7}$ and $-6\times10^{-15}<c_{13}<1.4\times10^{-15}$. At $\Lambda=10^{10}\GeV$ loops do not spoil these small values, but nothing explains them. The most sensitive one is $c_{13}$. If $u^\mu$ is a general vector and not a khronon, $c_1$ must also be far larger than $c_{14}$, which is one more unexplained hierarchy.
-\item \textbf{Assumed absence of visible-sector Lorentz violation} (Section~\ref{sec:theory}). It is technically natural but not derived.
+\item \textbf{Assumed absence of visible-sector Lorentz violation} (Section~\ref{sec:theory}). It is technically natural but not derived. The absence of relic $S$ particles rests on it too, and in addition on a reheating temperature below about $\Lambda$ (Section~\ref{sec:cosmo}).
 \item \textbf{Economy.} The massive theory needs only mass terms. This one needs hidden fermions, a preferred frame, $\delta$, its universality, and the aether couplings. It fits no oscillation datum better, and cosmological data are fitted better by the same gravity with ordinary neutrinos.
 \item \textbf{Small numbers are not explained.} $y\sim10^{-14}$ is no better than a Dirac neutrino Yukawa coupling. It is technically natural, because $y\to0$ restores a separate $S$-number. The mixing angles, the splittings, $\delta$ and $\mu_0^2$ are inputs.
 \item \textbf{Weak falsifiability at small $\delta$} (Section~\ref{sec:constraints}).
@@ -763,8 +789,12 @@ In order of seriousness.
 \begin{equation}
 \rho_{\rm pocket}=-2\int_0^{p_F}\!\frac{p^2dp}{2\pi^2}\,|E_-|\simeq-\frac{m'^4}{12\pi^2}\ \text{per channel},
 \end{equation}
-which is $-3\times10^{-12}\eV^4$ (A) or $-7\times10^{-9}\eV^4$ (B) in total, compared with a dark-energy density of $2.6\times10^{-11}\eV^4$. Filling must therefore be slow. Weak filling is negligible: $G_F^2m'^{10}t_0\sim10^{-37}\eV^4$ (A). Emission of aether quanta scales as $(m'/F)^2m'^5t_0$ with $F=\sqrt{c_{14}}M$. Requiring less than 10\% of dark energy gives $F\gtrsim10^5\GeV$ (A) or $10^8\GeV$ (B). This is a \emph{necessary} condition only, an estimate without phase-space factors, and it allows $c_{14}$ down to about $10^{-27}$ (A) or $10^{-21}$ (B). Strong coupling of the aether and the speed of gravity are far more restrictive. For $\Lambda=10^{10}\GeV$ they need $c_{14}\gtrsim4\times10^{-13}$ (A) or $7\times10^{-13}$ (B) for a khronon. For an allowed vector the floor depends on $c_1$ and is at most about $3\times10^{-12}$ (A) or $1.5\times10^{-11}$ (B) \cite{Leakage}. In the draft I presented it as sufficient, which was wrong.
-\item \textbf{Not computed.} A fit to galaxy-lensing data with this theory's matter spectrum; non-linear lensing calibrated for $c_2>0$; a cosmological fit with curvature or evolving dark energy; supernova transport; mixed graviton--aether and two-loop terms (the one-loop aether terms are in Ref.~\cite{Leakage}); a fit to T2K, NOvA or IceCube TeV event data; a dedicated analysis of $\delta<0$.
+which is $-3\times10^{-12}\eV^4$ (A) or $-7\times10^{-9}\eV^4$ (B) in total, compared with a dark-energy density of $2.6\times10^{-11}\eV^4$. Filling must therefore be slow. Weak filling is negligible: $G_F^2m'^{9}t_0\sim10^{-35}\eV^4$ (A) or $10^{-28}\eV^4$ (B). Emission of aether quanta scales as $(m'/F)^2m'^5t_0$ with $F=\sqrt{c_{14}}M$. Requiring less than 10\% of dark energy gives $F\gtrsim10^5\GeV$ (A) or $10^8\GeV$ (B). This is a \emph{necessary} condition only, an estimate without phase-space factors, and it allows $c_{14}$ down to about $10^{-27}$ (A) or $10^{-21}$ (B). Strong coupling of the aether and the speed of gravity are far more restrictive. For $\Lambda=10^{10}\GeV$ they need $c_{14}\gtrsim4\times10^{-13}$ (A) or $7\times10^{-13}$ (B) for a khronon. For an allowed vector the floor depends on $c_1$ and is at most about $3\times10^{-12}$ (A) or $1.5\times10^{-11}$ (B) \cite{Leakage}. In the draft I presented it as sufficient, which was wrong.
+
+The expansion and the electroweak transition do not fill the pocket either. In a homogeneous universe the number of $\nu$ plus $S$ quanta, and that of their antiparticles, is conserved separately for each momentum. The empty state therefore stays empty for any time dependence of $m'=yv$, even a sudden one, and a mode that redshifts below $p_F$ keeps its occupation. If the whole pocket had been filled at $160\GeV$, its content would today be $5\times10^{-41}$ (B) of the relic neutrinos. Density perturbations can create pairs at $p\simeq p_F$, with a probability below $10^{-19}$ per mode for wavelengths of a kiloparsec or more; shorter scales were not computed. The relics fill only $2\times10^{-6}$ (B) or $6\times10^{-4}$ (A) of the pocket of the heaviest channel today and do not change the estimates above.
+
+A filled pocket has $P=-\rho$ exactly, because $E_-(p_F)=0$. It acts as a cosmological constant if it is kept filled at fixed physical $p_F$. Expansion alone does not do this. The fit \cite{Cosmo} counts energy from the empty state. Counting it from a pocket kept filled in this way would only redefine the cosmological constant.
+\item \textbf{Not computed.} A fit to galaxy-lensing data with this theory's matter spectrum; non-linear lensing calibrated for $c_2>0$; a cosmological fit with curvature or evolving dark energy; supernova transport; production of $S$ by dimension-6 operators with a single $S$; mixed graviton--aether and two-loop terms (the one-loop aether terms are in Ref.~\cite{Leakage}); a fit to T2K, NOvA or IceCube TeV event data; a dedicated analysis of $\delta<0$.
 \item \textbf{Gravity and lepton number.} The caveats of Section~\ref{sec:zeromass} remain: quantum gravity may break $U(1)_L$, and the condensate argument of Ref.~\cite{Dvali2016} would generate a mass here too.
 \end{enumerate}
 
@@ -817,6 +847,7 @@ Cosmology does not favour it either. In the full fit \cite{Cosmo}, benchmark B i
 
 The honest reading for a sceptic of neutrino mass is this. The data do not \emph{prove} a Dirac or Majorana mass, and this theory is a concrete counterexample. But the data do require a $1/E$ term with two non-zero splittings, and any replacement for mass must reproduce it to better than 1\% in the exponent. Doing so without mass turned out to be harder and less natural than adding the mass. Ordinary neutrino mass remains the preferred explanation on grounds of economy. The two can be separated by the \emph{sign} of the kinematic mass-squared and of the relic energy shift, and that measurement does not depend on anyone's preference.
 
+\clearpage
 \appendix
 \section{Response to the referee reports}
 \begin{center}
@@ -855,7 +886,7 @@ Version 2 is also dated 25 December 2026. Two results caused the changes: the fu
 \item \textbf{Kind of vector.} Version 2 did not say what $u^\mu$ is. It must be a khronon, or a general vector with $c_1\gtrsim2.9\times10^{-5}$ (A) or $3.5\times10^{-4}$ (B) at the smallest $c_2$. A transverse wave with the speed of light, assumed in the gravity numbers of version 2, is unstable there.
 \item \textbf{Bounds on $c_2$.} $2.76\times10^{-4}\to2.80\times10^{-4}$ (A) and $2.41\times10^{-3}\to2.47\times10^{-3}$ (B). Bounds for a vector with $c_1\to0$ are added.
 \item \textbf{Stability.} Finite-wavelength perturbations were open. The scalar ones are now computed and are stable above the same bound.
-\item \textbf{Published limit on $c_2$.} The ``mild tension'' of B with Ref.~\cite{Frusciante2021} is withdrawn, because the limit is not reproduced. It is neither used against B nor called wrong.
+\item \textbf{Published limit on $c_2$.} The ``mild tension'' of B with Ref.~\cite{Frusciante2021} is withdrawn. The limit is about nine times stronger than the one found in Ref.~\cite{Cosmo}. A likely reason, not confirmed, is a default setting of the public code. It is neither used against B nor called wrong.
 \item \textbf{Gravity loops.} Aether loops in the speed of gravity are up to $10^4$ times the $S$ loop, not hundreds of times. Their limit on $\Lambda$ was $4\times10^{11}$ to $2\times10^{12}\GeV$; it is now $4\times10^{11}$ to $2.4\times10^{12}\GeV$ (khronon) or $1.1$ to $9\times10^{11}\GeV$ (vector). With a Lorentz-symmetric cut-off the largest natural $\Lambda$ was $9\times10^{11}$ (A) and $7.5\times10^{11}\GeV$ (B); it is now $9\times10^{11}$ and $1.0\times10^{12}\GeV$ (khronon) or 7--$9$ and 6--$7\times10^{11}\GeV$ (vector). The reference values $5\times10^{10}$ and $2\times10^{10}\GeV$ and the verdict ``undecided'' stay.
 \item \textbf{Smallest $c_{14}$} at $\Lambda=10^{10}\GeV$: $2\times10^{-9}$ (A) and $6\times10^{-9}$ (B) become $4\times10^{-13}$ and $7\times10^{-13}$ (khronon), or at most $3\times10^{-12}$ and $1.5\times10^{-11}$ (vector).
 \item \textbf{Figures.} Figs.~\ref{fig:region}, \ref{fig:cosmo} (right) and \ref{fig:tilt} are redrawn. The old cosmology corner of Fig.~\ref{fig:region} used a published limit that does not apply.
@@ -873,6 +904,17 @@ Version 3.1 is dated 26 December 2026. While the core mathematics was being chec
 \item \textbf{Eq.~\eqref{eq:c2}.} The bound is implicit in $c_2$. The explicit form, its condition $x<\tfrac23$ and the neglected shift of order $c_{14}$ are stated. The same condition has been added to Eq.~(16) of Ref.~\cite{Cosmo}. ``The tilt only decays'' now refers to the amplitude.
 \end{itemize}
 
+\section{Changes from version 3.1}\label{sec:v32}
+Version 3.2 is dated 27 December 2026. The changes follow an external review, whose comments were sent to the author. The comments were worked through by the AI system, and no human expert has checked the result. No fit in this paper was redone.
+\begin{itemize}[leftmargin=*]
+\item \textbf{No relic $S$} (Section~\ref{sec:cosmo}). The condition on reheating behind this premise is stated, with numbers. The entry $N_{\rm eff}$ in Section~\ref{sec:tests} changes from ``pass'' to ``conditional''. For A, a thermal $S$ population adds 0.09 and not 0.14.
+\item \textbf{Loop logarithm} (Section~\ref{sec:loop}). Its lower end rises with energy above about 1~TeV. The ratio of the aligned term to the mass-like term at 100~TeV is about 600, not 760, and $E_{LV}$ is 3.7~TeV, not 3.6~TeV.
+\item \textbf{Flavour condition} (Section~\ref{sec:icecube}). $c_{\rm crit}=1.5\times10^{-28}$ stays, but it is now defined through a likelihood. Its uncertainty and conditions are stated. The cut-offs $5\times10^{10}$ and $2\times10^{10}\GeV$ stay.
+\item \textbf{Published limit on $c_2$} (Section~\ref{sec:tilt}). A likely reason for the difference is now given. It is not confirmed.
+\item \textbf{Negative energies} (Sections~\ref{sec:cosmo} and \ref{sec:problems}). The relics alone violate the weak energy condition. Expansion and the electroweak transition do not fill the pocket. The weak filling rate had a wrong power, $m'^{10}$ instead of $m'^9$, and was about 100 times too small; the conclusion is unchanged.
+\item \textbf{Literature.} The value of $2.9\,\sigma$ in Ref.~\cite{Wen2026}, for a khronon, is added. The survival of SN1987A $\bar\nu_e$ is an assumption of Ref.~\cite{Nunokawa1997}, not a result. Refs.~\cite{NuFIT6,deSalas2015,Barbieri2025,Dick1999} are new.
+\end{itemize}
+
 \section{Machine-checked parts}\label{sec:lean}
 The folder \texttt{lean/} of the public repository contains proofs in Lean~4 with its library Mathlib; \texttt{lean/README.md} lists every main theorem next to the equation it belongs to. A program checks each step of these proofs.
 
@@ -883,12 +925,12 @@ The folder \texttt{lean/} of the public repository contains proofs in Lean~4 wit
 The statements and proofs were written by the AI system. That each Lean statement says the same as the text was checked only by the AI system.
 
 \section{Code}
-All files are in the folder of this paper. \texttt{code/core.py} (exact evolution), \texttt{data\_fits.py}, \texttt{scans.py}, \texttt{exponent\_*.py} (fits), \texttt{tests.py}, \texttt{katrin.py}, \texttt{solar\_evolution.py}. From the first revision: \texttt{rev\_tilt.py}, \texttt{rev\_cosmo.py}, \texttt{rev\_loops.py}, \texttt{rev\_fits.py}. Each writes an \texttt{.out} file with the numbers quoted here. Data sources are listed in \texttt{data/SOURCES.txt}. The fits in \texttt{scans.out} with a loop term used the old cut-off; \texttt{rev\_fits.out} replaces them. Section~2 of \texttt{rev\_loops.out} still prints the version~1 power-counting estimates, which Ref.~\cite{Leakage} supersedes. New in version 3: \texttt{rev3\_bounds.py} (bounds on $c_2$ at the best-fit densities; it replaces the $c_2$ values in \texttt{rev\_tilt.out}) and three redrawn figures in \texttt{figures.py}. The fit in \texttt{rev\_cosmo.out} is superseded by Ref.~\cite{Cosmo}. The cosmological fit is in the folder \texttt{cosmology\_fit/}; its numbers are in \texttt{final/final\_numbers.json}.
+All files are in the folder of this paper. \texttt{code/core.py} (exact evolution), \texttt{data\_fits.py}, \texttt{scans.py}, \texttt{exponent\_*.py} (fits), \texttt{tests.py}, \texttt{katrin.py}, \texttt{solar\_evolution.py}. From the first revision: \texttt{rev\_tilt.py}, \texttt{rev\_cosmo.py}, \texttt{rev\_loops.py}, \texttt{rev\_fits.py}. Each writes an \texttt{.out} file with the numbers quoted here. Data sources are listed in \texttt{data/SOURCES.txt}. The fits in \texttt{scans.out} with a loop term used the old cut-off; \texttt{rev\_fits.out} replaces them. Section~2 of \texttt{rev\_loops.out} still prints the version~1 power-counting estimates, which Ref.~\cite{Leakage} supersedes. New in version 3: \texttt{rev3\_bounds.py} (bounds on $c_2$ at the best-fit densities; it replaces the $c_2$ values in \texttt{rev\_tilt.out}) and three redrawn figures in \texttt{figures.py}. The fit in \texttt{rev\_cosmo.out} is superseded by Ref.~\cite{Cosmo}. The cosmological fit is in the folder \texttt{cosmology\_fit/}; its numbers are in \texttt{final/final\_numbers.json}. New in version 3.2, in the folder \texttt{review\_response/}: \texttt{reheating/} (relic $S$), \texttt{negative\_energy/} (pocket, energy conditions), \texttt{icecube/} (loop logarithm, event likelihood), \texttt{inputs\_theory\_gravity/} (inputs) and \texttt{verify\_negative\_energy/} (second check of these).
 
-\begin{thebibliography}{99}\small
+\begin{thebibliography}{99}\small\setlength{\itemsep}{2pt plus 1pt}
 \bibitem{Labe2010} K.~Labe, \emph{A New Lorentz-Violating Model of Neutrino Oscillations}, \arx{1008.0105}. Read in full.
-\bibitem{Barger2011} V.~Barger, J.~Liao, D.~Marfatia, K.~Whisnant, \emph{Lorentz noninvariant oscillations of massless neutrinos are excluded}, \arx{1106.6023}.
-\bibitem{Barger2007} V.~Barger, D.~Marfatia, K.~Whisnant, \emph{Challenging Lorentz noninvariant neutrino oscillations without neutrino masses}, \arx{0706.1085}. Title checked.
+\bibitem{Barger2011} V.~Barger, J.~Liao, D.~Marfatia, K.~Whisnant, \emph{Lorentz noninvariant oscillations of massless neutrinos are excluded}, \arx{1106.6023}. Abstract and list of structures checked.
+\bibitem{Barger2007} V.~Barger, D.~Marfatia, K.~Whisnant, \emph{Challenging Lorentz noninvariant neutrino oscillations without neutrino masses}, \arx{0706.1085}. Excluded cases checked in text.
 \bibitem{KM2004a} V.~A.~Kosteleck\'y, M.~Mewes, \emph{Lorentz and CPT Violation in the Neutrino Sector}, \arx{hep-ph/0308300}. Title checked.
 \bibitem{KM2004b} V.~A.~Kosteleck\'y, M.~Mewes, \emph{Lorentz and CPT Violation in Neutrinos}, \arx{hep-ph/0309025}. Title checked.
 \bibitem{Katori2006} T.~Katori, V.~A.~Kosteleck\'y, R.~Tayloe, \emph{Global three-parameter model for neutrino oscillations using Lorentz violation}, \arx{hep-ph/0606154}. Title checked.
@@ -901,26 +943,27 @@ All files are in the folder of this paper. \texttt{code/core.py} (exact evolutio
 \bibitem{Dvali2016} G.~Dvali, L.~Funcke, \emph{Small neutrino masses from gravitational $\theta$-term}, \arx{1602.03191}. Abstract checked.
 \bibitem{Pas2005} H.~P\"as, S.~Pakvasa, T.~J.~Weiler, \emph{Sterile-active neutrino oscillations and shortcuts in the extra dimension}, \arx{hep-ph/0504096}. Abstract checked.
 \bibitem{Adams2006} A.~Adams, N.~Arkani-Hamed, S.~Dubovsky, A.~Nicolis, R.~Rattazzi, \emph{Causality, Analyticity and an IR Obstruction to UV Completion}, \arx{hep-th/0602178}. Abstract checked.
-\bibitem{Fogli1999} G.~L.~Fogli, E.~Lisi, A.~Marrone, G.~Scioscia, \emph{Testing violations of special and general relativity through the energy dependence of $\nu_\mu\leftrightarrow\nu_\tau$ oscillations in the Super-Kamiokande atmospheric neutrino experiment}, \arx{hep-ph/9904248}. Abstract checked.
+\bibitem{Fogli1999} G.~L.~Fogli, E.~Lisi, A.~Marrone, G.~Scioscia, \emph{Testing violations of special and general relativity through the energy dependence of $\nu_\mu\leftrightarrow\nu_\tau$ oscillations in the Super-Kamiokande atmospheric neutrino experiment}, \arx{hep-ph/9904248}. Value checked in text.
 \bibitem{IceCube2018} IceCube Collaboration, \emph{Neutrino Interferometry for High-Precision Tests of Lorentz Symmetry with IceCube}, \arx{1709.03434}. Table value checked.
-\bibitem{IceCube2022} IceCube Collaboration, \emph{Search for Quantum Gravity Using Astrophysical Neutrino Flavour with IceCube}, \arx{2111.04654}. Table I checked.
+\bibitem{IceCube2022} IceCube Collaboration, \emph{Search for Quantum Gravity Using Astrophysical Neutrino Flavour with IceCube}, \arx{2111.04654}. Table I checked; only non-negative elements were searched.
 \bibitem{KATRIN2025} KATRIN Collaboration, \emph{Direct neutrino-mass measurement based on 259 days of KATRIN data}, \arx{2406.13516}. Value checked in text.
-\bibitem{Project8} Project 8 Collaboration, \emph{The Project 8 Neutrino Mass Experiment}, \arx{2203.07349}. Abstract checked.
-\bibitem{JUNO2025} JUNO Collaboration, first measurement of reactor neutrino oscillations, \arx{2511.14593}. Abstract checked.
-\bibitem{JUNO2026} JUNO Collaboration, \emph{Measurement of Neutrino Oscillation Parameters at JUNO and Indication of the Neutrino Mass Ordering}, \arx{2609.37895}. Abstract checked.
+\bibitem{Project8} Project 8 Collaboration, \emph{The Project 8 Neutrino Mass Experiment}, \arx{2203.07349}. Value checked in text.
+\bibitem{JUNO2025} JUNO Collaboration, \emph{First measurement of reactor neutrino oscillations at JUNO}, \arx{2511.14593}. Values checked in text.
+\bibitem{NuFIT6} I.~Esteban et al., \emph{NuFit-6.0: Updated global analysis of three-flavor neutrino oscillations}, \arx{2410.05380}. Table of best-fit values used.
+\bibitem{JUNO2026} JUNO Collaboration, \emph{Measurement of Neutrino Oscillation Parameters at JUNO and Indication of the Neutrino Mass Ordering}, \arx{2609.37895}. Value checked in text.
 \bibitem{DESI2025} W.~Elbers et al.\ (DESI), \emph{Constraints on Neutrino Physics from DESI DR2 BAO and DR1 Full Shape}, \arx{2503.14744}. Values checked in text.
 \bibitem{DESIBAO2025} DESI Collaboration, \emph{DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints}, \arx{2503.14738}. Table IV and Eqs.~(A1)--(A2) used in \texttt{code/rev\_cosmo.py}.
 \bibitem{Elbers2024} W.~Elbers, C.~S.~Frenk, A.~Jenkins, B.~Li, S.~Pascoli, \emph{Negative neutrino masses as a mirage of dark energy}, \arx{2407.10965}. Definition checked in text.
-\bibitem{Craig2024} N.~Craig, D.~Green, J.~Meyers, S.~Rajendran, \emph{No $\nu$s is Good News}, \arx{2405.00836}. Title checked; content as reported by a referee.
-\bibitem{Pulido2026} H.~Pulido-Hern\'andez, J.~L.~Cervantes-Cota, \emph{Negative Masses and Spatial Curvature: Effects on the neutrino mass tension in $\Lambda$CDM and extended cosmologies}, \arx{2603.13208}. Abstract checked.
-\bibitem{Du2025} Du et al., \emph{Cosmological preference for a positive neutrino mass at 2.7$\sigma$: A joint analysis of DESI DR2, DESY5, and DESY1 data}, \arx{2507.16589}. Abstract checked.
-\bibitem{Long2014} A.~J.~Long, C.~Lunardini, E.~Sabancilar, \emph{Detecting non-relativistic cosmic neutrinos by capture on tritium: phenomenology and physics potential}, \arx{1405.7654}. Abstract checked.
+\bibitem{Craig2024} N.~Craig, D.~Green, J.~Meyers, S.~Rajendran, \emph{No $\nu$s is Good News}, \arx{2405.00836}. Abstract and introduction checked.
+\bibitem{Pulido2026} H.~Pulido-Hern\'andez, J.~L.~Cervantes-Cota, \emph{Negative Masses and Spatial Curvature: Effects on the neutrino mass tension in $\Lambda$CDM and extended cosmologies}, \arx{2603.13208}. Value checked in text.
+\bibitem{Du2025} Du et al., \emph{Cosmological preference for a positive neutrino mass at 2.7$\sigma$: A joint analysis of DESI DR2, DESY5, and DESY1 data}, \arx{2507.16589}. Value checked in text.
+\bibitem{Long2014} A.~J.~Long, C.~Lunardini, E.~Sabancilar, \emph{Detecting non-relativistic cosmic neutrinos by capture on tritium: phenomenology and physics potential}, \arx{1405.7654}. Value checked in text.
 \bibitem{Oost2018} J.~Oost, S.~Mukohyama, A.~Wang, \emph{Constraints on Einstein-aether theory after GW170817}, \arx{1802.04303}. Eqs.~(3.17) and (3.23) checked.
 \bibitem{Carruthers2011} I.~Carruthers, T.~Jacobson, \emph{Cosmic alignment of the aether}, \arx{1011.6466}. Abstract and Section II read.
-\bibitem{Solomon2014} A.~R.~Solomon, J.~D.~Barrow, \emph{Inflationary Instabilities of Einstein-Aether Cosmology}, \arx{1309.4778}. Title checked; content as reported by a referee.
-\bibitem{LiMota2008} B.~Li, D.~F.~Mota, J.~D.~Barrow, \emph{Detecting a Lorentz-Violating Field in Cosmology}, \arx{0709.4581}. Search summary only.
-\bibitem{Leakage} RaindropHH, \emph{Does Lorentz violation leak through gravity? A one-loop calculation for the aether seesaw}, companion paper, version 2 (25 December 2026), file \texttt{gravity\_leakage.pdf}. Developed with AI, not peer reviewed.
-\bibitem{Cosmo} RaindropHH, \emph{Do cosmological data allow neutrinos with zero vacuum mass? A fit of benchmark B of the aether seesaw to CMB, BAO and supernova data}, companion paper (25 December 2026), file \texttt{benchmark\_b\_fit.pdf}. Developed with AI, not peer reviewed.
+\bibitem{Solomon2014} A.~R.~Solomon, J.~D.~Barrow, \emph{Inflationary Instabilities of Einstein-Aether Cosmology}, \arx{1309.4778}. Abstract checked.
+\bibitem{LiMota2008} B.~Li, D.~F.~Mota, J.~D.~Barrow, \emph{Detecting a Lorentz-Violating Field in Cosmology}, \arx{0709.4581}. Abstract checked.
+\bibitem{Leakage} RaindropHH, \emph{Does Lorentz violation leak through gravity? A one-loop calculation for the aether seesaw}, companion paper, version 3 (27 December 2026), file \texttt{gravity\_leakage.pdf}. Developed with AI, not peer reviewed.
+\bibitem{Cosmo} RaindropHH, \emph{Do cosmological data allow neutrinos with zero vacuum mass? A fit of benchmark B of the aether seesaw to CMB, BAO and supernova data}, companion paper, version 2 (27 December 2026), file \texttt{benchmark\_b\_fit.pdf}. Developed with AI, not peer reviewed.
 \bibitem{JM2001} T.~Jacobson, D.~Mattingly, \emph{Gravity with a dynamical preferred frame}, Phys.\ Rev.\ D 64, 024028 (2001), \arx{gr-qc/0007031}. Abstract checked.
 \bibitem{BPS2011} D.~Blas, O.~Pujol\`as, S.~Sibiryakov, \emph{Models of non-relativistic quantum gravity: the good, the bad and the healthy}, JHEP 1104, 018 (2011), \arx{1007.3503}. Abstract checked.
 \bibitem{Jacobson2013} T.~Jacobson, \emph{Undoing the twist: the Ho\v rava limit of Einstein-aether}, \arx{1310.5115}. Abstract checked.
@@ -929,11 +972,11 @@ All files are in the folder of this paper. \texttt{code/core.py} (exact evolutio
 \bibitem{Shao2013} L.~Shao et al., \emph{A new limit on local Lorentz invariance violation of gravity from solitary pulsars}, Class.\ Quantum Grav.\ 30, 165019 (2013), \arx{1307.2552}.
 \bibitem{Pospelov2010} M.~Pospelov, Y.~Shang, \emph{On Lorentz violation in Horava-Lifshitz type theories}, \arx{1010.5249}. Conclusions read.
 \bibitem{Nunokawa1997} H.~Nunokawa, J.~T.~Peltoniemi, A.~Rossi, J.~W.~F.~Valle, \emph{Supernova Bounds on Resonant Active-Sterile Neutrino Conversions}, \arx{hep-ph/9702372}. Text and Figs.~1--2 used.
-\bibitem{Carmona2000} J.~M.~Carmona, J.~L.~Cort\'es, \emph{Testing Lorentz invariance violations in the tritium beta-decay anomaly}, \arx{hep-ph/0007057}. Title checked.
-\bibitem{Marfatia2011} D.~Marfatia, H.~P\"as, S.~Pakvasa, T.~J.~Weiler, \emph{A model of superluminal neutrinos}, \arx{1112.0527}. Title checked.
-\bibitem{Aeikens2016} E.~Aeikens, H.~P\"as, S.~Pakvasa, T.~J.~Weiler, \emph{Big Bang Nucleosynthesis in the presence of sterile neutrinos with altered dispersion relations}, \arx{1606.06695}. Title checked.
-\bibitem{Doring2018} D.~D\"oring, H.~P\"as, P.~Sicking, T.~J.~Weiler, \emph{Sterile Neutrinos with Altered Dispersion Relations as an Explanation for Neutrino Anomalies}, \arx{1808.07460}. Title checked.
-\bibitem{Hollenberg2009} S.~Hollenberg, H.~P\"as, \emph{Resonant active-sterile neutrino mixing in the presence of matter potentials and altered dispersion relations}, \arx{0904.2167}. Title checked.
+\bibitem{Carmona2000} J.~M.~Carmona, J.~L.~Cort\'es, \emph{Testing Lorentz invariance violations in the tritium beta-decay anomaly}, \arx{hep-ph/0007057}. Abstract checked.
+\bibitem{Marfatia2011} D.~Marfatia, H.~P\"as, S.~Pakvasa, T.~J.~Weiler, \emph{A model of superluminal neutrinos}, \arx{1112.0527}. Abstract checked.
+\bibitem{Aeikens2016} E.~Aeikens, H.~P\"as, S.~Pakvasa, T.~J.~Weiler, \emph{Big Bang Nucleosynthesis in the presence of sterile neutrinos with altered dispersion relations}, \arx{1606.06695}. Abstract checked.
+\bibitem{Doring2018} D.~D\"oring, H.~P\"as, P.~Sicking, T.~J.~Weiler, \emph{Sterile Neutrinos with Altered Dispersion Relations as an Explanation for Neutrino Anomalies}, \arx{1808.07460}. Abstract checked.
+\bibitem{Hollenberg2009} S.~Hollenberg, H.~P\"as, \emph{Resonant active-sterile neutrino mixing in the presence of matter potentials and altered dispersion relations}, \arx{0904.2167}. Abstract checked.
 \bibitem{Barenboim2019} G.~Barenboim, P.~Mart\'inez-Mirav\'e, C.~A.~Ternes, M.~T\'ortola, \emph{Sterile neutrinos with altered dispersion relations revisited}, \arx{1911.02329}. Text searched.
 \bibitem{DayaBay2022} Daya Bay Collaboration, \emph{Precision measurement of reactor antineutrino oscillation at kilometer-scale baselines by Daya Bay}, \arx{2211.14988}. Ancillary data used.
 \bibitem{DayaBay2016} Daya Bay Collaboration, \emph{Measurement of electron antineutrino oscillation based on 1230 days of operation of the Daya Bay experiment}, \arx{1610.04802}. Table I used.
@@ -954,6 +997,9 @@ All files are in the folder of this paper. \texttt{code/core.py} (exact evolutio
 \bibitem{Chathirathas2026} K.~Chathirathas, S.~S.~Chatterjee, T.~Schwetz, \emph{Oscillating Neutrinos vs.\ Oscillating Scalars: Constraining Scalar Dark Matter-Induced Neutrino Mass}, \arx{2608.06460}. Abstract checked.
 \bibitem{Bertolez2025} T.~Bert\'olez-Mart\'inez, J.~L\'opez-Sarri\'on, J.~Salvado, \emph{BBN bounds on neutrinophilic ultralight Dark Matter}, \arx{2509.22867}. Abstract checked.
 \bibitem{Aghaie2026} M.~Aghaie, S.-P.~Li, \emph{Self-Interaction Bounds on Ultralight Dark Matter Couplings to Matter}, \arx{2605.03477}. Abstract checked.
+\bibitem{deSalas2015} P.~F.~de Salas et al., \emph{Bounds on very low reheating scenarios after Planck}, \arx{1511.00672}. Abstract checked.
+\bibitem{Barbieri2025} N.~Barbieri et al., \emph{Current constraints on cosmological scenarios with very low reheating temperatures}, \arx{2501.01369}. Abstract checked.
+\bibitem{Dick1999} K.~Dick, M.~Lindner, M.~Ratz, D.~Wright, \emph{Leptogenesis with Dirac Neutrinos}, \arx{hep-ph/9907562}. Abstract checked.
 \bibitem{Wen2026} R.~Y.~Wen, L.~T.~Hergt, N.~Afshordi, D.~Scott, \emph{Is DESI Seeing Dynamical Dark Energy, or a Cosmic Glitch in Gravity?}, \arx{2609.40176}. Results section read.
 \end{thebibliography}
 \end{document}

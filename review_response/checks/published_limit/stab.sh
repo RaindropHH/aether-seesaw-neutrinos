@@ -1,0 +1,6 @@
+#!/bin/bash
+# stability switches of the public 2019 code: grid in lambda-1, eta; xi=1; prints stable/unstable per setting (M=mathematical P=physical A=additional priors)
+SRC=$(cd "$(dirname "$0")/../../published_limit/public_code/src_c08ea08" && pwd) || exit 1; T=$(mktemp -d); cd $SRC
+for set in "F F T" "T F T" "T F F" "F T T"; do set -- $set; for eta in 1e-12 1e-6 1e-3 1e-2 3e-1; do for lam in 1e-13 1e-11 1e-8 1e-5 1e-3 1e-1; do
+printf "output_root=$T/o\nEFTflag=4\nFullMappingEFTmodel=1\nHoravaSolarSystem=F\nHorava_xi=0\nHorava_lambda=$lam\nHorava_eta=$eta\nEFT_mathematical_stability=$1\nEFT_physical_stability=$2\nEFT_additional_priors=$3\nEFTCAMB_turn_on_time=$TON\nget_scalar_cls=F\nget_transfer=T\ntransfer_kmax=0.01\ndo_nonlinear=0\ndo_lensing=F\nomnuh2=0\nmassless_neutrinos=3.046\nnu_mass_eigenstates=0\nmassive_neutrinos=0\nfeedback_level=3\nnumber_of_threads=1\nDEFAULT($SRC/params.ini)\n" > $T/p.ini
+r=$(OMP_NUM_THREADS=1 timeout 20 ./camb $T/p.ini 2>&1); if echo "$r" | grep -q "theory stable"; then s=ok; elif echo "$r" | grep -q "theory unstable\|disable EFT_physical"; then s=REJ; else s="?"; fi; rg=$(echo "$r" | grep -o "Return to GR time: .*" | awk '{print $5}'); echo "M=$1 P=$2 A=$3 eta=$eta lam=$lam $s RGR=$rg"; done; done; done; rm -rf $T

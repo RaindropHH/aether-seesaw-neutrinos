@@ -61,15 +61,16 @@ What this says:
 
 - **B is not preferred.** The same gravity with ordinary neutrinos (models 3 and 4) fits better in the baseline. Of B's gain of 9.4, a part of 5.6 comes from massless neutrinos in general.
 - **B is not excluded by the baseline data.** But in 7 of the 22 combinations of CMB and lensing likelihoods tried with DESI, it lies outside the 95% range of its own family of models.
-- **$c_2$ is not detected.** The preference for $c_2>0$ is 1.3 to 2.4 σ for massless neutrinos and 2.3 to 3.2 σ for 0.06 eV neutrinos, depending on the likelihoods (with DESI). It cannot be told apart from known mild anomalies in the CMB lensing signal. Another group, using additional CMB data from SPT, finds 3.3 σ for the same kind of change with 0.06 eV neutrinos ([arXiv:2609.40176](https://arxiv.org/abs/2609.40176)); that was not tested here.
+- **$c_2$ is not detected.** The preference for $c_2>0$ is 1.3 to 2.4 σ for massless neutrinos and 2.3 to 3.2 σ for 0.06 eV neutrinos, depending on the likelihoods (with DESI). It cannot be told apart from known mild anomalies in the CMB lensing signal. Another group, using additional CMB data from SPT, finds 3.3 σ for the same kind of change with 0.06 eV neutrinos ([arXiv:2609.40176](https://arxiv.org/abs/2609.40176)); that was not tested here. In the variant of their model that applies to a khronon it is 2.9 σ.
 - **A cannot be told apart** from massless neutrinos with the same gravity.
-- A published upper limit on $c_2$ ([arXiv:2005.14705](https://arxiv.org/abs/2005.14705)) was not reproduced here, and the reason is not known. It is neither used against B nor called wrong.
+- A published upper limit on $c_2$ ([arXiv:2005.14705](https://arxiv.org/abs/2005.14705)) is about nine times stronger than the one found here with nearly the same data. A likely reason, not confirmed, is a default setting of the public code EFTCAMB, which keeps the perturbations of general relativity until the scale factor $a=0.01$. The limit is neither used against B nor called wrong. Details: [`review_response/`](review_response).
 
 ## What the theory costs
 
 - **A preferred frame.** Exact Lorentz invariance is given up.
 - **A hidden particle that is faster than light.** Causality holds only with respect to the time defined by $u^\mu$.
 - **Tuned couplings.** The gravitational couplings must obey $c_{13}\ll c_{14}\ll c_2$ (where $c_{13}=c_1+c_3$ and $c_{14}=c_1+c_4$ are combinations of the four couplings of $u^\mu$). This pattern is chosen, not explained. $\delta$ and $\mu_0^2$ are free inputs too.
+- **No relic $S$ particles.** The cosmological results assume that the early universe did not produce them. This limits how hot the universe may have been after inflation (the reheating temperature), depending on unknown physics at high energy. Versions of the papers before 27 December 2026 did not state this condition. Numbers: [`review_response/`](review_response).
 - **Leakage through gravity is undecided.** Graviton loops can pass the Lorentz violation on to ordinary matter, where it is tightly limited. A one-loop calculation neither excludes the theory nor shows that it survives. The answer depends on unknown physics at high energy.
 - **No high-energy completion** is known.
 - **More parameters and no better fit.** Ordinary neutrino mass remains the simpler explanation.
@@ -100,6 +101,7 @@ The combination studied here is the massless, lepton-number-conserving Lagrangia
 | [`gravity_leakage/`](gravity_leakage) | One-loop graviton calculation, done by two methods, with limits and figures |
 | [`cosmology/`](cosmology) | Equations, patch for the CLASS code, independent solver, fits, validation, AI referee checks, all fit results |
 | [`lean/`](lean) | Computer-checked proofs (Lean 4) of core mathematical steps of the theory paper |
+| [`review_response/`](review_response) | Calculations made to answer comments on the papers: the published limit on $c_2$, IceCube flavours, negative energies, reheating, sources of the inputs. What came out and what remains open |
 | [`data/`](data) | Only the list of sources. No data files of the experiments are included. |
 
 Each folder has its own README. `.out` files are the saved output of the script with the same name. The papers use some paths of the working folder; [`papers/README.md`](papers/README.md) translates them.
@@ -139,6 +141,7 @@ Some published measured values do appear here: as points in figures, typed into 
 - Own code, including the Lean files: [MIT](LICENSE).
 - Papers, figures, documentation and result tables: [Creative Commons Attribution 4.0](LICENSE-docs) (CC BY 4.0). This does not cover measured values and curves published by others, which are quoted for comparison and belong to their sources.
 - `cosmology/class_patch/`: a change to CLASS by J. Lesgourgues, T. Tram and co-authors. It falls under the licence of CLASS, the [GNU LGPL, version 3 or later](cosmology/class_patch/COPYING.LESSER), and not under MIT.
+- `review_response/published_limit/eftcamb_patch/horava_hdot.patch`: a small change to EFTCAMB, copyright by the EFTCAMB authors. It falls under the licence of EFTCAMB, the [GNU GPL, version 3 or later](cosmology/class_patch/COPYING), and not under MIT.
 
 If you use the patched CLASS, please follow the citation request of the CLASS authors.
 

@@ -1,0 +1,36 @@
+BKP_hor late 30 n 300  P(G limit<=publ+5e-5) 0.877 mean log c2>=-5.75: 0.000
+BKP_hor late 60 n 300  P(G limit<=publ+5e-5) 0.957 mean log c2>=-5.75: 0.000
+BKP_hor late 120 n 300  P(G limit<=publ+5e-5) 0.973 mean log c2>=-5.75: 0.000
+BKP_hor late 250 n 300  P(G limit<=publ+5e-5) 0.987 mean log c2>=-5.75: 0.000
+BKP_hor mid 60 n 300  P(G limit<=publ+5e-5) 0.940 mean log c2>=-5.75: 0.000
+BKP_hor mid 120 n 300  P(G limit<=publ+5e-5) 0.957 mean log c2>=-5.75: 0.000
+BKP_hor early 30 n 300  P(G limit<=publ+5e-5) 0.007 mean log c2>=-5.75: 0.153
+BKP_hor early 60 n 300  P(G limit<=publ+5e-5) 0.000 mean log c2>=-5.75: 0.053
+BKP_hor early 120 n 300  P(G limit<=publ+5e-5) 0.000 mean log c2>=-5.75: 0.007
+BKP_hor early 250 n 300  P(G limit<=publ+5e-5) 0.000 mean log c2>=-5.75: 0.000
+BKP_hor earlyfix 30 n 300  P(G limit<=publ+5e-5) 0.000 mean log c2>=-5.75: 0.207
+BKP_hor earlyfix 60 n 300  P(G limit<=publ+5e-5) 0.000 mean log c2>=-5.75: 0.213
+BKP_hor earlyfix 120 n 300  P(G limit<=publ+5e-5) 0.000 mean log c2>=-5.75: 0.093
+BKP_hor earlyfix 250 n 300  P(G limit<=publ+5e-5) 0.000 mean log c2>=-5.75: 0.043
+BKP+lens+DES+Pth_hor late 30 n 300 P(log c2 limit<=publ+.05): GetDist 0.450, sample quantile 0.623 P(G limit<=publ+5e-5) 0.563 mean log c2>=-5.75: 0.000
+BKP+lens+DES+Pth_hor late 60 n 300 P(log c2 limit<=publ+.05): GetDist 0.460, sample quantile 0.463 P(G limit<=publ+5e-5) 0.683 mean log c2>=-5.75: 0.000
+BKP+lens+DES+Pth_hor late 120 n 300 P(log c2 limit<=publ+.05): GetDist 0.380, sample quantile 0.377 P(G limit<=publ+5e-5) 0.617 mean log c2>=-5.75: 0.000
+BKP+lens+DES+Pth_hor late 250 n 300 P(log c2 limit<=publ+.05): GetDist 0.287, sample quantile 0.337 P(G limit<=publ+5e-5) 0.557 mean log c2>=-5.75: 0.000
+BKP+lens+DES+Pth_hor mid 60 n 300 P(log c2 limit<=publ+.05): GetDist 0.633, sample quantile 0.660 P(G limit<=publ+5e-5) 0.743 mean log c2>=-5.75: 0.000
+BKP+lens+DES+Pth_hor mid 120 n 300 P(log c2 limit<=publ+.05): GetDist 0.537, sample quantile 0.577 P(G limit<=publ+5e-5) 0.810 mean log c2>=-5.75: 0.000
+BKP+lens+DES+Pth_hor early 30 n 300 P(log c2 limit<=publ+.05): GetDist 0.000, sample quantile 0.000 P(G limit<=publ+5e-5) 0.000 mean log c2>=-5.75: 0.710
+BKP+lens+DES+Pth_hor early 60 n 300 P(log c2 limit<=publ+.05): GetDist 0.000, sample quantile 0.000 P(G limit<=publ+5e-5) 0.000 mean log c2>=-5.75: 0.797
+BKP+lens+DES+Pth_hor early 120 n 300 P(log c2 limit<=publ+.05): GetDist 0.000, sample quantile 0.000 P(G limit<=publ+5e-5) 0.000 mean log c2>=-5.75: 0.883
+BKP+lens+DES+Pth_hor early 250 n 300 P(log c2 limit<=publ+.05): GetDist 0.000, sample quantile 0.000 P(G limit<=publ+5e-5) 0.000 mean log c2>=-5.75: 0.937
+BKP+lens+DES+Pth_hor earlyfix 30 n 300 P(log c2 limit<=publ+.05): GetDist 0.000, sample quantile 0.000 P(G limit<=publ+5e-5) 0.000 mean log c2>=-5.75: 0.113
+BKP+lens+DES+Pth_hor earlyfix 60 n 300 P(log c2 limit<=publ+.05): GetDist 0.000, sample quantile 0.000 P(G limit<=publ+5e-5) 0.000 mean log c2>=-5.75: 0.077
+BKP+lens+DES+Pth_hor earlyfix 120 n 300 P(log c2 limit<=publ+.05): GetDist 0.000, sample quantile 0.000 P(G limit<=publ+5e-5) 0.000 mean log c2>=-5.75: 0.027
+BKP+lens+DES+Pth_hor earlyfix 250 n 300 P(log c2 limit<=publ+.05): GetDist 0.000, sample quantile 0.000 P(G limit<=publ+5e-5) 0.000 mean log c2>=-5.75: 0.000
+BKP+lens+DES+JLA_hor late 30 n 300 P(log c2 limit<=publ+.05): GetDist 0.553, sample quantile 0.733 P(G limit<=publ+5e-5) 0.870 mean log c2>=-5.75: 0.000
+BKP+lens+DES+JLA_hor late 60 n 300 P(log c2 limit<=publ+.05): GetDist 0.660, sample quantile 0.673 P(G limit<=publ+5e-5) 0.950 mean log c2>=-5.75: 0.000
+BKP+lens+DES+JLA_hor late 120 n 300 P(log c2 limit<=publ+.05): GetDist 0.703, sample quantile 0.703 P(G limit<=publ+5e-5) 0.987 mean log c2>=-5.75: 0.000
+BKP+lens+DES+JLA_hor late 250 n 300 P(log c2 limit<=publ+.05): GetDist 0.660, sample quantile 0.757 P(G limit<=publ+5e-5) 0.997 mean log c2>=-5.75: 0.000
+BKP+lens+DES+JLA_hor early 30 n 300 P(log c2 limit<=publ+.05): GetDist 0.000, sample quantile 0.000 P(G limit<=publ+5e-5) 0.000 mean log c2>=-5.75: 0.827
+BKP+lens+DES+JLA_hor early 60 n 300 P(log c2 limit<=publ+.05): GetDist 0.000, sample quantile 0.000 P(G limit<=publ+5e-5) 0.000 mean log c2>=-5.75: 0.917
+BKP+lens+DES+JLA_hor early 120 n 300 P(log c2 limit<=publ+.05): GetDist 0.000, sample quantile 0.000 P(G limit<=publ+5e-5) 0.000 mean log c2>=-5.75: 1.000
+BKP+lens+DES+JLA_hor early 250 n 300 P(log c2 limit<=publ+.05): GetDist 0.000, sample quantile 0.000 P(G limit<=publ+5e-5) 0.000 mean log c2>=-5.75: 0.997

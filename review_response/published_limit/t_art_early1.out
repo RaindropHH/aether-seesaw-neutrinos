@@ -1,0 +1,13 @@
+early acc 1.0 c2 1e-12 log rho 0.0 chi2 {'lowTT': 23.1, 'lowEE': np.float64(396.1), 'pliklite': 593.5, 'pr3lens': 8.7} tot 1021.3 unlensed TT % [0. 0. 0. 0. 0.] 10s
+early acc 1.0 c2 3e-03 log rho 0.0 chi2 {'lowTT': 22.6, 'lowEE': np.float64(396.1), 'pliklite': 595.1, 'pr3lens': 13.5} tot 1027.2 unlensed TT % [-0.28  0.1   0.44  0.18  0.41] 10s
+early acc 1.0 c2 6e-03 log rho 0.0 chi2 {'lowTT': 22.3, 'lowEE': np.float64(396.0), 'pliklite': 622.8, 'pr3lens': 27.4} tot 1068.5 unlensed TT % [-0.58  0.2   0.88  0.35  0.82] 10s
+early acc 1.0 c2 1e-02 log rho 0.0 chi2 {'lowTT': 21.9, 'lowEE': np.float64(396.0), 'pliklite': 700.8, 'pr3lens': 62.7} tot 1181.5 unlensed TT % [-0.97  0.35  1.46  0.59  1.37] 10s
+early acc 1.0 c2 3e-03 log rho 1.0 chi2 {'lowTT': 22.8, 'lowEE': np.float64(396.1), 'pliklite': 589.7, 'pr3lens': 11.1} tot 1019.7 unlensed TT % [-0.2   0.05  0.46  0.62  2.77] 12s
+early acc 1.0 c2 6e-03 log rho 1.0 chi2 {'lowTT': 22.5, 'lowEE': np.float64(396.0), 'pliklite': 609.4, 'pr3lens': 17.4} tot 1045.3 unlensed TT % [-0.42  0.1   1.03 13.65 26.01] 10s
+early acc 1.0 c2 1e-02 log rho 1.0 chi2 {'lowTT': 22.3, 'lowEE': np.float64(396.0), 'pliklite': 735.7, 'pr3lens': 31.9} tot 1186.0 unlensed TT % [-0.7   0.18  2.11 20.75 82.55] 13s
+early acc 1.0 c2 3e-03 log rho 2.0 chi2 {'lowTT': 22.8, 'lowEE': np.float64(396.1), 'pliklite': 591.4, 'pr3lens': 11.4} tot 1021.6 unlensed TT % [-0.2   0.07  0.37  1.09  3.74] 27s
+early acc 1.0 c2 6e-03 log rho 2.0 chi2 {'lowTT': 22.5, 'lowEE': np.float64(396.0), 'pliklite': 601.2, 'pr3lens': 18.5} tot 1038.2 unlensed TT % [-0.4   0.16  0.82  1.2   6.65] 28s
+early acc 1.0 c2 1e-02 log rho 2.0 chi2 {'lowTT': 22.3, 'lowEE': np.float64(396.0), 'pliklite': 644.2, 'pr3lens': 34.5} tot 1097.1 unlensed TT % [-0.67  0.33  1.84  5.82 43.08] 26s
+early acc 1.0 c2 3e-03 log rho 3.0 chi2 {'lowTT': 22.8, 'lowEE': np.float64(396.1), 'pliklite': 591.1, 'pr3lens': 11.4} tot 1021.3 unlensed TT % [-0.2   0.05  0.32  0.31  0.64] 77s
+early acc 1.0 c2 6e-03 log rho 3.0 chi2 {'lowTT': 22.5, 'lowEE': np.float64(396.0), 'pliklite': 601.8, 'pr3lens': 18.8} tot 1039.2 unlensed TT % [-0.4   0.11  0.69  0.63  1.71] 76s
+early acc 1.0 c2 1e-02 log rho 3.0 chi2 {'lowTT': 22.3, 'lowEE': np.float64(396.0), 'pliklite': 638.1, 'pr3lens': 37.4} tot 1093.8 unlensed TT % [-0.67  0.22  1.21  1.14  6.78] 74s

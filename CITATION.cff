@@ -5,7 +5,7 @@ type: software
 authors:
   - name: "RaindropHH"
 repository-code: "https://github.com/RaindropHH/aether-seesaw-neutrinos"
-date-released: 2026-12-26
+date-released: 2026-12-27
 license: MIT
 keywords:
   - neutrino oscillation
@@ -19,16 +19,16 @@ references:
     authors:
       - name: "RaindropHH"
     year: 2026
-    notes: "Version 3.1. papers/theory_final/theory_final.pdf, CC BY 4.0"
+    notes: "Version 3.2. papers/theory_final/theory_final.pdf, CC BY 4.0"
   - type: unpublished
     title: "Does Lorentz violation leak through gravity? A one-loop calculation for the aether seesaw"
     authors:
       - name: "RaindropHH"
     year: 2026
-    notes: "Version 2. papers/gravity_leakage/gravity_leakage.pdf, CC BY 4.0"
+    notes: "Version 3. papers/gravity_leakage/gravity_leakage.pdf, CC BY 4.0"
   - type: unpublished
     title: "Do cosmological data allow neutrinos with zero vacuum mass? A fit of benchmark B of the aether seesaw to CMB, BAO and supernova data"
     authors:
       - name: "RaindropHH"
     year: 2026
-    notes: "papers/benchmark_b_fit/benchmark_b_fit.pdf, CC BY 4.0"
+    notes: "Version 2. papers/benchmark_b_fit/benchmark_b_fit.pdf, CC BY 4.0"

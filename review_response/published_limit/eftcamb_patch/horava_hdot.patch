@@ -1,0 +1,27 @@
+Change to EFTCAMB, file eftcamb/10p1_Horava.f90 (public repository https://github.com/EFTCAMB/EFTCAMB, commit c08ea08).
+Copyright (C) 2013-2019 by the EFTCAMB authors for the original file; changed on 26 December 2026.
+Licence: GNU General Public License, version 3 or (at your option) any later version, as for EFTCAMB itself. No warranty.
+
+What it does: with couplings, dH/dtau is -(1/2)[(aH)^2 + F 8 pi G a^2 P], with F=(2+2xi-eta)/(3lambda+2). The public routine multiplies
+the whole right side by sqrt(F) instead. For the second derivative it also uses sqrt(F) where F is needed. The patch puts F in both places.
+It was made only to test how much this matters for the limit on lambda-1 (see point 1 of ../../README.md).
+It is not made or endorsed by the EFTCAMB authors.
+
+--- a/eftcamb/10p1_Horava.f90
++++ b/eftcamb/10p1_Horava.f90
+@@ -408,13 +408,12 @@
+         type(EFTCAMB_timestep_cache ), intent(inout) :: eft_cache     !< the EFTCAMB timestep cache that contains all the physical values.
+ 
+         eft_cache%gpiv_t   = -eft_cache%grhov_t
+-        eft_cache%Hdot     = -0.5_dl*( eft_cache%adotoa**2 +eft_cache%gpresm_t +eft_cache%gpiv_t )
++        eft_cache%Hdot     = -0.5_dl*( eft_cache%adotoa**2 +(eft_cache%gpresm_t +eft_cache%gpiv_t)*( 2._dl +2._dl*self%Horava_xi -self%Horava_eta )/(3._dl*self%Horava_lambda +2._dl) )
+         eft_cache%Hdotdot  = eft_cache%adotoa*( ( eft_cache%grhob_t +eft_cache%grhoc_t)/6._dl +2._dl*( eft_cache%grhor_t +eft_cache%grhog_t)/3._dl ) &
+             & +2._dl*eft_cache%adotoa*eft_cache%grhov_t/3._dl &
+             & +eft_cache%adotoa*eft_cache%grhonu_tot/6._dl -0.5_dl*eft_cache%adotoa*eft_cache%gpinu_tot -0.5_dl*eft_cache%gpinudot_tot
+ 
+-        eft_cache%Hdot     = eft_cache%Hdot*sqrt(( 2._dl +2._dl*self%Horava_xi -self%Horava_eta )/(3._dl*self%Horava_lambda +2._dl))
+-        eft_cache%Hdotdot  = eft_cache%Hdotdot*sqrt(( 2._dl +2._dl*self%Horava_xi -self%Horava_eta )/(3._dl*self%Horava_lambda +2._dl))
++        eft_cache%Hdotdot  = eft_cache%Hdotdot*( 2._dl +2._dl*self%Horava_xi -self%Horava_eta )/(3._dl*self%Horava_lambda +2._dl)
+ 
+     end subroutine EFTCAMBHoravaComputeHubbleDer
+ 
