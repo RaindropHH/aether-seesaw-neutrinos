@@ -2,17 +2,22 @@ cff-version: 1.2.0
 message: "If you use this work, please cite it as below. It is exploratory, was developed with AI (Claude), and has not been peer reviewed."
 title: "Aether seesaw: neutrino oscillation without neutrino mass"
 type: software
+version: "v3.2.0"
+abstract: "Exploratory theory of neutrino oscillation in which neutrinos have zero vacuum mass (the aether seesaw), together with three companion papers (theory v3.2, gravity leakage v3, cosmological fit v2, dated 27 December 2026), analysis code, CLASS/EFTCAMB patches, Lean 4 proofs of core mathematical steps, and review-response calculations. Developed with AI (Claude); not peer reviewed. No raw experimental data are redistributed."
 authors:
   - name: "RaindropHH"
 repository-code: "https://github.com/RaindropHH/aether-seesaw-neutrinos"
-date-released: 2026-12-27
+url: "https://github.com/RaindropHH/aether-seesaw-neutrinos"
+date-released: 2026-12-28
 license: MIT
 keywords:
   - neutrino oscillation
+  - neutrino mass
   - Lorentz violation
   - khronometric gravity
   - Einstein-aether theory
   - cosmology
+  - Lean 4
 references:
   - type: unpublished
     title: "Neutrino oscillation with zero vacuum mass: the aether seesaw"

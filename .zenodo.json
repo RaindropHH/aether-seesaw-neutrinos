@@ -1,0 +1,23 @@
+{
+  "title": "Aether seesaw: neutrino oscillation without neutrino mass",
+  "upload_type": "software",
+  "version": "v3.2.0",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "RaindropHH"
+    }
+  ],
+  "description": "<p><strong>Notice:</strong> This is an exploratory theory, developed with AI (Claude). It has not been peer reviewed and may contain errors. Current data do not rule it out, but do not favour it either. \"Referee\" in the papers, file names and reports means another run of the AI system, not an independent scientist.</p><p>This archive contains the code, fit results, Lean 4 proofs of core mathematical steps, review-response calculations, and three companion papers (PDF, LaTeX source, and figures) for the <em>aether seesaw</em>—a theory of neutrino oscillation in which neutrinos have zero vacuum mass:</p><ul><li><em>Neutrino oscillation with zero vacuum mass: the aether seesaw</em> (Version 3.2, 27 December 2026; <code>papers/theory_final/theory_final.pdf</code>)</li><li><em>Does Lorentz violation leak through gravity? A one-loop calculation for the aether seesaw</em> (Version 3, 27 December 2026; <code>papers/gravity_leakage/gravity_leakage.pdf</code>)</li><li><em>Do cosmological data allow neutrinos with zero vacuum mass? A fit of benchmark B of the aether seesaw to CMB, BAO and supernova data</em> (Version 2, 27 December 2026; <code>papers/benchmark_b_fit/benchmark_b_fit.pdf</code>)</li></ul><p><strong>Licensing (mixed):</strong> Zenodo's single top-level license field is set to MIT, which covers original code and Lean 4 files (<code>LICENSE</code>). Other components carry their own licenses:</p><ul><li>Papers, figures, documentation, and result tables: CC BY 4.0 (<code>LICENSE-docs</code>). This excludes quoted published experimental measurements/curves belonging to their original sources.</li><li><code>cosmology/class_patch/</code>: patch to CLASS under GNU LGPL v3 or later (<code>cosmology/class_patch/COPYING.LESSER</code>).</li><li><code>review_response/published_limit/eftcamb_patch/horava_hdot.patch</code>: patch to EFTCAMB under GNU GPL v3 or later (<code>cosmology/class_patch/COPYING</code>).</li></ul><p><strong>Data &amp; omissions:</strong> No raw experimental data files are redistributed; official sources are listed in <code>data/SOURCES.txt</code> and <code>cosmology/README.md</code>. Large MCMC chains, emulator training runs, installed software (CLASS/EFTCAMB/Lean), and older drafts are omitted.</p>",
+  "keywords": [
+    "neutrino oscillation",
+    "neutrino mass",
+    "Lorentz violation",
+    "khronometric gravity",
+    "Einstein-aether theory",
+    "cosmology",
+    "Lean 4"
+  ],
+  "notes": "Release tag v3.2.0 corresponds to the newest paper version (theory_final v3.2, gravity_leakage v3, benchmark_b_fit v2; all dated 27 December 2026). Exploratory, AI-developed (Claude), not peer reviewed."
+}
